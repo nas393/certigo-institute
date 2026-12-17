@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Header } from "@/components/kredo/Header";
 import { Footer } from "@/components/saas/Footer";
 import { lookup, useI18n } from "@/lib/i18n";
+import { jsonLd } from "@/lib/json-ld";
 import { CheckoutPanel, money, useCheckoutInfo } from "@/components/checkout/Checkout";
 
 export const Route = createFileRoute("/pricing")({
@@ -65,7 +66,7 @@ function PricingPage() {
             </div>
           ))}
         </div>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd({
           "@context": "https://schema.org", "@type": "FAQPage",
           mainEntity: FAQ.map((k) => ({ "@type": "Question", name: lookup("en", `${k}q`), acceptedAnswer: { "@type": "Answer", text: lookup("en", `${k}a`) } })),
         }) }} />
