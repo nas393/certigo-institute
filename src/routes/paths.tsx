@@ -3,6 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Header } from "@/components/kredo/Header";
 import { Footer } from "@/components/saas/Footer";
 import { supabase } from "@/integrations/supabase/client";
+import { hasEnglishPack } from "@/content/lessons";
 import { useAuth } from "@/lib/auth";
 import { ArrowRight, Check, Clock } from "lucide-react";
 import { PATHS } from "@/content/paths";
@@ -28,7 +29,7 @@ function Paths() {
   useEffect(() => {
     const slugs = [...new Set(PATHS.flatMap((p) => p.courses))];
     supabase.from("certifications").select("id, slug, title, modules").in("slug", slugs).eq("published", true)
-      .then(({ data }) => setCourses(new Map(((data ?? []) as Course[]).map((c) => [c.slug, c]))));
+      .then(({ data }) => setCourses(new Map(((data ?? []) as Course[]).filter((c) => hasEnglishPack(c.slug)).map((c) => [c.slug, c]))));
   }, []);
   useEffect(() => {
     if (!user) { setDone(new Set()); return; }

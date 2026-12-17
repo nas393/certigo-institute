@@ -9,6 +9,7 @@ import { toast } from "sonner";
 import { resolveRecipientName } from "@/lib/cert";
 import { useCourseTranslation } from "@/lib/use-course-translation";
 import { useI18n } from "@/lib/i18n";
+import { hasEnglishPack } from "@/content/lessons";
 
 export const Route = createFileRoute("/_authenticated/exam/$slug")({
   head: ({ params }) => ({ meta: [{ title: `Exam · ${params.slug} — CERTIGO.` }] }),
@@ -40,7 +41,8 @@ function Exam() {
   useEffect(() => {
     supabase.from("certifications").select("id, slug, title, pass_score").eq("slug", slug).maybeSingle().then(async ({ data }) => {
       setCert(data);
-      if (!data) return;
+      // No lessons yet means no exam yet: do not open a session for a course without content.
+      if (!data || !hasEnglishPack(slug)) return;
       // The server shuffles questions and options for this attempt and enforces retake waits.
       const { data: st, error } = await supabase.rpc("start_exam", { _certification_id: data.id });
       if (error) { toast.error(error.message); return; }
@@ -134,6 +136,17 @@ function Exam() {
     );
   }
 
+  if (cert && !hasEnglishPack(slug)) {
+    return (
+      <div className="min-h-screen bg-background"><Header />
+        <div className="mx-auto max-w-2xl px-5 py-16 text-center sm:px-8">
+          <h1 className="font-display text-3xl font-black tracking-tighter">This exam is not open yet.</h1>
+          <p className="mt-3 text-muted-foreground">The lessons for this course are still being prepared. The exam opens when they are ready.</p>
+          <Button asChild variant="outline" className="mt-6"><Link to="/catalog">Browse courses</Link></Button>
+        </div>
+      </div>
+    );
+  }
   if (!cert || start?.status !== "ok") return <div className="grid min-h-screen place-items-center"><Loader2 className="animate-spin" /></div>;
   const left = expiresAt ? Math.max(0, Math.round((expiresAt - now) / 1000)) : 0;
 

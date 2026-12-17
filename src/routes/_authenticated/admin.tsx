@@ -11,7 +11,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
-import { Loader2, Plus, Pencil, Trash2, Users, ChevronDown, ShieldAlert, ExternalLink } from "lucide-react";
+import { Loader2, Plus, Pencil, Users, ChevronDown, ShieldAlert, ExternalLink } from "lucide-react";
 import { toast } from "sonner";
 import { DiscountCodes } from "@/components/admin/DiscountCodes";
 import { PricingTools } from "@/components/admin/PricingTools";
@@ -148,14 +148,6 @@ function AdminPanel() {
     if (res.error) { toast.error(res.error.message); return; }
     toast.success(editing === "new" ? "Course created." : "Course updated.");
     setEditing(null);
-    await load();
-  }
-
-  async function remove(c: Course) {
-    if (!window.confirm(`Delete “${c.title}”? Learners keep certificates already issued.`)) return;
-    const { error } = await supabase.from("certifications").delete().eq("id", c.id);
-    if (error) { toast.error(error.message); return; }
-    toast.success("Course deleted.");
     await load();
   }
 
@@ -314,7 +306,6 @@ function AdminPanel() {
                       </Button>
                       <Button size="sm" variant={c.published === false ? "default" : "outline"} onClick={() => void togglePublished(c)}>{c.published === false ? "Approve & publish" : "Unpublish"}</Button>
                       <Button size="sm" variant="outline" onClick={() => startEdit(c)}><Pencil className="mr-1.5 h-3.5 w-3.5" /> Edit</Button>
-                      <Button size="sm" variant="outline" className="text-destructive" onClick={() => void remove(c)}><Trash2 className="mr-1.5 h-3.5 w-3.5" /> Delete</Button>
                       <Link to="/c/$slug" params={{ slug: c.slug }} className="inline-flex items-center gap-1 text-xs font-medium text-muted-foreground hover:text-foreground">
                         View <ExternalLink className="h-3 w-3" />
                       </Link>

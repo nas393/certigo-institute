@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Header } from "@/components/kredo/Header";
 import { supabase } from "@/integrations/supabase/client";
+import { hasEnglishPack } from "@/content/lessons";
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import { Footer } from "@/components/saas/Footer";
@@ -28,7 +29,7 @@ function Home() {
   const { t } = useI18n();
   const [rows, setRows] = useState<Row[] | null>(null);
   useEffect(() => {
-    supabase.from("certifications").select("slug,title,category,modules").then(({ data }) => setRows((data ?? []) as Row[]));
+    supabase.from("certifications").select("slug,title,category,modules").then(({ data }) => setRows(((data ?? []) as Row[]).filter((r) => hasEnglishPack(r.slug))));
   }, []);
   const featured = FEATURED.map((s) => rows?.find((r) => r.slug === s)).filter(Boolean) as Row[];
   const areas = Object.entries((rows ?? []).reduce<Record<string, number>>((m, r) => ((m[r.category] = (m[r.category] ?? 0) + 1), m), {})).sort((x, y) => y[1] - x[1]);
