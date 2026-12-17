@@ -90,7 +90,7 @@ function VerifyOne() {
       <div className="relative mx-auto max-w-3xl px-5 py-10 sm:px-8 sm:py-14 print:py-0">
         <div className="mb-6 flex flex-wrap gap-2 print:hidden">
           <Button variant="outline" onClick={() => window.print()} className="min-h-[44px]">
-            <Printer className="mr-2 h-4 w-4" /> {t("v.print")}
+            <Printer className="me-2 h-4 w-4" /> {t("v.print")}
           </Button>
           {ownerDoc && <OfficialDocumentButtons doc={ownerDoc} />}
         </div>
@@ -196,13 +196,13 @@ function VerifyOne() {
 
         <div className="mt-6 flex flex-wrap gap-4 text-sm print:hidden">
           <Link to="/certificate/$id" params={{ id: r.serial }} className="inline-flex items-center gap-1 font-medium text-emerald-700 hover:underline">
-            Open certificate <ArrowRight className="h-3 w-3" />
+            Open certificate <ArrowRight className="rtl:rotate-180 h-3 w-3" />
           </Link>
           <Link to="/p/$id" params={{ id: r.recipient_id }} className="inline-flex items-center gap-1 font-medium text-emerald-700 hover:underline">
-            Credential passport <ArrowRight className="h-3 w-3" />
+            Credential passport <ArrowRight className="rtl:rotate-180 h-3 w-3" />
           </Link>
           <Link to="/hr" className="inline-flex items-center gap-1 font-medium text-muted-foreground hover:text-foreground">
-            Check a CV <ArrowRight className="h-3 w-3" />
+            Check a CV <ArrowRight className="rtl:rotate-180 h-3 w-3" />
           </Link>
         </div>
       </div>

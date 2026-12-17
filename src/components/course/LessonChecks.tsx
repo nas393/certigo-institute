@@ -75,7 +75,7 @@ export function LessonChecks({
           </h2>
         </div>
         {checkable > 0 && (
-          <div className="text-right">
+          <div className="text-end">
             <div className="font-mono text-[10px] uppercase tracking-[0.28em] text-muted-foreground">Your progress</div>
             <div className="text-2xl font-black">{pct}%</div>
           </div>
@@ -149,7 +149,7 @@ export function LessonChecks({
                           type="button"
                           onClick={() => setChoice((c) => ({ ...c, [i]: j }))}
                           className={
-                            "block w-full rounded-md border px-3 py-2 text-left text-sm transition " +
+                            "block w-full rounded-md border px-3 py-2 text-start text-sm transition " +
                             (isAnswer
                               ? "border-emerald-600 bg-emerald-50 text-emerald-900"
                               : isPicked && fb && !fb.correct
@@ -219,7 +219,7 @@ function LessonBody({ text }: { text: string }) {
           return <h4 key={i} className="pt-2 font-display text-base font-extrabold tracking-tight">{lines[0].slice(3)}</h4>;
         }
         if (lines.every((l) => l.startsWith("- "))) {
-          return <ul key={i} className="list-disc space-y-1 pl-5">{lines.map((l, j) => <li key={j}>{l.slice(2)}</li>)}</ul>;
+          return <ul key={i} className="list-disc space-y-1 ps-5">{lines.map((l, j) => <li key={j}>{l.slice(2)}</li>)}</ul>;
         }
         return <p key={i}>{lines.join(" ")}</p>;
       })}

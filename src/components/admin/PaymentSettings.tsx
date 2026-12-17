@@ -57,7 +57,7 @@ export function PaymentSettings() {
       {orders.length === 0 ? <p className="mt-2 text-sm text-muted-foreground">No orders yet.</p> : (
         <div className="mt-2 overflow-x-auto">
           <table className="w-full text-sm">
-            <thead className="text-left text-xs text-muted-foreground"><tr><th className="py-1">Date</th><th>Type</th><th>Total</th><th>Discount</th><th>Status</th><th>Via</th></tr></thead>
+            <thead className="text-start text-xs text-muted-foreground"><tr><th className="py-1">Date</th><th>Type</th><th>Total</th><th>Discount</th><th>Status</th><th>Via</th></tr></thead>
             <tbody>{orders.map((o) => (
               <tr key={o.id} className="border-t border-border">
                 <td className="py-1.5">{new Date(o.created_at).toLocaleString()}</td>

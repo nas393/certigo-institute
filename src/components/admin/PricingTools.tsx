@@ -66,7 +66,7 @@ export function PricingTools({ categories, onDone }: { categories: string[]; onD
           </div>
         </div>
         <Button onClick={() => void applyPrice()} disabled={busy} className="mt-4 min-h-[44px] bg-emerald-600 text-white hover:bg-emerald-700">
-          {busy ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : <DollarSign className="mr-2 h-4 w-4" />} Apply price
+          {busy ? <Loader2 className="me-2 h-4 w-4 animate-spin" /> : <DollarSign className="me-2 h-4 w-4" />} Apply price
         </Button>
       </div>
 
@@ -80,7 +80,7 @@ export function PricingTools({ categories, onDone }: { categories: string[]; onD
         </div>
         <div className="mt-4 flex flex-wrap gap-3">
           <Button variant="outline" className="min-h-[44px] text-destructive" disabled={certBusy} onClick={() => void setRevoked(true)}>
-            {certBusy ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : <ShieldOff className="mr-2 h-4 w-4" />} Revoke
+            {certBusy ? <Loader2 className="me-2 h-4 w-4 animate-spin" /> : <ShieldOff className="me-2 h-4 w-4" />} Revoke
           </Button>
           <Button variant="outline" className="min-h-[44px]" disabled={certBusy} onClick={() => void setRevoked(false)}>
             Restore

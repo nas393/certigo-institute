@@ -103,15 +103,15 @@ function Dashboard() {
             </div>
             <div className="mt-4 flex flex-col gap-1.5">
               <Link to="/portal" className="inline-flex items-center gap-1 text-xs font-medium text-emerald-700">
-                My learning <ArrowRight className="h-3 w-3" />
+                My learning <ArrowRight className="rtl:rotate-180 h-3 w-3" />
               </Link>
               {user && (
                 <Link to="/p/$id" params={{ id: user.id }} className="inline-flex items-center gap-1 text-xs font-medium text-muted-foreground hover:text-foreground">
-                  My credential passport <ArrowRight className="h-3 w-3" />
+                  My credential passport <ArrowRight className="rtl:rotate-180 h-3 w-3" />
                 </Link>
               )}
               <Link to="/catalog" className="inline-flex items-center gap-1 text-xs font-medium text-muted-foreground hover:text-foreground">
-                Browse catalog <ArrowRight className="h-3 w-3" />
+                Browse catalog <ArrowRight className="rtl:rotate-180 h-3 w-3" />
               </Link>
             </div>
           </div>
@@ -153,7 +153,7 @@ function Dashboard() {
           <div className="mt-4 rounded-xl border border-dashed border-border p-10 text-center">
             <p className="text-sm text-muted-foreground">{t("dash.noCerts")}</p>
             <Link to="/catalog" className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-emerald-700">
-              Browse catalog <ArrowRight className="h-3 w-3" />
+              Browse catalog <ArrowRight className="rtl:rotate-180 h-3 w-3" />
             </Link>
           </div>
         ) : (

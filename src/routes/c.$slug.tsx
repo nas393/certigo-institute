@@ -110,17 +110,17 @@ function CertDetail() {
       <div className="mt-5 grid gap-2">
         {ready && modules.length > 0 && (
           <Button size="lg" className="w-full bg-emerald-600 text-white hover:bg-emerald-700" onClick={() => nav({ to: "/c/$slug/lesson/$n", params: { slug, n: "1" } })}>
-            {L.startLesson1} <ArrowRight className="ml-2 h-4 w-4" />
+            {L.startLesson1} <ArrowRight className="rtl:rotate-180 ms-2 h-4 w-4" />
           </Button>
         )}
         {hasMission && (
           <Button size="lg" variant="outline" className="w-full border-emerald-600 text-emerald-700" onClick={() => nav({ to: "/c/$slug/mission", params: { slug } })}>
-            {t("c.mission")} <ArrowRight className="ml-2 h-4 w-4" />
+            {t("c.mission")} <ArrowRight className="rtl:rotate-180 ms-2 h-4 w-4" />
           </Button>
         )}
         {ready && info?.access.access && (
           <Button size="lg" variant="outline" className="w-full" onClick={() => nav({ to: "/exam/$slug", params: { slug } })}>
-            {t("course.startExam")} <ArrowRight className="ml-2 h-4 w-4" />
+            {t("course.startExam")} <ArrowRight className="rtl:rotate-180 ms-2 h-4 w-4" />
           </Button>
         )}
         {enrolled ? (
@@ -129,7 +129,7 @@ function CertDetail() {
           </span>
         ) : (
           <Button size="lg" variant="outline" className="w-full" disabled={enrolling} onClick={enroll}>
-            {enrolling ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : null}
+            {enrolling ? <Loader2 className="me-2 h-4 w-4 animate-spin" /> : null}
             {user ? L.savePortal : t("course.enrollSignIn")}
           </Button>
         )}

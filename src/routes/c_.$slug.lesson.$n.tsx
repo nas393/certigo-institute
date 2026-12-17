@@ -69,7 +69,7 @@ function LessonPage() {
       <div className="sticky top-16 z-30 border-b border-border bg-background/95 backdrop-blur">
         <div className="mx-auto max-w-3xl px-5 py-2.5 sm:px-8">
           <div className="flex items-center justify-between gap-3 text-xs">
-            <Link to="/c/$slug" params={{ slug }} className="inline-flex min-w-0 items-center gap-1 truncate text-muted-foreground hover:text-foreground"><ArrowLeft className="h-3 w-3 shrink-0" /> <span className="truncate">{translation?.title || c.title}</span></Link>
+            <Link to="/c/$slug" params={{ slug }} className="inline-flex min-w-0 items-center gap-1 truncate text-muted-foreground hover:text-foreground"><ArrowLeft className="rtl:rotate-180 h-3 w-3 shrink-0" /> <span className="truncate">{translation?.title || c.title}</span></Link>
             <span className="shrink-0 font-mono text-[10px] uppercase tracking-[0.2em] text-emerald-700">{L.lesson} {idx + 1}/{total}</span>
           </div>
           <div className="mt-2 flex gap-1" role="tablist" aria-label="Lesson steps">
@@ -122,15 +122,15 @@ function LessonPage() {
       <nav className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-background/95 backdrop-blur" aria-label="Lesson navigation">
         <div className="mx-auto flex max-w-3xl items-center justify-between gap-3 px-5 py-3 sm:px-8">
           {step > 0 ? (
-            <Button variant="outline" onClick={() => go(-1)}><ArrowLeft className="mr-1 h-4 w-4" /> {L.back}</Button>
+            <Button variant="outline" onClick={() => go(-1)}><ArrowLeft className="rtl:rotate-180 me-1 h-4 w-4" /> {L.back}</Button>
           ) : idx > 0 ? (
-            <Button variant="outline" onClick={() => nav({ to: "/c/$slug/lesson/$n", params: { slug, n: String(idx) } })}><ArrowLeft className="mr-1 h-4 w-4" /> {L.lesson} {idx}</Button>
+            <Button variant="outline" onClick={() => nav({ to: "/c/$slug/lesson/$n", params: { slug, n: String(idx) } })}><ArrowLeft className="rtl:rotate-180 me-1 h-4 w-4" /> {L.lesson} {idx}</Button>
           ) : <span />}
           <span className="hidden truncate text-xs text-muted-foreground sm:block">{!atEnd ? `${L.nextLabel}: ${steps[step + 1]?.title ?? ""}` : ""}</span>
           {!atEnd ? (
-            <Button className="bg-emerald-600 text-white hover:bg-emerald-700" onClick={() => go(1)}>{L.next} <ArrowRight className="ml-1 h-4 w-4" /></Button>
+            <Button className="bg-emerald-600 text-white hover:bg-emerald-700" onClick={() => go(1)}>{L.next} <ArrowRight className="rtl:rotate-180 ms-1 h-4 w-4" /></Button>
           ) : (
-            <Button className="bg-emerald-600 text-white hover:bg-emerald-700" onClick={nextLesson}>{idx < total - 1 ? L.nextLesson : L.finish} <ArrowRight className="ml-1 h-4 w-4" /></Button>
+            <Button className="bg-emerald-600 text-white hover:bg-emerald-700" onClick={nextLesson}>{idx < total - 1 ? L.nextLesson : L.finish} <ArrowRight className="rtl:rotate-180 ms-1 h-4 w-4" /></Button>
           )}
         </div>
       </nav>
@@ -163,7 +163,7 @@ function LessonCheck({ certificationId, index, q, options, signedIn, lang }: { c
           const wrong = res && !res.correct && choice === j;
           return (
             <button key={j} onClick={() => { setChoice(j); setRes(null); }}
-              className={"w-full rounded-lg border px-3 py-2.5 text-left text-sm " + (right ? "border-emerald-600 bg-emerald-50" : wrong ? "border-red-400 bg-red-50" : choice === j ? "border-foreground/60" : "border-border hover:border-foreground/30")}>
+              className={"w-full rounded-lg border px-3 py-2.5 text-start text-sm " + (right ? "border-emerald-600 bg-emerald-50" : wrong ? "border-red-400 bg-red-50" : choice === j ? "border-foreground/60" : "border-border hover:border-foreground/30")}>
               <span className="inline-flex gap-2">{right ? <Check className="h-4 w-4 text-emerald-700" /> : wrong ? <X className="h-4 w-4 text-red-600" /> : null}{o}</span>
             </button>
           );

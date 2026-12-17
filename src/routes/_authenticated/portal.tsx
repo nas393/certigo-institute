@@ -41,7 +41,7 @@ function Portal() {
             <BookOpen className="mx-auto h-5 w-5 text-muted-foreground" />
             <p className="mt-3 text-sm text-muted-foreground">{t("portal.none")}</p>
             <Link to="/catalog" className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-emerald-700 hover:underline">
-              Browse the catalog <ArrowRight className="h-3 w-3" />
+              Browse the catalog <ArrowRight className="rtl:rotate-180 h-3 w-3" />
             </Link>
           </div>
         ) : (
@@ -59,7 +59,7 @@ function Portal() {
                         {c.attempts > 0 ? ` · best ${c.bestScore}%` : ""}
                       </div>
                     </div>
-                    <div className="text-right">
+                    <div className="text-end">
                       <div className="font-display text-3xl font-black tracking-tighter">{pct}%</div>
                       <div className="font-mono text-[10px] uppercase tracking-[0.28em] text-muted-foreground">{t("portal.complete")}</div>
                     </div>
@@ -76,13 +76,13 @@ function Portal() {
                     {c.passed && c.serial ? (
                       <Link to="/issued/$serial" params={{ serial: c.serial }}>
                         <Button size="sm" className="min-h-[40px] bg-emerald-600 text-white hover:bg-emerald-700">
-                          <ShieldCheck className="mr-1.5 h-4 w-4" /> View credential
+                          <ShieldCheck className="me-1.5 h-4 w-4" /> View credential
                         </Button>
                       </Link>
                     ) : c.lessonsDone >= c.lessons ? (
                       <Link to="/exam/$slug" params={{ slug: c.slug }}>
                         <Button size="sm" className="min-h-[40px] bg-emerald-600 text-white hover:bg-emerald-700">
-                          {c.attempts > 0 ? t("portal.retake") : t("portal.take")} <ArrowRight className="ml-1.5 h-4 w-4" />
+                          {c.attempts > 0 ? t("portal.retake") : t("portal.take")} <ArrowRight className="rtl:rotate-180 ms-1.5 h-4 w-4" />
                         </Button>
                       </Link>
                     ) : (

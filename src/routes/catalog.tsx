@@ -86,11 +86,11 @@ function Catalog() {
         <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
           <label className="relative flex-1">
             <span className="sr-only">{t("cat.search")}</span>
-            <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden />
+            <Search className="pointer-events-none absolute start-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden />
             <input
               type="search" value={query} onChange={(e) => setQuery(e.target.value)}
               placeholder={t("cat.ph")}
-              className="h-11 w-full rounded-lg border border-input bg-background pl-9 pr-3 text-sm outline-none focus-visible:ring-2 focus-visible:ring-emerald-600/40"
+              className="h-11 w-full rounded-lg border border-input bg-background ps-9 pe-3 text-sm outline-none focus-visible:ring-2 focus-visible:ring-emerald-600/40"
             />
           </label>
           <label className="flex items-center gap-2 text-sm text-muted-foreground">
@@ -177,7 +177,7 @@ function Catalog() {
                     <div className="mt-2 flex items-center justify-between sm:mt-3">
                       <span className="text-sm font-bold">{formatPrice(r.price_cents)} <span className="font-normal text-muted-foreground">{t("cat.certificate")}</span></span>
                       <span className="inline-flex items-center gap-1 text-sm font-medium text-emerald-700">
-                        View course <ArrowRight className="h-3 w-3 transition group-hover:translate-x-0.5" aria-hidden />
+                        View course <ArrowRight className="rtl:rotate-180 h-3 w-3 transition group-hover:translate-x-0.5" aria-hidden />
                       </span>
                     </div>
                   </div>

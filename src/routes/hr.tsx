@@ -107,7 +107,7 @@ function HrChecker() {
           />
           <div className="mt-4 flex flex-wrap items-center gap-3">
             <Button onClick={run} disabled={busy} className="min-h-[44px] bg-emerald-600 text-white hover:bg-emerald-700">
-              {busy ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : null}
+              {busy ? <Loader2 className="me-2 h-4 w-4 animate-spin" /> : null}
               {busy ? t("hr.checking") : t("hr.check")}
             </Button>
             <label className="inline-flex min-h-[44px] cursor-pointer items-center gap-2 rounded-md border border-border px-4 text-sm font-medium hover:border-foreground/40">
@@ -165,7 +165,7 @@ function HrChecker() {
                 </div>
                 {r.found && r.serial && (
                   <Link to="/verify/$id" params={{ id: r.serial }} className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-emerald-700 hover:underline">
-                    {t("hr.open")} <ArrowRight className="h-3 w-3" />
+                    {t("hr.open")} <ArrowRight className="rtl:rotate-180 h-3 w-3" />
                   </Link>
                 )}
               </div>

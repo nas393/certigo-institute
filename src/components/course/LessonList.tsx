@@ -25,7 +25,7 @@ export function LessonList({ slug, certificationId, modules }: { slug: string; c
           <h2 className="mt-1 font-display text-2xl font-extrabold tracking-tight">{modules.length} {L.interactiveLessons}</h2>
           <p className="mt-1 text-sm text-muted-foreground">{L.lessonsSub}</p>
         </div>
-        {user && <div className="text-right text-xs text-muted-foreground"><div className="text-2xl font-black text-foreground">{count}/{modules.length}</div>{L.completed}</div>}
+        {user && <div className="text-end text-xs text-muted-foreground"><div className="text-2xl font-black text-foreground">{count}/{modules.length}</div>{L.completed}</div>}
       </div>
       <ol className="mt-5 space-y-3">
         {modules.map((m, i) => (
@@ -48,7 +48,7 @@ export function LessonList({ slug, certificationId, modules }: { slug: string; c
                   {(m.slides?.length ?? 0) > 0 && <span className="inline-flex items-center gap-1"><Presentation className="h-3 w-3" /> {L.slides}</span>}
                 </div>
               </div>
-              <span className="mt-1 hidden items-center gap-1 text-sm font-medium text-emerald-700 sm:inline-flex">{done[i] ? L.review : L.start} <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" /></span>
+              <span className="mt-1 hidden items-center gap-1 text-sm font-medium text-emerald-700 sm:inline-flex">{done[i] ? L.review : L.start} <ArrowRight className="rtl:rotate-180 h-3.5 w-3.5 transition group-hover:translate-x-0.5" /></span>
             </Link>
           </li>
         ))}

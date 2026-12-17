@@ -28,7 +28,7 @@ export function HomeProof() {
             issueDate="2026-09-11T10:00:00Z" certificateId="CERT-SAMP-0000" verifyUrl="https://certigo.example/verify/CERT-SAMP-0000"
             skills={["Coaching", "1:1s", "Feedback", "Goal setting"]} moduleCount={6} hours={1.5} passMark={70}
           />
-          <div className="pointer-events-none absolute right-4 top-4 rounded-full bg-amber-500 px-3 py-1 font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-white shadow">
+          <div className="pointer-events-none absolute end-4 top-4 rounded-full bg-amber-500 px-3 py-1 font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-white shadow">
             Sample, not a real certificate
           </div>
         </div>

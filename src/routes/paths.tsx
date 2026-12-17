@@ -84,7 +84,7 @@ function Paths() {
                               {done.has(c.id) ? <Check className="h-3.5 w-3.5" /> : i + 1}
                             </span>
                             <span className="flex-1">{c.title}</span>
-                            <ArrowRight className="h-4 w-4 text-muted-foreground" />
+                            <ArrowRight className="rtl:rotate-180 h-4 w-4 text-muted-foreground" />
                           </Link>
                         </li>
                       ))}
@@ -96,7 +96,7 @@ function Paths() {
                     )}
                     {next && (
                       <Link to="/c/$slug" params={{ slug: next.slug }} className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-emerald-700 hover:underline">
-                        {passed ? t("paths.continue") : t("paths.start")} {next.title} <ArrowRight className="h-4 w-4" />
+                        {passed ? t("paths.continue") : t("paths.start")} {next.title} <ArrowRight className="rtl:rotate-180 h-4 w-4" />
                       </Link>
                     )}
                   </section>

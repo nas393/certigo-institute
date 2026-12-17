@@ -81,7 +81,7 @@ export function CheckoutPanel({ certificationId, info, onPaid, showSingle = true
               {t("co.testMode")}
             </p>
             <Button className="mt-3 bg-emerald-600 text-white hover:bg-emerald-700" disabled={busy === "test"} onClick={() => void testPay()}>
-              {busy === "test" && <Loader2 className="mr-2 h-4 w-4 animate-spin" />} Confirm test payment
+              {busy === "test" && <Loader2 className="me-2 h-4 w-4 animate-spin" />} Confirm test payment
             </Button>
           </>
         ) : (
@@ -89,7 +89,7 @@ export function CheckoutPanel({ certificationId, info, onPaid, showSingle = true
             {t("co.pending")}
           </p>
         )}
-        <button className="ml-3 mt-3 text-xs text-muted-foreground underline" onClick={() => setPending(null)}>{t("common.cancel")}</button>
+        <button className="ms-3 mt-3 text-xs text-muted-foreground underline" onClick={() => setPending(null)}>{t("common.cancel")}</button>
       </div>
     );
   }
@@ -106,7 +106,7 @@ export function CheckoutPanel({ certificationId, info, onPaid, showSingle = true
               <li className="flex gap-1.5"><Check className="h-3.5 w-3.5 text-emerald-600" /> {t("co.single2")}</li>
             </ul>
             <Button className="mt-4 w-full bg-emerald-600 text-white hover:bg-emerald-700" disabled={!!busy} onClick={() => void buy("single")}>
-              {busy === "single" && <Loader2 className="mr-2 h-4 w-4 animate-spin" />} {user ? t("co.buySingle") : t("co.signIn")}
+              {busy === "single" && <Loader2 className="me-2 h-4 w-4 animate-spin" />} {user ? t("co.buySingle") : t("co.signIn")}
             </Button>
           </div>
         )}
@@ -118,7 +118,7 @@ export function CheckoutPanel({ certificationId, info, onPaid, showSingle = true
             <li className="flex gap-1.5"><Check className="h-3.5 w-3.5 text-emerald-600" /> {t("co.pass2")}</li>
           </ul>
           <Button variant={showSingle ? "outline" : "default"} className={"mt-4 w-full " + (showSingle ? "" : "bg-emerald-600 text-white hover:bg-emerald-700")} disabled={!!busy} onClick={() => void buy("pass")}>
-            {busy === "pass" && <Loader2 className="mr-2 h-4 w-4 animate-spin" />} {user ? t("co.buyPass") : t("co.signIn")}
+            {busy === "pass" && <Loader2 className="me-2 h-4 w-4 animate-spin" />} {user ? t("co.buyPass") : t("co.signIn")}
           </Button>
         </div>
       </div>

@@ -219,7 +219,7 @@ function Exam() {
                   <button
                     key={j}
                     onClick={() => setAnswers({ ...answers, [i]: j })}
-                    className={"block w-full rounded-md border px-3 py-2 text-left text-sm transition " + (answers[i] === j ? "border-emerald-600 bg-emerald-50 text-emerald-900" : "border-border hover:border-foreground/40")}
+                    className={"block w-full rounded-md border px-3 py-2 text-start text-sm transition " + (answers[i] === j ? "border-emerald-600 bg-emerald-50 text-emerald-900" : "border-border hover:border-foreground/40")}
                   >
                     {opt}
                   </button>

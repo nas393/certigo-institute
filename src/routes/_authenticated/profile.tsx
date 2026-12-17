@@ -92,7 +92,7 @@ function ProfilePage() {
       <Header />
       <div className="mx-auto max-w-2xl px-5 py-10 sm:px-8">
         <Link to="/dashboard" className="inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-foreground">
-          <ArrowLeft className="h-3 w-3" /> Back to dashboard
+          <ArrowLeft className="rtl:rotate-180 h-3 w-3" /> Back to dashboard
         </Link>
         <div className="mt-4 font-mono text-[10px] uppercase tracking-[0.32em] text-muted-foreground">◆ {t("nav.profile")}</div>
         <h1 className="mt-2 font-display text-4xl font-black tracking-tighter">{t("prof.title")}</h1>
@@ -157,7 +157,7 @@ function ProfilePage() {
           <div className="flex items-center justify-end gap-2">
             <Button variant="ghost" onClick={() => nav({ to: "/dashboard" })}>{t("common.cancel")}</Button>
             <Button onClick={save} disabled={saving}>
-              {saving ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : null}
+              {saving ? <Loader2 className="me-2 h-4 w-4 animate-spin" /> : null}
               {t("prof.save")}
             </Button>
           </div>
