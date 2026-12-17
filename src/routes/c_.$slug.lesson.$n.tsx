@@ -13,6 +13,7 @@ import { normalizeModules } from "@/components/course/SkillsMap";
 import { useI18n } from "@/lib/i18n";
 import { lessonLabels } from "@/lib/lesson-i18n";
 import { useCourseTranslation } from "@/lib/use-course-translation";
+import { useTranslatedTexts } from "@/lib/use-translated-texts";
 import { hasLessonPack } from "@/content/lessons";
 
 export const Route = createFileRoute("/c_/$slug/lesson/$n")({
@@ -145,6 +146,7 @@ function LessonCheck({ certificationId, index, q, options, signedIn, lang }: { c
   const [res, setRes] = useState<{ correct: boolean; explanation: string | null } | null>(null);
   const [busy, setBusy] = useState(false);
   useEffect(() => { setChoice(null); setRes(null); }, [index]);
+  const [explanation] = useTranslatedTexts(res?.explanation ? [res.explanation] : []);
   async function check() {
     if (choice === null) return;
     setBusy(true);
@@ -169,7 +171,7 @@ function LessonCheck({ certificationId, index, q, options, signedIn, lang }: { c
           );
         })}
       </div>
-      {res && <p className={"mt-3 text-sm " + (res.correct ? "text-emerald-800" : "text-red-700")}>{res.correct ? `${L.correct} ${res.explanation ?? ""}` : L.notQuite}</p>}
+      {res && <p className={"mt-3 text-sm " + (res.correct ? "text-emerald-800" : "text-red-700")}>{res.correct ? `${L.correct} ${explanation ?? ""}` : L.notQuite}</p>}
       {signedIn ? (
         <Button className="mt-4" disabled={choice === null || busy} onClick={() => void check()}>{busy ? L.checking : L.checkAnswer}</Button>
       ) : (
