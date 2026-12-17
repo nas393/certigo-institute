@@ -8,6 +8,7 @@ import { useAuth } from "@/lib/auth";
 import { ArrowRight, Check, Clock } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { PATHS } from "@/content/paths";
+import { pathText } from "@/content/paths-i18n";
 
 export const Route = createFileRoute("/paths")({
   head: () => ({
@@ -23,7 +24,7 @@ interface Course { id: string; slug: string; title: string; modules: any }
 const minutes = (c?: Course) => (Array.isArray(c?.modules) ? c!.modules : []).reduce((n: number, m: any) => n + (Number(m?.minutes) || 0), 0);
 
 function Paths() {
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
   const { user } = useAuth();
   const [courses, setCourses] = useState<Map<string, Course> | null>(null);
   const [done, setDone] = useState<Set<string>>(new Set());
@@ -57,14 +58,15 @@ function Paths() {
                 const passed = p.list.filter((c) => done.has(c.id)).length;
                 const hours = Math.round(p.list.reduce((n, c) => n + minutes(c), 0) / 60);
                 const next = p.list.find((c) => !done.has(c.id));
+                const tx = pathText(p.slug, p.level, lang) ?? p;
                 return (
                   <section key={p.slug} id={p.slug} className="rounded-xl border border-border p-6">
-                    <div className="text-xs font-semibold uppercase tracking-wide text-emerald-700">{p.role}</div>
-                    <h2 className="mt-1 font-display text-2xl font-black tracking-tight">{p.title}</h2>
-                    <p className="mt-1 text-sm text-muted-foreground">{p.summary}</p>
-                    <div className="mt-3 text-xs font-medium text-foreground">{p.level}</div>
+                    <div className="text-xs font-semibold uppercase tracking-wide text-emerald-700">{tx.role}</div>
+                    <h2 className="mt-1 font-display text-2xl font-black tracking-tight">{tx.title}</h2>
+                    <p className="mt-1 text-sm text-muted-foreground">{tx.summary}</p>
+                    <div className="mt-3 text-xs font-medium text-foreground">{tx.level}</div>
                     <ul className="mt-2 flex flex-wrap gap-1.5">
-                      {p.competencies.map((k) => <li key={k} className="rounded-full bg-muted px-2.5 py-0.5 text-xs text-muted-foreground">{k}</li>)}
+                      {tx.competencies.map((k) => <li key={k} className="rounded-full bg-muted px-2.5 py-0.5 text-xs text-muted-foreground">{k}</li>)}
                     </ul>
                     <div className="mt-3 flex items-center gap-4 text-xs text-muted-foreground">
                       <span>{p.list.length} {t("paths.courses")}</span>

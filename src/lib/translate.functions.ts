@@ -163,3 +163,25 @@ export const translateCourse = createServerFn({ method: "POST" })
 
     return out;
   });
+
+const TextsInput = z.object({
+  lang: z.enum(LANGS),
+  texts: z.array(z.string().max(2000)).max(40),
+});
+
+/**
+ * Translate a short list of on-screen strings (for example a mission step and its
+ * choices). Order and length are preserved, so choice indexes keep their meaning.
+ * Limited in size so the endpoint can't be used as a general translation proxy.
+ */
+export const translateTexts = createServerFn({ method: "POST" })
+  .inputValidator((data: unknown) => TextsInput.parse(data))
+  .handler(async ({ data }): Promise<string[]> => {
+    const total = data.texts.reduce((n, t) => n + t.length, 0);
+    if (total > 12000) return data.texts;
+    try {
+      return await translateAll(data.texts, data.lang);
+    } catch {
+      return data.texts;
+    }
+  });

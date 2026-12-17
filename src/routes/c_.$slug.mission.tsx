@@ -6,6 +6,8 @@ import { Header } from "@/components/kredo/Header";
 import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/lib/auth";
+import { useI18n } from "@/lib/i18n";
+import { useTranslatedTexts } from "@/lib/use-translated-texts";
 
 export const Route = createFileRoute("/c_/$slug/mission")({
   head: ({ params }) => ({ meta: [{ title: `Mission — ${params.slug} — CERTIGO.` }] }),
@@ -39,6 +41,7 @@ const rpc = (fn: string, args: Record<string, unknown>) =>
 function MissionPage() {
   const { slug } = Route.useParams();
   const { user } = useAuth();
+  const { t } = useI18n();
   const nav = useNavigate();
   const [info, setInfo] = useState<Info | null | undefined>(undefined);
   const [run, setRun] = useState<string | null>(null);
@@ -52,6 +55,13 @@ function MissionPage() {
   const [result, setResult] = useState<Result | null>(null);
   const [busy, setBusy] = useState(false);
   const [picked, setPicked] = useState<number | null>(null);
+  const infoTx = useTranslatedTexts(
+    info ? [info.title, info.role, info.company, info.briefing, ...info.skills] : [],
+  );
+  const stepTx = useTranslatedTexts(step ? [step.text, step.skill, ...step.choices] : []);
+  const fbTx = useTranslatedTexts(fb ? [fb.text] : []);
+  const skillNames = result ? Object.keys(result.skills) : [];
+  const skillTx = useTranslatedTexts(skillNames);
 
   useEffect(() => {
     rpc("mission_info", { _slug: slug }).then(({ data }) => setInfo(data ?? null));
@@ -70,7 +80,7 @@ function MissionPage() {
       return;
     }
     if (data?.status === "wait") {
-      toast.error(`Next attempt opens at ${new Date(data.next_allowed_at).toLocaleTimeString()}.`);
+      toast.error(t("mi.next", { time: new Date(data.next_allowed_at).toLocaleTimeString() }));
       return;
     }
     setRun(data.run);
@@ -115,7 +125,7 @@ function MissionPage() {
           params={{ slug }}
           className="inline-flex min-h-[44px] items-center gap-2 text-sm text-muted-foreground hover:text-foreground"
         >
-          <ArrowLeft className="rtl:rotate-180 h-4 w-4" /> Back to the course
+          <ArrowLeft className="rtl:rotate-180 h-4 w-4" /> {t("mi.back")}
         </Link>
         {children}
       </main>
@@ -130,26 +140,26 @@ function MissionPage() {
     );
   if (info === null)
     return shell(
-      <p className="py-16 text-center text-muted-foreground">This course has no mission yet.</p>,
+      <p className="py-16 text-center text-muted-foreground">{t("mi.none")}</p>,
     );
 
   if (result) {
     return shell(
       <section className="mt-6 rounded-xl border border-border p-6">
         <div className="font-mono text-[11px] uppercase tracking-[0.3em] text-muted-foreground">
-          ◆ Mission debrief
+          ◆ {t("mi.debrief")}
         </div>
         <h1 className="mt-2 font-display text-4xl font-black tracking-tighter">{result.score}%</h1>
         <p className={`mt-1 font-medium ${result.passed ? "text-emerald-700" : "text-red-700"}`}>
           {result.passed
-            ? "Mission passed. The certificate exam is unlocked."
-            : `Not yet. You need ${result.pass_score}% to unlock the exam.`}
+            ? t("mi.passed")
+            : t("mi.notyet", { score: result.pass_score })}
         </p>
         <ul className="mt-6 space-y-3">
-          {Object.entries(result.skills).map(([k, v]) => (
+          {Object.entries(result.skills).map(([k, v], si) => (
             <li key={k}>
               <div className="flex justify-between text-sm">
-                <span>{k}</span>
+                <span>{skillTx[si] ?? k}</span>
                 <span className="font-mono">{v}%</span>
               </div>
               <div className="mt-1 h-2 rounded bg-muted">
@@ -168,17 +178,17 @@ function MissionPage() {
               className="bg-emerald-600 text-white hover:bg-emerald-700"
               onClick={() => nav({ to: "/exam/$slug", params: { slug } })}
             >
-              Go to the certificate exam <ArrowRight className="rtl:rotate-180 ms-2 h-4 w-4" />
+              {t("mi.goexam")} <ArrowRight className="rtl:rotate-180 ms-2 h-4 w-4" />
             </Button>
           ) : (
             <Button size="lg" variant="outline" asChild>
               <Link to="/c/$slug" params={{ slug }}>
-                Review the lessons (next try in 1 hour)
+                {t("mi.review")}
               </Link>
             </Button>
           )}
           <Button size="lg" variant="ghost" onClick={start}>
-            <RotateCcw className="me-2 h-4 w-4" /> Play again
+            <RotateCcw className="me-2 h-4 w-4" /> {t("mi.again")}
           </Button>
         </div>
       </section>,
@@ -190,9 +200,9 @@ function MissionPage() {
       <section className="mt-6">
         <div className="flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.25em] text-muted-foreground">
           <span>
-            Decision {step.n} of {step.total}
+            {t("mi.decision", { n: step.n, total: step.total })}
           </span>
-          <span>{step.skill}</span>
+          <span>{stepTx[1]}</span>
         </div>
         <div className="mt-2 h-1.5 rounded bg-muted">
           <div
@@ -201,7 +211,7 @@ function MissionPage() {
           />
         </div>
         <div className="mt-6 rounded-xl border border-border bg-card p-5 text-[17px] leading-relaxed">
-          {step.text}
+          {stepTx[0]}
         </div>
         <div className="mt-4 grid gap-3" role="list">
           {step.choices.map((c, i) => {
@@ -222,7 +232,7 @@ function MissionPage() {
                 onClick={() => answer(i)}
                 className={`min-h-[52px] rounded-lg border-2 px-4 py-3 text-start text-[15px] transition ${tone} ${fb && !chosen ? "opacity-50" : ""}`}
               >
-                {c}
+                {stepTx[i + 2] ?? c}
               </button>
             );
           })}
@@ -234,14 +244,14 @@ function MissionPage() {
             >
               {fb.points === 2 ? <Check className="h-4 w-4" /> : <X className="h-4 w-4" />}
               {fb.points === 2
-                ? "Strong decision"
+                ? t("mi.strong")
                 : fb.points === 1
-                  ? "Acceptable, not best"
-                  : "Poor decision"}
+                  ? t("mi.ok")
+                  : t("mi.poor")}
             </div>
-            <p className="mt-2 text-[15px] leading-relaxed">{fb.text}</p>
+            <p className="mt-2 text-[15px] leading-relaxed">{fbTx[0] ?? fb.text}</p>
             <Button size="lg" className="mt-4 w-full" onClick={next}>
-              {fb.result ? "See my debrief" : "Next decision"}{" "}
+              {fb.result ? t("mi.seedebrief") : t("mi.nextdec")}{" "}
               <ArrowRight className="rtl:rotate-180 ms-2 h-4 w-4" />
             </Button>
           </div>
@@ -254,27 +264,26 @@ function MissionPage() {
   return shell(
     <section className="mt-6 rounded-xl border border-border p-6">
       <div className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.3em] text-muted-foreground">
-        <Briefcase className="h-4 w-4" /> Mission · free
+        <Briefcase className="h-4 w-4" /> {t("mi.free")}
       </div>
-      <h1 className="mt-2 font-display text-3xl font-black tracking-tighter">{info.title}</h1>
+      <h1 className="mt-2 font-display text-3xl font-black tracking-tighter">{infoTx[0]}</h1>
       <p className="mt-1 text-sm text-muted-foreground">
-        Your role: <b className="text-foreground">{info.role}</b> · {info.company}
+        {t("mi.role")} <b className="text-foreground">{infoTx[1]}</b> · {infoTx[2]}
       </p>
-      <p className="mt-4 leading-relaxed">{info.briefing}</p>
+      <p className="mt-4 leading-relaxed">{infoTx[3]}</p>
       <ul className="mt-4 flex flex-wrap gap-2">
-        {info.skills.map((s) => (
+        {info.skills.map((s, si) => (
           <li key={s} className="rounded-full border border-border px-3 py-1 text-xs">
-            {s}
+            {infoTx[si + 4] ?? s}
           </li>
         ))}
       </ul>
       <p className="mt-4 text-sm text-muted-foreground">
-        {info.steps} decisions. Choices are final. Pass with {info.pass_score}% to unlock the
-        certificate exam; your skill profile is shown on your certificate.
+        {t("mi.rules", { steps: info.steps, score: info.pass_score })}
       </p>
       {info.best && (
         <p className="mt-2 text-sm font-medium text-emerald-700">
-          Your best: {info.best.score}% (passed)
+          {t("mi.best", { score: info.best.score })}
         </p>
       )}
       <Button
@@ -288,17 +297,17 @@ function MissionPage() {
         ) : (
           <>
             {info.resume
-              ? "Resume the mission"
+              ? t("mi.resume")
               : info.signed_in
-                ? "Start the mission"
-                : "Sign in to start"}{" "}
+                ? t("mi.start")
+                : t("mi.signin")}{" "}
             <ArrowRight className="rtl:rotate-180 ms-2 h-4 w-4" />
           </>
         )}
       </Button>
       {info.next_allowed_at && (
         <p className="mt-2 text-center text-xs text-muted-foreground">
-          Next attempt opens at {new Date(info.next_allowed_at).toLocaleTimeString()}.
+          {t("mi.next", { time: new Date(info.next_allowed_at).toLocaleTimeString() })}
         </p>
       )}
     </section>,
