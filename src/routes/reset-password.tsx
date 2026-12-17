@@ -5,6 +5,7 @@ import { Header } from "@/components/kredo/Header";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { useI18n } from "@/lib/i18n";
 import { toast } from "sonner";
 
 export const Route = createFileRoute("/reset-password")({
@@ -14,6 +15,7 @@ export const Route = createFileRoute("/reset-password")({
 
 /** Opened from the reset email. Supabase signs the user in with a recovery session; they then set a new password. */
 function ResetPasswordPage() {
+  const { t } = useI18n();
   const nav = useNavigate();
   const [ready, setReady] = useState<boolean | null>(null);
   const [pw, setPw] = useState("");
@@ -31,13 +33,13 @@ function ResetPasswordPage() {
 
   const save = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (pw.length < 8) return toast.error("Use at least 8 characters.");
-    if (pw !== pw2) return toast.error("The two passwords don't match.");
+    if (pw.length < 8) return toast.error(t("reset.min"));
+    if (pw !== pw2) return toast.error(t("reset.mismatch"));
     setBusy(true);
     const { error } = await supabase.auth.updateUser({ password: pw });
     setBusy(false);
     if (error) return toast.error(error.message);
-    toast.success("Password updated.");
+    toast.success(t("reset.done"));
     nav({ to: "/dashboard" });
   };
 
@@ -46,7 +48,7 @@ function ResetPasswordPage() {
       <Header />
       <div className="mx-auto max-w-md px-5 py-16">
         <div className="font-mono text-[10px] uppercase tracking-[0.32em] text-muted-foreground">◆ Account</div>
-        <h1 className="mt-3 font-display text-4xl font-black tracking-tighter">Set a new password<span className="text-emerald-600">.</span></h1>
+        <h1 className="mt-3 font-display text-4xl font-black tracking-tighter">{t("reset.title")}<span className="text-emerald-600">.</span></h1>
         {ready === false ? (
           <p className="mt-4 text-sm text-muted-foreground">
             This reset link is invalid or has expired.{" "}
@@ -54,9 +56,9 @@ function ResetPasswordPage() {
           </p>
         ) : (
           <form onSubmit={save} className="mt-6 space-y-3">
-            <div><Label>New password</Label><Input type="password" required minLength={8} autoComplete="new-password" value={pw} onChange={(e) => setPw(e.target.value)} /></div>
-            <div><Label>Repeat new password</Label><Input type="password" required minLength={8} autoComplete="new-password" value={pw2} onChange={(e) => setPw2(e.target.value)} /></div>
-            <Button type="submit" disabled={busy || !ready} className="w-full">{busy ? "…" : ready ? "Save new password" : "Checking link…"}</Button>
+            <div><Label>{t("reset.new")}</Label><Input type="password" required minLength={8} autoComplete="new-password" value={pw} onChange={(e) => setPw(e.target.value)} /></div>
+            <div><Label>{t("reset.repeat")}</Label><Input type="password" required minLength={8} autoComplete="new-password" value={pw2} onChange={(e) => setPw2(e.target.value)} /></div>
+            <Button type="submit" disabled={busy || !ready} className="w-full">{busy ? "…" : ready ? t("reset.save") : t("reset.checking")}</Button>
           </form>
         )}
       </div>
