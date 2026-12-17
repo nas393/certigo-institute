@@ -1,0 +1,433 @@
+{
+  "slug": "sales-and-key-account-management",
+  "minutes": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    20
+  ],
+  "bodies": [
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- descrever as sete etapas do processo de vendas B2B na distribuição de bens de grande consumo (FMCG);\n- qualificar um potencial cliente com a lista de verificação BANT;\n- calcular taxas de conversão por etapa e o valor ponderado de um pipeline;\n- partir de um objetivo de vendas e calcular, de trás para a frente, o número de leads de que precisa.\n\n## Termos-chave\n\n::: terms\nVenda B2B: uma venda a uma empresa que revende ou utiliza o produto, como um grossista, um supermercado, uma cantina ou um hotel\nLead: uma empresa que poderá comprar-lhe, mas que ainda não foi qualificada\nPipeline: a lista de todas as oportunidades em aberto, agrupadas pela etapa a que chegaram\nTaxa de conversão: a percentagem de oportunidades que passam de uma etapa para a seguinte\nValor ponderado do pipeline: o valor de cada negócio em aberto multiplicado pela sua probabilidade de ser ganho, somado no total\n:::\n\n## 1. As sete etapas do processo de vendas B2B\n\nVender a empresas é um processo, não uma conversa única. Um comprador de supermercado em Talatona ou um grossista no mercado do Kikolo compra depois de vários contactos, e cada contacto tem uma função. Na distribuição de FMCG, o processo tem sete etapas:\n\n- Prospeção: encontrar empresas que possam comprar, por exemplo percorrendo um mercado ou pedindo referências aos clientes.\n- Qualificação: verificar se o potencial cliente merece o seu tempo.\n- Descoberta de necessidades: compreender como o cliente compra e como ganha dinheiro.\n- Proposta: apresentar uma oferta de gama, preços, condições e serviço que corresponda a essas necessidades.\n- Negociação: acordar as condições finais.\n- Fecho: obter a primeira encomenda, abrir a conta e ter o limite de crédito aprovado.\n- Pós-venda e crescimento: entregar a tempo, resolver problemas e alargar a gama.\n\nAtribua a cada etapa um critério de saída: uma ação do cliente que prove que o negócio avançou. Por exemplo, um negócio só sai da etapa \"Proposta\" quando o comprador recebeu a oferta e acordou uma data para a discutir.\n\n::: diagram steps | O processo de vendas B2B\nProspetar: criar uma lista de pontos de venda-alvo\nQualificar: confirmar orçamento, autoridade, necessidade e prazo\nDescobrir: perceber como o cliente compra e vende\nPropor: oferecer gama, preço, condições e serviço\nNegociar: acordar condições trocando concessões\nFechar: primeira encomenda, conta aberta, crédito aprovado\nPós-venda: entregar bem e fazer crescer a conta\n:::\n\n## 2. Qualificar potenciais clientes com BANT\n\nBANT é uma lista de verificação muito utilizada para decidir se um potencial cliente merece o seu tempo:\n\n- Orçamento (Budget): a empresa consegue pagar, a pronto ou em condições que possa aceitar? Uma cantina nova pode só conseguir comprar a pronto.\n- Autoridade (Authority): quem decide? Num grossista familiar, é muitas vezes o dono, não o gerente da loja.\n- Necessidade (Need): o cliente tem um problema real que pode resolver, como ruturas de stock frequentes com o fornecedor atual?\n- Prazo (Timing): quando vai comprar? Antes da época festiva, ou nunca?\n\nSe dois ou mais elementos BANT forem desconhecidos ou negativos, mantenha o potencial cliente numa lista de observação, mas não invista ainda um grande esforço.\n\n::: quiz\n? O dono de um novo minimercado em Viana gosta dos seus produtos, mas diz que é o cunhado quem decide todas as compras. Que elemento BANT ainda não está confirmado?\n- Orçamento || Nada sugere que ele não consiga pagar.\n* Autoridade || Correto. Está a falar com alguém que não toma a decisão, por isso precisa de se reunir com o cunhado.\n- Necessidade || Ele gosta dos produtos, o que sugere que existe uma necessidade.\n- Prazo || O prazo não está claro, mas a principal lacuna é quem decide.\n:::\n\n## 3. Etapas do pipeline e taxas de conversão\n\nUm pipeline simples de FMCG usa quatro etapas: Lead, Qualificado, Proposta e Ganho ou Perdido. Todos os meses, meça quantos negócios avançaram:\n\n- Taxa de conversão da etapa = negócios que chegaram à etapa seguinte ÷ negócios que entraram na etapa × 100\n- Taxa de conversão global = as taxas das etapas multiplicadas entre si\n\nDepois, use as suas taxas para calcular, de trás para a frente, a partir do seu objetivo:\n\n::: slides\nSLIDE Passo 1: Definir o objetivo | Exemplo: 6 novas contas grossistas neste trimestre | Comece pelo resultado de que precisa\nSLIDE Passo 2: Usar as suas próprias taxas | De lead a qualificado 40%; de qualificado a proposta 50%; de proposta a ganho 50% | Use os dados reais do último trimestre\nSLIDE Passo 3: Calcular de trás para a frente | Propostas = 6 ÷ 0,5 = 12; Qualificados = 12 ÷ 0,5 = 24; Leads = 24 ÷ 0,4 = 60 | Taxa global = 10%\nSLIDE Passo 4: Planear a atividade | 60 leads em 13 semanas são cerca de 5 novos leads por semana | Inclua tempo de prospeção na sua rota semanal\n:::\n\nEm seguida, faça a previsão com o pipeline ponderado. Atribua a cada etapa uma probabilidade com base no seu próprio histórico, por exemplo Qualificado 20% e Proposta 50%, multiplique o valor de cada negócio por essa probabilidade e some os resultados.\n\n::: quiz\n? Tem duas propostas de 8.000.000 Kz cada, com 50% de probabilidade, e cinco negócios qualificados de 4.000.000 Kz cada, com 20%. Qual é o valor ponderado do pipeline?\n- 36.000.000 Kz || Este é o valor total de todos os negócios, não o valor ponderado.\n- 8.000.000 Kz || Isto conta apenas as propostas. Some os negócios qualificados: 5 × 4.000.000 × 20% = 4.000.000 Kz.\n* 12.000.000 Kz || Correto. 2 × 8.000.000 × 50% = 8.000.000 mais 5 × 4.000.000 × 20% = 4.000.000.\n- 18.000.000 Kz || Verifique as probabilidades: 50% para as propostas, 20% para os negócios qualificados.\n:::\n\n## Exemplo prático: novas contas de minimercados no Cazenga\n\nA Edna é representante de vendas de um distribuidor alimentar em Luanda. O seu objetivo trimestral é de 30.000.000 Kz de vendas de novas contas no Cazenga. As encomendas de um novo minimercado no primeiro trimestre têm uma média de 2.500.000 Kz, por isso ela precisa de 12 novas contas.\n\nAs suas taxas no último trimestre: de lead a qualificado 50%, de qualificado a proposta 60%, de proposta a ganho 40%. Calculando de trás para a frente:\n\n- Propostas necessárias = 12 ÷ 0,4 = 30\n- Potenciais clientes qualificados necessários = 30 ÷ 0,6 = 50\n- Leads necessários = 50 ÷ 0,5 = 100\n- Conversão global = 50% × 60% × 40% = 12%\n\nIsso corresponde a cerca de 8 novos leads por semana. A Edna acrescenta uma hora de prospeção a cada dia de rota e pede a cada cliente uma referência. Ao fim de seis semanas, o seu pipeline ponderado é de 14.000.000 Kz face a um objetivo de 30.000.000 Kz, por isso ela acorda com o seu supervisor de onde virão os leads adicionais, em vez de esperar pelo fim do trimestre.\n\n::: case | O grande grossista do Kikolo\nO Mateus está 40% abaixo do objetivo e faltam seis semanas. Um grande grossista do Kikolo já pediu a sua tabela de preços três vezes, mas nunca encomendou. O dono está sempre em viagem e o gerente da loja não pode decidir nada.\n? O que deve o Mateus fazer?\n- Enviar um preço mais baixo para aliciar o gerente da loja || O preço não resolve a falta de um decisor.\n* Tratar o negócio como não qualificado, pedir uma reunião com o dono e dedicar mais tempo a novos leads qualificados || Correto. A autoridade e o prazo não estão confirmados. O Mateus precisa do dono, e o seu objetivo precisa de mais negócios qualificados.\n- Contar o negócio a 50% na sua previsão porque o cliente está interessado || Interesse não é um critério de saída. A previsão ficaria inflacionada.\n- Visitar o gerente da loja todos os dias até ele encomendar || Ele não pode decidir, por isso isto desperdiça tempo de rota.\n:::\n\n## Ferramenta: lista de verificação para revisão do pipeline\n\n- Objetivo do período e diferença até à data:\n- Número e valor dos negócios em cada etapa, critérios de saída cumpridos (sim ou não):\n- Taxas de conversão por etapa este mês, comparadas com o último trimestre:\n- Valor ponderado do pipeline comparado com o objetivo em falta:\n- Negócios sem qualquer ação do cliente há 30 dias:\n- Novos leads necessários no próximo mês para manter o pipeline cheio:\n\n## Erros comuns\n\n- Dedicar tempo a potenciais clientes que não passam no BANT só porque são simpáticos.\n- Fazer avançar negócios com base numa sensação em vez de numa ação do cliente.\n- Fazer previsões com base no valor total do pipeline em vez do valor ponderado.\n- Tratar a primeira encomenda como o fim do processo.\n\n## Autoavaliação\n\n- Quais são os quatro elementos BANT? (Resposta: orçamento, autoridade, necessidade e prazo.)\n- Se 30 de 80 negócios qualificados chegaram à etapa de proposta, qual é a taxa de conversão? (Resposta: 30 ÷ 80 = 37,5%.)\n- Porque é que um pipeline de 100 milhões de Kz não é uma previsão de 100 milhões de Kz? (Resposta: cada negócio tem uma probabilidade de ser ganho, por isso a previsão é o valor ponderado.)\n\n## Trabalho prático\n\nColoque cada oportunidade em aberto numa etapa, usando os critérios de saída, e calcule o valor ponderado do seu pipeline. Depois, calcule quantos novos leads precisa no próximo mês e acrescente esse tempo de prospeção ao seu plano de rota.\n\n## Resumo\n\n- O processo de vendas B2B tem sete etapas, da prospeção ao pós-venda, cada uma com um critério de saída baseado numa ação do cliente.\n- O BANT protege o seu tempo, e as taxas de conversão por etapa mostram quanta atividade um objetivo exige.\n- Faça a previsão com o valor ponderado do pipeline e aja cedo quando este ficar abaixo do objetivo.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- classificar uma carteira de clientes em contas A, B e C com base na receita acumulada;\n- calcular a margem bruta por conta e posicionar as contas numa matriz de carteira;\n- explicar em que diferem as necessidades dos grossistas, supermercados, cantinas e clientes HoReCa;\n- identificar os seis papéis de um centro de compras no negócio de um cliente.\n\n## Termos-chave\n\n::: terms\nSegmentação: dividir os clientes em grupos que precisam de um nível ou tipo de serviço diferente\nAnálise ABC: ordenar os clientes por receita e agrupá-los pela sua quota acumulada das vendas\nCusto de servir: o custo de entregar, fazer merchandising, financiar e apoiar uma conta\nMargem bruta: receita líquida menos o custo das mercadorias vendidas\nCentro de compras: todas as pessoas do negócio de um cliente que participam numa decisão de compra\n:::\n\n## 1. Análise ABC das suas contas\n\nO princípio de Pareto observa que uma pequena parte das causas produz muitas vezes uma grande parte dos resultados. Nas vendas, uma minoria de clientes gera normalmente a maior parte da receita. A análise ABC transforma esta ideia num método:\n\n::: slides\nSLIDE Passo 1: Listar e ordenar | Exporte 12 meses de vendas por cliente; Ordene do maior para o menor | Use as vendas líquidas, depois dos descontos\nSLIDE Passo 2: Quota acumulada | Divida as vendas de cada cliente pelas vendas totais; Some as percentagens ao longo da lista | O último cliente chega aos 100%\nSLIDE Passo 3: Definir limites | A: clientes que perfazem os primeiros 80% das vendas; B: os 15% seguintes; C: os últimos 5% | Limites habituais, ajuste-os ao seu negócio\nSLIDE Passo 4: Agir sobre as classes | A frequência de visitas, o nível de serviço e o tempo do gestor diferem por classe | Reveja as classes a cada seis meses\n:::\n\nA classe A contém normalmente poucas contas, como cadeias de supermercados e grandes grossistas, enquanto a classe C contém muitas cantinas pequenas. Os clientes C continuam a ser importantes: em conjunto, dão alcance e muitas vezes melhores margens. Precisam apenas de um modelo de serviço de menor custo, como televendas, um grossista parceiro ou uma rota de carrinha.\n\n## 2. Acrescentar a margem: a matriz de carteira de clientes\n\nA receita mostra a dimensão, não o lucro. Uma grande cadeia pode exigir descontos adicionais, prazos longos e entregas em muitas lojas. Para cada conta A e B, calcule:\n\n- Receita líquida = vendas faturadas − rappels e descontos fora de fatura\n- Margem bruta = receita líquida − custo das mercadorias vendidas\n- Margem bruta % = margem bruta ÷ receita líquida × 100\n\nSempre que possível, subtraia também o custo de servir: entregas, merchandising, promotores e o custo do crédito. Depois, posicione cada conta na matriz.\n\n::: diagram matrix | Matriz de carteira de clientes | Receita (baixa → alta) | Margem bruta % (baixa → alta)\nDesenvolver: receita baixa, margem alta – alargar a gama e o volume\nProteger: receita alta, margem alta – investir na relação\nServir com eficiência: receita baixa, margem baixa – reduzir o custo de servir\nCorrigir condições: receita alta, margem baixa – renegociar descontos e serviço\n:::\n\n::: quiz\n? Um grupo hoteleiro compra-lhe 15.000.000 Kz por ano com uma margem bruta de 18%, bem acima da sua média. A sua conta média compra 40.000.000 Kz. Onde se situa na matriz?\n- Proteger || Proteger exige receita alta, além de margem alta.\n* Desenvolver || Correto. A margem é alta, mas a receita é baixa, por isso o objetivo é aumentar o volume e a gama.\n- Corrigir condições || Corrigir condições destina-se a contas com receita alta e margem baixa.\n- Servir com eficiência || A margem é alta, por isso merece mais do que o serviço de menor custo.\n:::\n\n## 3. Necessidades dos clientes por canal e o centro de compras\n\nCada canal comercial ganha dinheiro de forma diferente, por isso cada um tem necessidades diferentes:\n\n- Grossistas e cash & carry: preço unitário baixo, crédito, disponibilidade de camiões completos e rotação rápida do stock.\n- Supermercados: condições de referenciação, promoções, planogramas, entregas pontuais em cada loja e faturas corretas.\n- Comércio tradicional e cantinas: entregas pequenas, pagamento a pronto ou crédito curto, uma gama reduzida de produtos de alta rotação e visitas regulares.\n- HoReCa (hotéis, restaurantes, catering): qualidade constante, embalagens para catering e abastecimento fiável para menus fixos.\n\nNum cliente empresarial, a decisão raramente é tomada por uma só pessoa. Webster e Wind (1972) chamaram centro de compras ao grupo envolvido numa compra. Os seus papéis são:\n\n- Iniciador: deteta a necessidade, por exemplo um gerente de loja que reporta prateleiras vazias.\n- Utilizador: trabalha com o produto, como o chefe de cozinha de um hotel.\n- Influenciador: define os critérios de compra, como um responsável pelo controlo de qualidade ou o diretor financeiro.\n- Decisor: faz a escolha final, muitas vezes o dono ou o gestor de categoria.\n- Comprador: faz a encomenda e negoceia as condições.\n- Guardião (gatekeeper): controla o acesso às pessoas e à informação, como um assistente.\n\nUma pessoa pode desempenhar vários papéis. Numa cantina familiar, o dono pode ser decisor, comprador e utilizador. Numa cadeia de supermercados, podem estar envolvidas seis pessoas diferentes.\n\n::: quiz\n? O chefe executivo de cozinha de um hotel rejeita uma nova farinha porque dá maus resultados na padaria, embora o departamento de compras tenha gostado do preço. Que papel está o chefe a desempenhar?\n* Utilizador e influenciador || Correto. O chefe utiliza o produto, e a sua opinião influencia a decisão.\n- Guardião || Um guardião controla o acesso às pessoas ou à informação, não a decisão sobre a qualidade.\n- Comprador || O comprador faz a encomenda. Aqui, é o departamento de compras.\n- Iniciador || O iniciador é quem deteta, em primeiro lugar, a necessidade de comprar.\n:::\n\n## Exemplo prático: duas contas de supermercado em Luanda\n\nUm distribuidor alimentar em Luanda revê as suas contas A. A cadeia X comprou 120.000.000 Kz líquidos no ano passado, com uma margem bruta de 6%, ou seja, 7.200.000 Kz. A cadeia Y comprou 40.000.000 Kz a 15%, ou seja, 6.000.000 Kz. A X é três vezes maior, mas gera apenas mais 20% de margem bruta.\n\nEm seguida, deduz o custo de servir. A X precisa de entregas em nove lojas e de dois repositores (3.000.000 Kz por ano), por isso contribui com 4.200.000 Kz. A Y recebe as entregas num único armazém (500.000 Kz), por isso contribui com 5.500.000 Kz.\n\nA X fica em \"Corrigir condições\" e é preparada uma proposta: entrega centralizada em troca da manutenção do desconto atual. A Y fica em \"Desenvolver\", com um plano para alargar a sua gama de 25 para 40 produtos e para reunir com o seu diretor financeiro, um influenciador que nunca tinha sido visitado.\n\n::: case | Frequência de visitas no Huambo\nA Joana gere o comércio tradicional de um distribuidor no Huambo. Os seus dois vendedores visitam todas as semanas as 180 cantinas de classe C, cada uma das quais encomenda cerca de 60.000 Kz por visita. Entretanto, os seus seis grossistas de classe A queixam-se de que raramente veem um vendedor e começaram a comprar a um concorrente.\n? O que deve a Joana fazer?\n- Deixar de servir todos os clientes C porque são pequenos || Em conjunto, dão alcance e margem. Abandoná-los faz perder vendas.\n* Passar a maioria das cantinas para uma rota quinzenal ou para um grossista parceiro, e dar às contas A visitas semanais || Correto. A frequência de visitas deve acompanhar o valor, e os clientes C precisam de um custo de servir mais baixo.\n- Manter as rotas e contratar um terceiro vendedor para os grossistas || Isto acrescenta custos sem corrigir a distribuição do esforço.\n- Pedir aos grossistas A que façam as encomendas por telefone || As contas A são as que mais precisam de atenção pessoal.\n:::\n\n## Ferramenta: ficha de segmentação de contas\n\n- Nome do cliente, canal e classe ABC:\n- Receita líquida dos últimos 12 meses (Kz):\n- Margem bruta (Kz e %):\n- Custo de servir estimado (entregas, merchandising, crédito):\n- Quadrante da matriz de carteira (Proteger, Desenvolver, Corrigir condições, Servir com eficiência):\n- Centro de compras: nomes do iniciador, utilizador, influenciador, decisor, comprador, guardião:\n- Frequência de visitas e modelo de serviço acordados:\n\n## Erros comuns\n\n- Dar a todos os clientes a mesma frequência de visitas e o mesmo serviço.\n- Avaliar as contas apenas pela receita, ignorando os descontos e o custo de servir.\n- Construir uma relação apenas com o comprador e esquecer o decisor e os influenciadores.\n- Usar o mesmo argumento de venda para um grossista, um supermercado e um hotel.\n\n## Autoavaliação\n\n- Que parte das vendas representam normalmente os clientes A, segundo os limites ABC habituais? (Resposta: cerca dos primeiros 80% das vendas.)\n- Uma conta tem uma receita líquida de 50.000.000 Kz e um custo das mercadorias de 44.000.000 Kz. Qual é a sua margem bruta %? (Resposta: 6.000.000 ÷ 50.000.000 = 12%.)\n- Quem é o decisor num centro de compras? (Resposta: a pessoa que faz a escolha final, muitas vezes o dono ou o gestor de categoria.)\n\n## Trabalho prático\n\nExporte as vendas do ano passado por cliente, faça uma análise ABC e calcule a margem bruta das suas dez maiores contas. Posicione-as na matriz de carteira e, para duas delas, anote todos os papéis do centro de compras que conhece e os papéis com que ainda não se reuniu.\n\n## Resumo\n\n- A análise ABC mostra de onde vem a receita, e a frequência de visitas e o serviço devem acompanhá-la.\n- A margem e o custo de servir mostram que contas proteger, desenvolver, corrigir ou servir com mais eficiência.\n- Venda de acordo com o modelo de negócio do canal e a todo o centro de compras, não apenas ao comprador.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- explicar a diferença entre venda transacional e venda consultiva;\n- planear uma visita de vendas com os quatro tipos de perguntas SPIN;\n- transformar características do produto em benefícios para o cliente com o método característica-vantagem-benefício;\n- tratar objeções comuns em FMCG com um método em cinco passos.\n\n## Termos-chave\n\n::: terms\nVenda consultiva: vender diagnosticando as necessidades de negócio do cliente e propondo uma solução para elas\nSPIN: uma sequência de perguntas de Situação, Problema, Implicação e Necessidade de solução (Need-payoff)\nCaracterística: um facto sobre um produto, como o tamanho da embalagem, o prazo de validade ou o tipo de embalagem\nBenefício: o que uma característica significa para um cliente específico, ligado a uma necessidade que este expressou\nObjeção: uma preocupação ou razão que o cliente apresenta para ainda não comprar\n:::\n\n## 1. De tomar encomendas à venda consultiva\n\nMuitas visitas de vendas em FMCG são transacionais: o vendedor verifica a prateleira, regista a encomenda e sai. Isso funciona para reposições de rotina. Mas quando pretende uma nova referenciação, uma gama maior ou um novo cliente, tem de mostrar ao comprador como ajuda o negócio dele. A venda consultiva parte dos problemas do cliente, como stock de baixa rotação, prateleiras vazias, margens baixas ou um fornecedor pouco fiável, e só propõe uma solução depois de os diagnosticar.\n\n## 2. Perguntas SPIN\n\nNeil Rackham desenvolveu o modelo SPIN a partir da investigação de milhares de visitas de vendas, publicada no seu livro SPIN Selling (1988). Concluiu que, nas vendas de maior dimensão, os vendedores bem-sucedidos faziam mais perguntas sobre os problemas e as suas consequências, e que as perguntas de implicação e de necessidade de solução estavam associadas ao sucesso. O SPIN oferece quatro tipos de pergunta, usados aproximadamente por esta ordem:\n\n::: diagram steps | A sequência SPIN\nSituação: recolher factos sobre o negócio do cliente\nProblema: revelar dificuldades e insatisfação\nImplicação: explorar as consequências desses problemas\nNecessidade de solução: deixar o cliente afirmar o valor de uma solução\n:::\n\nPlaneie as suas perguntas antes da visita. Eis a sequência para um comprador de supermercado que tem em stock o arroz de um concorrente:\n\n::: slides\nSLIDE Situação | Quantas lojas abastece a partir do seu armazém; Com que frequência chega o arroz | Pergunte apenas os factos que não consegue descobrir antes\nSLIDE Problema | Com que frequência fica sem arroz de 5 kg antes da entrega seguinte | Procure a insatisfação\nSLIDE Implicação | Quando a prateleira está vazia, onde compram os seus clientes o arroz; Quanto custa um fim de semana de prateleiras vazias em vendas perdidas | Torne o problema maior e mais claro\nSLIDE Necessidade de solução | Se a entrega viesse duas vezes por semana, o que significaria isso para as suas vendas | O comprador afirma o benefício pelas suas próprias palavras\n:::\n\nDemasiadas perguntas de situação aborrecem os compradores. Faça primeiro o trabalho de casa, observando a prateleira, as etiquetas de preço e os outros fornecedores do cliente.\n\n::: quiz\n? \"Se as suas ruturas de stock caíssem para metade, quanto valeria isso para si todos os meses?\" Que tipo de pergunta SPIN é esta?\n- Situação || As perguntas de situação recolhem factos. Esta pergunta é sobre valor.\n- Problema || As perguntas de problema revelam uma dificuldade, que aqui já é conhecida.\n- Implicação || As perguntas de implicação exploram as consequências de um problema, não o valor de o resolver.\n* Necessidade de solução || Correto. Pede ao comprador que afirme o valor de uma solução.\n:::\n\n## 3. Característica, vantagem, benefício\n\nQuando apresenta a sua oferta, traduza cada característica num benefício para este cliente:\n\n- Característica: o que o produto é ou tem. \"O nosso óleo alimentar vem em bidões de 20 litros com torneira.\"\n- Vantagem: o que a característica faz. \"A torneira permite aos seus cozinheiros deitar exatamente o que precisam.\"\n- Benefício: o que significa para este cliente, ligado a uma necessidade que ele afirmou. \"Disse-me que os derrames estão a desperdiçar óleo na sua cozinha. Isto reduz esse desperdício.\"\n\nUm benefício só funciona se estiver ligado a uma necessidade que o cliente disse em voz alta, e é por isso que o SPIN vem antes do FAB.\n\n## 4. Tratar objeções\n\nUma objeção não é uma rejeição. Normalmente significa que o comprador precisa de mais informação ou está a testar a sua oferta. Use cinco passos:\n\n- Ouça até ao fim, sem interromper.\n- Reconheça a preocupação: \"Compreendo que o preço conta muito neste mercado.\"\n- Clarifique com uma pergunta: \"Quando diz demasiado alto, comparado com que produto e que embalagem?\"\n- Responda com provas: custo por quilo, ritmo de vendas, fiabilidade das entregas, margem para o retalhista.\n- Confirme: \"Isto responde à sua preocupação?\" Depois, avance para o passo seguinte.\n\nPerante uma objeção ao preço, compare o valor, não apenas o preço. Se o seu saco de 25 kg custa mais 500 Kz, mas o seu serviço acaba com as ruturas de stock, mostre a margem que o cliente perde com uma prateleira vazia. Nunca baixe o preço à primeira objeção: isso diz ao comprador que o seu primeiro preço não era real.\n\n::: quiz\n? O dono de uma cantina diz: \"Já tenho um fornecedor.\" Qual é a melhor primeira resposta?\n- Oferecer de imediato um desconto de 5% || Dar um desconto antes de compreender a preocupação é abdicar de margem.\n* Reconhecer a afirmação e perguntar o que o fornecedor atual faz bem e o que poderia ser melhor || Correto. As perguntas de clarificação revelam se existe um problema que pode resolver.\n- Explicar que a sua empresa é a maior da província || Isto é sobre si, não sobre as necessidades do cliente.\n- Deixar uma tabela de preços e sair || Não aprende nada, e as tabelas de preços raramente vendem sozinhas.\n:::\n\n## Exemplo prático: uma empresa de catering no Soyo\n\nO Domingos vende produtos alimentares a clientes HoReCa. Uma empresa de catering no Soyo prepara refeições para acampamentos industriais e compra farinha a outro fornecedor. Em vez de apresentar o seu catálogo, o Domingos planeia perguntas SPIN.\n\nSituação: a empresa de catering coze 2.000 pães por dia. Problema: as entregas chegam muitas vezes atrasadas. Implicação: quando a farinha acaba, a empresa compra em lojas locais a um preço mais alto e, uma vez, falhou o serviço de pequeno-almoço de um cliente. Necessidade de solução: o gerente diz que uma entrega semanal fiável protegeria o contrato.\n\nO Domingos usa então o FAB: \"Mantemos stock de segurança no nosso depósito do Soyo (característica), por isso podemos entregar todas as segundas-feiras (vantagem), o que significa que não vai precisar de compras de emergência e o contrato do seu acampamento fica protegido (benefício).\" Quando o gerente objeta que o preço é 3% mais alto, o Domingos reconhece a preocupação, clarifica-a e mostra que uma única compra de emergência aos preços das lojas locais custa mais do que um mês da diferença de preço.\n\n::: case | Objeção ao preço num grossista em Benguela\nA Rita visita um grossista em Benguela. O dono diz: \"O seu açúcar custa mais 1.000 Kz por saco do que o do outro distribuidor. Baixe o preço ou não compro.\" No mês passado, o outro distribuidor não entregou durante duas semanas.\n? O que deve a Rita fazer primeiro?\n- Igualar de imediato o preço do concorrente || Isto abdica de margem antes de a Rita saber o que o dono valoriza.\n- Explicar que a sua empresa nunca altera os preços || Isto termina a conversa sem responder à preocupação.\n* Reconhecer a preocupação e perguntar quanto lhe custou a rutura de stock de duas semanas || Correto. Uma pergunta de implicação ajuda o dono a comparar a diferença de preço com o custo de um abastecimento pouco fiável.\n- Oferecer, em vez disso, mais dias de crédito || Uma concessão feita sem compreender a necessidade continua a ser uma concessão perdida.\n:::\n\n## Ferramenta: ficha de planeamento da visita\n\n- Cliente, canal e objetivo desta visita:\n- Factos já conhecidos (não pergunte sobre estes):\n- Duas perguntas de situação de que ainda preciso:\n- Duas perguntas de problema:\n- Duas perguntas de implicação:\n- Uma pergunta de necessidade de solução:\n- Três afirmações FAB ligadas a necessidades prováveis:\n- Objeções prováveis e as minhas provas para cada uma:\n\n## Erros comuns\n\n- Começar a apresentação antes de fazer qualquer pergunta.\n- Enumerar características sem as ligar a uma necessidade que o cliente afirmou.\n- Fazer demasiadas perguntas de situação a que o vendedor poderia ter respondido observando.\n- Dar um desconto à primeira objeção ao preço.\n- Discutir com o cliente em vez de clarificar a objeção.\n\n## Autoavaliação\n\n- O que significam as letras SPIN? (Resposta: situação, problema, implicação, necessidade de solução.)\n- O que transforma uma vantagem num benefício? (Resposta: ligá-la a uma necessidade que o cliente afirmou.)\n- Qual é o terceiro passo no tratamento de uma objeção? (Resposta: clarificar a preocupação com uma pergunta.)\n\n## Trabalho prático\n\nEscolha um cliente que pretende fazer crescer esta semana. Preencha a ficha de planeamento da visita, realize a visita e, depois, anote que perguntas produziram as respostas mais úteis e que objeção encontrou.\n\n## Resumo\n\n- A venda consultiva diagnostica os problemas de negócio do cliente antes de propor uma solução.\n- As perguntas SPIN constroem os argumentos para a mudança, e o FAB liga a sua oferta às necessidades afirmadas.\n- Trate as objeções ouvindo, reconhecendo, clarificando, respondendo com provas e confirmando.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- explicar o que torna uma conta uma conta-chave e em que diferem as relações em laço (bow-tie) e em diamante;\n- calcular a quota de carteira (share of wallet) e o potencial de crescimento de uma conta;\n- elaborar um plano de conta-chave numa página;\n- mapear as relações numa conta e conduzir um processo de planeamento conjunto de negócio.\n\n## Termos-chave\n\n::: terms\nConta-chave (key account): um cliente cujo valor atual ou potencial o torna estratégico, pelo que recebe um gestor dedicado e um plano à medida\nGestão de contas-chave (KAM): a gestão planeada e de longo prazo das contas-chave em todas as funções do fornecedor\nQuota de carteira (share of wallet): as suas vendas a uma conta numa categoria, em percentagem de tudo o que a conta compra nessa categoria\nMapa de relações: um quadro das pessoas de uma conta, do seu papel, da sua atitude em relação a si e da força do seu contacto\nPlaneamento conjunto de negócio (JBP): um processo em que fornecedor e cliente acordam objetivos, ações e KPIs comuns para um período\n:::\n\n## 1. O que torna uma conta uma conta-chave\n\nUma conta-chave não é simplesmente um cliente grande. É uma conta em que a sua empresa tem muito a ganhar ou a perder: uma cadeia de supermercados em Luanda, um grossista nacional ou um grupo hoteleiro. Os critérios típicos são a receita e a margem, o potencial de crescimento, o valor estratégico (por exemplo, a conta define os preços numa região) e a necessidade de condições e serviço à medida.\n\nO modelo de relação é importante. Numa relação em laço (bow-tie), um vendedor fala com um comprador. Toda a informação passa por duas pessoas e, se alguma delas sair, a relação fica em risco. Numa relação em diamante, as pessoas encontram-se função a função: a sua equipa de logística fala com o armazém do cliente, a sua equipa financeira com as contas a pagar do cliente, a sua equipa de marketing com o gestor de categoria, e o gestor de conta-chave coordena. O KAM procura fazer evoluir as contas importantes do laço para o diamante.\n\n::: tip | Dica prática\nPergunte a si mesmo: se o seu contacto principal saísse da conta amanhã, quem mais lá atenderia a sua chamada?\n:::\n\n## 2. Quota de carteira e o plano de conta\n\nA quota de carteira mostra quanto espaço tem para crescer dentro de uma conta:\n\n- Quota de carteira = as suas vendas à conta numa categoria ÷ as compras totais da conta nessa categoria × 100\n- Potencial de crescimento = as compras totais da conta na categoria − as suas vendas\n\nEstime as compras totais da conta a partir do espaço de prateleira, do número de lojas ou do que o comprador lhe diz. Depois, elabore o plano.\n\n::: slides\nSLIDE Passo 1: Analisar | Histórico, estratégia e planos de lojas da conta; As suas vendas, margem e quota de carteira | Conheça o negócio dela antes do seu\nSLIDE Passo 2: Definir objetivos | Objetivos SMART para vendas, quota de carteira, gama e margem | Exemplo: quota de carteira de 25% para 35% em 12 meses\nSLIDE Passo 3: Planear ações | Novas referenciações, promoções, melhorias de serviço e visitas | Cada ação tem um responsável e uma data\nSLIDE Passo 4: Mapear relações | Papéis, atitudes e força dos contactos | Preencha as lacunas do mapa\nSLIDE Passo 5: Rever | Revisão trimestral com a conta e com o seu gestor | Atualize o plano, não o arquive\n:::\n\n::: diagram cycle | O ciclo de planeamento de contas-chave\nAnalisar: situação, desempenho e quota de carteira da conta\nPlanear: objetivos, ações, responsáveis e datas\nExecutar: concretizar referenciações, promoções e serviço\nRever: revisão trimestral de negócio com o cliente\n:::\n\n::: quiz\n? Uma cadeia compra 300.000.000 Kz de arroz por ano. O seu fornecimento é de 60.000.000 Kz. Qual é a sua quota de carteira?\n- 5% || Verifique a divisão: 60.000.000 ÷ 300.000.000.\n* 20% || Correto. 60.000.000 ÷ 300.000.000 × 100 = 20%, o que deixa 240.000.000 Kz de potencial.\n- 30% || Isto exigiria vendas de 90.000.000 Kz.\n- 60% || O número 60 é o valor em milhões, não a quota.\n:::\n\n## 3. Mapeamento de relações e planeamento conjunto de negócio\n\nUsando a ideia do centro de compras, liste todas as pessoas que afetam o seu negócio na conta e registe três aspetos para cada uma:\n\n- Papel: o decisor económico, que aprova o dinheiro; os utilizadores (gerentes de loja, chefes de cozinha); os avaliadores técnicos, que verificam a qualidade, os preços ou a logística; e um coach, alguém lá dentro que quer que tenha sucesso e o orienta.\n- Atitude: apoiante, neutro ou opositor.\n- Força do contacto: forte, fraco ou nenhum.\n\nAs lacunas são as suas ações. Um opositor que decide precisa de um plano. Um decisor que nunca conheceu é um risco.\n\nCom as suas contas mais importantes, vá mais longe com o planeamento conjunto de negócio. Fornecedor e cliente acordam objetivos anuais comuns (por exemplo, aumentar as vendas da categoria em 15%), ações de ambas as partes (o fornecedor garante promoções e entregas fiáveis, o cliente dá exposições e referenciações), KPIs conjuntos (disponibilidade em prateleira, vendas, margem) e revisões trimestrais de negócio para acompanhar o progresso. O JBP transforma a negociação de descontos num plano para fazer crescer a categoria para ambas as partes.\n\n::: quiz\n? O seu único contacto numa conta-chave é o comprador. O diretor financeiro, que aprova os novos fornecedores, nunca se reuniu consigo. Qual é a melhor ação?\n- Esperar até o comprador o apresentar || Isto deixa o risco inalterado e depende de uma só pessoa.\n- Passar por cima do comprador sem lhe dizer || Isto pode prejudicar a sua relação mais forte.\n* Acordar com o comprador pedir uma reunião com o diretor financeiro, por exemplo numa revisão de negócio || Correto. Constrói uma relação em diamante, respeitando o seu contacto existente.\n- Enviar ao diretor financeiro a sua tabela de preços por email || Uma tabela de preços não constrói uma relação nem responde às preocupações financeiras.\n:::\n\n## Exemplo prático: óleo alimentar numa cadeia de supermercados de Luanda\n\nA Ana é gestora de contas-chave de um distribuidor alimentar. Uma cadeia de supermercados com 12 lojas em Luanda compra cerca de 200.000.000 Kz de óleo alimentar por ano. A Ana fornece 50.000.000 Kz, uma quota de carteira de 25%, pelo que 150.000.000 Kz vão para os concorrentes.\n\nO seu mapa de relações mostra um contacto forte com o comprador (apoiante), nenhum contacto com o gestor de categoria (decisor nas novas referenciações) e um contacto fraco com o diretor de logística, que está descontente com os atrasos nas entregas (opositor).\n\nO seu plano para os próximos 12 meses define um objetivo SMART: aumentar a quota de carteira para 35% (70.000.000 Kz). Ações: resolver a fiabilidade das entregas com a sua equipa de logística e convidar o diretor de logística para uma chamada mensal; pedir ao comprador que a apresente ao gestor de categoria; propor dois novos formatos de embalagem e uma promoção por trimestre. Propõe ainda um plano conjunto de negócio com a disponibilidade em prateleira acima de um nível acordado como KPI comum.\n\n::: case | O apoiante sai\nO Carlos gere a conta de um grossista nacional no Lubango. O seu coach, o diretor de compras que sempre o apoiou, acabou de se demitir. O Carlos não tem outros contactos fortes na conta, e a negociação anual de preços começa dentro de um mês.\n? O que deve o Carlos fazer primeiro?\n- Oferecer um desconto maior para proteger o negócio || O preço não substitui as relações e pode nem ser necessário.\n* Atualizar o mapa de relações e pedir para ser apresentado ao novo diretor de compras e ao dono || Correto. Tem de reconstruir os contactos rapidamente, começando por quem vai decidir.\n- Seguir o antigo diretor para a sua nova empresa || Isso pode ser útil mais tarde, mas a conta atual está em risco agora.\n- Esperar até o novo diretor o contactar || Esperar faz perder tempo antes da negociação.\n:::\n\n## Ferramenta: plano de conta-chave numa página\n\n- Conta, canal, lojas e estratégia:\n- Vendas, margem e quota de carteira por categoria (últimos 12 meses):\n- Objetivos SMART para os próximos 12 meses:\n- Ações-chave com responsável e data:\n- Mapa de relações: nome, papel, atitude, força do contacto:\n- KPIs conjuntos acordados com o cliente:\n- Principais riscos e data da próxima revisão:\n\n## Erros comuns\n\n- Tratar todos os clientes grandes como contas-chave sem um plano.\n- Depender de um único contacto numa relação em laço.\n- Escrever o plano de conta uma vez e nunca o rever.\n- Ignorar os opositores no mapa de relações.\n\n## Autoavaliação\n\n- Qual é a diferença entre uma relação em laço e uma relação em diamante? (Resposta: o laço liga um vendedor a um comprador; o diamante liga pessoas função a função, de ambos os lados.)\n- Uma conta compra 80.000.000 Kz de farinha e o seu fornecimento é de 20.000.000 Kz. Qual é a sua quota de carteira? (Resposta: 25%.)\n- O que acrescenta o JBP a uma negociação normal? (Resposta: objetivos comuns, ações de ambas as partes, KPIs conjuntos e revisões regulares.)\n\n## Trabalho prático\n\nEscolha a sua conta mais importante. Estime a sua quota de carteira na sua categoria principal, desenhe o mapa de relações e escreva um plano numa página com três objetivos SMART. Reveja-o com o seu supervisor esta semana.\n\n## Resumo\n\n- As contas-chave precisam de um gestor dedicado, de um plano escrito e de relações em diamante.\n- A quota de carteira mostra o potencial de crescimento dentro de uma conta.\n- Os mapas de relações e os planos conjuntos de negócio protegem e fazem crescer a conta ao longo do tempo.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- explicar a cascata de preços, do preço de tabela ao preço líquido final (pocket price);\n- calcular a margem e o markup e converter um no outro;\n- definir condições de pagamento e um limite de crédito e calcular o custo de prazos mais longos;\n- calcular o retorno de uma promoção comercial e preparar uma negociação com base na BATNA.\n\n## Termos-chave\n\n::: terms\nPreço de tabela: o preço da sua tabela de preços oficial, antes de qualquer desconto\nPreço líquido final (pocket price): o que efetivamente fica de uma venda depois de todos os descontos e bonificações em fatura e fora de fatura\nMargem: o lucro em percentagem do preço de venda\nMarkup (margem sobre o custo): o lucro em percentagem do preço de custo\nBATNA: melhor alternativa a um acordo negociado (best alternative to a negotiated agreement), o que fará se não chegar a acordo\n:::\n\n## 1. A cascata de preços, a margem e o markup\n\nO preço da sua tabela raramente é o que fica consigo. Os descontos e as bonificações escorrem a partir dele como água por degraus:\n\n::: diagram steps | A cascata de preços\nPreço de tabela: a tabela de preços oficial\nDescontos em fatura: descontos por volume, por canal e promocionais\nPreço de fatura: o que aparece na fatura\nDeduções fora de fatura: rappels, mercadoria gratuita, desconto de pronto pagamento, taxas de logística e de referenciação\nPreço líquido final: o que a empresa realmente retém\n:::\n\nDois clientes com o mesmo preço de fatura podem ter preços líquidos finais muito diferentes. Calcule-o para cada conta-chave.\n\nOs retalhistas pensam em margem; os fornecedores, muitas vezes, em markup. Use o correto:\n\n- Markup = (preço de venda − custo) ÷ custo × 100\n- Margem = (preço de venda − custo) ÷ preço de venda × 100\n- Para dar a um retalhista uma margem-alvo: preço de prateleira = custo do retalhista ÷ (1 − margem)\n\nExemplo: um retalhista compra uma caixa a 8.000 Kz e vende-a a 10.000 Kz. O lucro é de 2.000 Kz, por isso o markup é de 25% e a margem é de 20%. Se o retalhista quiser uma margem de 25%, o preço de prateleira tem de ser 8.000 ÷ 0,75 = 10.667 Kz, e não 10.000 Kz.\n\n::: quiz\n? Um supermercado compra um produto a 6.000 Kz e vende-o a 7.500 Kz. Qual é a margem do retalhista?\n- 25% || Esse é o markup: 1.500 ÷ 6.000.\n* 20% || Correto. 1.500 ÷ 7.500 = 20%.\n- 15% || Volte a verificar o lucro: 7.500 − 6.000 = 1.500 Kz.\n- 80% || Esse é o custo como parte do preço de venda.\n:::\n\n## 2. Condições de pagamento e limites de crédito\n\nAs condições de pagamento fazem parte do preço. Se um cliente paga a 60 dias em vez de 30, está a financiar o stock dele durante mais um mês. Gira o crédito com três ferramentas:\n\n- Limite de crédito: compras mensais médias × prazo de pagamento em meses, mais uma pequena margem de segurança para os picos, aprovado pela área financeira depois de verificar o histórico de pagamentos.\n- Prazo médio de recebimento (DSO) = valores a receber ÷ vendas a crédito do período × dias do período. Mostra a rapidez com que os clientes pagam realmente.\n- Custo de prazos adicionais = valores adicionais a receber × o seu custo anual de capital.\n\nOfereça um desconto de pronto pagamento apenas se custar menos do que o seu custo de financiamento.\n\n## 3. ROI das promoções comerciais\n\nUma promoção é um investimento. Meça-a face às vendas de base, ou seja, o que teria vendido sem ela:\n\n- Volume incremental = volume da promoção − volume de base\n- Lucro bruto incremental = volume incremental × lucro bruto normal por unidade\n- Custo da promoção = desconto × todas as unidades vendidas em promoção + taxas fixas (exposição, folheto)\n- ROI = (lucro bruto incremental − custo da promoção) ÷ custo da promoção × 100\n\nExemplo: o óleo alimentar vende 1.000 caixas por semana, com 4.000 Kz de lucro bruto por caixa. Uma promoção de quatro semanas dá 1.000 Kz de desconto por caixa, mais uma taxa de exposição de 1.500.000 Kz, e vende 6.000 caixas. O volume incremental é de 2.000 caixas, que valem 8.000.000 Kz de lucro bruto. O custo é de 6.000.000 Kz de desconto mais 1.500.000 Kz de taxas, 7.500.000 Kz no total. ROI = 500.000 ÷ 7.500.000 = cerca de 7%. Verifique também se há uma quebra depois da promoção, quando os clientes já se abasteceram.\n\n::: quiz\n? Uma promoção custa 4.000.000 Kz e gera 3.000.000 Kz de lucro bruto incremental. Qual é o seu ROI?\n- 75% || Isto é o lucro incremental ÷ custo, antes de subtrair o custo.\n- 25% || O resultado é negativo, porque a promoção custou mais do que rendeu.\n* −25% || Correto. (3.000.000 − 4.000.000) ÷ 4.000.000 = −25%. A promoção perdeu dinheiro.\n- 133% || Isto divide o custo pelo lucro.\n:::\n\n## 4. Negociar com a BATNA\n\nFisher e Ury, em Getting to Yes (1981), introduziram a BATNA, a melhor alternativa a um acordo negociado. Prepare cada negociação em quatro passos:\n\n::: slides\nSLIDE Passo 1: Conhecer a sua BATNA | O que fará se não houver acordo | Uma alternativa forte dá-lhe confiança\nSLIDE Passo 2: Estimar a deles | Quem mais os pode abastecer e a que custo | As alternativas deles limitam o que podem exigir\nSLIDE Passo 3: Definir os seus pontos | Posição de abertura; Objetivo; Ponto de rutura | Nunca desça abaixo do ponto de rutura\nSLIDE Passo 4: Planear trocas | Liste o que é barato para si, mas valioso para eles | Use \"se vocês…, então nós…\"\n:::\n\nNunca faça uma concessão sem obter algo em troca: \"Se nos derem uma segunda exposição em todas as lojas, então podemos oferecer mais 1%.\"\n\n## Exemplo prático: uma cadeia pede mais\n\nUma cadeia de supermercados em Luanda compra 50.000.000 Kz por mês (600.000.000 Kz por ano) a um distribuidor. O comprador pede um desconto adicional de 3% e um prazo de pagamento de 60 dias em vez de 30.\n\nA gestora de contas-chave calcula: 3% de 600.000.000 Kz são 18.000.000 Kz por ano. Trinta dias adicionais significam cerca de mais 50.000.000 Kz em valores a receber. A um custo anual de capital de 20%, isso custa 10.000.000 Kz por ano. Em conjunto, o pedido custa 28.000.000 Kz.\n\nA sua BATNA é vender o volume através de grossistas, com uma margem mais baixa. Abre sem alterações, tem como objetivo 1% de desconto adicional e fixa o ponto de rutura em 1,5% com prazo de 30 dias. Propõe: \"Se referenciarem os nossos dois novos produtos e nos derem uma exposição de topo de gôndola em cada trimestre, então podemos dar mais 1% e manter os 30 dias.\"\n\n::: case | Pedido de prazo de um cash & carry no Lobito\nUm cash & carry no Lobito compra 20.000.000 Kz por mês com prazo de 30 dias e paga, em média, ao fim de 45 dias. O dono pede à Beatriz, a gestora da conta, que aumente o limite de crédito e passe para um prazo de 45 dias.\n? O que deve a Beatriz fazer?\n- Aceitar, porque o cliente já paga a 45 dias || Aceitar o pagamento em atraso como nova regra premeia-o e acrescenta risco de crédito.\n- Recusar e suspender as entregas até o pagamento melhorar || Isto pode fazer perder uma boa conta sem qualquer conversa.\n- Aumentar o limite, mas manter os 30 dias no papel || O limite subiria sem resolver o atraso nos pagamentos.\n* Discutir primeiro a disciplina de pagamento e oferecer prazos mais longos apenas em troca de algo, como maior volume ou pagamento pontual || Correto. As condições fazem parte do preço, por isso troque-as por valor depois de verificar o crédito com a área financeira.\n:::\n\n## Ferramenta: ficha de preparação da negociação\n\n- Pedido do cliente e o seu custo em Kz por ano:\n- Preço líquido final e margem atuais desta conta:\n- A minha BATNA e a provável BATNA deles:\n- Posição de abertura, objetivo e ponto de rutura:\n- Concessões que posso trocar (baratas para mim, valiosas para eles):\n- O que vou pedir em troca:\n- Limite de crédito, DSO e aprovação da área financeira:\n\n## Erros comuns\n\n- Confundir margem e markup ao fazer propostas a retalhistas.\n- Olhar para o preço de fatura e esquecer os custos fora de fatura.\n- Alargar prazos ou limites de crédito sem verificar o histórico de pagamentos.\n- Fazer promoções sem vendas de base e sem medir o seu ROI.\n\n## Autoavaliação\n\n- Custo de 5.000 Kz, preço de venda de 6.250 Kz: quais são o markup e a margem? (Resposta: markup de 25%, margem de 20%.)\n- O que é o preço líquido final? (Resposta: o que fica consigo depois de todos os descontos e bonificações em fatura e fora de fatura.)\n- O que significa BATNA? (Resposta: melhor alternativa a um acordo negociado.)\n\n## Trabalho prático\n\nEscolha uma conta-chave e calcule o preço líquido final do seu produto mais vendido, o DSO e o ROI da sua última promoção. Prepare uma ficha de negociação para a sua próxima reunião com essa conta.\n\n## Resumo\n\n- Gira o preço líquido final, não o preço de tabela, e conheça a diferença entre margem e markup.\n- As condições de pagamento, os limites de crédito e as promoções têm um custo real que pode calcular.\n- Prepare as negociações com a BATNA, o objetivo e o ponto de rutura, e troque cada concessão.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- escolher um modelo de rota para o mercado (route to market) para diferentes tipos de ponto de venda;\n- calcular a distribuição numérica, a distribuição ponderada e a taxa de rutura de stock;\n- calcular a taxa de sucesso (strike rate), o valor médio por encomenda (drop size) e a capacidade de visitas de um vendedor;\n- definir e desdobrar objetivos de vendas SMART e revê-los num ciclo mensal.\n\n## Termos-chave\n\n::: terms\nRota para o mercado (RTM): a forma como os produtos chegam do fornecedor a cada tipo de ponto de venda, e quem vende e entrega em cada etapa\nDistribuição numérica: a percentagem de pontos de venda de um universo que têm o seu produto\nDistribuição ponderada: a parte das vendas totais da categoria realizada pelos pontos de venda que têm o seu produto\nTaxa de sucesso (strike rate): a percentagem de visitas que terminam com uma encomenda\nValor médio por encomenda (drop size): o valor médio de uma encomenda ou entrega\n:::\n\n## 1. Modelos de rota para o mercado\n\nNenhum modelo único serve de forma económica todos os pontos de venda em Angola. Os modelos comuns são:\n\n- Direto: os seus próprios vendedores vendem e os seus camiões entregam; usado para cadeias de supermercados, grandes grossistas e grupos HoReCa.\n- Indireto: vende a grossistas ou subdistribuidores que servem cantinas e pequenas lojas; usado onde os pontos de venda são pequenos e distantes entre si.\n- Pré-venda: um vendedor recolhe a encomenda e um camião entrega mais tarde, o que permite entregas maiores e planeadas.\n- Venda em carrinha (van sales): o vendedor vende e entrega a partir do veículo numa única visita; útil para clientes a pronto pagamento e para mercados.\n\nEscolha em função do valor do ponto de venda e do custo de servir. As suas classes ABC da Lição 2 ajudam: as contas A são normalmente servidas diretamente; muitos pontos de venda C, através de grossistas ou rotas de carrinha.\n\n## 2. KPIs de distribuição e disponibilidade\n\nVender não serve de nada se o produto não estiver na prateleira onde os consumidores compram. Três KPIs medem isto:\n\n- Distribuição numérica = pontos de venda que têm o seu produto ÷ pontos de venda do universo × 100\n- Distribuição ponderada = vendas da categoria dos pontos de venda que o têm ÷ vendas totais da categoria no universo × 100\n- Taxa de rutura de stock = pontos de venda referenciados sem stock no momento da visita ÷ pontos de venda referenciados visitados × 100\n\nExemplo: um território tem 200 pontos de venda que vendem arroz. 120 têm a sua marca, por isso a distribuição numérica é de 60%. Esses 120 pontos de venda realizam 80% das vendas de arroz do território, por isso a distribuição ponderada é de 80%. Uma distribuição ponderada superior à numérica significa que está nos pontos de venda maiores, o que é bom. Se for inferior, está sobretudo em pontos de venda pequenos.\n\n::: quiz\n? 50 de 250 pontos de venda têm a sua farinha. Esses 50 pontos de venda realizam 40% das vendas de farinha da zona. Quais são a sua distribuição numérica e ponderada?\n* 20% numérica, 40% ponderada || Correto. 50 ÷ 250 = 20%, e os pontos de venda que o têm realizam 40% das vendas da categoria.\n- 40% numérica, 20% ponderada || Os dois valores estão trocados.\n- 50% numérica, 40% ponderada || 50 é o número de pontos de venda, não uma percentagem.\n- 20% numérica, 60% ponderada || 60% é a parte realizada pelos pontos de venda que não o têm.\n:::\n\n## 3. KPIs das visitas e planeamento de rotas\n\nEm cada rota, meça a produtividade das visitas:\n\n- Taxa de sucesso = visitas com encomenda ÷ total de visitas × 100\n- Valor médio por encomenda = valor das vendas ÷ número de encomendas\n- Frequência de visitas: pontos de venda A semanalmente, B quinzenalmente, C mensalmente é um ponto de partida comum\n- Capacidade do vendedor = visitas por dia × dias de rota por mês\n\nUm vendedor consegue normalmente fazer mais visitas por dia num mercado denso do que numa rota rural. Use os seus próprios dados. Depois, elabore um plano de rota que se ajuste à capacidade.\n\n::: slides\nSLIDE Passo 1: Contar os pontos de venda por classe | Exemplo: 30 pontos de venda A, 80 B, 150 C | Use a sua lista ABC\nSLIDE Passo 2: Definir a frequência | A semanal, B quinzenal, C mensal | Visitas por mês: 30 × 4 + 80 × 2 + 150 × 1 = 430\nSLIDE Passo 3: Verificar a capacidade | 20 visitas por dia × 22 dias = 440 visitas | 430 cabem num só vendedor\nSLIDE Passo 4: Desenhar a rota | Agrupe os pontos de venda por zona e por dia; O mesmo dia todas as semanas para os pontos de venda A | Os clientes planeiam as encomendas em função da sua visita\n:::\n\n::: diagram cycle | Ciclo mensal de revisão da rota para o mercado\nPlanear: objetivos, planos de rota e listas de pontos de venda\nVisitar: seguir a rota e recolher encomendas\nExecutar: verificar stock, prateleira, preço e promoção na loja\nMedir: distribuição, ruturas de stock, taxa de sucesso e valor médio por encomenda\nRever: comparar com o objetivo e ajustar o plano\n:::\n\n::: quiz\n? Um vendedor fez 300 visitas e recolheu 210 encomendas no valor de 31.500.000 Kz. Quais são a taxa de sucesso e o valor médio por encomenda?\n- 70% e 105.000 Kz || 105.000 Kz são as vendas por visita. O valor médio por encomenda divide pelas encomendas, não pelas visitas.\n* 70% e 150.000 Kz || Correto. 210 ÷ 300 = 70%, e 31.500.000 ÷ 210 = 150.000 Kz.\n- 143% e 150.000 Kz || A taxa de sucesso divide as encomendas pelas visitas, não as visitas pelas encomendas.\n- 70% e 210.000 Kz || 210 é o número de encomendas, não o valor médio por encomenda.\n:::\n\n## 4. Definir objetivos de vendas SMART\n\nOs objetivos devem ser SMART: específicos, mensuráveis, alcançáveis, relevantes e com prazo definido, um modelo descrito por George Doran em 1981. Desdobre o objetivo da empresa por região, território e vendedor, e construa cada um a partir das suas fontes de crescimento, não como uma percentagem uniforme. As fontes incluem novos pontos de venda (ganhos de distribuição numérica), mais produtos por ponto de venda, melhor disponibilidade (menos ruturas de stock) e encomendas de maior valor.\n\n## Exemplo prático: um território em Benguela\n\nO Paulo supervisiona um território em Benguela para um distribuidor de arroz, açúcar e massa. Em setembro, o seu vendedor fez 400 visitas e recolheu 240 encomendas no valor de 33.600.000 Kz. A taxa de sucesso é de 60% e o valor médio por encomenda de 140.000 Kz. Dos 200 pontos de venda de arroz, 110 têm a marca (55% de distribuição numérica). Nas visitas aos pontos de venda que têm a marca, 22 estavam sem stock, uma taxa de rutura de 20%.\n\nO Paulo define um objetivo para outubro com as respetivas fontes: recuperar metade das ruturas de stock com melhores sugestões de encomenda, abrir 10 novos pontos de venda e aumentar a taxa de sucesso para 65%, planeando cada visita. O objetivo torna-se específico: 38.000.000 Kz, com 120 pontos de venda com a marca e uma taxa de rutura inferior a 10%, revisto todas as sextas-feiras.\n\n::: case | Taxa de sucesso alta, valor por encomenda baixo\nA Sara é vendedora em Luanda, com uma taxa de sucesso de 90%, a melhor da equipa, mas o seu valor médio por encomenda é de 45.000 Kz, face a uma média da equipa de 120.000 Kz. Os custos de entrega por encomenda são iguais para todos, e a sua rota está a perder dinheiro.\n? O que deve o seu supervisor fazer primeiro?\n- Elogiar a sua taxa de sucesso e não alterar nada || As suas encomendas são demasiado pequenas para cobrir o custo de servir.\n- Passá-la de imediato para uma rota de venda em carrinha || Isto pode ajudar, mas a causa ainda não foi diagnosticada.\n- Dizer-lhe para visitar menos clientes || Menos visitas, por si só, não tornam as encomendas maiores.\n* Rever a composição dos seus pontos de venda e as suas encomendas para ver se consegue vender mais gama por visita ou servir os pontos de venda pequenos com menos frequência || Correto. Diagnostique porque é que as encomendas são pequenas e, depois, aja sobre a gama por visita, a frequência de visitas ou o modelo de rota.\n:::\n\n## Ferramenta: quadro mensal de KPIs do território\n\n- Universo de pontos de venda por classe ABC:\n- Distribuição numérica e ponderada por produto-chave:\n- Taxa de rutura de stock no momento da visita:\n- Visitas, encomendas, taxa de sucesso e valor médio por encomenda por vendedor:\n- Cumprimento do plano de rota (visitas planeadas realizadas):\n- Vendas face ao objetivo SMART e fontes da diferença:\n- Três ações para o próximo mês:\n\n## Erros comuns\n\n- Medir apenas o valor das vendas e ignorar a distribuição e a disponibilidade.\n- Perseguir a distribuição numérica em pontos de venda de baixo valor enquanto a distribuição ponderada continua baixa.\n- Definir objetivos sem verificar a capacidade das rotas.\n- Tratar uma taxa de sucesso alta como um êxito quando as encomendas são demasiado pequenas.\n\n## Autoavaliação\n\n- Em que difere a distribuição ponderada da distribuição numérica? (Resposta: a ponderada conta a parte das vendas da categoria dos pontos de venda que têm o produto; a numérica conta a sua parte no número de pontos de venda.)\n- Um vendedor faz 18 visitas por dia durante 22 dias. Qual é a capacidade mensal? (Resposta: 396 visitas.)\n- O que significa o T de SMART? (Resposta: com prazo definido, do inglês time-bound.)\n\n## Trabalho prático\n\nCalcule a distribuição numérica, a taxa de rutura de stock, a taxa de sucesso e o valor médio por encomenda do seu território no mês passado. Compare-os com o seu objetivo, identifique a maior diferença e acorde uma ação com o seu supervisor.\n\n## Resumo\n\n- Escolha o modelo de rota para o mercado em função do valor do ponto de venda e do custo de servir.\n- A distribuição, as ruturas de stock, a taxa de sucesso e o valor médio por encomenda explicam porque é que as vendas estão ou não no objetivo.\n- Construa objetivos SMART a partir das suas fontes de crescimento e reveja-os num ciclo mensal."
+  ],
+  "slides": [
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Descrever as sete etapas do processo de vendas B2B",
+          "Qualificar potenciais clientes com BANT",
+          "Calcular taxas de conversão e o valor ponderado do pipeline",
+          "Partir de um objetivo e calcular a atividade de que precisa"
+        ],
+        "takeaway": "Um pipeline transforma um objetivo em ações diárias"
+      },
+      {
+        "title": "Sete etapas",
+        "points": [
+          "Prospetar",
+          "Qualificar",
+          "Descobrir necessidades",
+          "Propor",
+          "Negociar",
+          "Fechar",
+          "Pós-venda e crescimento da conta"
+        ],
+        "takeaway": "Cada etapa precisa de um critério de saída claro"
+      },
+      {
+        "title": "Qualificar com BANT",
+        "points": [
+          "Orçamento: conseguem pagar e em que condições",
+          "Autoridade: quem decide realmente",
+          "Necessidade: um problema real que pode resolver",
+          "Prazo: quando vão comprar"
+        ],
+        "takeaway": "Abandone cedo os potenciais clientes fracos"
+      },
+      {
+        "title": "Etapas do pipeline",
+        "points": [
+          "Lead: um nome e um contacto",
+          "Qualificado: BANT confirmado",
+          "Proposta: oferta recebida e data marcada para a discutir",
+          "Ganho ou perdido: encomenda recebida ou um não claro"
+        ],
+        "takeaway": "Avance um negócio só quando o cliente age"
+      },
+      {
+        "title": "Taxas de conversão",
+        "points": [
+          "Taxa da etapa = negócios que chegam à etapa seguinte ÷ negócios que entram na etapa",
+          "Taxa global = taxas das etapas multiplicadas entre si",
+          "Exemplo: 40% × 50% × 50% = 10%"
+        ],
+        "takeaway": "Meça as suas próprias taxas todos os meses"
+      },
+      {
+        "title": "Pipeline ponderado",
+        "points": [
+          "Valor do negócio × probabilidade da etapa",
+          "Some os resultados para obter uma previsão",
+          "Compare a previsão com o objetivo em falta"
+        ],
+        "takeaway": "É o valor ponderado, não o total, que prevê as vendas"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Perseguir todos os leads simpáticos",
+          "Não ter critérios de saída",
+          "Fazer previsões com base na esperança",
+          "Deixar de prospetar quando há muito trabalho"
+        ],
+        "takeaway": "Encha o topo, gira o meio, proteja a base"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Classificar contas com a análise ABC",
+          "Combinar receita e margem numa matriz de carteira",
+          "Descrever as necessidades de cada canal comercial",
+          "Mapear os papéis num centro de compras"
+        ],
+        "takeaway": "Nem todos os clientes merecem o mesmo esforço"
+      },
+      {
+        "title": "Análise ABC",
+        "points": [
+          "Ordene os clientes por 12 meses de vendas líquidas",
+          "Calcule a quota acumulada de cada cliente",
+          "A = primeiros 80% das vendas, B = 15% seguintes, C = últimos 5%"
+        ],
+        "takeaway": "O esforço acompanha o valor"
+      },
+      {
+        "title": "Acrescentar a margem",
+        "points": [
+          "A receita esconde os descontos e o custo de servir",
+          "Calcule a margem bruta por conta depois de todos os descontos",
+          "Subtraia os custos de entrega, merchandising e crédito"
+        ],
+        "takeaway": "Grande nem sempre é rentável"
+      },
+      {
+        "title": "Matriz de carteira",
+        "points": [
+          "Proteger: receita alta, margem alta",
+          "Desenvolver: receita baixa, margem alta",
+          "Corrigir condições: receita alta, margem baixa",
+          "Servir com eficiência: receita baixa, margem baixa"
+        ],
+        "takeaway": "Cada quadrante tem a sua estratégia"
+      },
+      {
+        "title": "Necessidades por canal",
+        "points": [
+          "Grossista: preço, crédito, disponibilidade",
+          "Supermercado: condições de referenciação, promoções, entregas na loja",
+          "Cantina: entregas pequenas, pronto pagamento, produtos de alta rotação",
+          "HoReCa: qualidade constante, embalagens para catering"
+        ],
+        "takeaway": "Venda de acordo com o modelo de negócio do cliente"
+      },
+      {
+        "title": "O centro de compras",
+        "points": [
+          "Iniciador, utilizador, influenciador, decisor, comprador, guardião",
+          "Descrito por Webster e Wind (1972)",
+          "Uma pessoa pode desempenhar vários papéis"
+        ],
+        "takeaway": "Conheça todos os que influenciam a decisão"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "A mesma frequência de visitas para todos",
+          "Ignorar o custo de servir",
+          "Vender apenas ao comprador",
+          "Um só argumento para todos os canais"
+        ],
+        "takeaway": "Primeiro segmente, depois adapte"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Distinguir a venda transacional da venda consultiva",
+          "Planear uma visita com perguntas SPIN",
+          "Apresentar com característica-vantagem-benefício",
+          "Tratar objeções com um método em cinco passos"
+        ],
+        "takeaway": "Pergunte mais, fale menos"
+      },
+      {
+        "title": "Venda consultiva",
+        "points": [
+          "Parta do problema de negócio do cliente",
+          "Diagnostique antes de propor",
+          "Meça o sucesso pelos resultados do cliente"
+        ],
+        "takeaway": "Seja um consultor de negócio, não um tomador de encomendas"
+      },
+      {
+        "title": "Perguntas SPIN",
+        "points": [
+          "Situação: factos sobre o negócio",
+          "Problema: dificuldades e insatisfação",
+          "Implicação: consequências do problema",
+          "Necessidade de solução: valor de o resolver"
+        ],
+        "takeaway": "Desenvolvido por Neil Rackham"
+      },
+      {
+        "title": "Característica-vantagem-benefício",
+        "points": [
+          "Característica: o que o produto é ou tem",
+          "Vantagem: o que faz",
+          "Benefício: o que significa para este cliente"
+        ],
+        "takeaway": "Ligue cada benefício a uma necessidade que o comprador afirmou"
+      },
+      {
+        "title": "Cinco passos para as objeções",
+        "points": [
+          "Ouvir até ao fim",
+          "Reconhecer a preocupação",
+          "Clarificar com uma pergunta",
+          "Responder com provas",
+          "Confirmar e avançar"
+        ],
+        "takeaway": "Nunca discuta com uma objeção"
+      },
+      {
+        "title": "Objeções comuns em FMCG",
+        "points": [
+          "O seu preço é demasiado alto",
+          "Já tenho um fornecedor",
+          "Não tenho espaço na prateleira",
+          "Envie-me só uma tabela de preços"
+        ],
+        "takeaway": "A maioria das objeções são pedidos de informação"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Apresentar antes de perguntar",
+          "Enumerar características",
+          "Dar desconto à primeira objeção ao preço",
+          "Tratar uma objeção como uma rejeição"
+        ],
+        "takeaway": "Diagnostique, ligue, confirme"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Explicar o que torna uma conta uma conta-chave",
+          "Calcular a quota de carteira",
+          "Elaborar um plano de conta-chave numa página",
+          "Mapear relações e planear o planeamento conjunto de negócio"
+        ],
+        "takeaway": "As contas-chave são geridas, não apenas servidas"
+      },
+      {
+        "title": "O que é uma conta-chave",
+        "points": [
+          "Grande valor atual ou potencial",
+          "Estratégica para as suas marcas ou região",
+          "Precisa de condições à medida e de um gestor dedicado"
+        ],
+        "takeaway": "Poucas contas, relações profundas"
+      },
+      {
+        "title": "Laço e diamante",
+        "points": [
+          "Laço: um vendedor fala com um comprador",
+          "Diamante: muitos contactos de ambos os lados, função a função"
+        ],
+        "takeaway": "Passe do laço para o diamante"
+      },
+      {
+        "title": "Quota de carteira",
+        "points": [
+          "As suas vendas à conta numa categoria ÷ as compras totais da conta nessa categoria",
+          "Exemplo: 50 milhões ÷ 200 milhões = 25%"
+        ],
+        "takeaway": "Espaço para crescer = a quota que ainda não tem"
+      },
+      {
+        "title": "O plano de conta",
+        "points": [
+          "Factos e estratégia da conta",
+          "Desempenho e quota de carteira",
+          "Objetivos e ações",
+          "Mapa de relações",
+          "Riscos e datas de revisão"
+        ],
+        "takeaway": "Uma página, atualizada todos os trimestres"
+      },
+      {
+        "title": "Mapeamento de relações",
+        "points": [
+          "Quem decide, quem utiliza, quem avalia, quem o orienta",
+          "Atitude: apoiante, neutro ou opositor",
+          "Força do seu contacto com cada pessoa"
+        ],
+        "takeaway": "Nunca dependa de um único contacto"
+      },
+      {
+        "title": "Planeamento conjunto de negócio",
+        "points": [
+          "Objetivos anuais comuns",
+          "Ações acordadas de ambas as partes",
+          "KPIs conjuntos e revisões trimestrais de negócio"
+        ],
+        "takeaway": "Façam crescer a categoria em conjunto"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Seguir a cascata de preços, do preço de tabela ao preço líquido final",
+          "Calcular a margem e o markup",
+          "Definir condições de pagamento e limites de crédito",
+          "Calcular o ROI das promoções e negociar com a BATNA"
+        ],
+        "takeaway": "Cada concessão tem um preço"
+      },
+      {
+        "title": "A cascata de preços",
+        "points": [
+          "Preço de tabela",
+          "Menos descontos em fatura = preço de fatura",
+          "Menos rappels, mercadoria gratuita, pronto pagamento e bonificações logísticas = preço líquido final"
+        ],
+        "takeaway": "Gira o preço líquido final, não o preço de tabela"
+      },
+      {
+        "title": "Margem e markup",
+        "points": [
+          "Markup = lucro ÷ custo",
+          "Margem = lucro ÷ preço de venda",
+          "Custo de 8.000 e preço de 10.000 dão um markup de 25% e uma margem de 20%"
+        ],
+        "takeaway": "Diga sempre qual dos dois quer dizer"
+      },
+      {
+        "title": "Condições de pagamento e crédito",
+        "points": [
+          "Limite de crédito = compras mensais médias × prazo de pagamento em meses, mais uma margem de segurança",
+          "DSO = valores a receber ÷ vendas a crédito × dias"
+        ],
+        "takeaway": "Prazos mais longos imobilizam a sua tesouraria"
+      },
+      {
+        "title": "ROI das promoções comerciais",
+        "points": [
+          "Volume incremental × margem normal",
+          "Menos o custo da promoção",
+          "A dividir pelo custo da promoção"
+        ],
+        "takeaway": "Meça face às vendas de base"
+      },
+      {
+        "title": "Negociação com a BATNA",
+        "points": [
+          "Conheça a sua melhor alternativa",
+          "Defina o objetivo e o ponto de rutura",
+          "Troque, nunca dê: se vocês…, então nós…"
+        ],
+        "takeaway": "Fisher e Ury, Getting to Yes"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Confundir margem e markup",
+          "Ignorar os custos fora de fatura",
+          "Dar prazos sem verificar o crédito",
+          "Promoções sem vendas de base"
+        ],
+        "takeaway": "Conheça os números antes de negociar"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Escolher um modelo de rota para o mercado",
+          "Calcular a distribuição numérica e ponderada e a taxa de rutura de stock",
+          "Calcular a taxa de sucesso e o valor médio por encomenda",
+          "Definir e desdobrar objetivos de vendas SMART"
+        ],
+        "takeaway": "O que é medido é gerido"
+      },
+      {
+        "title": "Modelos de rota para o mercado",
+        "points": [
+          "Direto para as grandes contas",
+          "Através de grossistas e subdistribuidores",
+          "Pré-venda com entrega posterior",
+          "Venda em carrinha com entrega imediata"
+        ],
+        "takeaway": "Ajuste o modelo ao valor do ponto de venda"
+      },
+      {
+        "title": "KPIs de distribuição",
+        "points": [
+          "Distribuição numérica = pontos de venda com o produto ÷ pontos de venda do universo",
+          "Distribuição ponderada = as suas vendas da categoria ÷ vendas totais da categoria",
+          "Taxa de rutura de stock = pontos de venda referenciados sem stock ÷ pontos de venda referenciados"
+        ],
+        "takeaway": "Esteja na prateleira onde os consumidores compram"
+      },
+      {
+        "title": "KPIs das visitas",
+        "points": [
+          "Taxa de sucesso = visitas com encomenda ÷ total de visitas",
+          "Valor médio por encomenda = valor das vendas ÷ número de encomendas",
+          "Frequência de visitas por classe ABC"
+        ],
+        "takeaway": "Menos entregas, mas maiores, reduzem o custo de servir"
+      },
+      {
+        "title": "Capacidade do vendedor",
+        "points": [
+          "Visitas por dia × dias de rota por mês",
+          "Exemplo: 20 × 22 = 440 visitas"
+        ],
+        "takeaway": "Planeie as rotas antes de planear os objetivos"
+      },
+      {
+        "title": "Objetivos SMART",
+        "points": [
+          "Específicos, mensuráveis, alcançáveis, relevantes, com prazo definido",
+          "Desdobre da empresa para o território e para o vendedor",
+          "Construa a partir dos ganhos de distribuição e do ritmo de vendas"
+        ],
+        "takeaway": "Cada objetivo precisa de um plano por trás"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Medir apenas o valor das vendas",
+          "Perseguir a distribuição numérica em pontos de venda de baixo valor",
+          "Ignorar as ruturas de stock",
+          "Objetivos sem plano de rota"
+        ],
+        "takeaway": "Medir, rever, agir"
+      }
+    ]
+  ]
+}

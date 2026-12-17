@@ -1,0 +1,426 @@
+{
+  "slug": "angola-taxation-and-payroll",
+  "minutes": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    20
+  ],
+  "bodies": [
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- explicar que entidades públicas cobram impostos e contribuições para a segurança social em Angola;\n- classificar os principais impostos com que uma empresa se depara e os pagamentos a que cada um se aplica;\n- aplicar o princípio da retenção na fonte: quem suporta o imposto, quem o deduz e quem o entrega;\n- verificar se os NIF e os dados de identificação na folha de salários e nas faturas estão completos.\n\n## Termos-chave\n\n::: terms\nAGT: Administração Geral Tributária, a entidade do Estado que administra e cobra os impostos em Angola\nINSS: Instituto Nacional de Segurança Social, a entidade que inscreve empregadores e trabalhadores e cobra as contribuições para a segurança social\nNIF: Número de Identificação Fiscal, o número de identificação fiscal de uma pessoa ou empresa\nRetenção na fonte (withholding): deduzir o imposto de um pagamento na origem e entregá-lo ao Estado em nome de quem aufere o rendimento\nSujeito passivo (taxpayer): a pessoa ou empresa que suporta um imposto nos termos da lei\nDiário da República: o jornal oficial em que são publicados as leis e os decretos\n:::\n\n## 1. Duas entidades cobradoras: AGT e INSS\n\nCada folha de salários mensal em Angola cria obrigações perante duas entidades públicas. A AGT administra os impostos: inscreve os contribuintes, recebe as declarações, cobra os pagamentos e realiza inspeções. O INSS inscreve empregadores e trabalhadores e cobra as contribuições que financiam as pensões e outras prestações. Cada uma tem as suas próprias inscrições, declarações e prazos.\n\nAs regras resultam de leis e decretos publicados no Diário da República. Os códigos fiscais, como o Código do IRT e o Código do IVA, definem as regras permanentes. A lei anual do Orçamento Geral do Estado (Lei do Orçamento Geral do Estado, ou OGE) altera frequentemente taxas e limites para esse ano. Para 2026, o OGE é a Lei n.º 14/25, de 30 de dezembro de 2025, que introduziu uma nova tabela do IRT a partir de 1 de janeiro de 2026.\n\nEm 25 de junho de 2026, a Assembleia Nacional aprovou um novo código do imposto sobre o rendimento das pessoas singulares, o IRPS (Imposto sobre o Rendimento das Pessoas Singulares), que deverá substituir o atual modelo do IRT a partir de 1 de janeiro de 2027. Este curso ensina as regras de 2026, mas os seus métodos continuarão a aplicar-se ao abrigo do novo código.\n\n::: tip | Confirme a lei em vigor\nAs taxas, tabelas e limites deste curso foram verificados com fontes de 2025–2026. Mudam com frequência, por isso confirme cada valor nos sites da AGT e do INSS ou no Diário da República antes de o usar.\n:::\n\n## 2. Os principais impostos com que uma empresa se depara\n\nClassifique cada imposto segundo aquilo que tributa: rendimentos do trabalho, lucro, consumo, património ou transações.\n\n- IRT (Imposto sobre o Rendimento do Trabalho): imposto sobre os rendimentos do trabalho. O Grupo A abrange os trabalhadores por conta de outrem. O Grupo B abrange os profissionais independentes e os gerentes e administradores de empresas. O Grupo C abrange os rendimentos de pessoas singulares provenientes de atividades industriais e comerciais.\n- Imposto Industrial: imposto sobre os lucros das empresas.\n- IVA (Imposto sobre o Valor Acrescentado): imposto sobre o consumo, cobrado nas vendas de bens e serviços. A taxa geral é de 14%.\n- Outros impostos: Imposto de Selo, Imposto Predial (sobre imóveis) e IAC (Imposto sobre a Aplicação de Capitais, sobre rendimentos de investimentos como juros e dividendos).\n\nO pessoal da área salarial trabalha sobretudo com o Grupo A. Quando uma entidade pagadora com contabilidade organizada ou simplificada paga a um profissional independente (Grupo B), o IRT é geralmente retido à taxa de 6,5% do valor do serviço.\n\n::: quiz\n? Uma empresa paga a um eletricista independente que não tem contrato de trabalho. Que grupo do IRT se aplica aos seus honorários?\n- Grupo A, porque ele trabalha para a empresa || O Grupo A destina-se apenas a trabalhadores com uma relação de trabalho subordinado.\n* Grupo B, porque é um profissional independente || Correto. Os honorários de profissionais independentes enquadram-se no Grupo B, normalmente com retenção pela empresa.\n- Grupo C, porque a eletricidade é uma atividade industrial || O Grupo C abrange pessoas singulares que exploram negócios industriais ou comerciais, não honorários profissionais.\n:::\n\n## 3. O princípio da retenção na fonte e o NIF\n\nPara qualquer pagamento, pergunte: quem suporta o imposto, quem o deduz e quem o entrega, e até quando? No IRT do Grupo A, o trabalhador suporta o imposto, o empregador deduz o imposto ao pagar o salário e entrega-o à AGT até ao final do mês seguinte ao do pagamento (Código do IRT, artigo 11).\n\n::: slides\nSLIDE Passo 1: Identificar o beneficiário | Trabalhador, profissional independente ou empresa?; Verifique o contrato e o NIF | O beneficiário determina a regra\nSLIDE Passo 2: Identificar o tipo de rendimento | Salário, honorários, renda, juros ou uma venda?; Encontre o imposto e o grupo | Um pagamento, uma classificação\nSLIDE Passo 3: Verificar a regra em vigor | Tabela ou taxa em vigor neste mês; Isenções e limites | Nunca confie na memória\nSLIDE Passo 4: Deduzir, registar e entregar | Deduza no pagamento; Lance numa conta de impostos a pagar; Pague ao Estado dentro do prazo | O imposto retido é uma dívida ao Estado\n:::\n\nO imposto retido é detido por conta do Estado. Nos termos da lei do orçamento de 2026, a falta de entrega do IRT retido, ou a entrega de um valor inferior ao retido, é punida com uma multa igual ao montante não entregue (reduzida do dobro desse montante), podendo ainda haver lugar a procedimento criminal.\n\nO NIF deve constar dos dados-mestre dos trabalhadores, das faturas e das declarações. Uma fatura de compra sem o NIF correto do adquirente pode custar à empresa o direito de deduzir o IVA suportado (lição 5).\n\n::: diagram steps | Do recibo de vencimento ao Estado\nCalcular: o empregador calcula a remuneração ilíquida\nDeduzir: o INSS e o IRT a cargo do trabalhador são retidos\nPagar: a remuneração líquida é paga ao trabalhador\nEntregar ao INSS: contribuições até ao dia 10 do mês seguinte\nEntregar à AGT: IRT até ao final do mês seguinte\n:::\n\n::: quiz\n? Quem entrega à AGT o IRT retido no salário de um trabalhador?\n- O trabalhador, através de uma declaração anual || O trabalhador suporta o imposto, mas a entrega é uma obrigação do empregador.\n- O banco que transfere o salário || Os bancos processam pagamentos, mas não são o substituto tributário no caso dos salários.\n* O empregador, até ao final do mês seguinte || Correto. O empregador retém e entrega o imposto.\n:::\n\n## Exemplo prático: um novo distribuidor em Viana\n\nUm pequeno distribuidor de produtos de limpeza em Viana, Luanda, inicia a atividade com oito trabalhadores. No primeiro mês paga salários, um técnico de informática independente (Kz 200.000) e a renda do escritório. A técnica de contabilidade elabora um mapa fiscal. Salários: IRT do Grupo A pela tabela, mais INSS (3% do trabalhador, 8% do empregador). Técnico de informática: Grupo B, por isso ela retém 6,5%, Kz 13.000, paga-lhe Kz 187.000 e regista Kz 13.000 como IRT a pagar. Renda: ela confirma com o contabilista o imposto aplicável antes de pagar. Dois trabalhadores não têm NIF registado, por isso ela recolhe os comprovativos antes do fecho da folha de salários.\n\n::: case | Falta de liquidez no distribuidor de Viana\nNo segundo mês, um fornecedor exige Kz 900.000. O proprietário diz à técnica de contabilidade, Teresa, que use os Kz 420.000 de IRT e INSS retidos para pagar ao fornecedor e que \"acerte com o Estado no próximo mês\".\n? O que deve a Teresa fazer?\n- Seguir a instrução, porque é o proprietário quem decide os pagamentos || O dinheiro retido pertence ao Estado e ao INSS, por isso usá-lo expõe a empresa a multas e juros.\n* Explicar que os montantes retidos são dívidas ao Estado e propor outra forma de pagar ao fornecedor || Correto. Ela protege a empresa e apresenta uma solução, como um plano de pagamento com o fornecedor.\n- Pagar ao fornecedor e não registar nada até ao próximo mês || Esconder a responsabilidade agrava o problema e viola controlos contabilísticos básicos.\n- Entregar apenas o IRT e ficar com o dinheiro do INSS || Ambos os montantes são retidos aos trabalhadores e dão lugar a penalidades se forem entregues com atraso.\n:::\n\n## Ferramenta: mapa fiscal mensal\n\n- Nome do beneficiário, NIF e tipo (trabalhador, independente, empresa):\n- Natureza do pagamento (salário, honorários, renda, compra):\n- Imposto e grupo aplicáveis:\n- Taxa ou tabela utilizada e data de verificação no site da AGT:\n- Montante retido:\n- Entidade que o recebe (AGT ou INSS) e prazo:\n- Conta em que a responsabilidade é registada:\n\n## Erros comuns\n\n- Usar impostos ou contribuições retidos como fundo de maneio.\n- Pagar a profissionais independentes sem verificar a retenção.\n- Aplicar a tabela do ano anterior ou um limite antigo de uma folha de cálculo.\n- Aceitar faturas ou contratar pessoal sem um NIF correto.\n\n## Autoavaliação\n\n- Que entidade cobra as contribuições para a segurança social? (Resposta: o INSS.)\n- Em que grupo do IRT são tributados os trabalhadores por conta de outrem? (Resposta: Grupo A.)\n- Quais são as três perguntas da retenção na fonte? (Resposta: quem suporta o imposto, quem o deduz, quem o entrega e até quando.)\n\n## Tarefa prática\n\nFaça a lista de todos os tipos de pagamento que a sua empresa efetuou no mês passado, preencha uma linha do mapa fiscal para cada um e verifique dois valores no site da AGT.\n\n## Resumo\n\n- A AGT cobra os impostos e o INSS cobra as contribuições para a segurança social, cada um com as suas próprias declarações e prazos.\n- Classifique cada pagamento por beneficiário e tipo de rendimento antes de aplicar uma taxa ou tabela.\n- Os montantes retidos são dívidas ao Estado e têm de ser entregues dentro do prazo.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- identificar que pagamentos a um trabalhador estão sujeitos a IRT do Grupo A;\n- excluir corretamente os subsídios não sujeitos a imposto, tributando apenas o excesso acima de um limite;\n- calcular o rendimento tributável mensal depois da contribuição do trabalhador para o INSS;\n- aplicar o método da tabela do IRT para calcular o imposto a reter.\n\n## Termos-chave\n\n::: terms\nRemuneração ilíquida (gross remuneration): tudo o que é pago ao trabalhador pelo trabalho do mês, em dinheiro ou em espécie\nRendimentos não sujeitos (non-taxable income): montantes que o Código do IRT exclui de tributação, por vezes apenas até um limite\nMatéria coletável (taxable income): o montante ao qual se aplica a tabela do IRT\nEscalão (bracket): uma faixa de rendimento com a sua própria parcela fixa e taxa\nParcela fixa (fixed amount): o imposto definido pela tabela para o rendimento até ao limite inferior do escalão\nTaxa marginal (marginal rate): a taxa aplicada à parte do rendimento acima do limite inferior do escalão\n:::\n\n## 1. O que está sujeito a imposto no Grupo A\n\nO Grupo A abrange os trabalhadores por conta de outrem. O Código do IRT tributa salários, ordenados, horas extraordinárias, prémios e outras remunerações adicionais, bem como os rendimentos em espécie (por exemplo, uma casa ou um carro da empresa usados para fins pessoais). O ponto de partida é tudo o que o trabalhador recebeu pelo trabalho no mês.\n\nAlguns montantes não estão sujeitos a imposto, pelo menos até um limite. Segundo o Código do IRT e o resumo fiscal da PwC Angola (revisto em junho de 2026), os principais itens são:\n\n- Subsídios de alimentação e de transporte, até Kz 30.000 por mês. As fontes divergem quanto a saber se o limite se aplica a cada subsídio ou aos dois em conjunto, por isso confirme com o seu contabilista ou com a AGT. A parte acima do limite está sujeita a imposto.\n- Abono de família, até 5% do salário base.\n- Despesas de deslocação em serviço, quando devidamente documentadas.\n- As contribuições do próprio trabalhador para a segurança social.\n\nO método essencial é \"limite, depois excesso\". Se um trabalhador recebe um subsídio de alimentação de Kz 45.000 e nenhum subsídio de transporte, Kz 30.000 não estão sujeitos a imposto e Kz 15.000 são somados ao rendimento tributável.\n\n::: quiz\n? Um trabalhador recebe um subsídio de transporte de Kz 42.000 e nenhum subsídio de alimentação. Que parte está sujeita a imposto?\n- Kz 42.000, porque os subsídios estão sempre sujeitos a imposto || Os subsídios não estão sujeitos a imposto até ao limite legal.\n- Nada, porque os subsídios de transporte estão isentos || A exclusão aplica-se apenas até Kz 30.000 por mês.\n* Kz 12.000, a parte acima do limite de Kz 30.000 || Correto. Só o excesso acima do limite é tributado.\n:::\n\n## 2. Da remuneração ilíquida ao rendimento tributável\n\nO Código do IRT (artigo 7) deduz a contribuição obrigatória do trabalhador para a segurança social à remuneração total antes de se aplicar a tabela. A fórmula é:\n\nRendimento tributável = remuneração ilíquida - montantes não sujeitos - contribuição do trabalhador para o INSS\n\nA contribuição do trabalhador para o INSS é de 3% da base de incidência contributiva (lição 3). Calcule-a primeiro, porque o IRT depende dela.\n\n## 3. O método da tabela\n\nO IRT angolano é progressivo: rendimentos mais elevados enquadram-se em escalões mais altos. Cada escalão tem um limite inferior, uma parcela fixa e uma taxa marginal. A fórmula para todos os escalões é:\n\nIRT = parcela fixa + taxa marginal x (rendimento tributável - limite inferior do escalão)\n\nA tabela de 2026 (Anexo I da Lei n.º 14/25, conforme reproduzida pela PwC e por outras fontes profissionais) é, por mês:\n\n- Até Kz 150.000: isento.\n- De Kz 150.000 a 200.000: Kz 12.500 + 16% do excesso sobre Kz 150.000.\n- De Kz 200.000 a 300.000: Kz 31.250 + 18% do excesso sobre Kz 200.000.\n- De Kz 300.000 a 500.000: Kz 49.250 + 19% do excesso sobre Kz 300.000.\n- De Kz 500.000 a 1.000.000: Kz 87.250 + 20% do excesso sobre Kz 500.000.\n- De Kz 1.000.000 a 1.500.000: Kz 187.250 + 21% do excesso sobre Kz 1.000.000.\n- Os escalões superiores continuam com taxas de 22%, 23%, 24% e 24,5%, até 25% acima de Kz 10.000.000.\n\nRepare que as parcelas fixas publicadas nos escalões mais baixos não seguem um padrão regular: o imposto salta para Kz 12.500 logo que o rendimento tributável ultrapassa Kz 150.000. Aplique a tabela exatamente como foi publicada e confirme resultados invulgares com a AGT.\n\n::: slides\nSLIDE Passo 1: Somar a remuneração ilíquida | Salário, horas extraordinárias, prémios, rendimentos em espécie | Tudo o que é pago pelo trabalho\nSLIDE Passo 2: Retirar os montantes não sujeitos | Subsídios até aos seus limites, deslocações documentadas | Tribute apenas o excesso\nSLIDE Passo 3: Deduzir o INSS do trabalhador | 3% da base de incidência contributiva | O INSS vem antes do IRT\nSLIDE Passo 4: Aplicar a tabela | Encontre o escalão, parcela fixa + taxa x excesso | Verifique a data da tabela\n:::\n\nExemplo: uma remuneração ilíquida de Kz 700.000, toda sujeita a imposto, dá um INSS de Kz 21.000 e um rendimento tributável de Kz 679.000. Este valor enquadra-se no escalão de Kz 500.000 a 1.000.000, por isso IRT = 87.250 + 20% x 179.000 = 87.250 + 35.800 = Kz 123.050. Um erro comum é aplicar 20% sobre a totalidade dos Kz 679.000 (Kz 135.800).\n\n::: diagram steps | Cálculo do IRT\nRemuneração ilíquida: toda a remuneração do mês\nMenos montantes não sujeitos: subsídios dentro dos limites e outras exclusões\nMenos INSS do trabalhador: contribuição de 3%\nRendimento tributável: a base para a tabela\nAplicar a tabela: parcela fixa + taxa x excesso\n:::\n\n::: tip | Confirme a lei em vigor\nA tabela de 2026 e o limite de Kz 30.000 para os subsídios foram verificados em fontes de 2026. O novo código do IRPS deverá substituir esta tabela a partir de 1 de janeiro de 2027. Descarregue sempre a tabela em vigor do site da AGT.\n:::\n\n::: quiz\n? O rendimento tributável é de Kz 400.000. Com a tabela de 2026, qual é o IRT?\n* Kz 68.250 || Correto: 49.250 + 19% x 100.000 = 68.250.\n- Kz 76.000 || Isto aplica 19% à totalidade dos Kz 400.000 e ignora a estrutura da tabela.\n- Kz 49.250 || Isto é apenas a parcela fixa e deixa de fora o imposto sobre o excesso.\n:::\n\n## Exemplo prático: um supervisor de armazém numa empresa de logística do Lobito\n\nUma empresa de logística perto do porto do Lobito paga ao seu supervisor de armazém um salário base de Kz 520.000, horas extraordinárias de Kz 60.000 e um subsídio de alimentação de Kz 35.000 (sem subsídio de transporte). A remuneração ilíquida é de Kz 615.000. A empresa inclui os subsídios na base do INSS, por isso o INSS do trabalhador é de 3% x 615.000 = Kz 18.450. A parte não sujeita do subsídio de alimentação é de Kz 30.000. Rendimento tributável = 615.000 - 30.000 - 18.450 = Kz 566.550, no escalão de Kz 500.000 a 1.000.000. IRT = 87.250 + 20% x 66.550 = 87.250 + 13.310 = Kz 100.560. Remuneração líquida antes de outros descontos = 615.000 - 18.450 - 100.560 = Kz 495.990.\n\n::: case | Uma dúvida sobre o recibo de vencimento no Lobito\nO supervisor queixa-se de que o seu IRT aumentou depois de o subsídio de alimentação passar de Kz 25.000 para Kz 35.000. O técnico de salários, Rui, tem de lhe responder.\n? Qual é a melhor explicação?\n- Todo o subsídio passou a estar sujeito a imposto quando ultrapassou Kz 30.000 || Só o excesso acima do limite está sujeito a imposto, não o subsídio inteiro.\n* Os Kz 5.000 acima do limite de Kz 30.000 passaram a estar sujeitos a imposto, e a remuneração adicional também aumenta o INSS || Correto. Ele mostra o cálculo passo a passo.\n- A empresa passou-o por engano para uma tabela mais alta || A tabela é a mesma para todos os trabalhadores. O que mudou foi a base.\n:::\n\n## Ferramenta: folha de cálculo do IRT\n\n- Trabalhador, NIF e mês:\n- Remuneração ilíquida por rubrica (salário, horas extraordinárias, prémio, rendimentos em espécie, subsídios):\n- Montantes não sujeitos e limite aplicado:\n- INSS do trabalhador (3%):\n- Rendimento tributável:\n- Escalão, parcela fixa, taxa e limite inferior:\n- IRT = parcela fixa + taxa x excesso:\n- Fonte da tabela e data de verificação:\n\n## Erros comuns\n\n- Aplicar a taxa marginal à totalidade do rendimento em vez de apenas ao excesso.\n- Esquecer de deduzir o INSS do trabalhador antes de aplicar a tabela.\n- Tratar um subsídio inteiro como isento quando excede o limite.\n- Usar a tabela do ano anterior em janeiro.\n\n## Autoavaliação\n\n- O que se deduz à remuneração ilíquida antes de aplicar a tabela do IRT? (Resposta: os montantes não sujeitos e a contribuição do trabalhador para o INSS.)\n- Qual é o IRT sobre um rendimento tributável de Kz 150.000 em 2026? (Resposta: nenhum, está dentro da faixa isenta.)\n- O que representa a parcela fixa? (Resposta: o imposto definido para o rendimento até ao limite inferior do escalão.)\n\n## Tarefa prática\n\nPegue em três recibos de vencimento reais de diferentes níveis salariais da sua empresa. Volte a calcular o IRT com a folha de cálculo e a tabela atual da AGT e explique qualquer diferença.\n\n## Resumo\n\n- Parta de toda a remuneração, retire os montantes não sujeitos dentro dos seus limites e depois deduza o INSS do trabalhador.\n- IRT = parcela fixa + taxa marginal x excesso sobre o limite inferior do escalão.\n- Use sempre a tabela em vigor no mês do pagamento e registe os seus cálculos.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- explicar a obrigação do empregador de se inscrever a si próprio e aos seus trabalhadores no INSS;\n- calcular as contribuições para a segurança social do trabalhador e do empregador sobre a base correta;\n- preparar a folha de remunerações mensal e o pagamento dentro do prazo;\n- estimar o custo de pagar as contribuições com atraso.\n\n## Termos-chave\n\n::: terms\nSegurança Social (social security): o sistema público que protege os trabalhadores através de pensões e outras prestações, financiado por contribuições\nBase de incidência contributiva (contribution base): a remuneração sobre a qual se calculam as taxas contributivas\nContribuição do trabalhador (employee contribution): a parte descontada na remuneração do trabalhador\nContribuição do empregador (employer contribution): a parte que a empresa paga para além da remuneração ilíquida\nFolha de remunerações (remuneration sheet): a lista mensal dos trabalhadores e das suas remunerações enviada ao INSS\nJuros de mora (default interest): juros cobrados quando as contribuições são pagas depois do prazo\n:::\n\n## 1. Inscrição e taxas\n\nTodos os empregadores têm de se inscrever no INSS e inscrever cada trabalhador que contratam, para que as contribuições sejam creditadas à pessoa certa. Um trabalhador que não esteja inscrito pode perder prestações, mesmo que lhe tenha sido descontado dinheiro na remuneração. Inclua a inscrição no INSS na lista de verificação de integração, juntamente com o contrato e o NIF.\n\nAs regras são definidas pelo Decreto Presidencial n.º 227/18, de 27 de setembro. As taxas em vigor são:\n\n- Trabalhador: 3% da base de incidência contributiva, descontados na remuneração.\n- Empregador: 8% da base de incidência contributiva, pagos pela empresa.\n- Total: 11%.\n\nUm resumo do decreto elaborado por uma sociedade de advogados refere que os trabalhadores reformados que continuam a trabalhar contribuem com 8%, pagando o empregador também 8%.\n\nEm 2025, a imprensa noticiou propostas para aumentar as taxas para 5% para os trabalhadores e 10% para os empregadores. Em meados de 2025, o INSS confirmou que esse aumento ainda não estava em vigor. Aplique o decreto publicado até que surja um novo no Diário da República.\n\n::: tip | Confirme a lei em vigor\nAs taxas de 3% e 8% resultam do Decreto n.º 227/18 e continuavam a ser indicadas como em vigor em 2025–2026. Consulte o site do INSS para verificar se existe algum novo decreto antes de cada novo ano.\n:::\n\n## 2. A base de incidência contributiva\n\nA base é a remuneração ilíquida do trabalhador, incluindo os complementos em dinheiro e os rendimentos em espécie convertidos no seu valor em dinheiro. O decreto exclui alguns itens. Um resumo de uma sociedade de advogados enumera o abono de família, os pagamentos de férias e a proteção social complementar. Como as exclusões são importantes, guarde uma cópia da lista do decreto junto das configurações da folha de salários e analise cada novo elemento remuneratório à luz dessa lista.\n\nMétodo: para cada trabalhador, some todas as rubricas da remuneração, retire os itens excluídos e multiplique o resultado por 3% (trabalhador) e por 8% (empregador).\n\n::: quiz\n? A base de incidência contributiva de um trabalhador é de Kz 250.000. Quais são as contribuições do trabalhador e do empregador?\n- Kz 2.500 e Kz 8.000 || Estes valores usam 1% e cerca de 3%, não as taxas em vigor.\n* Kz 7.500 e Kz 20.000 || Correto: 3% x 250.000 e 8% x 250.000.\n- Kz 20.000 e Kz 7.500 || As taxas estão trocadas: o trabalhador paga 3% e o empregador 8%.\n:::\n\n## 3. O ciclo contributivo mensal\n\nAs contribuições seguem o mesmo ciclo todos os meses.\n\n::: slides\nSLIDE Passo 1: Inscrever | Novo empregador e novos trabalhadores antes ou no momento da contratação | Sem inscrição, não há crédito\nSLIDE Passo 2: Calcular | Base x 3% e base x 8% para cada trabalhador | Use o sistema de processamento salarial\nSLIDE Passo 3: Declarar | Envie a folha de remunerações ao INSS | Nomes, números e remunerações têm de coincidir com a folha de salários\nSLIDE Passo 4: Pagar | Até ao dia 10 do mês seguinte | O mesmo prazo da folha de remunerações\nSLIDE Passo 5: Reconciliar | Totais da folha de salários vs folha de remunerações vs pagamento bancário | Investigue qualquer diferença\n:::\n\nO decreto fixa o pagamento até ao dia 10 do mês seguinte àquele a que as contribuições respeitam, e um boletim laboral de 2026 de uma sociedade de advogados confirma que tanto a folha de remunerações como o pagamento são devidos até ao dia 10. O mesmo boletim refere que as empresas com mais de 20 trabalhadores têm de declarar as contribuições por via eletrónica. O abono de família pago ao abrigo do Decreto Presidencial n.º 95/26 também tem de constar do recibo de vencimento mensal.\n\n::: diagram cycle | Ciclo contributivo do INSS\nInscrever: o empregador e cada novo trabalhador\nCalcular: 3% do trabalhador e 8% do empregador sobre a base\nDeclarar: folha de remunerações ao INSS\nPagar: até ao dia 10 do mês seguinte\nReconciliar: folha de salários, folha de remunerações e banco têm de coincidir\n:::\n\nO pagamento em atraso sai caro. Segundo o resumo do Decreto n.º 227/18, os juros de mora são de 1% ao mês sobre a dívida e as coimas administrativas variam entre uma e oito vezes a remuneração média mensal.\n\n::: quiz\n? As contribuições de março estão a vencer. Até que data têm de ser pagas?\n- 31 de março || As contribuições são pagas no mês seguinte àquele a que respeitam.\n* 10 de abril || Correto. O prazo é o dia 10 do mês seguinte.\n- 30 de abril || O final do mês seguinte é o prazo do IRT, não o prazo do INSS.\n:::\n\n## Exemplo prático: uma padaria no Huambo\n\nUma padaria no Huambo tem 12 trabalhadores. A base de incidência contributiva de fevereiro, depois de retirados os itens excluídos, é de Kz 4.800.000. As contribuições dos trabalhadores são de 3% x 4.800.000 = Kz 144.000, descontadas na remuneração. As contribuições do empregador são de 8% x 4.800.000 = Kz 384.000, um custo para a padaria. O total a pagar com a folha de remunerações é de Kz 528.000, até 10 de março. O proprietário pondera pagar com dois meses de atraso. Com juros de mora de 1% ao mês, os juros seriam de cerca de Kz 5.280 por mês, cerca de Kz 10.560 em dois meses, antes de qualquer coima. A técnica de contabilidade recomenda pagar dentro do prazo e prever a tesouraria para a parte do empregador no orçamento mensal.\n\n::: case | Um novo padeiro sem inscrição no INSS\nA padaria contrata um novo padeiro a 15 de fevereiro. A gerente, Júlia, descobre a 5 de março que ele nunca foi inscrito no INSS, mas que lhe foram descontados 3% na remuneração de fevereiro.\n? O que deve a Júlia fazer primeiro?\n- Devolver os 3% e deixá-lo fora da folha de remunerações até abril || Ele trabalhou em fevereiro, por isso tem de ser declarado e a parte do empregador continua a ser devida.\n* Inscrevê-lo já e incluí-lo na folha de remunerações de fevereiro antes do dia 10 || Correto. Isto credita as suas contribuições e cumpre o prazo.\n- Manter o desconto e inscrevê-lo no final do ano || O desconto já é uma dívida ao INSS e ele corre o risco de perder prestações.\n- Pedir ao padeiro que se inscreva a si próprio e pague a sua parte || A inscrição e o pagamento das duas partes são obrigação do empregador.\n:::\n\n## Ferramenta: lista de verificação mensal do INSS\n\n- Novos trabalhadores deste mês inscritos no INSS (nomes e números):\n- Saídas retiradas com a data correta do último pagamento:\n- Novos elementos remuneratórios verificados face à lista de exclusões:\n- Total da base de incidência contributiva:\n- Total de 3% do trabalhador e total de 8% do empregador:\n- Folha de remunerações entregue (data):\n- Pagamento efetuado (data, montante, referência):\n- Reconciliação: folha de salários = folha de remunerações = banco (assinada pelo revisor):\n\n## Erros comuns\n\n- Contratar trabalhadores sem os inscrever no INSS.\n- Calcular as contribuições apenas sobre o salário base e deixar de fora os complementos.\n- Esquecer o custo de 8% do empregador nos orçamentos e nas cotações.\n- Pagar sem entregar a folha de remunerações, ou o contrário.\n\n## Autoavaliação\n\n- Quais são as taxas do trabalhador e do empregador previstas no Decreto n.º 227/18? (Resposta: 3% e 8%.)\n- Qual é o prazo para pagar as contribuições? (Resposta: o dia 10 do mês seguinte.)\n- O que acontece se as contribuições forem pagas com atraso? (Resposta: juros de mora de 1% ao mês e possíveis coimas.)\n\n## Tarefa prática\n\nPegue na folha de salários do mês passado. Volte a calcular as contribuições do trabalhador e do empregador para cinco trabalhadores e verifique se os totais coincidem com a folha de remunerações e com o pagamento bancário.\n\n## Resumo\n\n- Inscreva a empresa e cada trabalhador. As contribuições são de 3% a cargo do trabalhador e de 8% a cargo do empregador.\n- A base é a remuneração ilíquida menos os itens que o decreto exclui.\n- Declare e pague até ao dia 10 do mês seguinte e faça a reconciliação todos os meses.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- aplicar o método de oito passos do ilíquido ao líquido a uma folha de salários mensal;\n- elaborar um recibo de vencimento completo, com abonos, descontos e remuneração líquida;\n- calcular o custo total de um trabalhador para o empregador;\n- reconciliar os totais da folha de salários com o ficheiro bancário e com os montantes devidos à AGT e ao INSS.\n\n## Termos-chave\n\n::: terms\nDados de entrada da folha de salários (payroll input): quaisquer dados que alteram a remuneração deste mês, como horas extraordinárias, faltas, admissões e saídas\nData de fecho (cut-off date): o último dia em que são aceites dados de entrada para a folha de salários deste mês\nRemuneração ilíquida (gross pay): o total dos abonos antes de qualquer desconto\nRemuneração líquida (net pay): o montante transferido para o trabalhador depois de todos os descontos\nCusto para o empregador (employer cost): a remuneração ilíquida mais a contribuição do empregador para a segurança social\nReconciliação do ilíquido ao líquido (gross-to-net reconciliation): uma verificação de que os totais da folha de salários coincidem entre si e com os pagamentos\n:::\n\n## 1. O método de oito passos do ilíquido ao líquido\n\nUma folha de salários fiável segue a mesma sequência todos os meses. Cada passo usa o resultado do passo anterior, por isso a ordem é importante.\n\n- Passo 1. Recolher os dados de entrada antes da data de fecho: assiduidade, horas extraordinárias aprovadas, faltas, novas admissões, saídas, alterações salariais e adiantamentos.\n- Passo 2. Calcular a remuneração ilíquida rubrica a rubrica: salário base, horas extraordinárias, subsídios, prémios e rendimentos em espécie.\n- Passo 3. Calcular a contribuição do trabalhador para o INSS: 3% da base de incidência contributiva.\n- Passo 4. Calcular o rendimento tributável e o IRT com o método da tabela (lição 2).\n- Passo 5. Aplicar outros descontos que o trabalhador tenha autorizado por escrito ou que a lei imponha, como o reembolso de um adiantamento salarial.\n- Passo 6. Calcular a remuneração líquida: remuneração ilíquida menos todos os descontos.\n- Passo 7. Calcular o custo para o empregador: remuneração ilíquida mais 8% de INSS do empregador.\n- Passo 8. Emitir os recibos de vencimento e reconciliar os totais antes do pagamento.\n\nAs regras sobre horas extraordinárias e faltas resultam da Lei Geral do Trabalho e de qualquer convenção coletiva. Mantenha as taxas que a sua empresa aplica numa política salarial escrita, aprovada pelos Recursos Humanos, para que todos os técnicos as calculem da mesma forma.\n\n::: diagram steps | Do ilíquido ao líquido\nDados de entrada: assiduidade, horas extraordinárias, admissões, saídas, adiantamentos\nRemuneração ilíquida: todos os abonos, rubrica a rubrica\nINSS do trabalhador: 3% da base de incidência contributiva\nIRT: tabela aplicada ao rendimento tributável\nOutros descontos: autorizados ou exigidos por lei\nRemuneração líquida: ilíquido menos descontos\nCusto para o empregador: ilíquido mais 8% de INSS\n:::\n\n::: quiz\n? Porque é que o INSS do trabalhador tem de ser calculado antes do IRT?\n- Porque o INSS é pago primeiro ao Estado || A ordem de pagamento não interessa aqui.\n* Porque o INSS do trabalhador é deduzido para apurar o rendimento tributável para o IRT || Correto. O IRT depende do resultado do INSS.\n- Porque a taxa do INSS é mais alta do que a taxa do IRT || A ordem resulta da fórmula, não da dimensão das taxas.\n:::\n\n## 2. Elaborar um recibo de vencimento completo\n\nO exemplo prático abaixo mostra um recibo de vencimento completo. Use os diapositivos para o acompanhar linha a linha.\n\n::: slides\nSLIDE Abonos | Salário base Kz 400.000, horas extraordinárias Kz 50.000; Subsídio de alimentação Kz 20.000, subsídio de transporte Kz 10.000 | Remuneração ilíquida Kz 480.000\nSLIDE INSS do trabalhador | 3% x 480.000 = Kz 14.400 | Neste exemplo, os subsídios estão incluídos na base\nSLIDE Rendimento tributável | 480.000 - 30.000 de subsídios não sujeitos - 14.400 de INSS | Kz 435.600\nSLIDE IRT | Escalão de Kz 300.000 a 500.000, 49.250 + 19% x 135.600 | IRT Kz 75.014\nSLIDE Remuneração líquida e custo | Líquido = 480.000 - 14.400 - 75.014 - 25.000 de adiantamento = Kz 365.586; Custo para o empregador = 480.000 + 38.400 = Kz 518.400 | Dois totais de que todos os gestores precisam\n:::\n\nOs dois subsídios somam, em conjunto, Kz 30.000, por isso estão totalmente isentos, quer o limite seja lido por subsídio quer em conjunto. Se fossem mais elevados, só o excesso seria tributado.\n\n::: tip | Confirme a lei em vigor\nEste recibo de vencimento usa a tabela do IRT de 2026, o limite de Kz 30.000 para os subsídios e as taxas do INSS de 3% e 8%. Confirme cada um destes valores nos sites da AGT e do INSS antes de usar o exemplo como modelo.\n:::\n\n## 3. Reconcilie antes de pagar\n\nA reconciliação do ilíquido ao líquido deteta a maior parte dos erros da folha de salários antes de o dinheiro sair do banco. Verifique quatro igualdades:\n\n- Total da remuneração ilíquida - total dos descontos = total da remuneração líquida.\n- Total da remuneração líquida = total do ficheiro de transferências bancárias.\n- Total do IRT retido = IRT a pagar à AGT este mês.\n- Total do INSS do trabalhador + INSS do empregador = montante da folha de remunerações.\n\nDepois compare este mês com o mês anterior. Qualquer alteração acima de um limiar definido (por exemplo, 5% do total da remuneração líquida, ou qualquer alteração individual acima de Kz 100.000) exige uma explicação: uma nova admissão, uma saída, um aumento salarial ou horas extraordinárias.\n\n::: quiz\n? O total da remuneração líquida no relatório da folha de salários é de Kz 18.640.000, mas o ficheiro bancário totaliza Kz 18.890.000. O que deve o técnico fazer?\n- Pagar o ficheiro bancário, porque o total do banco costuma estar certo || Uma diferença significa que alguém pode estar a receber a mais ou a ficar de fora.\n- Ajustar o relatório da folha de salários para coincidir com o ficheiro bancário || Forçar a concordância dos totais esconde o erro.\n* Parar e encontrar a diferença de Kz 250.000 antes do pagamento || Correto. A folha de salários não é paga enquanto os totais não coincidirem.\n:::\n\n## Exemplo prático: um representante de vendas num distribuidor alimentar de Luanda\n\nUm distribuidor alimentar em Luanda paga a um representante de vendas um salário base de Kz 400.000, horas extraordinárias de Kz 50.000 por entregas aprovadas aos sábados, um subsídio de alimentação de Kz 20.000 e um subsídio de transporte de Kz 10.000. No mês passado, ele recebeu um adiantamento salarial de Kz 50.000, a reembolsar em duas prestações, conforme acordou por escrito. O recibo de vencimento mostra uma remuneração ilíquida de Kz 480.000. Os descontos são INSS Kz 14.400, IRT Kz 75.014 e reembolso do adiantamento Kz 25.000, num total de Kz 114.414. A remuneração líquida é de Kz 365.586. A empresa paga ainda o INSS do empregador de Kz 38.400, pelo que o seu custo mensal é de Kz 518.400, cerca de 8% acima da remuneração ilíquida. O diretor financeiro usa o custo para o empregador, e não a remuneração ilíquida, no orçamento de vendas.\n\n::: case | Horas extraordinárias chegam depois do fecho\nO fecho é no dia 20. No dia 26, o supervisor de vendas envia as horas extraordinárias de seis motoristas, num total de Kz 310.000, e pede ao técnico de salários, Nelson, que as acrescente antes do pagamento no dia 28. A folha de salários já foi revista e aprovada.\n? O que deve o Nelson fazer?\n- Acrescentá-las discretamente, porque os motoristas trabalharam as horas || Alterar uma folha de salários aprovada sem revisão viola o controlo.\n* Seguir o procedimento para dados tardios: obter aprovação escrita, recalcular e repetir a revisão e a reconciliação || Correto. Os dados tardios só podem ser aceites com aprovação e uma nova verificação completa.\n- Recusar e dizer ao supervisor que os motoristas nunca serão pagos || As horas são devidas. Se não forem aprovadas agora, podem ser pagas num processamento posterior.\n- Pagar as horas extraordinárias em dinheiro, fora da folha de salários || Pagamentos em dinheiro fora da folha de salários escapam ao IRT e ao INSS e criam um risco de incumprimento.\n:::\n\n## Ferramenta: lista de verificação do recibo de vencimento\n\n- Nome do trabalhador, NIF, número do INSS, função e período:\n- Abonos por rubrica (base, horas extraordinárias, subsídios, prémio, rendimentos em espécie):\n- Remuneração ilíquida:\n- INSS do trabalhador (3%) e base utilizada:\n- Rendimento tributável e IRT:\n- Outros descontos com referência da autorização:\n- Remuneração líquida e conta bancária:\n- Abono de família indicado com a sua referência, quando pago:\n- INSS do empregador (8%) e custo total para o empregador (relatório interno):\n\n## Erros comuns\n\n- Aceitar dados de entrada depois do fecho sem aprovação e sem nova verificação.\n- Descontar montantes que o trabalhador não autorizou.\n- Orçamentar com a remuneração ilíquida em vez do custo para o empregador.\n- Pagar antes de a reconciliação do ilíquido ao líquido estar concluída.\n\n## Autoavaliação\n\n- Qual é o passo 7 do método do ilíquido ao líquido? (Resposta: calcular o custo para o empregador, remuneração ilíquida mais 8% de INSS.)\n- O total ilíquido é de Kz 2.000.000 e o total dos descontos é de Kz 380.000. Qual tem de ser o total líquido? (Resposta: Kz 1.620.000.)\n- Porquê comparar a folha de salários com a do mês anterior? (Resposta: para detetar e explicar alterações invulgares antes do pagamento.)\n\n## Tarefa prática\n\nEscolha um recibo de vencimento da sua empresa. Reconstrua-o com a lista de verificação do recibo de vencimento e os oito passos e, depois, aplique as quatro igualdades de reconciliação aos totais da folha de salários do mês passado.\n\n## Resumo\n\n- Siga oito passos por ordem: dados de entrada, ilíquido, INSS, IRT, outros descontos, líquido, custo para o empregador, reconciliação.\n- Cada linha do recibo de vencimento tem de poder ser associada a um dado de entrada, a uma regra ou a uma autorização.\n- Nunca pague enquanto o ilíquido, os descontos, o líquido, o ficheiro bancário e os totais dos impostos não coincidirem.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- explicar como o IVA tributa o valor acrescentado em cada fase de uma cadeia de abastecimento;\n- escolher a taxa de IVA correta e identificar o regime da empresa;\n- calcular o IVA a pagar a partir do IVA liquidado e do IVA suportado dedutível;\n- verificar se uma fatura de compra fundamenta uma dedução.\n\n## Termos-chave\n\n::: terms\nIVA: Imposto sobre o Valor Acrescentado, o imposto angolano sobre o valor acrescentado que incide sobre bens e serviços\nIVA liquidado (output IVA): o IVA que a empresa cobra nas suas vendas\nIVA suportado (input IVA): o IVA que a empresa paga nas suas compras\nIVA a pagar (IVA payable): o IVA liquidado menos o IVA suportado dedutível do período\nOperação isenta (exempt supply): uma venda sobre a qual não é cobrado IVA e em relação à qual o IVA suportado não pode ser deduzido\nDeclaração periódica (periodic return): a declaração mensal do IVA liquidado e do IVA suportado enviada à AGT\n:::\n\n## 1. Como funciona o IVA: o método do crédito do imposto\n\nO IVA é um imposto sobre o consumo. Cada empresa da cadeia cobra IVA nas suas vendas (IVA liquidado), deduz o IVA que pagou nas suas compras (IVA suportado) e paga a diferença à AGT. Este é o método do crédito do imposto: IVA a pagar = IVA liquidado - IVA suportado. Se o IVA suportado for superior ao liquidado, a empresa tem um crédito.\n\nO resultado é que cada empresa paga imposto apenas sobre o valor que acrescenta, e o consumidor final suporta a totalidade do imposto. Para a empresa, o IVA cobrado não é receita: é dinheiro devido ao Estado, e o IVA suportado não é um custo quando pode ser deduzido.\n\n::: diagram steps | O IVA ao longo de uma cadeia de abastecimento (taxa geral de 14%)\nImportador vende por Kz 100.000 + 14.000 de IVA: paga Kz 14.000\nDistribuidor vende por Kz 150.000 + 21.000 de IVA: paga 21.000 - 14.000 = Kz 7.000\nRetalhista vende por Kz 200.000 + 28.000 de IVA: paga 28.000 - 21.000 = Kz 7.000\nConsumidor paga Kz 228.000: suporta a totalidade dos Kz 28.000, que correspondem a 14% de Kz 200.000\n:::\n\nO importador da cadeia também pagou IVA na alfândega, na importação, que deduz da mesma forma. O princípio é o mesmo em todas as fases.\n\n::: quiz\n? Um distribuidor liquida Kz 2.100.000 de IVA e tem Kz 1.400.000 de IVA suportado dedutível no mês. Qual é a situação?\n- Um crédito de Kz 700.000 || Só existe crédito quando o IVA suportado é superior ao liquidado.\n* Kz 700.000 a pagar à AGT || Correto: 2.100.000 - 1.400.000.\n- Kz 2.100.000 a pagar, porque o IVA suportado é um custo || O IVA suportado dedutível reduz o montante a pagar.\n:::\n\n## 2. Taxas e regimes\n\nSegundo o resumo fiscal da PwC Angola (revisto em junho de 2026), as principais taxas são:\n\n- Taxa geral: 14%.\n- 5% sobre os bens alimentares e os fatores de produção agrícola constantes das Tabelas I e II do Código do IVA.\n- 7% sobre determinados serviços de hotelaria e restauração, mediante condições.\n- Taxas especiais de 1% e 2% para algumas operações em Cabinda.\n\nA lei do orçamento de 2026 permite ainda uma taxa de 5% na importação de equipamento industrial, mediante pedido e com aprovação da AGT, e isenta as transações efetuadas através de plataformas de pagamento e de transferências móveis instantâneas autorizadas pelo BNA.\n\nO regime determina como o IVA é calculado. O regime geral aplica-se às entidades com volume de negócios ou importações anuais superiores a Kz 350 milhões. O regime simplificado abrange um volume de negócios ou importações entre Kz 25 milhões e Kz 350 milhões, com um cálculo próprio. Quando o volume de negócios ultrapassa um limiar, a lei do orçamento de 2026 obriga a empresa a mudar de regime até ao final do mês seguinte ao da operação que o desencadeou. O seu contabilista deve confirmar qual o regime aplicável.\n\n::: tip | Confirme a lei em vigor\nAs taxas de IVA, as tabelas de produtos e os limiares dos regimes mudam através das leis do orçamento. Consulte o Código do IVA e o site da AGT antes de configurar a taxa de um produto no seu sistema de faturação.\n:::\n\n## 3. As faturas e o direito à dedução\n\nO IVA suportado só é dedutível quando está fundamentado numa fatura válida e associado à atividade tributável da empresa.\n\n::: slides\nSLIDE Verificação 1: Dados do fornecedor | Nome, morada e NIF do fornecedor | Um fornecedor real e registado\nSLIDE Verificação 2: Dados do adquirente | O nome exato e o NIF da sua empresa | NIF errado, sem dedução\nSLIDE Verificação 3: Montantes e taxa | Preço, taxa de IVA e montante de IVA indicados separadamente | A taxa tem de corresponder ao produto\nSLIDE Verificação 4: Finalidade empresarial | Compra utilizada em vendas tributáveis | Uma atividade isenta não dá direito a dedução\n:::\n\nAs faturas têm de ser emitidas dentro do prazo. O resumo da PwC refere uma multa de 0,2% do valor de cada fatura emitida com atraso e multas de 7% ou 15% do valor da fatura para faturas omitidas do ficheiro SAF-T enviado à AGT. Uma boa faturação protege tanto o vendedor como o adquirente.\n\n::: quiz\n? Uma fatura de um fornecedor indica IVA de Kz 70.000, mas o NIF do adquirente está errado. O que deve o técnico de contabilidade fazer?\n- Deduzi-lo, porque o IVA foi pago || Sem uma fatura válida, a dedução pode ser rejeitada numa inspeção.\n- Registar o IVA como custo e esquecê-lo || A empresa pode recuperá-lo depois de a fatura ser corrigida.\n* Suspender a dedução e pedir ao fornecedor uma fatura corrigida || Correto. Deduza apenas quando a fatura for válida.\n:::\n\n## Exemplo prático: um distribuidor de ferragens em Luanda\n\nUm distribuidor de ferragens no Cazenga, em Luanda, está no regime geral e vende apenas bens sujeitos à taxa geral. Em junho, as suas vendas são de Kz 12.000.000 antes de IVA, pelo que o IVA liquidado é de 14% x 12.000.000 = Kz 1.680.000. As compras a fornecedores locais totalizam Kz 7.000.000 antes de IVA, com Kz 980.000 de IVA. Uma fatura de Kz 500.000 (IVA de Kz 70.000) indica o NIF de outra empresa, por isso o contabilista exclui-a até ser corrigida. O IVA suportado dedutível é de Kz 910.000. IVA a pagar em junho = 1.680.000 - 910.000 = Kz 770.000. A fatura com erro custa à empresa Kz 70.000 de tesouraria este mês, até ser corrigida.\n\n::: case | Um grande cliente pede \"sem IVA\"\nUm empreiteiro de construção propõe comprar Kz 3.000.000 de materiais ao distribuidor de ferragens se a gestora de vendas, Carla, emitir a fatura \"sem IVA\" e conceder um desconto de 5%.\n? O que deve a Carla fazer?\n- Aceitar, porque o cliente é grande e paga a pronto || Omitir o IVA numa venda tributável é ilegal, e o distribuidor continua a dever o imposto.\n- Emitir uma fatura sem IVA, mas registar o IVA na contabilidade || A fatura e a contabilidade não coincidiriam, o que uma inspeção irá detetar.\n* Recusar retirar o IVA e, se necessário, negociar o preço antes de IVA || Correto. O IVA à taxa de 14% tem de ser cobrado, e as condições comerciais negoceiam-se sobre o preço líquido.\n- Pedir ao cliente que pague o IVA mais tarde, em dinheiro || O IVA tem de constar da fatura no momento da venda.\n:::\n\n## Ferramenta: lista de verificação mensal do IVA\n\n- Regime da empresa confirmado (geral ou simplificado):\n- Faturas de venda emitidas dentro do prazo e incluídas no SAF-T:\n- Taxa de cada produto verificada face às tabelas do Código do IVA:\n- Total do IVA liquidado:\n- Faturas de compra verificadas (NIF do fornecedor, o nosso NIF, IVA indicado, finalidade empresarial):\n- Faturas retidas a aguardar correção:\n- Total do IVA suportado dedutível:\n- IVA a pagar ou crédito, e data de entrega da declaração:\n\n## Erros comuns\n\n- Deduzir IVA suportado sem uma fatura válida em nome da empresa e com o seu NIF.\n- Aplicar 14% a produtos constantes das tabelas de taxa reduzida, ou o contrário.\n- Tratar o IVA cobrado como receita de vendas nos relatórios de gestão.\n- Emitir faturas com atraso ou omiti-las do ficheiro SAF-T.\n\n## Autoavaliação\n\n- Qual é a fórmula do IVA a pagar? (Resposta: IVA liquidado menos IVA suportado dedutível.)\n- Qual é a taxa geral do IVA em Angola? (Resposta: 14%.)\n- Quem suporta a totalidade do IVA numa cadeia de abastecimento? (Resposta: o consumidor final.)\n\n## Tarefa prática\n\nPegue em dez faturas de compra do mês passado. Verifique cada uma com as quatro verificações de fatura e faça a lista das que não deveriam ter sido deduzidas.\n\n## Resumo\n\n- IVA a pagar = IVA liquidado - IVA suportado, pelo que cada empresa paga apenas sobre o valor que acrescenta.\n- A taxa geral é de 14%, com taxas reduzidas para os bens e serviços enumerados. Conheça o seu regime.\n- Deduza o IVA suportado apenas com uma fatura válida que indique o NIF correto da sua empresa.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- elaborar um calendário de cumprimento mensal e anual para a folha de salários e o IVA;\n- manter registos salariais e fiscais que sustentem uma inspeção;\n- estimar o custo da entrega tardia do IRT e do INSS;\n- aplicar quatro controlos da folha de salários: segregação de funções, revisão por um segundo elemento (maker-checker), controlo dos dados-mestre e análise de variações.\n\n## Termos-chave\n\n::: terms\nCalendário de cumprimento (compliance calendar): uma lista de todos os prazos de declaração e de pagamento, com responsável e estado\nSegregação de funções (segregation of duties): dividir um processo para que nenhuma pessoa sozinha possa preparar, aprovar e pagar\nRevisão por um segundo elemento (maker-checker): um controlo em que uma pessoa prepara e uma segunda pessoa revê antes da aprovação\nDados-mestre (master data): os dados permanentes do trabalhador, como salário, conta bancária, NIF e número do INSS\nAnálise de variações (variance analysis): comparar este mês com o mês anterior e explicar as alterações significativas\nTrabalhador fantasma (ghost employee): uma pessoa fictícia ou que já saiu e que continua a ser paga\n:::\n\n## 1. O calendário de cumprimento\n\nOs prazos falhados resultam normalmente de confiar na memória. Um calendário de cumprimento enumera cada obrigação, a sua fonte legal, o seu responsável e o seu estado. Os prazos verificados neste curso são:\n\n- INSS: folha de remunerações e pagamento até ao dia 10 do mês seguinte ao mês da remuneração (Decreto n.º 227/18).\n- IRT do Grupo A: imposto retido entregue à AGT até ao final do mês seguinte ao do pagamento (Código do IRT, artigo 11).\n- IVA: declaração periódica mensal e pagamento. Retire a data exata do calendário fiscal atual da AGT.\n- Modelo 2: a declaração anual de IRT do empregador, entregue em fevereiro relativamente ao ano anterior (Código do IRT, artigo 12).\n\nAcrescente os itens específicos da empresa: a data de fecho da folha de salários, a atualização das tabelas fiscais em janeiro e quaisquer obrigações laborais anuais que o seu advogado confirme. Um boletim de 2026 de uma sociedade de advogados, por exemplo, indicava a entrega dos registos salariais à inspeção do trabalho até ao final de junho.\n\n::: diagram cycle | Ciclo mensal de cumprimento da folha de salários\nFecho: dados de entrada aprovados até à data definida\nCalcular: do ilíquido ao líquido, IRT e INSS\nRever: revisão por um segundo elemento e análise de variações\nAprovar e pagar: remuneração líquida aos trabalhadores\nEntregar: INSS até ao dia 10, IRT até ao final do mês\nReconciliar e arquivar: comprovativos, razões contabilísticos e registos\n:::\n\n::: quiz\n? Os salários de fevereiro são pagos a 27 de fevereiro. Até quando tem o IRT retido de chegar à AGT?\n- 10 de março || O dia 10 do mês seguinte é o prazo do INSS.\n- 28 de fevereiro || O IRT é entregue no mês seguinte ao do pagamento.\n* 31 de março || Correto. O IRT é devido até ao final do mês seguinte ao do pagamento.\n:::\n\n## 2. Penalidades por entrega tardia ou em falta\n\nAs penalidades tornam caro o cumprimento tardio. Exemplos verificados em fontes profissionais:\n\n- IRT: nos termos da lei do orçamento de 2026, a falta de entrega do IRT retido, ou a entrega de um valor inferior, é punida com uma multa igual ao montante não entregue, podendo haver lugar a procedimento criminal.\n- INSS: juros de mora de 1% ao mês sobre a dívida e coimas administrativas de uma a oito vezes a remuneração média mensal.\n- Faturas: 0,2% do valor de cada fatura emitida com atraso.\n\nExemplo: uma empresa retém Kz 1.200.000 de IRT e não o entrega. Só a multa pode ser igual a Kz 1.200.000, pelo que a empresa pode pagar Kz 2.400.000 por uma dívida de Kz 1.200.000, mais eventuais juros.\n\n::: tip | Confirme a lei em vigor\nOs níveis das penalidades e os prazos foram verificados em fontes de 2025–2026 e podem mudar através das leis do orçamento ou do novo código do IRPS. Confirme nos sites da AGT e do INSS e junto de um contabilista qualificado.\n:::\n\n## 3. Quatro controlos da folha de salários\n\nA folha de salários é um alvo frequente de erros e fraudes, porque movimenta montantes elevados todos os meses. Quatro controlos evitam a maior parte dos problemas.\n\n::: slides\nSLIDE Controlo 1: Segregação de funções | Os Recursos Humanos alteram os dados-mestre, a área salarial calcula, a área financeira aprova e paga | Nenhuma pessoa controla sozinha todo o processo\nSLIDE Controlo 2: Revisão por um segundo elemento | Uma segunda pessoa revê a folha de salários antes da aprovação | Reveja o cálculo, não apenas o total\nSLIDE Controlo 3: Controlo das alterações aos dados-mestre | As alterações salariais ou bancárias exigem um formulário assinado e aprovação | A maior parte das fraudes salariais começa nos dados-mestre\nSLIDE Controlo 4: Análise de variações e verificação do efetivo | Compare com o mês anterior e faça coincidir a lista dos Recursos Humanos, a folha de salários e a folha do INSS | Cada alteração precisa de uma razão\n:::\n\nA análise de variações na prática: no mês passado, o total da remuneração líquida foi de Kz 18.200.000 e este mês é de Kz 19.650.000, um aumento de Kz 1.450.000 (8,0%). O técnico tem de explicar a alteração, por exemplo duas novas admissões, uma promoção e horas extraordinárias aos sábados. Uma verificação do efetivo faz coincidir três listas: o pessoal ativo dos Recursos Humanos, a folha de salários e a folha de remunerações do INSS. Um nome que conste da folha de salários, mas não dos Recursos Humanos, é um possível trabalhador fantasma.\n\n::: quiz\n? A folha de salários tem 64 nomes, os Recursos Humanos indicam 63 trabalhadores ativos e a folha do INSS tem 63 trabalhadores. Qual é o primeiro passo?\n- Pagar aos 64 e verificar no próximo mês || Pagar primeiro arrisca pagar a um trabalhador fantasma.\n* Identificar o nome a mais e confirmar com os Recursos Humanos se a pessoa continua ao serviço || Correto. A diferença tem de ser explicada antes do pagamento.\n- Acrescentar a pessoa a mais à folha do INSS || Isto declararia uma pessoa que pode não ser trabalhadora da empresa.\n:::\n\n## Exemplo prático: o fecho do ano numa empresa de construção em Benguela\n\nUma empresa de construção em Benguela tem 140 trabalhadores. Em janeiro, a supervisora da folha de salários atualiza o calendário: o Modelo 2 do ano anterior deve ser entregue em fevereiro, por isso ela reconcilia o total anual do IRT retido na folha de salários com os doze comprovativos de pagamento mensais. Descobre que o IRT de outubro, Kz 2.350.000, foi pago a 5 de dezembro, depois do prazo de 30 de novembro, e comunica-o ao diretor financeiro para regularização junto da AGT. Verifica também se cada pagamento mensal ao INSS coincide com a folha de remunerações. Por fim, descarrega a tabela do IRT de 2026, atualiza o sistema de processamento salarial, testa três recibos de vencimento e guarda o ficheiro de teste como prova.\n\n::: case | Uma alteração de conta bancária por e-mail\nNo dia 24, o técnico de salários da empresa de Benguela, Mateus, recebe um e-mail de um engenheiro de obra a pedir a alteração da sua conta bancária para o salário antes do pagamento no dia 27.\n? O que deve o Mateus fazer?\n- Alterar a conta para que o engenheiro seja pago a tempo || Os pedidos por e-mail são um método de fraude comum, e não foi dada nenhuma aprovação.\n- Ignorar o e-mail até ao próximo ano || Um pedido real tem, ainda assim, de ser tratado através do processo adequado.\n* Pedir o formulário de alteração assinado, confirmar por telefone com o engenheiro e obter aprovação antes de atualizar || Correto. As alterações aos dados-mestre exigem verificação e aprovação.\n- Pagar o salário deste mês em dinheiro por precaução || Os pagamentos em dinheiro fora do processo criam novos riscos.\n:::\n\n## Ferramenta: calendário de cumprimento e registo de controlos da folha de salários\n\n- Obrigação, fonte legal e prazo:\n- Responsável e revisor:\n- Data de entrega ou de pagamento e referência do comprovativo:\n- Explicação da variação mensal (acima do limiar):\n- Verificação do efetivo: totais dos Recursos Humanos, da folha de salários e do INSS:\n- Alterações aos dados-mestre deste mês, com aprovações:\n- Tabelas e taxas verificadas pela última vez nos sites da AGT e do INSS (data):\n\n## Erros comuns\n\n- Confiar na memória em vez de num calendário escrito.\n- Permitir que uma só pessoa altere os dados-mestre, processe a folha de salários e liberte o pagamento.\n- Não guardar comprovativos dos pagamentos de impostos e contribuições.\n- Pagar sem uma verificação das variações face ao mês anterior.\n\n## Autoavaliação\n\n- Qual é o prazo da declaração Modelo 2 do empregador? (Resposta: fevereiro, relativamente ao ano anterior.)\n- O que é a revisão por um segundo elemento (maker-checker)? (Resposta: uma pessoa prepara e uma segunda pessoa revê antes da aprovação.)\n- Que três listas se fazem coincidir numa verificação do efetivo? (Resposta: o pessoal ativo dos Recursos Humanos, a folha de salários e a folha de remunerações do INSS.)\n\n## Tarefa prática\n\nElabore o calendário de cumprimento da sua empresa para os próximos três meses, com responsáveis e prazos. Depois faça uma verificação do efetivo na folha de salários deste mês e registe o resultado.\n\n## Resumo\n\n- Coloque todos os prazos num único calendário: INSS até ao dia 10, IRT até ao final do mês seguinte, IVA mensalmente, Modelo 2 em fevereiro.\n- A entrega tardia sai cara: multas, juros e possível responsabilidade criminal.\n- A segregação de funções, a revisão por um segundo elemento, o controlo dos dados-mestre e a análise de variações evitam a maior parte dos erros e fraudes na folha de salários."
+  ],
+  "slides": [
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Identificar as entidades que cobram impostos e contribuições em Angola",
+          "Classificar os principais impostos com que uma empresa lida",
+          "Aplicar o princípio da retenção na fonte a qualquer pagamento",
+          "Verificar os NIF na folha de salários e nas faturas"
+        ],
+        "takeaway": "Quatro competências para esta lição"
+      },
+      {
+        "title": "Duas entidades cobradoras",
+        "points": [
+          "A AGT administra e cobra impostos como o IRT, o IVA e o Imposto Industrial",
+          "O INSS inscreve os trabalhadores e cobra as contribuições para a segurança social",
+          "As leis e as alterações orçamentais são publicadas no Diário da República"
+        ],
+        "takeaway": "Duas entidades, dois conjuntos de declarações e prazos"
+      },
+      {
+        "title": "Os principais impostos",
+        "points": [
+          "IRT: imposto sobre os rendimentos do trabalho, Grupos A, B e C",
+          "Imposto Industrial: imposto sobre os lucros das empresas",
+          "IVA: imposto sobre o consumo, taxa geral de 14%",
+          "Imposto de Selo, Imposto Predial e IAC: outros impostos"
+        ],
+        "takeaway": "Classifique segundo aquilo que o imposto tributa"
+      },
+      {
+        "title": "O princípio da retenção na fonte",
+        "points": [
+          "Quem suporta o imposto?",
+          "Quem o deduz?",
+          "Quem o entrega, e até quando?"
+        ],
+        "takeaway": "O imposto retido pertence ao Estado, não à empresa"
+      },
+      {
+        "title": "O NIF",
+        "points": [
+          "Número de Identificação Fiscal de uma pessoa ou empresa",
+          "Necessário nos registos salariais, nas faturas e nas declarações",
+          "NIF em falta ou errados bloqueiam deduções e geram erros"
+        ],
+        "takeaway": "Verifique o NIF antes do primeiro pagamento"
+      },
+      {
+        "title": "As regras mudam",
+        "points": [
+          "A Lei n.º 14/25 (OGE 2026) trouxe uma nova tabela do IRT a partir de 1 de janeiro de 2026",
+          "Um novo código do IRPS foi aprovado em junho de 2026, previsto a partir de 1 de janeiro de 2027",
+          "Confirme sempre nos sites da AGT e do INSS"
+        ],
+        "takeaway": "Aprenda o método, verifique os valores"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Usar o imposto retido como fundo de maneio",
+          "Pagar a independentes sem verificar a retenção",
+          "Usar uma tabela antiga",
+          "NIF em falta"
+        ],
+        "takeaway": "Classifique, verifique, deduza, entregue"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Identificar os rendimentos sujeitos ao IRT do Grupo A",
+          "Excluir os itens não sujeitos dentro dos seus limites",
+          "Calcular o rendimento tributável depois do INSS",
+          "Aplicar o método da tabela para calcular o IRT"
+        ],
+        "takeaway": "Da remuneração ilíquida ao IRT em quatro passos"
+      },
+      {
+        "title": "O que está sujeito a imposto",
+        "points": [
+          "Salários, ordenados, horas extraordinárias, prémios e outras remunerações",
+          "Rendimentos em espécie",
+          "O INSS do trabalhador é deduzido antes de se aplicar a tabela"
+        ],
+        "takeaway": "Parta de tudo o que é pago"
+      },
+      {
+        "title": "Itens não sujeitos a imposto",
+        "points": [
+          "Subsídios de alimentação e de transporte até Kz 30.000 por mês",
+          "Abono de família até 5% do salário base",
+          "Despesas de deslocação em serviço documentadas"
+        ],
+        "takeaway": "Só o excesso acima de um limite é tributado"
+      },
+      {
+        "title": "O método da tabela",
+        "points": [
+          "Encontre o escalão do rendimento tributável",
+          "IRT = parcela fixa + taxa x (rendimento - limite inferior)",
+          "Registe os cálculos"
+        ],
+        "takeaway": "Uma fórmula para todos os escalões"
+      },
+      {
+        "title": "A tabela de 2026",
+        "points": [
+          "Isento até Kz 150.000 por mês",
+          "Taxas de 16% a 25% em 11 escalões",
+          "Anexo I da Lei n.º 14/25"
+        ],
+        "takeaway": "Use a tabela em vigor no mês do pagamento"
+      },
+      {
+        "title": "Um cálculo prático",
+        "points": [
+          "Ilíquido Kz 700.000, INSS Kz 21.000",
+          "Tributável Kz 679.000, escalão de Kz 500.000 a 1.000.000",
+          "IRT = 87.250 + 20% x 179.000 = Kz 123.050"
+        ],
+        "takeaway": "Mostre todos os passos"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Aplicar a taxa máxima a todo o rendimento",
+          "Esquecer de deduzir primeiro o INSS",
+          "Tratar um subsídio inteiro como isento",
+          "Usar a tabela do ano anterior"
+        ],
+        "takeaway": "Base, escalão, data da tabela"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Explicar quem tem de se inscrever no INSS",
+          "Calcular as contribuições do trabalhador e do empregador",
+          "Preparar a folha de remunerações mensal e o pagamento",
+          "Estimar o custo do pagamento em atraso"
+        ],
+        "takeaway": "A segurança social da inscrição ao pagamento"
+      },
+      {
+        "title": "Taxas em vigor",
+        "points": [
+          "Trabalhador: 3% da base de incidência contributiva",
+          "Empregador: 8%, total de 11%",
+          "Decreto Presidencial n.º 227/18"
+        ],
+        "takeaway": "Os aumentos propostos só são lei depois de publicados"
+      },
+      {
+        "title": "A base de incidência contributiva",
+        "points": [
+          "Remuneração ilíquida, incluindo complementos em dinheiro",
+          "Rendimentos em espécie convertidos no valor em dinheiro",
+          "Certos itens excluídos pelo decreto, como o abono de família"
+        ],
+        "takeaway": "Verifique a lista de exclusões"
+      },
+      {
+        "title": "O ciclo contributivo",
+        "points": [
+          "Inscrever o empregador e os trabalhadores",
+          "Calcular as contribuições",
+          "Declarar a folha de remunerações",
+          "Pagar até ao dia 10 do mês seguinte",
+          "Reconciliar"
+        ],
+        "takeaway": "Os mesmos passos todos os meses"
+      },
+      {
+        "title": "Pagamento em atraso",
+        "points": [
+          "Juros de mora de 1% ao mês",
+          "Coimas de uma a oito vezes a remuneração média mensal",
+          "As prestações dos trabalhadores podem ser afetadas"
+        ],
+        "takeaway": "Pague a tempo, sempre"
+      },
+      {
+        "title": "Exemplo prático",
+        "points": [
+          "Base de Kz 4.800.000 para 12 trabalhadores",
+          "Trabalhador 3% = Kz 144.000, empregador 8% = Kz 384.000",
+          "Total de Kz 528.000 até ao dia 10"
+        ],
+        "takeaway": "Duas linhas no resumo da folha de salários"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Não inscrever novos trabalhadores",
+          "Usar apenas o salário base",
+          "Esquecer a parte do empregador nos orçamentos",
+          "Pagar sem a folha de remunerações"
+        ],
+        "takeaway": "Inscrever, calcular, declarar, pagar"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Seguir o método de oito passos do ilíquido ao líquido",
+          "Elaborar um recibo de vencimento completo",
+          "Calcular o custo total para o empregador",
+          "Reconciliar os totais da folha de salários com os pagamentos"
+        ],
+        "takeaway": "Uma folha de salários que consegue explicar linha a linha"
+      },
+      {
+        "title": "Passos 1 a 3",
+        "points": [
+          "Recolher os dados de entrada: assiduidade, horas extraordinárias, admissões, saídas",
+          "Calcular a remuneração ilíquida rubrica a rubrica",
+          "Calcular o INSS do trabalhador a 3%"
+        ],
+        "takeaway": "Primeiro os dados de entrada, depois o ilíquido"
+      },
+      {
+        "title": "Passos 4 a 6",
+        "points": [
+          "Calcular o rendimento tributável e o IRT",
+          "Aplicar outros descontos autorizados",
+          "Calcular a remuneração líquida"
+        ],
+        "takeaway": "Ilíquido - descontos = líquido"
+      },
+      {
+        "title": "Passos 7 e 8",
+        "points": [
+          "Calcular o custo para o empregador: ilíquido + 8% de INSS",
+          "Emitir os recibos de vencimento e reconciliar os totais"
+        ],
+        "takeaway": "O custo é superior ao ilíquido"
+      },
+      {
+        "title": "Exemplo de recibo de vencimento",
+        "points": [
+          "Ilíquido Kz 480.000, INSS Kz 14.400",
+          "Tributável Kz 435.600, IRT Kz 75.014",
+          "Adiantamento Kz 25.000, líquido Kz 365.586"
+        ],
+        "takeaway": "Cada linha rastreável"
+      },
+      {
+        "title": "Reconciliação do ilíquido ao líquido",
+        "points": [
+          "Total ilíquido - total dos descontos = total líquido",
+          "Total líquido = ficheiro de transferências bancárias",
+          "Totais de IRT e INSS = montantes a entregar"
+        ],
+        "takeaway": "Se os totais não coincidirem, não pague"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Dados de entrada tardios ou em falta",
+          "Descontar sem autorização",
+          "Ignorar o custo para o empregador",
+          "Pagar antes de reconciliar"
+        ],
+        "takeaway": "Fechar, calcular, verificar, pagar"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Explicar como o IVA tributa o valor acrescentado em cada fase",
+          "Escolher a taxa e o regime corretos",
+          "Calcular o IVA a pagar a partir do IVA liquidado e do IVA suportado",
+          "Verificar se as faturas fundamentam a dedução"
+        ],
+        "takeaway": "O IVA da fatura à declaração"
+      },
+      {
+        "title": "Como funciona o IVA",
+        "points": [
+          "Cobrado nas vendas de bens e serviços",
+          "Cada empresa paga apenas sobre o valor que acrescenta",
+          "O consumidor final suporta a totalidade do imposto"
+        ],
+        "takeaway": "Liquidado - suportado = IVA a pagar"
+      },
+      {
+        "title": "Taxas",
+        "points": [
+          "Taxa geral de 14%",
+          "5% sobre os bens alimentares e os fatores de produção agrícola constantes das tabelas do código",
+          "7% sobre alguns serviços de hotelaria e restauração, mediante condições"
+        ],
+        "takeaway": "Verifique o produto antes de faturar"
+      },
+      {
+        "title": "Regimes",
+        "points": [
+          "Regime geral: volume de negócios ou importações acima de Kz 350 milhões",
+          "Regime simplificado: de Kz 25 milhões a 350 milhões",
+          "O regime determina como o IVA é calculado"
+        ],
+        "takeaway": "Conheça o regime da sua empresa"
+      },
+      {
+        "title": "Regras do IVA suportado",
+        "points": [
+          "Fatura válida com o NIF correto da empresa",
+          "Compra associada à atividade tributável",
+          "As vendas isentas não dão direito a dedução"
+        ],
+        "takeaway": "Sem fatura válida, sem dedução"
+      },
+      {
+        "title": "Exemplo prático",
+        "points": [
+          "Liquidado 14% x 12.000.000 = Kz 1.680.000",
+          "Suportado válido Kz 910.000",
+          "IVA a pagar Kz 770.000"
+        ],
+        "takeaway": "Uma fatura com erro custou Kz 70.000"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Deduzir IVA sem uma fatura válida",
+          "Taxa errada nos produtos",
+          "Tratar o IVA cobrado como receita",
+          "Faturas emitidas com atraso"
+        ],
+        "takeaway": "Fature bem, deduza bem"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Elaborar um calendário de cumprimento mensal e anual",
+          "Manter registos salariais e fiscais que resistam a uma inspeção",
+          "Estimar o custo do pagamento em atraso",
+          "Desenhar controlos da folha de salários"
+        ],
+        "takeaway": "O cumprimento como rotina, não como crise"
+      },
+      {
+        "title": "Prazos mensais",
+        "points": [
+          "Folha de remunerações e pagamento do INSS: dia 10 do mês seguinte",
+          "IRT retido: final do mês seguinte ao do pagamento",
+          "Declaração periódica do IVA: mensal, consulte o calendário da AGT"
+        ],
+        "takeaway": "Coloque todas as datas num único calendário"
+      },
+      {
+        "title": "Prazos anuais",
+        "points": [
+          "Declaração de IRT do empregador Modelo 2: em fevereiro",
+          "Revisão anual das tabelas e taxas em janeiro",
+          "Outras obrigações anuais: consulte o calendário do ano em curso"
+        ],
+        "takeaway": "Planeie janeiro e fevereiro com antecedência"
+      },
+      {
+        "title": "Penalidades",
+        "points": [
+          "Falta de entrega do IRT retido: multa igual ao montante não entregue (2026)",
+          "INSS: juros de mora de 1% ao mês, mais coimas",
+          "Faturas emitidas com atraso: 0,2% de cada fatura"
+        ],
+        "takeaway": "O atraso custa mais do que a antecipação"
+      },
+      {
+        "title": "Controlos da folha de salários",
+        "points": [
+          "Segregação de funções",
+          "Revisão por um segundo elemento",
+          "Controlo das alterações aos dados-mestre",
+          "Análise de variações e reconciliação do efetivo"
+        ],
+        "takeaway": "Quatro controlos travam a maior parte dos erros e fraudes"
+      },
+      {
+        "title": "Registos",
+        "points": [
+          "Contratos, NIF e números do INSS",
+          "Dados de entrada, aprovações e recibos de vencimento",
+          "Declarações, comprovativos de pagamento e reconciliações"
+        ],
+        "takeaway": "Se não está registado, não aconteceu"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Confiar na memória para os prazos",
+          "Uma só pessoa a fazer tudo",
+          "Não guardar comprovativos de pagamento",
+          "Nenhuma verificação face ao mês anterior"
+        ],
+        "takeaway": "Calendário, controlos, registos"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,439 @@
+{
+  "slug": "import-logistics-and-incoterms",
+  "minutes": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    20
+  ],
+  "bodies": [
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- explicar as sete etapas de uma importação, desde a ordem de compra até à entrega no seu armazém;\n- identificar o que fazem o fornecedor, o transitário, a companhia de navegação, o despachante e o banco;\n- calcular o prazo total de importação e usá-lo para definir um ponto de encomenda;\n- aplicar uma lista de verificação pré-chegada para que o desalfandegamento possa começar antes de a mercadoria chegar.\n\n## Termos-chave\n\n::: terms\nTransitário (freight forwarder): uma empresa que organiza o transporte para o importador, reservando espaço junto dos transportadores e coordenando o manuseamento e os documentos\nCompanhia de navegação (shipping line): o transportador marítimo que detém ou opera o navio e os contentores e emite o conhecimento de embarque\nDespachante oficial (customs broker): um agente licenciado que prepara e submete a declaração aduaneira em nome do importador\nDesalfandegamento (clearance): o processo aduaneiro de declarar a mercadoria, pagar os direitos e impostos e obter autorização para a sua libertação\nPrazo de entrega (lead time): o tempo total desde a colocação de uma encomenda até a mercadoria estar disponível para venda ou utilização\nProcesso de importação (import file): o conjunto completo de registos de um envio, desde o contrato até à guia de remessa\n:::\n\n## 1. As sete etapas de uma importação\n\nTodas as importações por via marítima seguem a mesma cadeia básica.\n\n::: diagram steps | O processo de importação de ponta a ponta\nEncomenda: acordar o produto, o preço, a regra Incoterms e o meio de pagamento num contrato ou numa fatura proforma\nDocumentos do fornecedor: o fornecedor emite a fatura, a lista de embalagem e os certificados\nEmbarque: a mercadoria é carregada, o navio zarpa e é emitido o conhecimento de embarque\nChegada: o navio chega e o contentor é descarregado no terminal\nDesalfandegamento: o despachante declara a mercadoria e são pagos os direitos e impostos\nLibertação: o terminal e a companhia de navegação libertam o contentor\nEntrega: o contentor é transportado por camião até ao armazém, descarregado e devolvido vazio\n:::\n\nEm cada etapa, registe três coisas no processo de importação: quem é o responsável, que documento ou acontecimento prova que a etapa está concluída e a data prevista. Por exemplo, a etapa de embarque está concluída quando recebe uma cópia do conhecimento de embarque com a data de \"embarcado a bordo\" (shipped on board).\n\n## 2. Quem faz o quê\n\nCinco intervenientes fazem a maior parte do trabalho, e cada um é responsável por tarefas específicas.\n\n- Fornecedor: produz e embala a mercadoria, emite os documentos comerciais e, na maioria das regras Incoterms, trata do desalfandegamento de exportação.\n- Transitário: reserva o contentor, organiza a recolha e o carregamento, acompanha o navio e encaminha os documentos. Um transitário pode também atuar como transportador e emitir o seu próprio conhecimento de embarque house (house bill of lading).\n- Companhia de navegação: transporta o contentor, emite o conhecimento de embarque master (master bill of lading), define o tempo livre dos seus contentores e cobra a sobre-estadia (demurrage) e a detenção (detention).\n- Despachante: classifica a mercadoria, prepara a declaração aduaneira (em Angola, o Documento Único ou DU), submete os documentos de suporte, trata das inspeções e paga os direitos em seu nome. Em Angola, só os despachantes aprovados pelo Governo podem processar declarações de importação.\n- Banco: efetua o pagamento e, no âmbito de uma cobrança documentária ou de uma carta de crédito, recebe e liberta os documentos de embarque.\n\nDentro da sua empresa, o coordenador de importações faz a ligação entre as compras, as finanças e o armazém. Uma regra simples: um envio, um responsável.\n\n::: quiz\n? Um contentor chegou, mas o despachante não consegue submeter a declaração porque o original do conhecimento de embarque ainda está no banco. Quem tem agora os documentos?\n- A companhia de navegação || A companhia emitiu o conhecimento de embarque, mas numa cobrança documentária ou numa carta de crédito os originais circulam através dos bancos.\n* O banco, que os liberta quando é feito o pagamento ou o aceite || Nos meios de pagamento bancários, os originais ficam retidos até o importador pagar ou aceitar.\n- O despachante || O despachante só pode usar os documentos que lhe entregar.\n:::\n\n## 3. Calcular o prazo de importação\n\nO prazo de entrega determina quando tem de encomendar. Some a duração realista de cada etapa, e não o melhor cenário. Depois defina o ponto de encomenda: ponto de encomenda = procura média diária x prazo de entrega em dias + stock de segurança.\n\n::: slides\nSLIDE Passo 1: Enumerar as etapas | Usar a cadeia de sete etapas; Pedir a cada interveniente prazos realistas; Verificar envios anteriores como prova | O prazo de entrega é uma soma, não um palpite\nSLIDE Passo 2: Somar as durações | Produção 21 dias; Até ao porto e carregamento 4 dias; Trânsito marítimo 35 dias; Desalfandegamento e libertação 10 dias; Entrega 2 dias | Prazo total de entrega = 72 dias\nSLIDE Passo 3: Definir o ponto de encomenda | Procura diária de 45 caixas; 45 x 72 = 3.240 caixas; Acrescentar um stock de segurança de 900 caixas; Ponto de encomenda = 4.140 caixas | Encomende quando o stock descer para 4.140\n:::\n\n::: quiz\n? O prazo de entrega é de 60 dias, a procura diária é de 30 unidades e o stock de segurança é de 400 unidades. Qual é o ponto de encomenda?\n- 1.800 unidades || Isto deixa de fora o stock de segurança.\n- 2.000 unidades || Verifique a multiplicação: 30 x 60 = 1.800.\n* 2.200 unidades || 30 x 60 = 1.800, mais 400 de stock de segurança = 2.200 unidades.\n:::\n\n## Exemplo prático: um importador de materiais de construção em Luanda\n\nUm importador de materiais de construção em Luanda compra mosaicos cerâmicos a um fornecedor na Ásia, três contentores por mês.\n\nA nova coordenadora de importações, a Teresa, abriu um processo de importação para cada encomenda. Quando o navio zarpava, pedia ao transitário cópias do conhecimento de embarque, da fatura e da lista de embalagem. Verificava se o nome do importador, a descrição do produto, as quantidades e os pesos coincidiam com a ordem de compra e enviava o conjunto ao despachante oito dias antes da chegada. O despachante preparava a declaração e o banco recebia os originais a tempo, porque o pagamento tinha sido programado em função da data prevista de chegada.\n\nO tempo de desalfandegamento e libertação desceu de cerca de 18 dias para cerca de 9 dias. A Teresa atualizou o prazo de entrega de 81 para 72 dias e baixou o ponto de encomenda, o que libertou espaço no armazém e tesouraria.\n\n::: case | O navio está a três dias de Luanda\nA Teresa fica a saber que um contentor de mosaicos chega dentro de três dias. O despachante tem a fatura e a lista de embalagem, mas não a cópia do conhecimento de embarque. As finanças dizem que o pagamento ao banco está previsto para a próxima semana.\n? O que deve a Teresa fazer primeiro?\n- Esperar que o navio chegue e depois reunir todos os documentos || Esperar acrescenta dias no terminal e consome o tempo livre.\n* Obter hoje a cópia do conhecimento de embarque junto do transitário e pedir às finanças que antecipem o pagamento || O despachante precisa do conjunto completo, e os originais só são libertados após o pagamento.\n- Pedir à companhia de navegação que mantenha o contentor no navio || As companhias não mantêm contentores a bordo por causa de um importador.\n- Avisar o armazém de que a mercadoria chega dentro de três dias || A mercadoria não pode sair do porto antes do desalfandegamento e da libertação.\n:::\n\n## Ferramenta: lista de verificação pré-chegada\n\n- Processo de importação aberto com o contrato ou a proforma, a regra Incoterms e as condições de pagamento.\n- Data prevista e responsável registados para cada uma das sete etapas.\n- Cópias da fatura, da lista de embalagem e do conhecimento de embarque recebidas depois de o navio zarpar.\n- Documentos verificados face à ordem de compra: nomes, produto, quantidade, pesos, valores.\n- Conjunto completo enviado ao despachante pelo menos 7 dias antes da chegada.\n- Pagamento programado para que os documentos originais cheguem antes do navio.\n- Tempo livre do contentor e depósito de devolução confirmados com a companhia de navegação.\n\n## Erros comuns\n\n- Começar o trabalho aduaneiro só quando o navio chega.\n- Não ter um responsável único pelo envio, fazendo com que os problemas caiam entre departamentos.\n- Usar o prazo de entrega do melhor cenário do fornecedor em vez do seu próprio histórico.\n- Esquecer no plano o tempo livre, a entrega no interior e a devolução do contentor vazio.\n\n## Autoavaliação\n\n1. Indique as sete etapas de uma importação. (Resposta: encomenda, documentos do fornecedor, embarque, chegada, desalfandegamento, libertação, entrega.)\n2. Quem prepara e submete a declaração aduaneira? (Resposta: o despachante oficial licenciado, em nome do importador.)\n3. A procura diária é de 50 unidades, o prazo de entrega de 70 dias e o stock de segurança de 500 unidades. Qual é o ponto de encomenda? (Resposta: 50 x 70 + 500 = 4.000 unidades.)\n\n## Trabalho prático\n\nEscolha um envio que esteja agora em trânsito marítimo. Desenhe as suas sete etapas, registe o responsável e a data prevista de cada uma e verifique que documentos ainda faltam. Envie hoje a lista do que falta à pessoa responsável.\n\n## Resumo\n\n- Uma importação tem sete etapas, e os atrasos acontecem normalmente nas passagens de uma etapa para a outra.\n- Cada interveniente é responsável por tarefas específicas, e um único coordenador interno deve ser responsável por todo o processo.\n- Um prazo de entrega realista determina o ponto de encomenda, e o trabalho pré-chegada encurta o desalfandegamento.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- explicar os quatro grupos (E, F, C e D) das 11 regras Incoterms 2020;\n- identificar onde o risco e onde o custo passam do vendedor para o comprador em cada regra;\n- escolher uma regra adequada para envios em contentor, em vez de usar FOB ou CIF por hábito;\n- aplicar uma lista de verificação para evitar erros comuns, como exportações em EXW e importações em DDP.\n\n## Termos-chave\n\n::: terms\nIncoterms 2020: os onze termos comerciais publicados pela Câmara de Comércio Internacional (ICC), em vigor desde 1 de janeiro de 2020\nPonto de entrega (delivery point): o local onde o vendedor efetuou a entrega e o risco passa para o comprador\nDois pontos críticos (two critical points): nas regras C, o risco passa no embarque, mas o vendedor paga o transporte até ao destino\nLocal designado (named place): o porto, terminal ou endereço exato escrito a seguir à regra\n:::\n\n## 1. Os quatro grupos e onde passam o risco e o custo\n\nAqui analisamos as regras como um importador deve fazê-lo: quem paga cada custo e quem suporta a perda em cada ponto.\n\n::: diagram steps | Grupos dos Incoterms 2020, da menor para a maior obrigação do vendedor\nGrupo E: EXW, a mercadoria é colocada à disposição nas instalações do vendedor, não carregada e não desalfandegada para exportação\nGrupo F: FCA, FAS, FOB, o vendedor entrega ao transportador escolhido e pago pelo comprador\nGrupo C: CPT, CIP, CFR, CIF, o vendedor paga o transporte principal, mas o risco passa no embarque\nGrupo D: DAP, DPU, DDP, o vendedor suporta o risco e o custo até ao destino designado\n:::\n\nPara cada regra, o importador deve conhecer o ponto de risco e o ponto de custo:\n\n- EXW: o risco e o custo passam quando a mercadoria é colocada à disposição nas instalações do vendedor. O comprador carrega e trata do desalfandegamento de exportação.\n- FCA: o risco e o custo passam quando a mercadoria é entregue ao transportador do comprador, carregada nas instalações do vendedor ou pronta para descarga noutro local designado. O vendedor trata do desalfandegamento de exportação.\n- FAS: o risco e o custo passam quando a mercadoria é colocada ao lado do navio no porto de carregamento.\n- FOB: o risco e o custo passam quando a mercadoria está a bordo do navio no porto de carregamento.\n- CFR e CIF: o risco passa a bordo, no porto de carregamento. O vendedor paga o frete até ao porto de destino designado e, em CIF, também o seguro.\n- CPT e CIP: o risco passa quando a mercadoria é entregue ao primeiro transportador. O vendedor paga o transporte até ao destino designado e, em CIP, também o seguro.\n- DAP: o risco e o custo passam no destino designado, com a mercadoria pronta para descarga. O comprador descarrega e trata do desalfandegamento de importação.\n- DPU: como DAP, mas o vendedor também descarrega. É a única regra em que o vendedor tem de descarregar no destino.\n- DDP: como DAP, mas o vendedor também trata do desalfandegamento de importação e paga os direitos e impostos de importação.\n\nApenas FAS, FOB, CFR e CIF estão limitadas ao transporte marítimo e por vias navegáveis interiores. As outras sete funcionam para qualquer modo de transporte, incluindo o transporte multimodal em contentor.\n\n::: quiz\n? Compra arroz CFR Luanda. O navio afunda-se a meio da viagem. Quem suporta a perda da mercadoria?\n- O vendedor, porque pagou o frete até Luanda || Nas regras C, pagar o frete não significa suportar o risco.\n* O comprador, porque o risco passou quando o arroz foi carregado a bordo || Em CFR, o risco passa a bordo no porto de carregamento, por isso o comprador precisa de seguro.\n- A companhia de navegação, sempre e na totalidade || A responsabilidade do transportador é limitada e depende do contrato de transporte.\n:::\n\n## 2. Contentores: porque é que FOB e CIF estão muitas vezes errados\n\nFOB, CFR e CIF foram concebidos para mercadoria carregada por cima da amurada do navio, como arroz ensacado ou aço carregado por grua. Um contentor é diferente. O vendedor entrega-o ao terminal dias antes do carregamento. Em FOB, o risco só passa quando o contentor está a bordo, mas o vendedor perdeu o controlo sobre ele dias antes.\n\nA ICC recomenda FCA em vez de FOB, e CPT ou CIP em vez de CFR ou CIF, para a carga contentorizada. Em FCA, o risco passa quando o vendedor entrega o contentor ao transportador no terminal ou nas suas próprias instalações, o que corresponde ao que realmente acontece.\n\nOs Incoterms 2020 acrescentaram também uma opção em FCA: as partes podem acordar que o comprador instrua o seu transportador a emitir ao vendedor um conhecimento de embarque a bordo (on-board bill of lading). Isto ajuda nas cartas de crédito.\n\n::: tip | Seguro em CIF e CIP\nO CIF exige apenas a cobertura mínima, as Institute Cargo Clauses (C). O CIP exige uma cobertura mais ampla, as Institute Cargo Clauses (A). Em ambos, o valor seguro mínimo é o preço do contrato mais 10%.\n:::\n\n::: quiz\n? Um fornecedor na China propõe 20 contentores de mosaicos \"FOB Shanghai\". Que regra corresponde melhor à forma como os contentores são entregues?\n- EXW fábrica em Shanghai || O EXW coloca o desalfandegamento de exportação a seu cargo, o que é mais difícil, e não melhor.\n- CFR Luanda || O CFR continua a ser uma regra exclusivamente marítima, com o risco a passar a bordo.\n* FCA terminal de contentores designado em Shanghai, Incoterms 2020 || O FCA transfere o risco quando o contentor é entregue ao transportador, o que corresponde à prática.\n:::\n\n## 3. Escolher uma regra enquanto importador angolano\n\nSiga estes passos antes de assinar:\n\n::: slides\nSLIDE Passo 1: Verificar a carga | Contentores: usar FCA, CPT ou CIP; Granel ou carga fracionada carregada por grua: FOB, CFR ou CIF podem ser adequados | Adeque a regra ao modo de transporte\nSLIDE Passo 2: Decidir quem controla o frete | Regras F: escolhe o transitário e a tarifa de frete; Regras C: o vendedor escolhe e pode acrescentar uma margem | Controlar o frete dá-lhe visibilidade e poder de escolha\nSLIDE Passo 3: Verificar os direitos aduaneiros | Evitar EXW se não puder tratar do desalfandegamento de exportação no estrangeiro; Evitar DDP, porque o vendedor teria de tratar do desalfandegamento de importação e pagar impostos em Angola | Cada parte deve tratar das formalidades aduaneiras no seu próprio país\n:::\n\n## Exemplo prático: comprar açúcar e aço para um distribuidor de Luanda\n\nUm distribuidor de Luanda importa açúcar ensacado em contentores e varões de aço como carga fracionada (break-bulk). O comprador, o Jorge, recebeu cotações \"FOB Santos\" para ambos.\n\nPara os contentores de açúcar, o Jorge alterou o termo para FCA terminal de contentores de Santos, Incoterms 2020, com o seu próprio transitário. Como a carta de crédito do banco exigia um conhecimento de embarque a bordo, usou a opção de conhecimento de embarque a bordo do FCA. Para o aço, carregado por grua, FOB Santos continuou a ser adequado. Para ambos, contratou um seguro de carga nos termos das Institute Cargo Clauses (A), a 110% do valor da fatura.\n\n::: case | O fornecedor insiste em DDP Luanda\nUm novo fornecedor de equipamento de cozinha propõe \"DDP armazém em Luanda\", para que o Jorge \"não tenha nada a fazer\". O fornecedor não tem empresa nem registo fiscal em Angola.\n? O que deve o Jorge fazer?\n* Propor DAP armazém em Luanda e deixar que o seu próprio despachante trate do desalfandegamento de importação || Em DAP, o vendedor entrega à porta, mas o desalfandegamento de importação fica com o importador registado, que o pode fazer.\n- Aceitar DDP, porque é o mais fácil para o comprador || Um vendedor estrangeiro sem registo normalmente não consegue tratar do desalfandegamento de importação em Angola, pelo que a mercadoria pode ficar retida.\n- Mudar para EXW para poupar dinheiro || O EXW passa para o Jorge o desalfandegamento de exportação no estrangeiro, que é o problema oposto.\n:::\n\n## Ferramenta: lista de verificação para a escolha do Incoterm\n\n- A carga é contentorizada? Se sim, use FCA, CPT ou CIP, e não FOB, CFR ou CIF.\n- O vendedor pode tratar do desalfandegamento de exportação no seu país? (Se não, evite EXW.)\n- Podemos tratar nós próprios do desalfandegamento de importação em Angola? (Se sim, evite DDP.)\n- Quem faz o seguro, com que Institute Cargo Clauses e por que valor?\n- O local designado é exato (terminal, porto ou endereço completo)?\n- Está escrito \"Incoterms 2020\" junto à regra?\n\n## Erros comuns\n\n- Usar FOB ou CIF para contentores por hábito.\n- Pensar que, em CIF, o vendedor suporta o risco por pagar o frete.\n- Usar EXW ou DDP em operações internacionais em que uma das partes não consegue tratar das formalidades aduaneiras.\n- Escrever apenas \"FOB China\" ou \"CIF Angola\", sem um local designado exato.\n\n## Autoavaliação\n\n1. Em que grupo de regras o risco passa num local diferente daquele onde termina a obrigação de custo do vendedor? (Resposta: no grupo C: CPT, CIP, CFR e CIF.)\n2. Que regra recomenda a ICC em vez de FOB para contentores? (Resposta: FCA.)\n3. Que seguro exige o CIP? (Resposta: Institute Cargo Clauses (A), por pelo menos 110% do preço do contrato.)\n\n## Trabalho prático\n\nPegue nas suas últimas cinco ordens de compra. Para cada uma, escreva a regra Incoterms, o local designado e o tipo de carga. Assinale as que tenham uma regra inadequada à carga ou que estejam escritas sem um local exato e proponha a redação correta.\n\n## Resumo\n\n- Os grupos E, F, C e D mostram quem paga o transporte principal e onde passa o risco.\n- As regras C têm dois pontos críticos, por isso o importador suporta o risco do trânsito.\n- Para contentores, use FCA, CPT ou CIP e escreva sempre a regra, um local exato e \"Incoterms 2020\".",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- comparar o pagamento antecipado, a cobrança documentária, a carta de crédito e a conta aberta em função do risco para o comprador e para o vendedor;\n- explicar as etapas de uma cobrança documentária ao abrigo das URC 522;\n- explicar como funciona uma carta de crédito ao abrigo das UCP 600 e por que razão surgem discrepâncias;\n- escolher um meio de pagamento adequado para um determinado fornecedor e encomenda.\n\n## Termos-chave\n\n::: terms\nPagamento antecipado (advance payment): o comprador paga antes de a mercadoria ser expedida\nConta aberta (open account): o vendedor expede e o comprador paga mais tarde, normalmente 30 a 90 dias após a fatura ou o embarque\nCobrança documentária (documentary collection): os bancos entregam os documentos de embarque ao comprador contra pagamento ou aceite, segundo as URC 522 da ICC\nCarta de crédito (letter of credit): o compromisso de um banco de pagar ao vendedor quando este apresentar documentos conformes com o crédito, normalmente ao abrigo das UCP 600 da ICC\nApresentação conforme (complying presentation): documentos que correspondem aos termos do crédito, às UCP 600 e à prática bancária internacional padrão\nDiscrepância (discrepancy): uma diferença entre os documentos apresentados e os termos do crédito\n:::\n\n## 1. A escada do risco de pagamento\n\nCada meio de pagamento reparte dois riscos: o risco do vendedor de expedir e não receber, e o risco do comprador de pagar e não receber a mercadoria correta.\n\n::: diagram steps | Escada do risco de pagamento, do mais seguro para o vendedor ao mais seguro para o comprador\nPagamento antecipado: o vendedor está totalmente seguro, o comprador suporta todo o risco\nCarta de crédito: um banco promete o pagamento contra documentos conformes\nCobrança documentária: os bancos controlam os documentos, mas não prometem o pagamento\nConta aberta: o comprador está totalmente seguro, o vendedor suporta todo o risco\n:::\n\nO pagamento antecipado é comum com fornecedores novos, mas o importador fica totalmente dependente da honestidade do fornecedor. Reduza o risco com um adiantamento parcial, verificações ao fornecedor ou uma garantia de adiantamento emitida pelo banco do fornecedor.\n\nA conta aberta é barata e simples, mas os fornecedores só a oferecem após anos de confiança ou com seguro de crédito.\n\n## 2. Cobrança documentária (URC 522)\n\nNuma cobrança documentária, o vendedor expede a mercadoria e entrega os documentos ao seu banco (o banco remetente). Esse banco envia-os ao banco do comprador (o banco cobrador) com instruções:\n\n- D/P, documentos contra pagamento: o comprador paga e recebe os documentos, incluindo o conhecimento de embarque necessário para levantar a mercadoria.\n- D/A, documentos contra aceite: o comprador aceita uma letra de câmbio, comprometendo-se a pagar numa data posterior, e recebe já os documentos.\n\nOs bancos seguem as instruções, mas não verificam se a mercadoria está correta nem garantem o pagamento. Se o comprador recusar, a mercadoria do vendedor fica parada num porto estrangeiro. Para o importador, é mais barata do que uma carta de crédito, mas os fundos têm de estar disponíveis quando os documentos chegam.\n\n::: quiz\n? Numa cobrança D/P, quando é que o importador recebe o original do conhecimento de embarque?\n- Quando o navio zarpa || Os documentos passam primeiro pelos bancos.\n* Quando paga ao banco cobrador || D/P significa que os documentos são libertados contra pagamento.\n- Quando assina uma letra de câmbio para pagamento a 60 dias || Isso descreve o D/A, e não o D/P.\n:::\n\n## 3. Cartas de crédito ao abrigo das UCP 600\n\nUma carta de crédito (LC) transfere a promessa de pagamento do comprador para um banco. A maioria das LCs indica que está sujeita às UCP 600, as Regras e Usos Uniformes relativos aos Créditos Documentários da ICC, revisão de 2007. Regras essenciais que todos os importadores devem conhecer:\n\n- Um crédito é irrevogável, mesmo que não o diga.\n- Os bancos lidam com documentos, e não com mercadorias. Se os documentos estiverem conformes, o banco paga, mesmo que a mercadoria seja de má qualidade.\n- O banco que examina os documentos dispõe de um máximo de cinco dias úteis bancários após a apresentação para decidir se os documentos estão conformes.\n- Salvo disposição em contrário no crédito, os documentos de transporte originais têm de ser apresentados no prazo de 21 dias de calendário após o embarque e sempre antes de o crédito expirar.\n- Uma LC confirmada acrescenta a promessa de um segundo banco, normalmente no país do vendedor.\n\n::: slides\nSLIDE Passo 1: Pedir | O importador (ordenante) pede ao seu banco que emita o crédito; Indica os documentos, as datas, a regra Incoterms e o montante | Escreva apenas o que realmente precisa\nSLIDE Passo 2: Emitir e notificar | O banco emitente emite o crédito; Um banco notificador no país do vendedor transmite-o ao vendedor (beneficiário) | O vendedor verifica se consegue cumprir\nSLIDE Passo 3: Expedir e apresentar | O vendedor expede a mercadoria e prepara os documentos; Apresenta-os ao banco designado dentro dos prazos | A data de embarque e a data de apresentação contam\nSLIDE Passo 4: Examinar e pagar | Os bancos verificam os documentos face ao crédito; Os documentos conformes são pagos; Os documentos com discrepâncias podem ser recusados ou aceites mediante dispensa do ordenante | Até 5 dias úteis bancários para o exame\nSLIDE Passo 5: Libertar | O banco emitente entrega os documentos ao importador; O importador paga ou liquida com o seu banco; O despachante usa o conhecimento de embarque para iniciar o desalfandegamento | Os documentos desbloqueiam a mercadoria\n:::\n\nTorne uma LC fácil de cumprir: peça apenas documentos que o fornecedor consiga produzir, defina datas realistas e copie a descrição da mercadoria a partir da proforma. Cada condição adicional é uma possível discrepância.\n\n::: quiz\n? A mercadoria é embarcada a 1 de março. O crédito é omisso quanto ao prazo de apresentação e expira a 30 de abril. Qual é a data-limite normal de apresentação?\n- 30 de abril || A data de expiração do crédito é um limite, mas a regra dos 21 dias aplica-se primeiro.\n* 22 de março || As UCP 600 fixam, por defeito, 21 dias de calendário após o embarque, e esta data é anterior à expiração.\n- 6 de março || Cinco dias úteis bancários é o prazo de exame, e não o prazo de apresentação.\n:::\n\n## Exemplo prático: um importador alimentar em Luanda escolhe as condições de pagamento\n\nUm importador alimentar em Luanda compra peixe enlatado a dois fornecedores. O fornecedor A trabalha com a empresa há seis anos. O fornecedor B é novo e quer 100% de pagamento antecipado numa primeira encomenda de USD 180.000.\n\nA gestora de importações, a Ana, propôs ao fornecedor B uma LC confirmada, sujeita às UCP 600, exigindo fatura comercial, lista de embalagem, jogo completo de conhecimentos de embarque limpos a bordo, certificado de origem e certificado sanitário. Pediu uma janela de embarque de seis semanas e um prazo de apresentação de 21 dias. Para o fornecedor A, a Ana passou da LC para a cobrança D/P, o que reduziu os encargos bancários e manteve o controlo dos documentos. Planeou propor a conta aberta após mais um ano de bom desempenho.\n\n::: case | Uma discrepância nos documentos do fornecedor B\nO fornecedor B apresenta os documentos no 18.º dia após o embarque. O banco verifica que a fatura diz \"sardinhas enlatadas em óleo\", enquanto o crédito diz \"sardinhas enlatadas em óleo vegetal\". Todos os outros documentos estão conformes e a mercadoria é necessária para uma promoção.\n? O que deve a Ana fazer?\n- Pedir ao banco que pague mesmo assim, sem qualquer formalidade || Os bancos não pagam documentos com discrepâncias sem a dispensa do ordenante.\n- Recusar os documentos para renegociar o preço || Usar uma discrepância menor para baixar o preço prejudica a confiança e atrasa a mercadoria.\n* Verificar a descrição da mercadoria com o fornecedor e, se a mercadoria estiver correta, dar ao banco uma dispensa (waiver) || Uma dispensa permite ao banco aceitar os documentos quando o ordenante concorda que a diferença é aceitável.\n- Cancelar o crédito e pagar em conta aberta || Um crédito irrevogável não pode ser cancelado sem o acordo de todas as partes.\n:::\n\n## Ferramenta: lista de verificação para a escolha do meio de pagamento\n\n- Há quanto tempo trabalhamos com este fornecedor e com que historial?\n- Qual é o valor da encomenda em comparação com o nosso limite de risco?\n- Qual é o risco do país e do banco do lado do fornecedor?\n- De que documentos precisamos para desalfandegar e vender a mercadoria?\n- Quando estará disponível a moeda estrangeira para o pagamento?\n- Qual é o próximo passo para condições mais favoráveis se o desempenho for bom?\n\n## Erros comuns\n\n- Pagar 100% antecipadamente a um fornecedor novo sem verificações.\n- Redigir uma LC com condições que o fornecedor não consegue cumprir.\n- Acreditar que uma LC protege contra mercadoria de má qualidade.\n- Não ter os fundos disponíveis quando chegam os documentos da cobrança.\n\n## Autoavaliação\n\n1. Que meio de pagamento implica mais risco para o importador? (Resposta: o pagamento antecipado.)\n2. Ao abrigo das UCP 600, os bancos verificam a mercadoria ou os documentos? (Resposta: apenas os documentos.)\n3. Qual é a diferença entre D/P e D/A? (Resposta: o D/P liberta os documentos contra pagamento, o D/A contra o aceite de uma letra de câmbio.)\n\n## Trabalho prático\n\nEnumere os seus cinco maiores fornecedores e o meio de pagamento usado com cada um. Para um deles, proponha uma mudança de meio de pagamento ou uma melhoria nos documentos exigidos, com uma frase a explicar a vantagem.\n\n## Resumo\n\n- Os meios de pagamento transferem o risco entre o comprador e o vendedor ao longo de uma escada.\n- As cobranças documentárias controlam os documentos, mas não dão nenhuma garantia bancária.\n- Ao abrigo das UCP 600, os bancos pagam contra documentos conformes, por isso créditos e documentos precisos são essenciais.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- verificar se uma fatura comercial e uma lista de embalagem contêm os dados de que a alfândega precisa;\n- explicar os principais tipos de conhecimento de embarque e escolher o adequado ao seu meio de pagamento;\n- explicar a finalidade do certificado de origem, do certificado de seguro e da inspeção pré-embarque;\n- preparar, com o seu despachante, o conjunto de documentos exigido para uma importação para Angola.\n\n## Termos-chave\n\n::: terms\nFatura comercial (commercial invoice): a fatura do vendedor relativa à mercadoria e a principal base para o valor aduaneiro\nLista de embalagem (packing list): uma lista detalhada dos volumes, conteúdos, marcas, pesos e volumetria\nConhecimento de embarque (bill of lading): o recibo da mercadoria emitido pelo transportador, prova do contrato de transporte e, na sua forma negociável, título representativo da mercadoria\nCódigo SH (HS code): o código do Sistema Harmonizado que classifica as mercadorias para efeitos das pautas aduaneiras\nCertificado de origem (certificate of origin): um documento que indica o país onde a mercadoria foi produzida\nInspeção pré-embarque (pre-shipment inspection): uma verificação independente da quantidade, da qualidade e, por vezes, do preço antes de a mercadoria ser carregada\n:::\n\n## 1. Fatura comercial e lista de embalagem\n\nA alfândega usa a fatura comercial para identificar a mercadoria e calcular o seu valor. Uma boa fatura indica: nomes e endereços do vendedor e do comprador, número e data da fatura, descrição exata da mercadoria, código SH, quantidade e unidade, preço unitário, valor total, moeda, regra Incoterms e local designado, país de origem e condições de pagamento. Descrições vagas dão origem a pedidos de esclarecimento e a atrasos.\n\nA lista de embalagem indica o número e o tipo de volumes, as marcas e os números, o conteúdo de cada volume, os pesos líquido e bruto e a volumetria.\n\n::: tip | A concordância dos três documentos\nAntes de mais nada, compare a fatura, a lista de embalagem e o conhecimento de embarque. O destinatário, a descrição, o número de volumes e o peso bruto têm de coincidir nos três.\n:::\n\n## 2. Tipos de conhecimento de embarque\n\nO conhecimento de embarque (B/L) é o documento de transporte mais importante. Aprenda a identificar o seu tipo:\n\n- B/L à ordem (\"à ordem\" ou \"à ordem de um banco\"): negociável, transmitido por endosso. É usado com cartas de crédito e cobranças, porque quem detém o original endossado controla a mercadoria.\n- B/L nominativo (straight B/L): indica um destinatário e não é transmissível.\n- B/L embarcado a bordo (shipped on board B/L): confirma que a mercadoria está no navio. As cartas de crédito normalmente exigem este tipo.\n- B/L recebido para embarque (received for shipment B/L): confirma apenas que o transportador recebeu a mercadoria. Passa a ser \"a bordo\" quando o transportador acrescenta uma anotação datada de embarque a bordo.\n- B/L limpo (clean B/L): sem reservas sobre danos na mercadoria ou na embalagem. Um B/L com reservas (claused B/L), com anotações como \"duas paletes partidas\", é normalmente recusado pelos bancos.\n- B/L master e B/L house: a companhia de navegação emite o B/L master ao transitário. O transitário emite um B/L house ao carregador. Tem de saber que documento vai libertar o seu contentor em Luanda.\n\nOs originais vêm normalmente num jogo de três. Se pagar antecipadamente, um telex release (originais entregues no carregamento) ou uma carta de porte marítimo (sea waybill) evita a espera pelos documentos em papel.\n\n::: quiz\n? Paga por carta de crédito. Que conhecimento de embarque deve o crédito normalmente exigir?\n- Um conhecimento de embarque recebido para embarque, sem anotação || Os bancos normalmente exigem a prova de que a mercadoria está a bordo.\n* Um conhecimento de embarque à ordem, limpo, embarcado a bordo, jogo completo || Isto dá ao banco o controlo da mercadoria e a prova do carregamento.\n- Uma carta de porte marítimo || Uma carta de porte marítimo não é um título representativo da mercadoria, por isso o banco não tem qualquer garantia.\n:::\n\n## 3. Certificados, seguro e inspeção\n\n- Certificado de origem: indica onde a mercadoria foi produzida. É normalmente emitido por uma câmara de comércio no país de exportação.\n- Certificado de seguro: comprova a cobertura do seguro de carga, as suas cláusulas e o valor seguro.\n- Certificados sanitários ou fitossanitários: emitidos pelas autoridades do país de exportação para alimentos, plantas e produtos de origem animal.\n- Massa bruta verificada SOLAS (VGM): o peso verificado de um contentor carregado, exigido antes do carregamento ao abrigo da convenção SOLAS.\n- Inspeção pré-embarque (PSI): uma empresa de inspeção verifica a quantidade, a qualidade e a embalagem antes do carregamento e emite um relatório ou um certificado.\n\n## 4. O conjunto de documentos de importação em Angola\n\nA lista seguinte baseia-se no Angola Country Commercial Guide da U.S. International Trade Administration. As regras mudam, por isso confirme sempre a lista em vigor com o seu despachante oficial para cada produto.\n\n::: slides\nSLIDE Registos e licenças | Importador registado no Ministério da Indústria e Comércio para cada categoria de produto; Licença de importação para produtos sensíveis, como alimentos, dispositivos médicos, produtos farmacêuticos e fatores de produção agrícola | Verifique antes de encomendar, e não depois do embarque\nSLIDE Documentos aduaneiros | Documento Único (DU), a declaração aduaneira de importação; Declaração de Valor Aduaneiro; Fatura comercial e lista de embalagem | Preparados e submetidos por um despachante aprovado pelo Governo\nSLIDE Documentos de transporte | Certificado de embarque emitido pela ARC (antigo CNCA) através do agente autorizado no país de exportação; Conhecimento de embarque; Certificado SOLAS; Recibos de manuseamento no terminal | O certificado de embarque tem de ser tratado na origem\nSLIDE Controlos à chegada | Inspeção pré-embarque deixou de ser obrigatória (Decreto Presidencial 63/13); Uma inspeção voluntária pode favorecer o desalfandegamento pelo canal verde; Importações de alimentos e produtos farmacêuticos testadas no porto (Decreto Presidencial 140/16) | Preveja tempo para as análises laboratoriais\n:::\n\n::: diagram steps | Constituir o conjunto de documentos\nAntes da encomenda: confirmar com o despachante o registo, a licença e os requisitos do produto\nAntes do carregamento: tratar do certificado de embarque, dos certificados de origem e dos certificados sanitários\nDepois da partida: reunir as cópias e verificar a concordância dos três documentos\nAntes da chegada: o despachante prepara o Documento Único e a declaração de valor\nÀ chegada: inspeção, análises, pagamento dos direitos e libertação\n:::\n\n::: quiz\n? Um fornecedor está pronto para carregar, mas ninguém tratou do certificado de embarque angolano. Quando é que tem de ser tratado?\n* Na origem, através do agente autorizado no país de exportação, antes do embarque || O certificado de embarque é emitido na origem para os envios com destino aos portos angolanos.\n- Depois da chegada a Luanda, pelo terminal || É um documento de origem, e não um documento emitido à chegada.\n- Só se a alfândega selecionar o contentor para inspeção || É exigido para os envios com destino aos portos angolanos, e não apenas para os inspecionados.\n:::\n\n## Exemplo prático: frango congelado a chegar a Luanda\n\nUm distribuidor alimentar em Luanda importa dois contentores frigoríficos (reefers) de frango congelado. O coordenador, o Mateus, verifica os documentos antes da chegada. A fatura indica 2.400 caixas, mas a lista de embalagem indica 2.380. O certificado sanitário está no nome correto e o certificado de embarque já foi emitido.\n\nO Mateus pede ao fornecedor uma lista de embalagem corrigida antes de o despachante submeter o Documento Único. O despachante avisa também que o produto será testado no porto, por isso o Mateus pede à companhia de navegação tempo livre adicional e reserva o fornecimento de energia para os contentores frigoríficos.\n\n::: case | O documento corrigido não chegou\nDois dias antes da chegada, o fornecedor ainda não enviou a lista de embalagem corrigida. O despachante pergunta se deve submeter a declaração com os documentos tal como estão.\n? O que deve o Mateus fazer?\n- Submeter com a divergência e explicar mais tarde || Uma divergência pode provocar pedidos de esclarecimento, inspeções ou penalizações.\n- Alterar ele próprio a lista de embalagem para indicar 2.400 caixas || Alterar um documento do fornecedor nunca é aceitável.\n* Ligar ao fornecedor, confirmar a quantidade realmente carregada e obter o documento corrigido antes de submeter || A alfândega precisa de documentos coerentes entre si e com a mercadoria.\n- Pedir ao banco que corrija o documento || Os bancos não corrigem documentos comerciais.\n:::\n\n## Ferramenta: modelo de verificação de documentos\n\n- Fatura: nomes, endereços, descrição, código SH, quantidade, preço unitário, total, moeda, regra Incoterms, origem.\n- Lista de embalagem: volumes, marcas, pesos líquido e bruto, volumetria, em concordância com a fatura.\n- Conhecimento de embarque: tipo, destinatário, parte a notificar (notify party), portos, números do contentor e do selo, data de embarque a bordo, limpo.\n- Certificados: de origem, sanitário ou fitossanitário, de seguro, conforme exigido.\n- Angola: registo, licença, certificado de embarque e lista de documentos do despachante confirmados.\n\n## Erros comuns\n\n- Descrições vagas da mercadoria na fatura.\n- Aceitar um tipo de conhecimento de embarque que não corresponde ao meio de pagamento.\n- Esquecer o certificado de embarque até a mercadoria estar pronta.\n\n## Autoavaliação\n\n1. Que tipo de conhecimento de embarque é negociável por endosso? (Resposta: um conhecimento de embarque à ordem.)\n2. O que mostra um conhecimento de embarque com reservas? (Resposta: anotações sobre danos na mercadoria ou na embalagem.)\n3. A inspeção pré-embarque é obrigatória para as importações para Angola, segundo o guia comercial aqui utilizado? (Resposta: não, mas pode favorecer um desalfandegamento mais rápido ou ser exigida por uma carta de crédito.)\n\n## Trabalho prático\n\nEscolha um processo de importação recente. Use o modelo de verificação de documentos para o rever e enumere as divergências ou os elementos em falta. Discuta a lista com o seu despachante e acorde a lista de documentos padrão para esse produto.\n\n## Resumo\n\n- A fatura, a lista de embalagem e o conhecimento de embarque têm de coincidir entre si.\n- O tipo de conhecimento de embarque tem de ser adequado ao seu meio de pagamento.\n- O conjunto de documentos angolano inclui o registo, as licenças, o Documento Único, a declaração de valor e o certificado de embarque, por isso confirme-o com o seu despachante antes de encomendar.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- enumerar todos os elementos de custo que compõem o custo de importação;\n- calcular o seguro, o valor CIF e os direitos com base em taxas dadas;\n- imputar os custos de um envio aos produtos e convertê-los em kwanzas;\n- usar o custo de importação e um multiplicador do custo de importação para verificar preços e margens.\n\n## Termos-chave\n\n::: terms\nCusto de importação na chegada (landed cost): o custo total de colocar a mercadoria no seu armazém, pronta para venda\nValor FOB (FOB value): o preço da mercadoria carregada a bordo no porto de carregamento\nValor CIF (CIF value): custo, seguro e frete até ao porto de destino, muitas vezes usado como base do valor aduaneiro\nDireito aduaneiro (customs duty): um imposto sobre a mercadoria importada, fixado pela pauta para cada código SH\nImposto recuperável (recoverable tax): um imposto, como o IVA na importação para uma empresa registada, que pode ser deduzido ao imposto devido e não é um custo do produto\nMultiplicador do custo de importação (landed cost multiplier): o custo de importação a dividir pelo valor FOB\n:::\n\n## 1. A fórmula do custo de importação\n\nMuitos importadores fixam os preços dos produtos com base na fatura do fornecedor mais uma percentagem aproximada. Isso esconde prejuízos. O custo de importação soma todos os custos até a mercadoria estar no seu armazém:\n\n::: diagram steps | Construir o custo de importação\nPreço do produto: o valor FOB (ou FCA) da fatura\nFrete: frete marítimo até ao porto de destino\nSeguro: prémio do seguro de carga\nDireitos e impostos: direito aduaneiro e quaisquer impostos não recuperáveis\nPorto e desalfandegamento: manuseamento no terminal, honorários do despachante, certificados e documentos\nTransporte interno: do porto ao armazém e devolução do contentor vazio\nFinanciamento e câmbio: encargos bancários, juros sobre os fundos e diferenças cambiais\n:::\n\nSe comprar em CIF ou CFR, o frete já está incluído no preço, mas continua a pagar os encargos no destino. Se comprar em EXW, acrescente os custos na origem, como o carregamento e o desalfandegamento de exportação.\n\nO seguro é normalmente calculado sobre 110% do valor CIF. Um método simples é: prémio = 1,1 x (FOB + frete) x taxa de seguro.\n\n::: quiz\n? O FOB é de USD 20.000, o frete de USD 2.000 e a taxa de seguro de 0,5%. Qual é o prémio aproximado?\n- USD 100 || Isto usa apenas o valor FOB e deixa de fora os 110%.\n* USD 121 || 1,1 x 22.000 x 0,005 = USD 121.\n- USD 110 || Isto deixa de fora o frete.\n:::\n\n## 2. Direitos e impostos\n\nO direito aduaneiro depende do código SH e da pauta, por isso uma classificação correta é importante. Em muitos países, incluindo Angola, os direitos são geralmente calculados sobre um valor aduaneiro de base CIF, mas confirme sempre a base e as taxas com o seu despachante. O IVA na importação incide normalmente sobre o valor aduaneiro mais o direito. Se a sua empresa estiver registada e puder recuperar o IVA como imposto dedutível, trata-se de um custo de tesouraria e não de uma parte do custo de importação. Se não o puder recuperar, acrescente-o ao custo de importação.\n\nAs taxas usadas nesta lição (10% de direitos e 14% de IVA) são exemplos apenas para praticar. Não as utilize em decisões reais sem verificar a pauta e as regras fiscais em vigor.\n\n::: tip | Peça uma estimativa antes do desalfandegamento\nAntes de encomendar um produto novo, peça ao seu despachante uma estimativa escrita dos direitos, impostos e taxas para o código SH. Isto evita surpresas depois de a mercadoria chegar.\n:::\n\n## 3. Imputar custos e converter em kwanzas\n\nQuando um contentor tem vários produtos, reparta os custos de forma justa:\n\n- Por valor: o direito é normalmente calculado sobre o valor, por isso impute-o por valor.\n- Por peso ou volume: o frete, o manuseamento e o transporte rodoviário dependem do peso ou do espaço.\n- Por quantidade: se todos os artigos forem semelhantes, divida pelas unidades.\n\nDepois, converta em kwanzas à taxa de câmbio que espera pagar, e não à taxa da data da encomenda. Teste o resultado com o kwanza 5% mais fraco. Se a margem desaparecer, renegoceie ou aumente os preços antes de a mercadoria chegar.\n\n## Exemplo prático: polpa de tomate para um grossista de Luanda\n\nUm grossista alimentar em Luanda importa dois contentores de 20 pés de polpa de tomate, num total de 3.200 caixas. Todas as taxas abaixo são exemplos.\n\n::: slides\nSLIDE Passo 1: Valor CIF | Preço FOB USD 48.000; Frete 2 x 2.100 = USD 4.200; Seguro 1,1 x 52.200 x 0,3% = USD 172,26; CIF = USD 52.372,26 | Neste exemplo, o CIF é a base do direito\nSLIDE Passo 2: Direito e IVA | Direito à taxa de exemplo de 10% do CIF = USD 5.237,23; IVA na importação à taxa de exemplo de 14% de (CIF + direito) = USD 8.065,33; A empresa recupera este IVA, por isso fica excluído do custo de importação | O IVA recuperável é tesouraria, não custo\nSLIDE Passo 3: Porto, desalfandegamento e entrega | Manuseamento no terminal 2 x 450 = USD 900; Honorários do despachante USD 600; Certificados e documentos USD 300; Transporte rodoviário até Viana 2 x 350 = USD 700; Encargos bancários USD 400 | Os custos no destino somam USD 2.900\nSLIDE Passo 4: Total e custo unitário | Custo total de importação = USD 60.509,49; Por caixa = 60.509,49 / 3.200 = USD 18,91; A uma taxa de exemplo de 920 Kz por USD = 17.396 Kz por caixa | Fixe o preço a partir de 17.396 Kz, e não a partir da fatura\nSLIDE Passo 5: Multiplicador e teste cambial | Multiplicador = 60.509,49 / 48.000 = 1,26; Se o kwanza enfraquecer 5%, o custo por caixa sobe para cerca de 18.266 Kz | Verifique a margem com as duas taxas\n:::\n\nA equipa comercial tinha planeado vender a 19.000 Kz por caixa, com base no preço da fatura mais uma margem padrão. Com o verdadeiro custo de importação, a margem era de apenas cerca de 8,4% à taxa prevista e de cerca de 3,9% se o kwanza enfraquecesse. A equipa aumentou o preço e renegociou o frete para a encomenda seguinte.\n\n::: case | Uma cotação de fornecedor mais barata\nO comprador, o Rui, recebe uma nova cotação de polpa de tomate a FOB USD 46.000, a partir de um porto com um frete de USD 3.100 por contentor. O fornecedor atual está a FOB USD 48.000, com um frete de USD 2.100 por contentor. Os outros custos são iguais.\n? O que deve o Rui concluir?\n- A nova cotação poupa USD 2.000 e deve ser aceite || Isto compara apenas os preços FOB e ignora o frete.\n* A nova cotação custa cerca de USD 52.200 antes do seguro, o mesmo que agora, por isso não há poupança real || 46.000 + 6.200 = 52.200, igual a 48.000 + 4.200, e o direito sobre o CIF será praticamente o mesmo.\n- A nova cotação é sempre pior porque o frete é mais alto || Um frete mais alto pode ser compensado por um preço mais baixo, por isso é preciso comparar os totais.\n- Não é possível decidir sem o preço de venda || A comparação do custo de importação não depende do preço de venda.\n:::\n\n::: quiz\n? O custo total de importação é de USD 33.000 e o valor FOB é de USD 25.000. Qual é o multiplicador do custo de importação?\n- 0,76 || Isto divide o FOB pelo custo de importação.\n- 1,24 || Verifique a divisão: 33.000 / 25.000.\n* 1,32 || 33.000 / 25.000 = 1,32.\n:::\n\n## Ferramenta: modelo de cálculo do custo de importação\n\n- Produto: valor FOB ou FCA (USD) e quantidade.\n- Custos na origem, se comprar em EXW (USD).\n- Frete (USD).\n- Seguro: 1,1 x (FOB + frete) x taxa.\n- Valor CIF.\n- Direito: CIF x taxa do direito (confirmar com o despachante).\n- Impostos não recuperáveis.\n- Manuseamento no terminal, despachante, certificados e documentos.\n- Transporte interno e devolução do vazio.\n- Custos bancários, financeiros e cambiais.\n- Custo total de importação, custo por unidade em USD e em Kz, multiplicador, custo em Kz com o câmbio 5% acima.\n\n## Erros comuns\n\n- Fixar preços a partir da fatura mais uma percentagem fixa.\n- Comparar cotações de fornecedores apenas pelo preço FOB.\n- Acrescentar o IVA recuperável ao custo do produto, ou deixar de fora os impostos não recuperáveis.\n- Usar a taxa de câmbio de hoje quando o pagamento será feito semanas depois.\n\n## Autoavaliação\n\n1. Que custos estão incluídos no valor CIF? (Resposta: o custo da mercadoria, o seguro e o frete até ao porto de destino.)\n2. O IVA na importação recuperável deve ser acrescentado ao custo de importação? (Resposta: não, é um custo de tesouraria recuperado como imposto dedutível.)\n3. O FOB é de USD 10.000 e o custo de importação de USD 12.800. Qual é o multiplicador? (Resposta: 1,28.)\n\n## Trabalho prático\n\nEscolha um produto importado no mês passado. Calcule o seu custo de importação por unidade com o modelo, usando as faturas reais e as notas de despesas do despachante. Compare-o com o custo usado para fixar o preço e comunique a diferença à sua chefia.\n\n## Resumo\n\n- O custo de importação inclui todos os custos, desde o preço do fornecedor até ao seu armazém.\n- Use taxas de direitos confirmadas pelo despachante e trate o IVA recuperável como tesouraria.\n- Impute os custos de forma consistente, converta à taxa prevista e teste o câmbio antes de fixar os preços.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- explicar a diferença entre sobre-estadia, detenção e armazenagem portuária;\n- calcular os encargos de sobre-estadia e de detenção a partir do tempo livre e das tarifas diárias;\n- aplicar uma rotina de prevenção de atrasos em cada importação;\n- escolher e gerir transitários e despachantes com recurso a pontuação ponderada e a KPIs.\n\n## Termos-chave\n\n::: terms\nTempo livre (free time): o número de dias durante os quais a companhia de navegação permite ao importador usar o seu contentor sem encargos\nSobre-estadia (demurrage): um encargo cobrado pela companhia de navegação quando um contentor cheio permanece no terminal depois do tempo livre\nDetenção (detention): um encargo cobrado pela companhia de navegação quando o seu contentor é mantido fora do terminal depois do tempo livre, até à devolução do vazio\nArmazenagem portuária (port storage): um encargo cobrado pelo operador do terminal pela carga mantida no seu parque depois do seu próprio período livre\nAcordo de nível de serviço (service level agreement, SLA): um acordo escrito sobre o serviço, os padrões de tempo e os KPIs que um prestador tem de cumprir\nKPI: indicador-chave de desempenho (key performance indicator), uma medida usada para acompanhar o desempenho face a uma meta\n:::\n\n## 1. Sobre-estadia, detenção e armazenagem\n\nPodem correr três relógios diferentes sobre um mesmo contentor, cobrados por partes diferentes. Muitas companhias oferecem também um tempo livre combinado, muitas vezes designado D&D (demurrage and detention).\n\n::: diagram steps | Os relógios do contentor\nDescarga: o contentor chega ao terminal e começam o tempo livre de sobre-estadia e o de armazenagem\nNo terminal: depois do tempo livre, acumulam-se a sobre-estadia (companhia) e a armazenagem (terminal)\nSaída do porto: o contentor sai do porto após o desalfandegamento e a libertação e começa o tempo livre de detenção\nNo armazém: descarga, e a detenção acumula-se depois do tempo livre\nDevolução do vazio: o contentor vazio é devolvido ao depósito e o relógio para\n:::\n\nPara calcular os encargos, conte os dias para além do tempo livre e aplique a tarifa, que normalmente aumenta por escalões. Todas as taxas deste exemplo são meramente ilustrativas.\n\nUm contentor tem 10 dias de tempo livre de sobre-estadia e sai do terminal no dia 16, pelo que tem 6 dias de sobre-estadia. A tarifa é de USD 60 por dia do dia 1 ao dia 5 e de USD 120 por dia a partir daí. Sobre-estadia = 5 x 60 + 1 x 120 = USD 420. Tem depois 7 dias de tempo livre de detenção e o vazio é devolvido ao fim de 12 dias, ou seja, 5 dias de detenção a USD 50 = USD 250. Total para um contentor: USD 670. Num envio de dez contentores, são USD 6.700, muitas vezes mais do que os honorários do despachante.\n\n::: quiz\n? Um contentor fica no terminal quatro dias para além do tempo livre porque o desalfandegamento está atrasado. Quem cobra a sobre-estadia?\n* A companhia de navegação, porque o seu contentor está retido no terminal || A sobre-estadia é o encargo da companhia pela permanência do seu contentor cheio no terminal.\n- O operador do terminal, porque a carga está no seu parque || O terminal cobra a armazenagem, que é um encargo distinto.\n- A alfândega, como penalização pelo atraso no desalfandegamento || A alfândega não cobra sobre-estadia.\n:::\n\n## 2. Prevenir e gerir atrasos\n\nA maioria dos atrasos começa antes de o navio chegar. Use esta rotina em cada envio:\n\n::: slides\nSLIDE Passo 1: Negociar na reserva | Pedir tempo livre alargado para produtos de desalfandegamento lento; Obter por escrito a tarifa da companhia; Confirmar o depósito de devolução do vazio | O tempo livre é mais barato antes do embarque\nSLIDE Passo 2: Preparar antes da chegada | Documentos completos com o despachante; Fundos e divisas prontos para os direitos e os documentos bancários; Licenças e certificados confirmados | O desalfandegamento deve começar no primeiro dia\nSLIDE Passo 3: Acompanhar diariamente | Vigiar a ETA do navio e a data de descarga; Atualizar o relógio do contentor no seu mapa de acompanhamento; Assinalar os contentores a 3 dias do fim do tempo livre | Atue antes de os encargos começarem\nSLIDE Passo 4: Escalar cedo | Se o desalfandegamento for ultrapassar o tempo livre, pedir uma prorrogação à companhia; Dar prioridade aos contentores urgentes ou perecíveis; Organizar camiões e janelas no armazém | Um pedido feito cedo tem mais probabilidade de ser aceite\nSLIDE Passo 5: Verificar as faturas e aprender | Comparar as faturas de D&D com as suas datas de saída e de devolução; Contestar os erros por escrito; Registar a causa de fundo de cada encargo | Cada encargo é uma lição para o envio seguinte\n:::\n\n::: quiz\n? Um contentor foi descarregado no armazém, mas a transportadora rodoviária não devolve o vazio há seis dias. Que encargo está agora a correr?\n- Sobre-estadia || A sobre-estadia termina quando o contentor sai do terminal.\n- Armazenagem portuária || O contentor já não está no terminal.\n* Detenção || A detenção corre desde a saída do porto até à devolução do vazio, depois do tempo livre.\n:::\n\n## 3. Escolher e gerir transitários e despachantes\n\nEscolha transitários e despachantes com base no desempenho global, e não apenas nos honorários mais baixos. Um despachante que lhe poupa três dias de sobre-estadia em dez contentores vale mais do que um pequeno desconto nos honorários. Use a pontuação ponderada: enumere os critérios, atribua a cada um um peso, num total de 100%, pontue cada prestador de 1 a 5 e multiplique.\n\nOs critérios típicos são: licença e historial de conformidade (25%), experiência com os seus produtos e com os portos de Luanda ou do Lobito (25%), comunicação e acompanhamento (20%), transparência de custos (20%) e rede e capacidade (10%). Peça referências e uma fatura de exemplo com todos os encargos.\n\n::: diagram cycle | Gerir parceiros logísticos\nAcordar: SLA com os serviços, os padrões de tempo e os KPIs\nMedir: acompanhar os KPIs em cada envio\nRever: reunião mensal com o prestador\nMelhorar: acordar ações sobre tendências e problemas recorrentes\n:::\n\nOs KPIs úteis incluem o tempo da chegada à libertação em dias, o custo de sobre-estadia e detenção por contentor, a taxa de erros documentais e a entrega pontual no armazém.\n\n## Exemplo prático: reduzir a sobre-estadia num distribuidor alimentar\n\nUm distribuidor alimentar em Luanda pagava todos os meses faturas elevadas de sobre-estadia. A gestora de logística, a Helena, criou um mapa de acompanhamento de contentores e descobriu que 60% dos dias cobrados tinham duas causas: originais dos conhecimentos de embarque atrasados e licenças de importação em falta.\n\nAcordou com as finanças pagar os documentos bancários cinco dias antes da chegada do navio e pediu aos compradores que confirmassem as licenças antes de encomendar. Pontuou também dois despachantes. O despachante A cobrava menos, mas demorava em média 12 dias da chegada à libertação. O despachante B cobrava mais, mas demorava em média 7 dias e enviava atualizações diárias. A Helena transferiu a maior parte do volume para o despachante B, com um SLA de 8 dias. No trimestre seguinte, os custos de sobre-estadia da empresa caíram acentuadamente, mais do que compensando os honorários mais altos do despachante.\n\n::: case | O tempo livre está a acabar\nA Helena vê que quatro contentores frigoríficos de peixe congelado têm dois dias de tempo livre restantes. O despachante diz que os resultados das análises vão demorar mais quatro dias.\n? O que deve a Helena fazer primeiro?\n- Esperar pelos resultados e pagar a sobre-estadia quando chegar || Esperar sem agir garante encargos adicionais.\n* Pedir hoje à companhia de navegação uma prorrogação do tempo livre, explicando o atraso das análises || Os pedidos de prorrogação feitos cedo têm mais probabilidade de ser aceites e podem poupar vários dias de encargos.\n- Pedir ao despachante que retire os contentores antes de as análises terminarem || A mercadoria não pode sair do porto antes do desalfandegamento e da libertação.\n- Mudar imediatamente de despachante || Mudar de despachante a meio do desalfandegamento cria mais atrasos.\n:::\n\n## Ferramenta: grelha de avaliação de transitários e despachantes\n\n- Licença e historial de conformidade (peso 25%): pontuação 1–5.\n- Experiência com os nossos produtos e portos (25%): pontuação 1–5.\n- Comunicação e acompanhamento (20%): pontuação 1–5.\n- Transparência de custos (20%): pontuação 1–5.\n- Rede e capacidade (10%): pontuação 1–5.\n- Total ponderado = soma de peso x pontuação.\n- KPIs para o SLA: dias da chegada à libertação, custo de D&D por contentor, taxa de erros documentais, entrega pontual.\n\n## Erros comuns\n\n- Confundir sobre-estadia, detenção e armazenagem e pagar a fatura errada.\n- Pedir prorrogações do tempo livre só depois de os encargos terem começado.\n- Escolher um despachante apenas pelos honorários mais baixos.\n- Não registar a causa de fundo de cada atraso.\n\n## Autoavaliação\n\n1. Quando começa a detenção? (Resposta: depois de o contentor sair do terminal, uma vez esgotado o tempo livre de detenção.)\n2. Um contentor está 3 dias para além do tempo livre, a USD 75 por dia. Qual é o encargo? (Resposta: USD 225.)\n3. Indique dois KPIs para um despachante. (Resposta: por exemplo, os dias da chegada à libertação e a taxa de erros documentais.)\n\n## Trabalho prático\n\nEnumere todos os contentores que recebeu no mês passado, com as datas de descarga, de saída do porto e de devolução do vazio. Calcule, para cada um, os dias para além do tempo livre e o respetivo custo. Identifique as duas principais causas de fundo e proponha uma ação para cada uma.\n\n## Resumo\n\n- A sobre-estadia, a detenção e a armazenagem são relógios distintos, cobrados por partes diferentes.\n- A maioria dos atrasos pode ser evitada com preparação antes da chegada e acompanhamento diário.\n- Escolha os parceiros com pontuação ponderada e faça a sua gestão com um SLA e KPIs."
+  ],
+  "slides": [
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Mapear as sete etapas de uma importação, da encomenda ao armazém",
+          "Saber quem faz o quê: fornecedor, transitário, companhia de navegação, despachante, banco",
+          "Calcular o prazo total de importação e um ponto de encomenda",
+          "Gerir um envio com um processo de importação e uma lista de verificação pré-chegada"
+        ],
+        "takeaway": "Conheça a cadeia completa, e não apenas a sua etapa"
+      },
+      {
+        "title": "As sete etapas",
+        "points": [
+          "Encomenda e contrato",
+          "Documentos do fornecedor",
+          "Embarque",
+          "Chegada ao porto",
+          "Desalfandegamento",
+          "Libertação no terminal",
+          "Entrega no armazém"
+        ],
+        "takeaway": "Cada etapa tem um responsável e um prazo"
+      },
+      {
+        "title": "Quem faz o quê",
+        "points": [
+          "Fornecedor: mercadoria, fatura, desalfandegamento de exportação na maioria das regras",
+          "Transitário: reserva e coordena o transporte",
+          "Companhia de navegação: transporta o contentor e emite o conhecimento de embarque",
+          "Despachante oficial (customs broker): declara a mercadoria à alfândega",
+          "Banco: movimenta o pagamento e, por vezes, os documentos"
+        ],
+        "takeaway": "Um coordenador mantém o processo coeso"
+      },
+      {
+        "title": "O processo de importação",
+        "points": [
+          "Contrato ou fatura proforma",
+          "Comprovativo de pagamento",
+          "Documentos de embarque",
+          "Licenças e certificados",
+          "Declaração aduaneira e recibos",
+          "Guias de entrega e de receção"
+        ],
+        "takeaway": "Um processo por envio, em papel ou digital"
+      },
+      {
+        "title": "Prazo de importação",
+        "points": [
+          "Some todas as etapas: produção + até ao porto + trânsito + desalfandegamento + entrega",
+          "Exemplo: 21 + 4 + 35 + 10 + 2 = 72 dias",
+          "Ponto de encomenda = procura diária x prazo de entrega + stock de segurança"
+        ],
+        "takeaway": "Planeie com prazos realistas, e não com o melhor cenário"
+      },
+      {
+        "title": "Trabalho pré-chegada",
+        "points": [
+          "Obter cópias dos documentos assim que o navio zarpa",
+          "Verificá-las face à encomenda",
+          "Enviá-las ao despachante antes da chegada",
+          "Planear o pagamento para que os originais cheguem a tempo"
+        ],
+        "takeaway": "Trate da papelada antes de o contentor chegar"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Começar o desalfandegamento só quando o navio chega",
+          "Nenhum responsável único pelo envio",
+          "Esquecer o tempo livre do contentor",
+          "Deixar a entrega no interior fora do plano"
+        ],
+        "takeaway": "Assuma o processo da encomenda ao armazém"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Explicar os quatro grupos das regras Incoterms 2020",
+          "Localizar os pontos de transferência do risco e do custo nas 11 regras",
+          "Escolher a regra certa para envios em contentor",
+          "Evitar os erros mais comuns com os Incoterms"
+        ],
+        "takeaway": "A regra decide quem suporta o risco e o custo"
+      },
+      {
+        "title": "Os quatro grupos",
+        "points": [
+          "E: EXW, o vendedor coloca a mercadoria à disposição",
+          "F: FCA, FAS, FOB, o comprador paga o transporte principal",
+          "C: CPT, CIP, CFR, CIF, o vendedor paga o transporte principal",
+          "D: DAP, DPU, DDP, o vendedor entrega no destino"
+        ],
+        "takeaway": "A letra indica quem paga o transporte principal"
+      },
+      {
+        "title": "Risco e custo",
+        "points": [
+          "Regras E, F e D: o risco e o custo passam no mesmo local",
+          "Regras C: o risco passa no embarque, o custo passa no destino",
+          "As regras C têm dois pontos críticos"
+        ],
+        "takeaway": "Em CIF, a mercadoria viaja por conta e risco do comprador"
+      },
+      {
+        "title": "Contentores",
+        "points": [
+          "FAS, FOB, CFR e CIF servem apenas para transporte marítimo e por vias navegáveis interiores",
+          "Os contentores são entregues no terminal, não a bordo",
+          "Use antes FCA, CPT ou CIP"
+        ],
+        "takeaway": "O FOB para contentores cria uma lacuna de risco"
+      },
+      {
+        "title": "Níveis de seguro",
+        "points": [
+          "CIF: cobertura mínima, Institute Cargo Clauses (C)",
+          "CIP: cobertura mais ampla, Institute Cargo Clauses (A)",
+          "Valor seguro mínimo de 110% do preço do contrato"
+        ],
+        "takeaway": "Verifique a cobertura ou contrate o seu próprio seguro"
+      },
+      {
+        "title": "As armadilhas do EXW e do DDP",
+        "points": [
+          "EXW: o comprador tem de tratar do desalfandegamento de exportação no país do vendedor",
+          "DDP: o vendedor tem de tratar do desalfandegamento de importação e pagar impostos em Angola",
+          "Ambos raramente funcionam para um importador angolano"
+        ],
+        "takeaway": "Use FCA em vez de EXW e DAP em vez de DDP"
+      },
+      {
+        "title": "Escrever a regra",
+        "points": [
+          "Regra + local designado + Incoterms 2020",
+          "Exemplo: FCA Container Yard Ningbo, Incoterms 2020",
+          "Torne o local o mais exato possível"
+        ],
+        "takeaway": "Locais vagos causam litígios"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Comparar os quatro principais meios de pagamento e os seus riscos",
+          "Explicar como funciona uma cobrança documentária",
+          "Explicar como funciona uma carta de crédito ao abrigo das UCP 600",
+          "Escolher um meio de pagamento para uma relação com um fornecedor"
+        ],
+        "takeaway": "As condições de pagamento são decisões de risco"
+      },
+      {
+        "title": "A escada do risco de pagamento",
+        "points": [
+          "Pagamento antecipado: o melhor para o vendedor, o mais arriscado para o comprador",
+          "Carta de crédito: os bancos comprometem-se a pagar contra documentos",
+          "Cobrança documentária: os bancos transmitem os documentos, sem garantia",
+          "Conta aberta: o melhor para o comprador, o mais arriscado para o vendedor"
+        ],
+        "takeaway": "O risco passa de uma parte para a outra"
+      },
+      {
+        "title": "Cobrança documentária",
+        "points": [
+          "Regras: URC 522 da ICC",
+          "D/P: documentos libertados contra pagamento",
+          "D/A: documentos libertados contra o aceite de uma letra de câmbio",
+          "Os bancos não garantem o pagamento"
+        ],
+        "takeaway": "Mais barata do que uma carta de crédito, mas com menos segurança"
+      },
+      {
+        "title": "Carta de crédito",
+        "points": [
+          "Regras: UCP 600 da ICC",
+          "O banco emitente promete pagar contra uma apresentação conforme",
+          "Os bancos lidam com documentos, e não com mercadorias",
+          "A confirmação acrescenta a promessa de um segundo banco"
+        ],
+        "takeaway": "O pagamento depende de documentos perfeitos"
+      },
+      {
+        "title": "Regras essenciais das UCP 600",
+        "points": [
+          "Os créditos são irrevogáveis",
+          "Os bancos dispõem de até 5 dias úteis bancários para examinar os documentos",
+          "Apresentação, por defeito, no prazo de 21 dias após o embarque e antes da expiração"
+        ],
+        "takeaway": "Conheça os prazos"
+      },
+      {
+        "title": "Discrepâncias",
+        "points": [
+          "Dados que não correspondem ao crédito",
+          "Embarque ou apresentação tardios",
+          "Documentos em falta ou não assinados",
+          "Corrigir por alteração ou dispensa"
+        ],
+        "takeaway": "A maioria das discrepâncias é evitável"
+      },
+      {
+        "title": "Escolher um meio de pagamento",
+        "points": [
+          "Considerar a confiança, o valor da encomenda e o risco do país",
+          "Considerar os custos bancários e a tesouraria",
+          "Passar para condições mais favoráveis à medida que a confiança aumenta"
+        ],
+        "takeaway": "Negoceie as condições, e não apenas o preço"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Verificar uma fatura comercial e uma lista de embalagem para a alfândega",
+          "Distinguir os tipos de conhecimento de embarque e as suas utilizações",
+          "Explicar o certificado de origem, o certificado de seguro e a inspeção pré-embarque",
+          "Preparar o conjunto de documentos angolano com o seu despachante"
+        ],
+        "takeaway": "A alfândega desalfandega primeiro o papel e depois a mercadoria"
+      },
+      {
+        "title": "Fatura comercial e lista de embalagem",
+        "points": [
+          "Fatura: vendedor, comprador, descrição, código SH, quantidade, preço unitário, total, regra Incoterms",
+          "Lista de embalagem: volumes, marcas, pesos líquido e bruto, volumetria"
+        ],
+        "takeaway": "Têm de coincidir entre si e com o conhecimento de embarque"
+      },
+      {
+        "title": "Tipos de conhecimento de embarque",
+        "points": [
+          "B/L à ordem: transmissível por endosso",
+          "B/L nominativo: destinatário designado, não transmissível",
+          "Embarcado a bordo vs. recebido para embarque",
+          "Limpo vs. com reservas"
+        ],
+        "takeaway": "Verifique o tipo antes do pagamento"
+      },
+      {
+        "title": "B/L master e B/L house",
+        "points": [
+          "B/L master: emitido pela companhia de navegação",
+          "B/L house: emitido pelo transitário",
+          "Telex release: originais entregues na origem",
+          "Carta de porte marítimo (sea waybill): não é necessário original"
+        ],
+        "takeaway": "Saiba que documento liberta a sua carga"
+      },
+      {
+        "title": "Outros documentos essenciais",
+        "points": [
+          "Certificado de origem",
+          "Certificado de seguro",
+          "Certificados sanitários ou fitossanitários, quando necessários",
+          "Massa bruta verificada SOLAS"
+        ],
+        "takeaway": "Cada um tem uma finalidade clara"
+      },
+      {
+        "title": "Conjunto de documentos angolano",
+        "points": [
+          "Documento Único (declaração aduaneira)",
+          "Declaração de Valor Aduaneiro",
+          "Certificado de embarque (ARC, antigo CNCA)",
+          "Licença de importação do Ministério para mercadorias sensíveis, como alimentos"
+        ],
+        "takeaway": "Confirme a lista em vigor com o seu despachante oficial"
+      },
+      {
+        "title": "Inspeção pré-embarque",
+        "points": [
+          "Verificação independente da mercadoria antes do carregamento",
+          "Não é obrigatória em Angola, mas pode favorecer um desalfandegamento mais rápido",
+          "Por vezes exigida por uma carta de crédito"
+        ],
+        "takeaway": "A inspeção reduz as surpresas à chegada"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Enumerar todos os custos que compõem o custo de importação",
+          "Calcular o seguro, o valor CIF e direitos de exemplo",
+          "Imputar custos aos produtos e converter em kwanzas",
+          "Usar o custo de importação para fixar preços de venda"
+        ],
+        "takeaway": "O preço da fatura é apenas o ponto de partida"
+      },
+      {
+        "title": "Fórmula do custo de importação",
+        "points": [
+          "Preço do produto + frete + seguro",
+          "+ direitos e impostos não recuperáveis",
+          "+ custos de porto, terminal e desalfandegamento",
+          "+ transporte interno + custos bancários e financeiros"
+        ],
+        "takeaway": "Custo de importação = tudo o que é preciso para pôr a mercadoria no seu armazém"
+      },
+      {
+        "title": "Seguro e CIF",
+        "points": [
+          "Valor seguro normalmente de 110% do CIF",
+          "Exemplo: 1,1 x (FOB + frete) x taxa",
+          "O valor CIF é muitas vezes a base dos direitos"
+        ],
+        "takeaway": "Confirme a base do valor aduaneiro com o seu despachante"
+      },
+      {
+        "title": "Direitos e impostos",
+        "points": [
+          "A taxa do direito depende do código SH",
+          "O IVA na importação pode ser recuperável se estiver registado",
+          "O IVA recuperável afeta a tesouraria, não o custo do produto"
+        ],
+        "takeaway": "Use taxas confirmadas pelo seu despachante"
+      },
+      {
+        "title": "Métodos de imputação",
+        "points": [
+          "Por valor: para mercadorias mistas com densidade semelhante",
+          "Por peso ou volume: para o frete e o manuseamento",
+          "Por quantidade: para unidades semelhantes"
+        ],
+        "takeaway": "Escolha um método e use-o de forma consistente"
+      },
+      {
+        "title": "Impacto cambial",
+        "points": [
+          "Converter os custos em USD à taxa que espera pagar",
+          "Um kwanza mais fraco aumenta o custo de importação em Kz",
+          "Testar o preço com mais e menos 5%"
+        ],
+        "takeaway": "Faça uma verificação cambial antes de fixar os preços"
+      },
+      {
+        "title": "Multiplicador do custo de importação",
+        "points": [
+          "Multiplicador = custo de importação / valor FOB",
+          "Exemplo: 60.509 / 48.000 = 1,26",
+          "Use-o para verificar rapidamente cotações"
+        ],
+        "takeaway": "Acompanhe o multiplicador por produto e por rota"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Distinguir sobre-estadia, detenção e armazenagem portuária",
+          "Calcular os encargos de sobre-estadia e de detenção",
+          "Prevenir e gerir atrasos na importação",
+          "Selecionar transitários e despachantes com pontuação ponderada e KPIs"
+        ],
+        "takeaway": "Tempo no porto é dinheiro"
+      },
+      {
+        "title": "Três encargos de tempo",
+        "points": [
+          "Sobre-estadia: contentor cheio no terminal depois do tempo livre, cobrada pela companhia",
+          "Detenção: contentor fora do terminal depois do tempo livre, até à devolução do vazio",
+          "Armazenagem: cobrada pelo terminal pela carga no seu parque"
+        ],
+        "takeaway": "Saiba que relógio está a correr"
+      },
+      {
+        "title": "Tempo livre",
+        "points": [
+          "Fixado pela companhia de navegação, em dias",
+          "Pode muitas vezes ser alargado se for negociado na reserva",
+          "Começa na descarga ou na saída do porto, conforme indicado na tarifa"
+        ],
+        "takeaway": "Negoceie o tempo livre antes de precisar dele"
+      },
+      {
+        "title": "Calcular os encargos",
+        "points": [
+          "Dias para além do tempo livre x tarifa diária",
+          "As tarifas aumentam normalmente por escalões",
+          "Exemplo: 5 dias x USD 60 + 1 dia x USD 120 = USD 420"
+        ],
+        "takeaway": "Verifique cada fatura face às suas datas"
+      },
+      {
+        "title": "Causas de fundo dos atrasos",
+        "points": [
+          "Documentos atrasados ou errados",
+          "Licenças ou certificados em falta",
+          "Pagamento ou divisas não disponíveis",
+          "Inspeção e análises",
+          "Nenhum camião ou janela no armazém"
+        ],
+        "takeaway": "A maioria dos atrasos começa antes da chegada"
+      },
+      {
+        "title": "Escolher parceiros",
+        "points": [
+          "Pontuação ponderada da licença, experiência, comunicação, custo e rede",
+          "Pedir referências e faturas de exemplo",
+          "Acordar um acordo de nível de serviço"
+        ],
+        "takeaway": "Escolha pelo desempenho global, e não pelos honorários mais baixos"
+      },
+      {
+        "title": "Gerir parceiros",
+        "points": [
+          "KPIs: dias da chegada à libertação, custo de D&D por contentor, taxa de erros documentais, entrega pontual",
+          "Reunião mensal de revisão",
+          "Agir sobre as tendências"
+        ],
+        "takeaway": "O que é medido é melhorado"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,437 @@
+{
+  "slug": "customer-service-excellence",
+  "minutes": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    20
+  ],
+  "bodies": [
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- explicar como os clientes avaliam o serviço, usando as cinco dimensões RATER e a zona de tolerância;\n- mapear os momentos da verdade de uma jornada do cliente no seu próprio local de trabalho;\n- explicar a cadeia serviço-lucro e porque é importante para uma equipa de linha da frente;\n- calcular um valor do cliente ao longo da vida simples e usá-lo para justificar um bom serviço.\n\n## Termos-chave\n\n::: terms\nExpectativa do cliente (customer expectation): aquilo que o cliente acredita que deve acontecer quando lida consigo, moldado pela experiência passada, pelas promessas e pelo passa-palavra\nZona de tolerância (zone of tolerance): o intervalo entre o serviço adequado que o cliente aceita e o serviço desejado que espera receber\nMomento da verdade (moment of truth): qualquer contacto em que o cliente forma uma opinião sobre a sua organização\nCadeia serviço-lucro (service-profit chain): a ligação entre a forma como os colaboradores são tratados, o valor que os clientes recebem, a fidelização dos clientes e o lucro\nValor do cliente ao longo da vida (customer lifetime value): a receita ou o lucro total que um cliente gera ao longo de toda a relação\n:::\n\n## 1. Como os clientes avaliam o serviço\n\nOs clientes não avaliam o serviço face a um padrão fixo. Comparam o que recebem com o que esperavam. As expectativas resultam do que prometeu (anúncios, um vendedor, um cartaz na parede), da experiência passada consigo e com os seus concorrentes e do que dizem os amigos e a família.\n\nOs investigadores descrevem dois níveis de expectativa. O serviço desejado é aquilo que o cliente espera receber. O serviço adequado é o mínimo que aceita. O espaço entre os dois é a zona de tolerância. Dentro da zona, o cliente fica satisfeito. Abaixo dela, reclama ou, mais frequentemente, vai-se embora sem dizer nada. Repare que a zona pode estreitar-se: um cliente que já foi desiludido antes, ou que está com pressa, aceita muito menos.\n\nPara perceber aquilo em que os clientes reparam, use as cinco dimensões da qualidade do serviço desenvolvidas pelos investigadores Parasuraman, Zeithaml e Berry para o seu questionário SERVQUAL. São fáceis de memorizar com a palavra RATER:\n\n- Fiabilidade (Reliability): fazer o que prometeu, corretamente, à primeira.\n- Segurança (Assurance): conhecimento e cortesia que levam o cliente a confiar em si.\n- Tangíveis (Tangibles): as instalações, os equipamentos, os uniformes e os documentos que o cliente pode ver.\n- Empatia (Empathy): atenção atenciosa e individualizada.\n- Capacidade de resposta (Responsiveness): disponibilidade para ajudar e rapidez de resposta.\n\nA fiabilidade é muitas vezes a que mais pesa. Um caixa bancário simpático não compensa uma transferência processada de forma errada. A cordialidade torna um bom serviço ainda melhor, mas não substitui fazer as coisas bem.\n\n::: quiz\n? Uma loja de telecomunicações é limpa e moderna, mas os clientes saem muitas vezes sem o problema resolvido porque os colaboradores não conhecem os novos planos de dados. Que dimensão RATER é a mais fraca?\n- Tangíveis || As instalações são limpas e modernas, por isso os tangíveis são fortes.\n* Segurança || Correto. Falta aos colaboradores o conhecimento dos produtos que leva os clientes a confiar neles.\n- Empatia || Nada indica que os colaboradores sejam indiferentes. A lacuna é de conhecimento.\n:::\n\n## 2. Momentos da verdade e a jornada do cliente\n\nJan Carlzon, que dirigiu a companhia aérea SAS nos anos 1980, tornou famosa a expressão \"momento da verdade\". Defendia que cada breve contacto entre um cliente e um colaborador decide se o cliente vê a empresa como boa ou má. Hoje, estes contactos incluem chamadas telefónicas, mensagens de WhatsApp, o site, o segurança à porta, o motorista da entrega e a fatura.\n\nPara mapear os momentos da verdade, siga estes passos:\n\n::: slides\nSLIDE Passo 1: Escolha uma jornada | Por exemplo, a abertura de uma conta ou a comunicação de uma avaria | Uma jornada de cada vez\nSLIDE Passo 2: Enumere todos os contactos | Antes, durante e depois da visita ou da chamada | Inclua os contactos de back-office que o cliente sente\nSLIDE Passo 3: Assinale o que o cliente espera | Use as palavras do cliente, não o jargão interno | A expectativa define o padrão\nSLIDE Passo 4: Avalie cada contacto | Verde dentro da zona de tolerância, vermelho abaixo dela | Encontre os momentos vermelhos\nSLIDE Passo 5: Corrija primeiro o pior momento | Acorde uma alteração e um responsável | Pequenas correções, rapidamente\n:::\n\nAlguns momentos contam mais do que outros. O primeiro contacto dá o tom, um momento de falha (um atraso ou um erro) põe a relação à prova e o último contacto é aquele de que o cliente se lembra quando fala com os outros.\n\n## 3. Porque compensa um bom serviço: a cadeia serviço-lucro\n\nEm 1994, um grupo de investigadores de Harvard liderado por James Heskett publicou a cadeia serviço-lucro. Esta liga uma sequência de causas e efeitos:\n\n::: diagram steps | A cadeia serviço-lucro\nQualidade do serviço interno: boas ferramentas, formação e apoio aos colaboradores\nSatisfação dos colaboradores: colaboradores que se sentem preparados e valorizados\nRetenção e produtividade: colaboradores experientes que ficam e trabalham bem\nValor para o cliente: um serviço que resolve a necessidade do cliente\nSatisfação e fidelização: clientes que voltam e recomendam\nReceita e lucro: crescimento que vem de clientes fiéis\n:::\n\nA lição para os supervisores é que o serviço ao cliente começa dentro de casa. Um operador de call center que espera dez minutos por um sistema lento, ou que não consegue obter uma resposta da equipa de faturação, terá dificuldade em servir bem os clientes, por melhor que seja a sua atitude.\n\nPara mostrar o dinheiro que está por trás da fidelização, calcule o valor do cliente ao longo da vida (CLV):\n\nCLV = gasto médio por visita x visitas por ano x anos como cliente x margem de lucro\n\n::: quiz\n? Que elo da cadeia serviço-lucro está quebrado quando os operadores não conseguem contactar a equipa de faturação para responder às perguntas dos clientes?\n- Fidelização dos clientes || A fidelização vai sofrer mais tarde, mas não é aí que a cadeia se quebra.\n- Crescimento da receita || A receita é o resultado final, não a causa.\n* Qualidade do serviço interno || Correto. Falta aos colaboradores o apoio interno de que precisam para servir os clientes.\n:::\n\n## Exemplo prático: um supermercado em Benguela\n\nUm supermercado em Benguela repara que algumas famílias habituais deixaram de aparecer. O gerente estima que uma família típica gasta 25.000 Kz por visita, faz 50 visitas por ano e se mantém cliente durante cerca de 5 anos. A margem bruta é de 20%.\n\nCLV = 25.000 x 50 x 5 x 20% = 1.250.000 Kz de lucro por família.\n\nPerder dez famílias custa cerca de 12,5 milhões de Kz em lucro futuro. A equipa mapeia a jornada de compras e encontra dois momentos vermelhos: longas filas nas caixas aos sábados de manhã e uma resposta mal-educada quando os clientes perguntam por artigos esgotados.\n\n::: case | Filas de sábado em Benguela\nA supervisora Marta tem quatro caixas, mas apenas duas operadoras de caixa aos sábados de manhã. As filas chegam aos 20 minutos e alguns clientes abandonam os cestos. O gerente da loja pede-lhe uma solução até sexta-feira.\n? O que deve a Marta propor primeiro?\n- Afixar um cartaz a pedir paciência aos clientes || Um cartaz não altera a espera. Os clientes continuam abaixo da sua zona de tolerância.\n* Passar dois repositores para as caixas das 9:00 às 12:00 aos sábados, depois de os formar como operadores de caixa || Correto. Resolve o pior momento da verdade com os colaboradores existentes e protege clientes de elevado valor ao longo da vida.\n- Oferecer um desconto de 5% aos clientes que reclamam || Isto paga o problema sem o resolver, e a maioria dos clientes vai-se embora sem reclamar.\n- Pedir às operadoras de caixa que trabalhem mais depressa e deixem de cumprimentar || A rapidez à custa da cortesia prejudica a segurança e a empatia.\n:::\n\n## Ferramenta: mapa de momentos da verdade\n\n- Jornada escolhida (por exemplo, abertura de conta):\n- Contactos por ordem (antes, durante, depois):\n- Expectativa do cliente em cada contacto, nas suas palavras:\n- Avaliação de cada contacto (dentro ou abaixo da zona de tolerância):\n- Dimensão RATER mais afetada:\n- Pior momento e a sua causa provável:\n- Uma alteração, responsável e data:\n\n## Erros comuns\n\n- Tratar o serviço como se fosse apenas sorrir. A fiabilidade vem primeiro.\n- Prometer mais do que o seu processo consegue cumprir, o que cria expectativas que depois vai falhar.\n- Ignorar os momentos de back-office, como faturas, entregas e transferências.\n- Avaliar os colaboradores apenas pela rapidez, o que prejudica a segurança e a empatia.\n\n## Autoavaliação\n\n- O que é a zona de tolerância? (Resposta: o intervalo entre o serviço adequado que o cliente aceita e o serviço desejado que espera receber.)\n- Que dimensão RATER abrange fazer o que prometeu, corretamente? (Resposta: a fiabilidade.)\n- Um cliente gasta 10.000 Kz por visita, 20 vezes por ano, durante 4 anos, com uma margem de 25%. Qual é o CLV em lucro? (Resposta: 200.000 Kz.)\n\n## Tarefa prática\n\nEscolha uma jornada do cliente na sua área, enumere todos os contactos e avalie cada um como dentro ou abaixo da zona de tolerância. Estime o valor ao longo da vida de um cliente típico e apresente ao seu supervisor, esta semana, o pior momento da verdade, com uma proposta de correção.\n\n## Resumo\n\n- Os clientes avaliam o serviço face às expectativas, e as cinco dimensões RATER mostram aquilo em que reparam.\n- Cada contacto é um momento da verdade. Mapeie-os e corrija primeiro o pior.\n- A cadeia serviço-lucro mostra que um bom serviço começa na forma como os colaboradores são apoiados, e o valor ao longo da vida mostra quanto custa realmente um cliente perdido.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- aplicar as quatro competências da escuta ativa numa conversa com um cliente;\n- escrever frases de empatia que soem sinceras e conduzam à ação;\n- adaptar o seu tom ao atendimento presencial, por telefone, por WhatsApp e por chat;\n- reescrever frases negativas usando linguagem positiva.\n\n## Termos-chave\n\n::: terms\nEscuta ativa (active listening): ouvir com total atenção para compreender a necessidade e os sentimentos do cliente, mostrando que compreendeu\nParafrasear (paraphrasing): repetir a mensagem do cliente pelas suas próprias palavras para confirmar a compreensão\nFrase de empatia (empathy statement): uma frase que reconhece como a situação afeta o cliente\nPergunta aberta (open question): uma pergunta que convida a uma resposta completa, como \"O que aconteceu quando tentou pagar?\"\nPergunta fechada (closed question): uma pergunta a que se responde com sim, não ou um facto, como \"Foi hoje?\"\nLinguagem positiva (positive language): uma formulação centrada no que pode ser feito e não no que não pode\n:::\n\n## 1. Escuta ativa\n\nMuitas conversas falham porque a operadora compreende mal a necessidade: ouve \"o meu cartão não está a funcionar\", presume que está bloqueado e resolve o problema errado. A escuta ativa evita isto. Tem quatro competências:\n\n::: diagram steps | As quatro competências da escuta ativa\nPrestar atenção: atenção total, sem interrupções, tomando notas\nPerguntar: perguntas abertas para explorar, perguntas fechadas para confirmar factos\nParafrasear: repetir a mensagem pelas suas próprias palavras\nResumir: indicar a necessidade e o próximo passo acordado\n:::\n\nPrestar atenção significa parar outras tarefas, manter o contacto visual ao balcão e usar pequenos sinais como \"Estou a ver\" ao telefone. Não interrompa.\n\nPergunte em duas fases. Comece com perguntas abertas (\"Pode contar-me o que aconteceu?\") para deixar o cliente explicar. Depois use perguntas fechadas (\"O pagamento foi feito na segunda-feira?\") para confirmar os pormenores. Fazer apenas perguntas fechadas parece um interrogatório.\n\nParafraseie o que ouviu: \"Então o dinheiro saiu da sua conta, mas o fornecedor diz que não o recebeu. É isso?\" Isto mostra que ouviu e permite ao cliente corrigi-lo desde cedo.\n\nResuma antes de agir e no final: \"Vou verificar agora a referência da transferência e envio-lhe o resultado por WhatsApp até às 15:00.\"\n\n::: quiz\n? Um cliente ao balcão de um banco diz: \"Vim cá na semana passada e não aconteceu nada.\" Qual é a melhor primeira resposta?\n- \"Isso não é possível, nós processamos tudo em 48 horas.\" || Isto contesta antes de compreender e prejudica a confiança.\n* \"Lamento saber isso. Pode dizer-me o que pediu na semana passada?\" || Correto. Reconhece o cliente e usa uma pergunta aberta para compreender.\n- \"Tem o seu número de referência?\" || Uma pergunta fechada cedo demais. O cliente ainda não explicou a necessidade.\n:::\n\n## 2. Frases de empatia\n\nEmpatia é reconhecer como a situação afeta o cliente. Não é concordar que a empresa errou, nem pedir desculpa por tudo. Uma boa frase de empatia tem três características: identifica o sentimento ou o impacto, é específica para este cliente e é seguida de ação.\n\nCompare estas frases:\n\n- Fraca: \"Compreendo.\" (Dita sozinha, soa automática.)\n- Melhor: \"Percebo como é stressante ter o salário atrasado no final do mês. Deixe-me verificar já a transferência.\"\n- Fraca: \"Lamentamos o incómodo.\"\n- Melhor: \"Esperar três dias sem eletricidade na loja deve ter-lhe custado vendas. Vou registar isto como urgente junto da equipa técnica.\"\n\n::: tip | Empatia e depois ação\nFaça sempre seguir uma frase de empatia de um passo concreto. Empatia sem ação soa a guião.\n:::\n\n## 3. O tom nos diferentes canais\n\nAo telefone, o cliente não o vê, por isso a sua voz transmite toda a sua atitude. Sorrir enquanto fala muda realmente o som da voz. Fale um pouco mais devagar do que o normal, faça uma pausa depois de dar informações importantes e use o nome do cliente. Nunca deixe um silêncio por explicar: diga \"Estou a verificar a sua conta agora, vai demorar cerca de um minuto\" e, se puser o cliente em espera, peça autorização e volte quando disse que voltaria.\n\nNo WhatsApp e no chat, as palavras escritas não têm um tom de voz que as suavize, por isso podem soar mais frias do que pretende. Siga estas regras:\n\n::: slides\nSLIDE Comece bem | Cumprimente o cliente e diga o seu nome | \"Bom dia, fala a Ana do apoio ao cliente\"\nSLIDE Mantenha a leitura fácil | Mensagens curtas, um assunto em cada uma | Evite um único bloco de texto longo\nSLIDE Cuide do tom | Sem maiúsculas, sem fileiras de pontos de exclamação, sem calão | Educado e claro vale mais do que informal\nSLIDE Defina expectativas | Diga quando vai responder se precisar de verificar | \"Respondo até às 14:00\"\nSLIDE Termine corretamente | Confirme a solução e pergunte se precisa de mais alguma coisa | Nunca deixe um chat aberto sem um fecho\n:::\n\n## 4. Linguagem positiva\n\nA linguagem positiva não esconde más notícias. Apresenta os mesmos factos em termos do que pode ser feito. Pratique estas reformulações:\n\n- \"Não consigo fazer isso hoje\" passa a \"Posso tê-lo pronto para si amanhã às 10:00.\"\n- \"Isso não é do meu departamento\" passa a \"É a equipa de faturação que trata disto. Vou transferi-lo e explicar-lhes o seu caso.\"\n- \"Não enviou o documento\" passa a \"Para concluir o pedido, só preciso de uma cópia do seu documento de identificação.\"\n- \"Vai ficar feito em breve\" passa a \"Vai receber um SMS até sexta-feira.\"\n\nEvite palavras de culpa (\"devia ter\"), expressões de tempo vagas (\"em breve\", \"mais tarde\") e palavras negativas (\"problema\", \"infelizmente\") quando um próximo passo claro funciona melhor.\n\n::: quiz\n? Que resposta usa melhor a linguagem positiva?\n- \"Infelizmente não podemos entregar ao sábado.\" || É verdade, mas só diz o que não é possível.\n- \"A entrega não é da minha responsabilidade.\" || Isto afasta o cliente e não oferece nada.\n* \"Podemos entregar na segunda-feira de manhã, ou pode levantar no nosso armazém de Viana no sábado.\" || Correto. Dá ao cliente opções claras por onde escolher.\n:::\n\n## Exemplo prático: um call center de telecomunicações em Luanda\n\nUma operadora de um call center de telecomunicações em Luanda recebe uma chamada de um pequeno empresário cuja internet está em baixo há dois dias. A operadora ouve sem interromper e depois parafraseia: \"Então a sua ligação parou na segunda-feira, ligou duas vezes e ninguém apareceu. É isso?\" A seguir, usa uma frase de empatia e um próximo passo positivo: \"Dois dias sem internet devem estar a afetar as suas vendas. Vou marcar um técnico para amanhã entre as 8:00 e as 12:00 e envio-lhe já a referência por WhatsApp.\"\n\n::: case | Uma reclamação por WhatsApp em Luanda\nO cliente Sr. Domingos escreve no WhatsApp às 18:40: \"É A TERCEIRA VEZ QUE ESCREVO. NINGUÉM RESPONDE.\" Os seus dados pré-pagos foram cobrados duas vezes, num total de 6.000 Kz. A operadora Lúcia vê a mensagem.\n? O que deve a Lúcia escrever primeiro?\n- \"Por favor, não escreva em maiúsculas.\" || Corrigir o estilo do cliente aumenta a sua irritação.\n* \"Boa noite, Sr. Domingos, fala a Lúcia. Lamento que tenha tido de escrever três vezes. Estou a verificar agora a cobrança em duplicado e respondo dentro de 10 minutos.\" || Correto. Cumprimenta, diz o nome, mostra empatia e define um prazo claro.\n- \"Envie o seu número e a data.\" || Demasiado brusco. Ignora a frustração e soa a formulário.\n- \"O nosso sistema não mostra nenhum problema.\" || Contesta antes de verificar e encerra mal a conversa.\n:::\n\n## Ferramenta: lista de verificação da qualidade da conversa\n\n- Cumprimentei e disse o meu nome:\n- Deixei o cliente explicar sem interromper:\n- Usei perguntas abertas e depois fechadas:\n- Parafraseei a necessidade e obtive confirmação:\n- Usei uma frase de empatia específica:\n- Usei linguagem positiva e um prazo claro:\n- Resumi o próximo passo e encerrei a conversa:\n\n## Erros comuns\n\n- Interromper para mostrar que já sabe a resposta.\n- Empatia de copiar e colar, que soa igual para todos os clientes.\n- Usar jargão e códigos internos que o cliente não compreende.\n- Deixar uma conversa de chat ou de WhatsApp sem um fecho claro.\n\n## Autoavaliação\n\n- Quais são as quatro competências da escuta ativa? (Resposta: prestar atenção, perguntar, parafrasear e resumir.)\n- Porque é que uma frase de empatia deve ser seguida de ação? (Resposta: sem ação, soa a guião.)\n- Reescreva \"Vai estar pronto em breve\" usando linguagem positiva. (Resposta: por exemplo, \"Vai estar pronto na quinta-feira às 15:00.\")\n\n## Tarefa prática\n\nRecolha dez frases que a sua equipa usa com frequência com os clientes e que soem negativas ou vagas. Reescreva cada uma usando linguagem positiva, teste-as em conversas reais durante uma semana e partilhe as cinco melhores com a sua equipa.\n\n## Resumo\n\n- Escuta ativa significa prestar atenção, perguntar, parafrasear e resumir antes de agir.\n- As boas frases de empatia são específicas e seguidas de ação.\n- Adapte o seu tom ao canal e use uma linguagem positiva que diga ao cliente o que pode fazer.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- tratar uma reclamação usando os cinco passos do método HEARD;\n- aplicar técnicas de desescalada quando um cliente está zangado;\n- escolher uma ação de recuperação do serviço justa e proporcionada;\n- decidir quando escalar uma reclamação e como fazer a passagem do caso.\n\n## Termos-chave\n\n::: terms\nReclamação (complaint): qualquer manifestação de insatisfação de um cliente que espera uma resposta\nHEARD: um método de cinco passos para tratar reclamações: Ouvir (Hear), Empatizar (Empathise), Pedir desculpa (Apologise), Resolver (Resolve), Diagnosticar (Diagnose)\nDesescalada (de-escalation): ações que reduzem a irritação do cliente para que a conversa possa avançar para uma solução\nRecuperação do serviço (service recovery): as ações tomadas para corrigir a situação depois de uma falha no serviço\nParadoxo da recuperação do serviço (service recovery paradox): a constatação de que um cliente cujo problema é muito bem resolvido pode tornar-se mais fiel do que um que nunca teve um problema\n:::\n\n## 1. Porque são valiosas as reclamações\n\nA maioria dos clientes insatisfeitos não reclama. Simplesmente deixa de comprar e conta a outras pessoas. Um cliente que reclama está a dar-lhe uma última oportunidade de o manter e informação gratuita sobre uma fragilidade do seu processo. É por isso que as primeiras palavras a um cliente que reclama podem ser \"Obrigado por nos ter informado.\"\n\nRegiste as reclamações mesmo quando são resolvidas de imediato. Um padrão de pequenas reclamações revela muitas vezes um problema que nenhuma conversa isolada vai resolver.\n\n## 2. O método HEARD\n\nO HEARD é um método simples de cinco passos usado por muitas equipas de atendimento. Siga os passos por ordem:\n\n::: diagram steps | O método HEARD\nOuvir (Hear): deixar o cliente contar toda a história sem interromper\nEmpatizar (Empathise): mostrar que compreende o impacto que teve nele\nPedir desculpa (Apologise): pedir desculpa sinceramente pela experiência\nResolver (Resolve): acordar uma solução e um prazo e depois agir\nDiagnosticar (Diagnose): descobrir porque aconteceu e impedir que volte a acontecer\n:::\n\nOuvir. Deixe o cliente terminar e tome notas. Interromper deixa um cliente zangado ainda mais zangado.\n\nEmpatizar. Use uma frase de empatia específica: \"Três entregas erradas num mês devem estar a perturbar o funcionamento da sua loja.\"\n\nPedir desculpa. Um pedido de desculpa sincero não tem de admitir culpa legal. \"Lamento que isto tenha acontecido\" é honesto mesmo enquanto ainda está a verificar os factos. Evite \"Lamento se se sente assim\", que soa a culpar o cliente.\n\nResolver. Ofereça uma solução, ou duas opções, com um prazo claro. Se precisar de verificar, diga quando vai voltar a ligar e ligue à hora combinada.\n\nDiagnosticar. Depois de o cliente ter sido ajudado, encontre a causa. Foi uma morada errada no sistema, um erro de preparação da encomenda ou um problema com o motorista? Registe-a para que a equipa a possa corrigir.\n\n::: quiz\n? Uma cliente reclama que o seu novo telemóvel não foi ativado. O operador ouve, pede desculpa e ativa o telemóvel. Que passo do HEARD falta?\n- Ouvir || O operador ouviu a reclamação.\n- Resolver || O telemóvel foi ativado, por isso o problema foi resolvido.\n* Diagnosticar || Correto. Ninguém verificou porque falhou a ativação, por isso pode acontecer ao próximo cliente.\n:::\n\n## 3. Desescalada com clientes zangados\n\nUm cliente zangado não consegue pensar com clareza em soluções. A sua primeira tarefa é baixar a emoção. Use estas técnicas:\n\n::: slides\nSLIDE Controle-se primeiro | Respire, baixe a voz e abrande | A calma é contagiosa\nSLIDE Deixe-o desabafar | Não interrompa nem discuta enquanto fala | A irritação diminui quando as pessoas se sentem ouvidas\nSLIDE Use o nome e concorde com os factos | \"Sr. Paulo, tem razão, esperou duas horas\" | Concordar com os factos não é admitir culpa\nSLIDE Mude o ambiente | Convide-o a sentar-se ou passe para um gabinete tranquilo | Uma plateia mantém a irritação elevada\nSLIDE Ofereça escolhas | \"Posso ligar-lhe às 14:00 ou pode esperar 20 minutos\" | A escolha devolve uma sensação de controlo\n:::\n\nEvite frases que provocam reações, como \"acalme-se\", \"é a nossa política\" e \"não há nada que eu possa fazer\". Cada uma diz ao cliente que não está a ser levado a sério.\n\nEstabeleça limites quando necessário. Não tem de aceitar insultos: \"Quero ajudá-lo, Sr. Paulo, e posso fazê-lo se falarmos sem insultos.\" Se um cliente ameaçar com violência, pare a conversa, afaste-se e chame a segurança ou o seu supervisor. A sua segurança está em primeiro lugar.\n\n## 4. Recuperação do serviço\n\nRecuperação do serviço significa corrigir a situação. Uma boa recuperação tem três partes: resolver o problema rapidamente, acrescentar um gesto justo quando o cliente sofreu uma perda ou um esforço reais e fazer o acompanhamento para confirmar que o cliente ficou satisfeito.\n\nO gesto deve ser proporcionado. Uma fila de 15 minutos pode exigir apenas um pedido de desculpa sincero. Uma entrega falhada que deixou um restaurante sem arroz durante um fim de semana pode justificar a entrega gratuita da encomenda seguinte ou uma nota de crédito. Acorde previamente o que os colaboradores da linha da frente podem oferecer sem aprovação, por exemplo até 20.000 Kz em crédito, para que possam agir de imediato.\n\nO paradoxo da recuperação do serviço sugere que um cliente cujo problema é resolvido de forma rápida e justa pode tornar-se mais fiel do que um que nunca teve um problema. Não conte com isso: raramente funciona se a mesma falha acontecer duas vezes.\n\nEscale quando a solução estiver fora da sua autoridade, quando o cliente pedir para falar com um responsável depois de ter tentado ajudar, ou quando houver um risco legal, de segurança ou de reputação. Passe a história completa para que o cliente não tenha de a repetir.\n\n::: quiz\n? Um restaurante recebeu óleo alimentar estragado no valor de 90.000 Kz. Os colaboradores da linha da frente podem oferecer até 20.000 Kz sem aprovação. O que deve o operador fazer?\n- Oferecer 20.000 Kz de crédito e encerrar o caso || Fica abaixo da perda do cliente e ignora o limite do operador.\n* Substituir o óleo hoje e escalar para o supervisor uma decisão sobre o crédito, com as notas completas do caso || Correto. Resolve o problema de imediato e escala o que está fora da autoridade do operador.\n- Dizer ao cliente que escreva uma carta formal || Isto acrescenta esforço e atrasa a recuperação.\n:::\n\n## Exemplo prático: um distribuidor alimentar em Viana\n\nUm distribuidor alimentar em Viana abastece pequenas lojas em Luanda. Um lojista liga, zangado, porque a sua encomenda de 40 sacos de açúcar chegou como sal pela segunda vez este mês. A operadora usa o HEARD: deixa-o terminar, diz \"Duas entregas erradas devem ser muito frustrantes quando os seus clientes estão à espera\", pede desculpa e organiza o envio do açúcar correto no camião da tarde, com a recolha do sal ao mesmo tempo. Depois verifica o histórico de encomendas e descobre que os dois produtos têm códigos semelhantes no sistema.\n\n::: case | Entrega errada pela segunda vez\nO supervisor, Sr. Kiala, analisa o caso. O açúcar foi entregue e o cliente está mais calmo, mas os códigos de produto semelhantes causaram dois erros este mês.\n? O que deve o Sr. Kiala fazer a seguir?\n- Encerrar o caso porque o cliente recebeu o açúcar || A causa mantém-se, por isso o erro vai repetir-se.\n- Advertir o preparador que carregou o produto errado || Os códigos semelhantes tornam o erro provável para qualquer pessoa. Culpar não corrige a causa.\n* Ligar ao cliente para confirmar a satisfação e depois pedir a alteração dos códigos de produto e acrescentar uma verificação no carregamento || Correto. Conclui a recuperação e corrige a causa, que é o passo Diagnosticar.\n- Dar ao cliente um desconto de 50% em todas as encomendas deste ano || Isto é desproporcionado e não corrige a causa.\n:::\n\n## Ferramenta: registo de tratamento de reclamações\n\n- Data, canal e cliente:\n- O que o cliente disse que aconteceu (nas suas palavras):\n- Impacto no cliente:\n- Pedido de desculpa feito e solução acordada:\n- Gesto de recuperação (se houver) e aprovação:\n- Escalado para quem e quando:\n- Causa raiz encontrada:\n- Data e resultado do acompanhamento:\n\n## Erros comuns\n\n- Defender a empresa ou explicar a política antes de ouvir.\n- Pedir desculpa muitas vezes sem resolver nada.\n- Prometer o que não consegue cumprir para encerrar a conversa.\n- Resolver o caso, mas não encontrar a causa.\n\n## Autoavaliação\n\n- O que significam as letras de HEARD? (Resposta: Hear, Empathise, Apologise, Resolve, Diagnose, ou seja, Ouvir, Empatizar, Pedir desculpa, Resolver, Diagnosticar.)\n- Indique duas frases a evitar com um cliente zangado. (Resposta: por exemplo, \"acalme-se\" e \"é a nossa política\".)\n- Quando deve escalar uma reclamação? (Resposta: quando a solução estiver fora da sua autoridade, quando o cliente o pedir depois de ter tentado ajudar, ou quando houver um risco legal, de segurança ou de reputação.)\n\n## Tarefa prática\n\nPegue nas últimas cinco reclamações da sua área. Para cada uma, verifique que passos do HEARD foram bem cumpridos e quais foram esquecidos. Acorde com o seu supervisor o que os colaboradores da linha da frente podem oferecer sem aprovação e escreva-o numa página.\n\n## Resumo\n\n- Uma reclamação é uma última oportunidade de manter um cliente e informação gratuita sobre o seu processo.\n- Use o HEARD: Ouvir, Empatizar, Pedir desculpa, Resolver e Diagnosticar.\n- Faça primeiro a desescalada, recupere de forma justa, faça o acompanhamento e escale com a história completa quando necessário.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- redigir um padrão de serviço e um acordo de nível de serviço simples, com metas claras;\n- calcular o nível de serviço e o cumprimento do SLA a partir dos dados da equipa;\n- explicar a resolução no primeiro contacto e o que a melhora;\n- desenhar um circuito de escalamento e decidir o que deve ter guião e o que deve ser flexível.\n\n## Termos-chave\n\n::: terms\nPadrão de serviço (service standard): uma promessa específica e mensurável sobre a forma como um serviço será prestado\nAcordo de nível de serviço (SLA): um acordo escrito que define as metas de serviço entre um prestador e os seus clientes\nAcordo de nível operacional (OLA): um acordo interno entre equipas que suporta um SLA externo\nResolução no primeiro contacto (FCR): resolver a questão do cliente no primeiro contacto, sem que ele precise de voltar a contactá-lo\nEscalamento (escalation): passar um caso a alguém com mais competência ou mais autoridade\n:::\n\n## 1. Padrões de serviço e SLA\n\nAs boas intenções não criam um serviço consistente. Os padrões criam. Um padrão de serviço é específico, observável e tem prazo. \"Prestamos um serviço rápido\" não é um padrão. \"Respondemos às mensagens de WhatsApp em 15 minutos, entre as 8:00 e as 20:00\" é.\n\nUm acordo de nível de serviço (SLA) passa os padrões a escrito. Pode ser celebrado com clientes externos (por exemplo, os clientes-chave de um distribuidor) ou entre equipas internas. Siga estes passos para redigir um:\n\n::: slides\nSLIDE Passo 1: Definir o serviço | O que está e o que não está abrangido | \"Reparação de avarias para clientes empresariais de internet\"\nSLIDE Passo 2: Fixar a meta | Um número e um prazo | \"Técnico no local em 24 horas\"\nSLIDE Passo 3: Definir a medição | Momentos de início e de paragem do relógio | O relógio começa quando a avaria é registada\nSLIDE Passo 4: Definir horários e canais | Horário de funcionamento, fins de semana, canais | Telefone, WhatsApp e e-mail\nSLIDE Passo 5: Nomear o responsável e o reporte | Quem reporta os resultados e com que frequência | Relatório mensal ao cliente\n:::\n\nAs promessas externas dependem das equipas internas. Se o call center promete um reembolso em cinco dias, mas a área financeira demora sete dias a aprovar os reembolsos, a promessa vai falhar. Um acordo de nível operacional (OLA) entre as duas equipas, como \"a área financeira aprova os reembolsos em três dias úteis\", torna possível o SLA externo.\n\nHá duas metas que são muitas vezes confundidas. O tempo de resposta é a rapidez com que responde pela primeira vez. O tempo de resolução é a rapidez com que a questão é resolvida. Um cliente que recebe rapidamente um \"estamos a analisar\" e depois espera duas semanas teve uma boa resposta, mas uma má resolução. Defina e meça as duas.\n\n::: quiz\n? Qual é um padrão de serviço utilizável?\n- \"Tratamos sempre os clientes com respeito\" || É um valor, mas não é mensurável nem tem prazo.\n* \"Os pedidos de abertura de conta são concluídos em 2 dias úteis após a receção de todos os documentos\" || Correto. É específico, mensurável e indica quando o relógio começa a contar.\n- \"Procuramos responder rapidamente aos e-mails\" || \"Rapidamente\" não pode ser medido nem verificado.\n:::\n\n## 2. Medir o padrão: nível de serviço e cumprimento do SLA\n\nNos call centers, o nível de serviço é normalmente expresso como a percentagem de contactos atendidos dentro de um tempo-alvo. Uma meta comum é 80% das chamadas atendidas em 20 segundos, muitas vezes escrita como 80/20. A fórmula é:\n\nNível de serviço = contactos atendidos dentro da meta / total de contactos recebidos x 100\n\nO cumprimento do SLA usa a mesma ideia para qualquer padrão:\n\nCumprimento do SLA = casos que cumprem a meta / total de casos x 100\n\nPor exemplo, uma agência recebe 420 mensagens de WhatsApp numa semana e responde a 357 em 15 minutos. Cumprimento do SLA = 357 / 420 x 100 = 85%. Se a meta for 90%, a agência está 5 pontos abaixo da meta e deve analisar em que momentos acontecem as respostas tardias.\n\n## 3. Resolução no primeiro contacto\n\nA resolução no primeiro contacto (FCR) significa que a questão do cliente é resolvida no primeiro contacto, sem uma chamada de retorno, uma transferência ou uma nova visita. É importante porque cada contacto repetido custa tempo à empresa e custa esforço e paciência ao cliente.\n\nA FCR melhora quando os colaboradores da linha da frente têm três coisas: conhecimento (formação e uma base de conhecimento atualizada), autoridade (autorização para resolver questões comuns sem aprovação) e ferramentas (acesso ao sistema para ver e alterar a conta). Se os operadores tiverem de transferir todas as perguntas sobre faturação, a FCR vai manter-se baixa, por mais que se esforcem.\n\n## 4. Circuitos de escalamento, guiões e flexibilidade\n\nNem todos os casos podem ser resolvidos na linha da frente. Um circuito de escalamento claro indica aos colaboradores quem trata de quê. Muitas organizações usam níveis:\n\n::: diagram pyramid | Suporte por níveis\nNível 3: especialistas, gestores ou fornecedores para casos raros e complexos\nNível 2: técnicos especializados para questões técnicas, de faturação ou de crédito\nNível 1: colaboradores da linha da frente que resolvem a maior parte das questões no primeiro contacto\n:::\n\nHá dois sentidos. O escalamento funcional passa um caso para alguém com mais competência, por exemplo de um caixa da agência para a equipa de cartões. O escalamento hierárquico passa-o para alguém com mais autoridade, por exemplo um supervisor que pode aprovar um reembolso. Para cada tipo, defina o gatilho (quando escalar), o percurso (para quem e através de que sistema) e a passagem (as notas completas do caso, para que o cliente não repita a história). Uma transferência acompanhada, em que apresenta o cliente e o caso à pessoa seguinte, é melhor do que simplesmente passar a chamada.\n\nOs guiões trazem consistência, mas guiões a mais fazem os colaboradores soar como máquinas. Uma regra prática: use guião para o que tem de ser dito exatamente e oriente o resto com princípios. Use guião para as verificações de identidade, as declarações legais e regulamentares, os preços e condições e as instruções de segurança. Oriente os cumprimentos, as explicações e a empatia com princípios e exemplos, e deixe os colaboradores usar as suas próprias palavras.\n\n::: quiz\n? Uma caixa consegue ver que o cartão de um cliente está bloqueado, mas não o pode desbloquear, por isso envia o caso para a equipa de cartões. Que tipo de escalamento é este?\n* Escalamento funcional || Correto. O caso passa para uma equipa com mais competência especializada e acesso ao sistema.\n- Escalamento hierárquico || Isso passaria o caso para alguém com mais autoridade, como um gestor.\n- Resolução no Nível 1 || O caso não foi resolvido no Nível 1, foi passado adiante.\n:::\n\n## Exemplo prático: uma agência bancária em Talatona\n\nUma agência bancária em Talatona, Luanda, tem muitas reclamações sobre a lentidão na abertura de contas. A supervisora verifica os dados: no mês passado foram abertas 120 contas e 78 foram concluídas dentro dos 2 dias úteis prometidos. Cumprimento do SLA = 78 / 120 x 100 = 65%, face a uma meta de 90%.\n\nEla mapeia o processo e descobre que os documentos são digitalizados na agência, mas verificados por uma equipa de back-office que não tem meta de tempo. É aí que acontece a maior parte dos atrasos.\n\n::: case | Abertura de contas lenta em Talatona\nA supervisora, Sra. Nzinga, tem de melhorar o cumprimento do SLA de 65% para 90% em três meses. Já se promete aos clientes 2 dias úteis.\n? O que deve ela fazer primeiro?\n- Dizer aos colaboradores da agência que passem a prometer 5 dias || Isto baixa a promessa sem corrigir o processo, e os clientes vão comparar com a concorrência.\n* Acordar um OLA com o back-office para verificar os documentos em 1 dia útil e acompanhá-lo semanalmente || Correto. O atraso é interno, por isso um acordo interno suporta a promessa externa.\n- Pedir aos clientes que liguem diretamente para o back-office || Isto acrescenta esforço ao cliente e transforma o atraso num problema dele.\n- Acrescentar um guião a pedir paciência aos clientes || Um guião não corrige o ponto onde se perde o tempo.\n:::\n\n## Ferramenta: modelo de SLA\n\n- Serviço abrangido e exclusões:\n- Meta (número e prazo):\n- Início e paragem do relógio:\n- Horários, dias e canais:\n- OLA internos de suporte:\n- Gatilho, percurso e passagem do escalamento:\n- O que tem guião e o que é flexível:\n- Responsável, frequência do relatório e destinatários:\n\n## Erros comuns\n\n- Redigir padrões que não podem ser medidos, como \"rápido\" ou \"excelente\".\n- Prometer metas externas que as equipas internas não conseguem suportar.\n- Medir apenas o tempo de resposta e ignorar a resolução.\n- Escalar sem notas do caso, obrigando o cliente a repetir a história.\n\n## Autoavaliação\n\n- Qual é a diferença entre tempo de resposta e tempo de resolução? (Resposta: a resposta é a primeira reação, a resolução é quando a questão fica resolvida.)\n- São recebidas 250 chamadas e 210 são atendidas em 20 segundos. Qual é o nível de serviço? (Resposta: 84%.)\n- O que deve ter sempre guião? (Resposta: por exemplo, as verificações de identidade, as declarações legais, os preços e condições e as instruções de segurança.)\n\n## Tarefa prática\n\nEscolha um serviço que a sua equipa presta. Redija um SLA de uma página usando o modelo, calcule o cumprimento do mês passado a partir dos seus próprios dados e identifique uma equipa interna cuja rapidez afeta o seu resultado.\n\n## Resumo\n\n- Um padrão de serviço é específico, mensurável e tem prazo, e um SLA passa os padrões a escrito.\n- Meça o nível de serviço, o cumprimento do SLA, a resposta e a resolução, e suporte as promessas externas com OLA internos.\n- Melhore a resolução no primeiro contacto com conhecimento, autoridade e ferramentas, use circuitos de escalamento claros e use guião apenas para o que tem de ser dito exatamente.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- calcular a satisfação do cliente (CSAT) e o Net Promoter Score (NPS) a partir de dados de inquéritos;\n- explicar o que mede o Customer Effort Score (CES) e quando o usar;\n- calcular o tempo médio de atendimento (AHT) e a resolução no primeiro contacto (FCR);\n- escolher um conjunto equilibrado de indicadores de serviço que não empurre os colaboradores para maus comportamentos.\n\n## Termos-chave\n\n::: terms\nCSAT: índice de satisfação do cliente (customer satisfaction score), a percentagem de clientes que dizem ter ficado satisfeitos com um contacto ou uma transação\nNPS: Net Promoter Score, a percentagem de promotores menos a percentagem de detratores\nCES: Customer Effort Score, uma medida da facilidade com que o cliente obteve aquilo de que precisava\nAHT: tempo médio de atendimento (average handling time), o tempo médio gasto num contacto, incluindo conversa, espera e trabalho pós-chamada\nFCR: resolução no primeiro contacto (first contact resolution), a percentagem de questões resolvidas no primeiro contacto\n:::\n\n## 1. Indicadores da experiência do cliente: CSAT, NPS e CES\n\nO CSAT pergunta aos clientes até que ponto ficaram satisfeitos, normalmente numa escala de 1 (muito insatisfeito) a 5 (muito satisfeito), logo a seguir a um contacto. A forma mais comum de o calcular é:\n\nCSAT = número de respostas 4 e 5 / total de respostas x 100\n\nSe 300 clientes responderem e 240 derem 4 ou 5, o CSAT é de 80%. O CSAT é útil para avaliar um único contacto, uma visita a uma agência ou uma entrega.\n\nO NPS foi introduzido por Fred Reichheld em 2003. Faz uma única pergunta: \"Numa escala de 0 a 10, qual a probabilidade de nos recomendar a um amigo ou colega?\" Os clientes são agrupados de acordo com a sua resposta:\n\n::: diagram steps | Calcular o NPS\nPerguntar: \"Qual a probabilidade de nos recomendar?\" numa escala de 0 a 10\nAgrupar: promotores 9-10, passivos 7-8, detratores 0-6\nConverter: calcular os promotores e os detratores como percentagem de todas as respostas\nSubtrair: NPS = % de promotores menos % de detratores\nPerguntar porquê: ler os comentários e fazer o acompanhamento dos detratores\n:::\n\nOs passivos contam para o total, mas não são somados nem subtraídos. O NPS é um número, não uma percentagem, e varia entre -100 (todos detratores) e +100 (todos promotores). O NPS mede a relação no seu conjunto, por isso é muitas vezes perguntado de poucos em poucos meses e não depois de cada contacto.\n\nO CES pergunta até que ponto foi fácil resolver a questão, por exemplo \"A empresa facilitou-me o tratamento da minha questão\", muitas vezes respondido numa escala de concordância de 1 a 7. É útil depois dos contactos de atendimento, porque os clientes que têm de se esforçar muito (ligar várias vezes, repetir informações, deslocar-se a uma agência) têm maior probabilidade de sair.\n\n::: quiz\n? Em 100 respostas, 50 são promotores, 30 passivos e 20 detratores. Qual é o NPS?\n- +50 || Isto conta apenas os promotores e ignora os detratores.\n* +30 || Correto. 50% de promotores menos 20% de detratores é igual a +30.\n- +80 || Isto soma promotores e passivos, que não é a forma como o NPS funciona.\n:::\n\n## 2. Indicadores de eficiência e de resolução: AHT e FCR\n\nO tempo médio de atendimento mede quanto tempo demoram os contactos:\n\nAHT = (tempo total de conversa + tempo total de espera + trabalho pós-chamada total) / número de contactos atendidos\n\nO trabalho pós-chamada é o tempo gasto a escrever notas e a concluir tarefas depois de o cliente sair. Por exemplo, um operador atende 60 chamadas num dia, com 240 minutos de conversa, 30 minutos de espera e 90 minutos de trabalho pós-chamada. AHT = (240 + 30 + 90) / 60 = 6 minutos por chamada.\n\nO AHT é essencial para planear quantos colaboradores são necessários. Como meta isolada, é perigoso. Os operadores pressionados para reduzir o AHT podem apressar os clientes, transferir chamadas difíceis ou prometer chamadas de retorno, o que gera contactos repetidos.\n\nA resolução no primeiro contacto equilibra o AHT:\n\nFCR = questões resolvidas no primeiro contacto / total de questões x 100\n\nA FCR pode ser medida perguntando aos clientes (\"A sua questão ficou resolvida hoje?\") ou verificando se o mesmo cliente volta a contactá-lo sobre a mesma questão num período definido, como 7 dias.\n\n::: tip | Indicadores e metas\nUm princípio conhecido como lei de Goodhart alerta que, quando um indicador se torna uma meta, as pessoas podem melhorar o número em vez do serviço. Junte sempre um indicador de rapidez a um indicador de qualidade.\n:::\n\n## 3. Construir um scorecard de serviço equilibrado\n\nNenhum número, por si só, conta a história toda. Um scorecard equilibrado combina três tipos de indicadores:\n\n::: slides\nSLIDE Indicadores de experiência | CSAT, NPS e CES | Como os clientes se sentem\nSLIDE Indicadores de eficiência | AHT, nível de serviço e tempo de resposta | Com que rapidez e a que custo\nSLIDE Indicadores de qualidade | FCR, pontuações da revisão de chamadas e número de reclamações | Se o trabalho foi bem feito\nSLIDE Comentários | Leia o que os clientes escrevem, não apenas a pontuação | A razão por trás do número\n:::\n\nUse o scorecard numa revisão mensal: procure tendências em vez de dias maus isolados, compare canais (telefone, WhatsApp, agência) e escolha uma ou duas ações. Amostras pequenas variam muito de mês para mês, por isso tenha cuidado com conclusões tiradas de 20 ou 30 respostas.\n\n::: quiz\n? Um gestor de call center define uma única meta: reduzir o AHT de 7 para 5 minutos. Qual é o efeito secundário mais provável?\n- O CSAT vai subir porque os clientes gostam de chamadas curtas || As chamadas curtas só ajudam se a questão ficar resolvida.\n- O nível de serviço vai descer || As chamadas mais curtas normalmente melhoram o nível de serviço, não o reduzem.\n* As chamadas repetidas vão aumentar e a FCR vai descer || Correto. Os operadores apressam ou transferem os clientes, por isso as questões não ficam resolvidas à primeira.\n:::\n\n## Exemplo prático: o NPS num operador de telecomunicações no Huambo\n\nUm operador de telecomunicações inquire 400 clientes no Huambo depois dos seus primeiros três meses. Os resultados são: 168 promotores (9-10), 132 passivos (7-8) e 100 detratores (0-6).\n\n- Promotores: 168 / 400 = 42%.\n- Detratores: 100 / 400 = 25%.\n- NPS = 42 - 25 = +17.\n\nA equipa lê os comentários dos detratores. A maioria refere a mesma questão: os problemas com carregamentos demoram vários dias a resolver porque os operadores têm de enviar um e-mail a outra equipa. O CES médio destes contactos é baixo, e a FCR das questões de carregamento é de apenas 45%.\n\n::: case | Melhorar o NPS no Huambo\nO gestor regional, Sr. Chilala, quer subir o NPS acima de +17. Tem orçamento para uma ação neste trimestre.\n? Que ação tem maior probabilidade de subir o NPS?\n- Fazer um anúncio na rádio sobre a qualidade da rede || Os anúncios não resolvem o esforço que está a criar detratores.\n- Oferecer saldo gratuito a todos os clientes inquiridos || Isto pode melhorar um inquérito, mas não resolve a causa.\n- Pedir aos operadores que digam aos clientes para darem 9 ou 10 || Isto distorce o indicador e quebra a confiança.\n* Dar aos operadores do Nível 1 acesso ao sistema para resolverem os problemas comuns de carregamento no primeiro contacto || Correto. Reduz o esforço, aumenta a FCR e elimina a principal razão dos detratores.\n:::\n\n## Ferramenta: scorecard mensal de serviço\n\n- Período, canal e número de respostas:\n- CSAT (% de 4 e 5):\n- NPS (% de promotores menos % de detratores):\n- CES (pontuação média):\n- AHT (conversa + espera + trabalho pós-chamada, por contacto):\n- FCR (%):\n- Nível de serviço ou cumprimento do SLA (%):\n- Os três principais temas dos comentários dos clientes:\n- Uma ou duas ações, responsáveis e datas:\n\n## Erros comuns\n\n- Tratar o NPS como uma percentagem ou esquecer-se de subtrair os detratores.\n- Definir o AHT como meta sem um indicador de qualidade ao lado.\n- Ler as pontuações sem ler os comentários.\n- Tirar conclusões fortes de amostras muito pequenas.\n\n## Autoavaliação\n\n- Que pontuações contam como promotores, passivos e detratores? (Resposta: 9-10, 7-8 e 0-6.)\n- 50 chamadas, 200 minutos de conversa, 25 minutos de espera, 75 minutos de trabalho pós-chamada. Qual é o AHT? (Resposta: 6 minutos.)\n- Porque é que o AHT deve ser associado à FCR? (Resposta: para que os operadores não sejam pressionados a apressar os clientes e a gerar contactos repetidos.)\n\n## Tarefa prática\n\nRecolha um mês de dados de serviço da sua equipa ou do seu canal. Preencha o scorecard mensal com o maior número possível de indicadores, calcule o NPS ou o CSAT se existirem dados de inquéritos e proponha uma ação com base nos comentários dos clientes.\n\n## Resumo\n\n- O CSAT mede um contacto, o NPS mede a relação e o CES mede o esforço que o cliente teve de fazer.\n- O AHT ajuda a dimensionar as equipas, mas tem de ser equilibrado pela FCR e por indicadores de qualidade.\n- Um scorecard equilibrado, juntamente com os comentários dos clientes, mostra o que corrigir a seguir.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- fazer coaching a um membro da equipa usando o modelo GROW;\n- conduzir uma revisão de chamadas ou de chats justa e útil, com um scorecard;\n- dar reconhecimento e feedback usando o modelo Situação-Comportamento-Impacto (SBI);\n- usar a análise de Pareto e os 5 Porquês para corrigir as causas raiz das reclamações.\n\n## Termos-chave\n\n::: terms\nCultura de serviço (service culture): os hábitos e as crenças partilhados que moldam a forma como as pessoas servem os clientes quando ninguém está a ver\nCoaching: ajudar uma pessoa a melhorar fazendo perguntas e acordando ações, em vez de apenas dar instruções\nCalibração (calibration): uma sessão em que os revisores avaliam o mesmo contacto e acordam como aplicar o scorecard de forma consistente\nSBI: um modelo de feedback que descreve a Situação (Situation), o Comportamento (Behaviour) e o seu Impacto (Impact)\nCausa raiz (root cause): a razão de fundo pela qual um problema acontece e que, se for eliminada, impede que volte a acontecer\n:::\n\n## 1. O que constrói uma cultura de serviço\n\nUma cultura de serviço é a forma como as pessoas servem quando ninguém está a ver. Não se constrói com cartazes e slogans. Os supervisores constroem-na todos os dias através daquilo em que reparam, daquilo que recompensam e daquilo que toleram. Se um supervisor ignora um operador que é mal-educado no WhatsApp, a equipa aprende que a má educação é aceitável. Se um supervisor elogia um operador que resolveu um caso difícil, a equipa aprende como é um bom trabalho.\n\nIsto liga-se à cadeia serviço-lucro da lição 1: colaboradores que recebem coaching, reconhecimento e as ferramentas para resolver problemas servem melhor os clientes. As quatro ferramentas desta lição são o coaching, as revisões de chamadas, o reconhecimento e a correção das causas raiz.\n\n## 2. Coaching com o GROW\n\nO modelo GROW, popularizado pelo coach John Whitmore, dá estrutura a uma conversa de coaching. A sua força está em que o supervisor faz perguntas e o membro da equipa encontra a resposta, ficando assim dono da ação.\n\n::: slides\nSLIDE G: Goal (Objetivo) | \"O que gostaria de melhorar nas suas respostas por WhatsApp?\" | Acorde um objetivo específico\nSLIDE R: Reality (Realidade) | \"O que acontece agora? Vamos ver três dos seus chats.\" | Factos, não opiniões\nSLIDE O: Options (Opções) | \"O que poderia fazer de forma diferente? Que mais?\" | Deixe-o sugerir primeiro\nSLIDE W: Will (Vontade) | \"O que vai fazer, e quando o revemos?\" | Uma ação, uma data\n:::\n\nMantenha o coaching curto (15 a 20 minutos), regular (por exemplo, de duas em duas semanas) e centrado numa competência de cada vez. Use exemplos reais dos próprios contactos do operador.\n\n::: quiz\n? Numa sessão de coaching, o supervisor diz: \"Os seus tempos de espera são demasiado longos. A partir de amanhã, consulte a base de conhecimento antes de pôr os clientes em espera.\" O que está errado nisto?\n- Nada, é claro e direto || É claro, mas é uma instrução, não coaching.\n* O supervisor diz em vez de perguntar, por isso o operador não explora a realidade nem se apropria da solução || Correto. O GROW faz perguntas para que o operador ajude a encontrar a ação e se comprometa com ela.\n- O objetivo não tem a ver com os clientes || Os tempos de espera longos afetam diretamente os clientes.\n:::\n\n## 3. Revisões de chamadas e reconhecimento\n\nAs revisões de chamadas e de chats (muitas vezes chamadas monitorização da qualidade) verificam os contactos face aos seus padrões. Use um scorecard curto, de 6 a 10 itens, ligado ao que foi ensinado na formação: cumprimento e nome, escuta ativa, empatia, informação correta, linguagem positiva, passos de conformidade e um fecho claro. Reveja todos os meses uma amostra de contactos de cada pessoa, incluindo os bons. Realize sessões de calibração em que os supervisores avaliam o mesmo contacto e acordam as diferenças, para que os operadores sejam avaliados de forma justa, seja quem for o revisor.\n\nPartilhe a revisão com o operador no prazo de poucos dias, ouçam juntos o contacto e use-o para o coaching. Se as revisões servirem apenas para punir, os operadores vão esconder os problemas.\n\nO reconhecimento é a outra metade. Use o modelo SBI, desenvolvido pelo Center for Creative Leadership, tanto para elogiar como para corrigir:\n\n- Situação: \"Esta manhã, na chamada com o lojista do Cazenga...\"\n- Comportamento: \"...parafraseou o problema dele e deu-lhe uma hora clara para a entrega...\"\n- Impacto: \"...e ele agradeceu-lhe e cancelou a reclamação.\"\n\nUm reconhecimento específico e oportuno ensina a toda a equipa como é um bom serviço. \"Bom trabalho\" não ensina nada.\n\n## 4. Usar o feedback para corrigir as causas raiz\n\nOs colaboradores da linha da frente resolvem casos. Os supervisores também têm de impedir que os mesmos casos voltem. Há duas ferramentas simples que ajudam.\n\nA análise de Pareto baseia-se na observação de que, normalmente, poucas causas criam a maior parte dos problemas. Conte as reclamações por causa durante um mês, ordene-as da maior para a menor e calcule a parte de cada uma no total. Concentre-se nas duas ou três primeiras.\n\nOs 5 Porquês, uma técnica associada à Toyota, perguntam \"porquê?\" repetidamente até chegar a uma causa que possa corrigir. Cinco é uma referência, não uma regra.\n\nPor fim, feche o ciclo. Diga ao cliente o que mudou e diga aos colaboradores o que foi corrigido graças ao seu feedback.\n\n::: diagram cycle | O ciclo de feedback fechado\nRecolher: reclamações, comentários dos inquéritos e observações dos colaboradores\nAnalisar: agrupar por causa e encontrar a maior com o Pareto\nCorrigir: encontrar a causa raiz com os 5 Porquês e alterar o processo\nInformar: comunicar aos clientes e aos colaboradores o que mudou\n:::\n\n::: quiz\n? Uma agência tem 200 reclamações num mês: 90 sobre filas, 60 sobre a entrega de cartões, 30 sobre comissões e 20 outras. Que parte representam as duas principais causas?\n- 45% || Isso corresponde apenas às filas.\n- 60% || Esse não é o total das duas principais causas.\n* 75% || Correto. As filas e a entrega de cartões somam 150 das 200 reclamações, ou seja, 75%.\n:::\n\n## Exemplo prático: um hotel no Lubango\n\nUm hotel no Lubango recebe 80 reclamações em dois meses. A supervisora da receção ordena-as: 36 sobre a lentidão do check-in, 20 sobre o Wi-Fi, 14 sobre o pequeno-almoço e 10 outras. O check-in representa 45% do total.\n\nEla aplica os 5 Porquês. Porque é que o check-in é lento? Os hóspedes esperam enquanto os quartos são terminados. Porquê? A limpeza de quartos não sabe que quartos são precisos primeiro. Porquê? As horas de chegada não são partilhadas. Porquê? As reservas e a limpeza de quartos usam listas separadas. A correção: uma lista partilhada de chegadas no grupo de WhatsApp da equipa, às 10:00 de cada dia, com os quartos prioritários assinalados.\n\n::: case | Reclamações repetidas no Lubango\nDuas semanas depois, as reclamações sobre o check-in diminuem. Mas a rececionista Joana, que sugeriu a lista partilhada, sente que ninguém reparou. Dois outros colaboradores dizem que as suas ideias são ignoradas.\n? O que deve a supervisora fazer?\n- Dar um prémio à Joana e não dizer nada à equipa || Uma recompensa em privado não mostra à equipa que o feedback leva a mudanças.\n* Reconhecer a Joana na reunião de equipa usando o SBI e pedir à equipa o próximo problema a corrigir || Correto. Um reconhecimento público e específico fecha o ciclo e incentiva mais ideias.\n- Esperar pelos números mensais antes de dizer alguma coisa || O reconhecimento perde impacto quando é adiado.\n:::\n\n## Ferramenta: rotina de serviço do supervisor\n\n- Diariamente: um reconhecimento usando o SBI e uma verificação rápida das filas ou dos chats:\n- Semanalmente: rever dois contactos por operador com o scorecard:\n- De duas em duas semanas: uma sessão de coaching GROW por operador:\n- Mensalmente: sessão de calibração com outros revisores:\n- Mensalmente: Pareto das reclamações por causa e uma análise dos 5 Porquês:\n- Mensalmente: comunicar aos clientes e aos colaboradores o que foi corrigido:\n\n## Erros comuns\n\n- Rever apenas os contactos maus, o que faz as revisões parecerem um castigo.\n- Fazer elogios vagos como \"bom trabalho\".\n- Fazer coaching dizendo em vez de perguntar.\n- Resolver as mesmas reclamações uma a uma, indefinidamente, sem corrigir a causa.\n\n## Autoavaliação\n\n- O que significam as letras de GROW? (Resposta: Goal, Reality, Options, Will, ou seja, Objetivo, Realidade, Opções, Vontade.)\n- Qual é o objetivo de uma sessão de calibração? (Resposta: garantir que diferentes revisores avaliam os contactos de forma consistente.)\n- O que é que a análise de Pareto o ajuda a decidir? (Resposta: que poucas causas criam a maior parte dos problemas, para as corrigir primeiro.)\n\n## Tarefa prática\n\nOrdene por causa as reclamações do mês passado na sua área e encontre as duas principais. Aplique os 5 Porquês à maior com a sua equipa. Esta semana, dê também três reconhecimentos específicos usando o SBI e realize uma sessão de coaching GROW.\n\n## Resumo\n\n- Os supervisores constroem a cultura de serviço através daquilo em que reparam, que recompensam e que toleram.\n- Faça coaching com o GROW, reveja os contactos de forma justa com um scorecard calibrado e reconheça o bom serviço com o SBI.\n- Use o Pareto e os 5 Porquês para corrigir as causas raiz e feche o ciclo com clientes e colaboradores."
+  ],
+  "slides": [
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Explicar como os clientes avaliam o serviço através de cinco dimensões da qualidade",
+          "Descrever a zona de tolerância entre o serviço adequado e o serviço desejado",
+          "Mapear os momentos da verdade de uma jornada do cliente",
+          "Explicar a cadeia serviço-lucro e calcular o valor do cliente ao longo da vida"
+        ],
+        "takeaway": "Quatro competências que vai praticar nesta lição"
+      },
+      {
+        "title": "Expectativas e zona de tolerância",
+        "points": [
+          "Serviço desejado: aquilo que o cliente espera receber",
+          "Serviço adequado: o mínimo que aceita",
+          "Dentro da zona o cliente fica satisfeito, abaixo dela vai-se embora ou reclama"
+        ],
+        "takeaway": "Saiba onde está o limite mínimo"
+      },
+      {
+        "title": "As cinco dimensões RATER",
+        "points": [
+          "Fiabilidade: faça o que prometeu",
+          "Segurança: conhecimento e cortesia que geram confiança",
+          "Tangíveis: instalações, equipamentos, aparência",
+          "Empatia: atenção individualizada",
+          "Capacidade de resposta: rapidez e disponibilidade para ajudar"
+        ],
+        "takeaway": "A fiabilidade é a base de tudo"
+      },
+      {
+        "title": "Momentos da verdade",
+        "points": [
+          "Cada contacto em que o cliente forma uma opinião",
+          "Telefone, WhatsApp, balcão, entrega, fatura",
+          "Jan Carlzon tornou a ideia famosa na companhia aérea SAS"
+        ],
+        "takeaway": "Pequenos momentos somam-se e formam a marca"
+      },
+      {
+        "title": "A cadeia serviço-lucro",
+        "points": [
+          "A qualidade do serviço interno gera colaboradores satisfeitos",
+          "Colaboradores satisfeitos ficam e entregam mais valor",
+          "O valor cria clientes satisfeitos e fiéis",
+          "A fidelização impulsiona a receita e o lucro"
+        ],
+        "takeaway": "Cuide dos colaboradores para cuidar dos clientes"
+      },
+      {
+        "title": "Valor do cliente ao longo da vida",
+        "points": [
+          "Gasto médio por visita x visitas por ano x anos como cliente",
+          "Multiplique pela margem para obter o lucro",
+          "Um cliente perdido custa todo o fluxo, não uma venda"
+        ],
+        "takeaway": "Pense em anos, não em transações"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Tratar o serviço como se fosse apenas sorrir",
+          "Prometer mais do que o processo consegue cumprir",
+          "Ignorar os momentos de back-office",
+          "Avaliar os colaboradores apenas pela rapidez"
+        ],
+        "takeaway": "Primeiro a fiabilidade, sempre a cordialidade"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Usar as quatro competências da escuta ativa",
+          "Escrever frases de empatia que soem sinceras",
+          "Adaptar o seu tom ao telefone, ao WhatsApp e ao chat",
+          "Substituir frases negativas por linguagem positiva"
+        ],
+        "takeaway": "Quatro competências que vai praticar nesta lição"
+      },
+      {
+        "title": "Escuta ativa",
+        "points": [
+          "Preste total atenção e não interrompa",
+          "Faça perguntas abertas e fechadas",
+          "Parafraseie o que ouviu",
+          "Resuma e confirme"
+        ],
+        "takeaway": "Ouça para compreender, não para responder"
+      },
+      {
+        "title": "Frases de empatia",
+        "points": [
+          "Identifique o sentimento ou o impacto",
+          "Torne-a específica para o cliente",
+          "Faça-a seguir de ação",
+          "Evite \"Compreendo\" sozinho"
+        ],
+        "takeaway": "Empatia e depois ação"
+      },
+      {
+        "title": "O tom ao telefone",
+        "points": [
+          "Sorria enquanto fala, isso muda a voz",
+          "Abrande e faça pausas",
+          "Use o nome do cliente",
+          "Explique os silêncios e as esperas"
+        ],
+        "takeaway": "A voz transmite a atitude"
+      },
+      {
+        "title": "O tom no WhatsApp e no chat",
+        "points": [
+          "Cumprimente e diga o seu nome",
+          "Parágrafos curtos, um assunto por mensagem",
+          "Sem maiúsculas nem muitos pontos de exclamação",
+          "Confirme e encerre a conversa"
+        ],
+        "takeaway": "As palavras escritas não têm um tom de voz que as suavize"
+      },
+      {
+        "title": "Linguagem positiva",
+        "points": [
+          "Diga o que pode fazer, não o que não pode",
+          "Substitua \"problema\" pelo próximo passo",
+          "Indique uma hora, não \"em breve\"",
+          "Evite palavras de culpa"
+        ],
+        "takeaway": "Os mesmos factos, uma experiência melhor"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Interromper para mostrar que sabe a resposta",
+          "Empatia de copiar e colar",
+          "Jargão e códigos internos",
+          "Deixar chats sem fecho"
+        ],
+        "takeaway": "Ouvir, reconhecer, agir, confirmar"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Tratar uma reclamação com o método HEARD",
+          "Usar técnicas de desescalada com clientes zangados",
+          "Planear uma recuperação do serviço justa",
+          "Saber quando e como escalar"
+        ],
+        "takeaway": "Quatro competências que vai praticar nesta lição"
+      },
+      {
+        "title": "Porque são valiosas as reclamações",
+        "points": [
+          "A maioria dos clientes insatisfeitos vai-se embora sem reclamar",
+          "Uma reclamação é uma oportunidade de manter o cliente",
+          "Cada reclamação revela uma fragilidade do processo"
+        ],
+        "takeaway": "Agradeça ao cliente por o ter informado"
+      },
+      {
+        "title": "O método HEARD",
+        "points": [
+          "Ouvir toda a história",
+          "Empatizar com o impacto",
+          "Pedir desculpa sinceramente",
+          "Resolver a questão",
+          "Diagnosticar a causa"
+        ],
+        "takeaway": "Cinco passos, por ordem"
+      },
+      {
+        "title": "Desescalada",
+        "points": [
+          "Mantenha a calma e baixe a voz",
+          "Use o nome do cliente",
+          "Passe para um local tranquilo",
+          "Ofereça escolhas"
+        ],
+        "takeaway": "Nunca diga \"acalme-se\""
+      },
+      {
+        "title": "Recuperação do serviço",
+        "points": [
+          "Resolva o problema depressa",
+          "Acrescente um gesto justo quando causou uma perda real",
+          "Faça o acompanhamento para confirmar"
+        ],
+        "takeaway": "Uma recuperação bem feita pode aumentar a fidelização"
+      },
+      {
+        "title": "Limites e segurança",
+        "points": [
+          "Estabeleça limites com educação perante abusos",
+          "Chame a segurança em caso de ameaças",
+          "Escale quando estiver fora da sua autoridade"
+        ],
+        "takeaway": "A sua segurança está em primeiro lugar"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Defender primeiro a empresa",
+          "Pedir desculpa em excesso sem resolver",
+          "Prometer o que não consegue cumprir",
+          "Resolver o caso, mas não a causa"
+        ],
+        "takeaway": "Ouvir, Empatizar, Pedir desculpa, Resolver, Diagnosticar"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Redigir um acordo de nível de serviço com metas claras",
+          "Calcular o nível de serviço e o cumprimento do SLA",
+          "Explicar a resolução no primeiro contacto",
+          "Desenhar circuitos de escalamento e escolher entre guiões e flexibilidade"
+        ],
+        "takeaway": "Quatro competências que vai praticar nesta lição"
+      },
+      {
+        "title": "O que é um padrão de serviço",
+        "points": [
+          "Uma promessa mensurável aos clientes",
+          "Específico, observável e com prazo",
+          "Escrito para que colaboradores e clientes o possam verificar"
+        ],
+        "takeaway": "Se não o consegue medir, não é um padrão"
+      },
+      {
+        "title": "Acordos de nível de serviço",
+        "points": [
+          "Serviço abrangido",
+          "Meta e medição",
+          "Horários e canais",
+          "Responsável e reporte",
+          "Os acordos internos suportam as promessas externas"
+        ],
+        "takeaway": "Prometa apenas o que o processo cumpre"
+      },
+      {
+        "title": "Nível de serviço e cumprimento do SLA",
+        "points": [
+          "Nível de serviço = atendidos dentro da meta / total recebidos x 100",
+          "Uma meta comum de call center é 80% em 20 segundos",
+          "Meça a resposta e a resolução separadamente"
+        ],
+        "takeaway": "Conheça a fórmula por trás do número"
+      },
+      {
+        "title": "Resolução no primeiro contacto",
+        "points": [
+          "Resolvido no primeiro contacto, sem repetição",
+          "Poupa custos e esforço ao cliente",
+          "Exige conhecimento, autoridade e boas ferramentas"
+        ],
+        "takeaway": "Resolva à primeira"
+      },
+      {
+        "title": "Circuitos de escalamento",
+        "points": [
+          "Nível 1 linha da frente, Nível 2 técnicos especializados, Nível 3 especialistas ou fornecedores",
+          "Escalamento funcional para mais competência",
+          "Escalamento hierárquico para mais autoridade"
+        ],
+        "takeaway": "Gatilhos claros, passagem acompanhada"
+      },
+      {
+        "title": "Guiões versus flexibilidade",
+        "points": [
+          "Use guião para o que tem de ser dito, como verificações de identidade e avisos legais",
+          "Oriente o resto com princípios",
+          "Permita o discernimento dentro de limites"
+        ],
+        "takeaway": "Consistente onde é preciso, humano em tudo"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Calcular o CSAT e o Net Promoter Score",
+          "Explicar o Customer Effort Score",
+          "Calcular o tempo médio de atendimento e a FCR",
+          "Escolher um conjunto equilibrado de indicadores de serviço"
+        ],
+        "takeaway": "Quatro competências que vai praticar nesta lição"
+      },
+      {
+        "title": "CSAT",
+        "points": [
+          "\"Até que ponto ficou satisfeito?\" numa escala de 1 a 5",
+          "CSAT = respostas 4 ou 5 / total de respostas x 100",
+          "Ideal para um único contacto ou transação"
+        ],
+        "takeaway": "Mede o momento"
+      },
+      {
+        "title": "Net Promoter Score",
+        "points": [
+          "\"Qual a probabilidade de nos recomendar?\" de 0 a 10",
+          "Promotores 9-10, passivos 7-8, detratores 0-6",
+          "NPS = % de promotores menos % de detratores"
+        ],
+        "takeaway": "Varia entre -100 e +100"
+      },
+      {
+        "title": "Customer Effort Score",
+        "points": [
+          "Pergunta até que ponto foi fácil resolver a questão",
+          "Muitas vezes uma escala de concordância de 1 a 7",
+          "Um esforço elevado prevê a saída de clientes"
+        ],
+        "takeaway": "Facilite"
+      },
+      {
+        "title": "Tempo médio de atendimento",
+        "points": [
+          "AHT = (conversa + espera + trabalho pós-chamada) / contactos atendidos",
+          "Útil para dimensionar as equipas",
+          "Perigoso como meta isolada"
+        ],
+        "takeaway": "A rapidez não é o objetivo"
+      },
+      {
+        "title": "Resolução no primeiro contacto",
+        "points": [
+          "FCR = questões resolvidas no primeiro contacto / total de questões x 100",
+          "Meça por inquérito ou pelos contactos repetidos",
+          "Normalmente associada à satisfação"
+        ],
+        "takeaway": "Resolva à primeira"
+      },
+      {
+        "title": "Equilibre o scorecard",
+        "points": [
+          "Combine indicadores de experiência, eficiência e qualidade",
+          "Leia os comentários, não apenas as pontuações",
+          "Aja com base no que aprende"
+        ],
+        "takeaway": "O que é medido é gerido"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Fazer coaching aos colaboradores com o modelo GROW",
+          "Conduzir uma revisão justa de chamadas e de chats",
+          "Dar reconhecimento e feedback com o SBI",
+          "Encontrar as causas raiz com a análise de Pareto e os 5 Porquês"
+        ],
+        "takeaway": "Quatro competências que vai praticar nesta lição"
+      },
+      {
+        "title": "O que é uma cultura de serviço",
+        "points": [
+          "Como as pessoas servem quando ninguém está a ver",
+          "Moldada por aquilo em que os supervisores reparam, que recompensam e que toleram",
+          "Construída todos os dias, não com cartazes"
+        ],
+        "takeaway": "Define o padrão por aquilo que aceita"
+      },
+      {
+        "title": "O modelo de coaching GROW",
+        "points": [
+          "Goal (Objetivo): o que melhorar",
+          "Reality (Realidade): o que está a acontecer agora",
+          "Options (Opções): caminhos possíveis",
+          "Will (Vontade): a ação e a data acordadas"
+        ],
+        "takeaway": "Pergunte mais do que diz"
+      },
+      {
+        "title": "Revisões de chamadas e de chats",
+        "points": [
+          "Use um scorecard curto ligado aos padrões",
+          "Reveja uma amostra todos os meses",
+          "Calibre as avaliações com outros revisores",
+          "Faça coaching, não castigue"
+        ],
+        "takeaway": "As revisões servem para aprender"
+      },
+      {
+        "title": "Reconhecimento e feedback SBI",
+        "points": [
+          "Situação: quando e onde",
+          "Comportamento: o que a pessoa fez",
+          "Impacto: o efeito no cliente ou na equipa",
+          "Seja específico e oportuno"
+        ],
+        "takeaway": "Apanhe as pessoas a fazer bem"
+      },
+      {
+        "title": "Corrigir as causas raiz",
+        "points": [
+          "Pareto: encontrar as poucas causas por trás da maioria das reclamações",
+          "5 Porquês: perguntar porquê até chegar a uma causa que possa corrigir",
+          "Fechar o ciclo com clientes e colaboradores"
+        ],
+        "takeaway": "Corrija o sistema, não apenas o caso"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Rever apenas as chamadas más",
+          "Elogios vagos",
+          "Fazer coaching dizendo",
+          "Resolver reclamações uma a uma, indefinidamente"
+        ],
+        "takeaway": "Fazer coaching, reconhecer, corrigir as causas"
+      }
+    ]
+  ]
+}
