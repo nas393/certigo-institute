@@ -84,7 +84,7 @@ function CertDetail() {
     setEnrolling(false);
     if (error && !/duplicate|unique/i.test(error.message)) { toast.error(error.message); return; }
     setEnrolled(true);
-    toast.success("Enrolled — this course is now in your learning portal.");
+    toast.success(t("c.enrolled"));
   }
 
   const lessonMinutes = baseModules.reduce((n: number, m: any) => n + (Number(m?.minutes) || 0), 0);
@@ -115,7 +115,7 @@ function CertDetail() {
         )}
         {hasMission && (
           <Button size="lg" variant="outline" className="w-full border-emerald-600 text-emerald-700" onClick={() => nav({ to: "/c/$slug/mission", params: { slug } })}>
-            Play the mission · free <ArrowRight className="ml-2 h-4 w-4" />
+            {t("c.mission")} <ArrowRight className="ml-2 h-4 w-4" />
           </Button>
         )}
         {ready && info?.access.access && (
@@ -171,17 +171,17 @@ function CertDetail() {
 
         <div className="lg:hidden">{aside}</div>
         {info?.access.access && info.access.via === "pass" && info.access.until && (
-          <p className="mt-2 text-xs text-muted-foreground">Your monthly pass is active until {new Date(info.access.until).toLocaleDateString()}.</p>
+          <p className="mt-2 text-xs text-muted-foreground">{t("c.passActive").replace("{d}", new Date(info.access.until).toLocaleDateString())}</p>
         )}
         {!ready && (
           <div className="mt-8 rounded-lg border border-amber-300 bg-amber-50 p-4 text-sm text-amber-900">
-            The lessons for this course are being prepared. The exam and certificate open when they are ready.
+            {t("c.preparing")}
           </div>
         )}
         {ready && info && !info.access.access && (
           <div className="mt-8">
-            <h2 className="font-display text-xl font-extrabold tracking-tight">Get certified</h2>
-            <p className="mt-1 text-sm text-muted-foreground">Read the lessons for free. When you're ready, unlock the exam: pass it and your verified certificate is issued instantly.</p>
+            <h2 className="font-display text-xl font-extrabold tracking-tight">{t("c.getCert")}</h2>
+            <p className="mt-1 text-sm text-muted-foreground">{t("c.getCertText")}</p>
             <div className="mt-4"><CheckoutPanel certificationId={c.id} info={info} onPaid={() => void reloadAccess()} /></div>
           </div>
         )}

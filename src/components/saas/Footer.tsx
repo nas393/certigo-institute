@@ -1,19 +1,21 @@
 import { Link } from "@tanstack/react-router";
+import { useI18n } from "@/lib/i18n";
 import { ShieldCheck } from "lucide-react";
 
 export function Footer() {
+  const { t } = useI18n();
   const cols: { title: string; links: { to: string; label: string }[] }[] = [
-    { title: "Platform", links: [
-      { to: "/catalog", label: "Courses" },
-      { to: "/about", label: "How we assess" },
-      { to: "/pricing", label: "Pricing" },
+    { title: t("ft.platform"), links: [
+      { to: "/catalog", label: t("ft.courses") },
+      { to: "/about", label: t("nav.about") },
+      { to: "/pricing", label: t("nav.pricing") },
     ]},
-    { title: "Company", links: [
-      { to: "/contact", label: "Contact" },
+    { title: t("ft.company"), links: [
+      { to: "/contact", label: t("nav.contact") },
     ]},
-    { title: "Legal", links: [
-      { to: "/privacy", label: "Privacy Policy" },
-      { to: "/terms", label: "Terms" },
+    { title: t("ft.legal"), links: [
+      { to: "/privacy", label: t("ft.privacy") },
+      { to: "/terms", label: t("ft.terms") },
     ]},
   ];
 
@@ -31,7 +33,7 @@ export function Footer() {
               </span>
             </div>
             <p className="mt-4 max-w-sm text-sm text-white/60">
-              Practical courses and certificates anyone can verify, for working professionals.
+              {t("ft.tag")}
             </p>
           </div>
           {cols.map((c) => (
@@ -51,7 +53,7 @@ export function Footer() {
         </div>
         <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-white/10 pt-6 text-xs text-white/50 sm:flex-row sm:items-center">
           <span>© {new Date().getFullYear()} CERTIGO. All rights reserved.</span>
-          <span>Every certificate can be checked by QR code or number.</span>
+          <span>{t("ft.check")}</span>
         </div>
       </div>
     </footer>
