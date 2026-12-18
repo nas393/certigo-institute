@@ -8,6 +8,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Mail, Send, Building2 } from "lucide-react";
 import { toast } from "sonner";
+import { useI18n } from "@/lib/i18n";
 import { supabase } from "@/integrations/supabase/client";
 
 export const Route = createFileRoute("/contact")({
@@ -21,6 +22,7 @@ export const Route = createFileRoute("/contact")({
 });
 
 function ContactPage() {
+  const { t } = useI18n();
   const [busy, setBusy] = useState(false);
   const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -33,7 +35,7 @@ function ContactPage() {
     });
     setBusy(false);
     if (error) return toast.error(error.message);
-    toast.success("Message sent. We'll get back to you by email.");
+    toast.success(t("ct.sent"));
     formEl.reset();
   };
   return (
@@ -42,12 +44,12 @@ function ContactPage() {
       <section className="relative overflow-hidden">
         <div className="absolute inset-0 -z-10" style={{ background: "var(--gradient-glow)" }} />
         <div className="mx-auto max-w-7xl px-5 sm:px-8 pt-20 pb-12 sm:pt-28">
-          <div className="font-mono text-[11px] uppercase tracking-[0.2em] text-[var(--primary)]">Contact</div>
+          <div className="font-mono text-[11px] uppercase tracking-[0.2em] text-[var(--primary)]">{t("ct.kicker")}</div>
           <h1 className="mt-3 font-display text-4xl font-extrabold tracking-tight sm:text-5xl">
-            Talk to a real <span className="gradient-text">credentials team.</span>
+            {t("ct.h1a")} <span className="gradient-text">{t("ct.h1b")}</span>
           </h1>
           <p className="mt-5 max-w-2xl text-lg text-muted-foreground">
-            Sales, security review, partnerships or general questions. We read every message.
+            {t("ct.lead")}
           </p>
         </div>
       </section>
@@ -56,8 +58,8 @@ function ContactPage() {
         <div className="grid gap-8 lg:grid-cols-[1fr_1.2fr]">
           <aside className="space-y-4">
             {[
-              { icon: Mail, t: "Email", d: SUPPORT_EMAIL ?? "Use the form on this page" },
-              { icon: Building2, t: "Enterprise", d: "Dedicated onboarding & SLAs" },
+              { icon: Mail, t: t("ct.email"), d: SUPPORT_EMAIL ?? t("ct.useform") },
+              { icon: Building2, t: t("ct.ent"), d: t("ct.entd") },
                           ].map(({ icon: Icon, ...c }) => (
               <div key={c.t} className="rounded-xl border border-border bg-card p-5">
                 <div className="flex items-center gap-3">
@@ -75,17 +77,17 @@ function ContactPage() {
 
           <form onSubmit={onSubmit} className="frame-card p-6 sm:p-8">
             <div className="grid gap-4 sm:grid-cols-2">
-              <Field label="Full name" name="name" required />
-              <Field label="Work email" name="email" type="email" required />
-              <Field label="Company" name="company" />
-              <Field label="Role" name="role" placeholder="HR, L&D, Founder…" />
+              <Field label={t("ct.name")} name="name" required />
+              <Field label={t("ct.wemail")} name="email" type="email" required />
+              <Field label={t("ct.company")} name="company" />
+              <Field label={t("ct.role")} name="role" placeholder={t("ct.roleph")} />
             </div>
             <div className="mt-4">
-              <label className="text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">How can we help?</label>
-              <Textarea name="message" required rows={6} placeholder="Tell us about your use case, cohort size, or compliance requirements." className="mt-2" />
+              <label className="text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">{t("ct.help")}</label>
+              <Textarea name="message" required rows={6} placeholder={t("ct.msgph")} className="mt-2" />
             </div>
             <Button type="submit" disabled={busy} size="lg" className="mt-6 gradient-hero text-white border-0 hover:opacity-95">
-              {busy ? "Sending…" : "Send message"} <Send className="ms-2 h-4 w-4" />
+              {busy ? t("ct.sending") : t("ct.send")} <Send className="ms-2 h-4 w-4" />
             </Button>
           </form>
         </div>
