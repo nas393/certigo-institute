@@ -6,6 +6,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { hasEnglishPack } from "@/content/lessons";
 import { useAuth } from "@/lib/auth";
 import { ArrowRight, Check, Clock } from "lucide-react";
+import { useI18n } from "@/lib/i18n";
 import { PATHS } from "@/content/paths";
 
 export const Route = createFileRoute("/paths")({
@@ -22,6 +23,7 @@ interface Course { id: string; slug: string; title: string; modules: any }
 const minutes = (c?: Course) => (Array.isArray(c?.modules) ? c!.modules : []).reduce((n: number, m: any) => n + (Number(m?.minutes) || 0), 0);
 
 function Paths() {
+  const { t } = useI18n();
   const { user } = useAuth();
   const [courses, setCourses] = useState<Map<string, Course> | null>(null);
   const [done, setDone] = useState<Set<string>>(new Set());
@@ -44,9 +46,9 @@ function Paths() {
     <div className="min-h-screen bg-background">
       <Header />
       <main className="mx-auto max-w-6xl px-5 py-12 sm:px-8">
-        <div className="font-mono text-[10px] uppercase tracking-[0.32em] text-muted-foreground">◆ Learning paths</div>
-        <h1 className="mt-3 font-display text-4xl font-black tracking-tighter sm:text-5xl">Build a career track.</h1>
-        <p className="mt-2 max-w-xl text-sm text-muted-foreground">Each path is 5–6 courses in order, from foundation to advanced. Lessons are free. Pass every exam in a path (70% or more) to complete it; each pass earns its own verified certificate.</p>
+        <div className="font-mono text-[10px] uppercase tracking-[0.32em] text-muted-foreground">◆ {t("paths.kicker")}</div>
+        <h1 className="mt-3 font-display text-4xl font-black tracking-tighter sm:text-5xl">{t("paths.title")}</h1>
+        <p className="mt-2 max-w-xl text-sm text-muted-foreground">{t("paths.sub")}</p>
 
         <div className="mt-10 grid gap-6 lg:grid-cols-2">
           {courses === null
@@ -65,9 +67,9 @@ function Paths() {
                       {p.competencies.map((k) => <li key={k} className="rounded-full bg-muted px-2.5 py-0.5 text-xs text-muted-foreground">{k}</li>)}
                     </ul>
                     <div className="mt-3 flex items-center gap-4 text-xs text-muted-foreground">
-                      <span>{p.list.length} courses</span>
+                      <span>{p.list.length} {t("paths.courses")}</span>
                       <span className="inline-flex items-center gap-1"><Clock className="h-3 w-3" /> ~{hours} h</span>
-                      {user && <span className="font-semibold text-foreground">{passed}/{p.list.length} certified</span>}
+                      {user && <span className="font-semibold text-foreground">{passed}/{p.list.length} {t("paths.certified")}</span>}
                     </div>
                     {user && p.list.length > 0 && (
                       <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-muted" aria-hidden>
@@ -82,19 +84,19 @@ function Paths() {
                               {done.has(c.id) ? <Check className="h-3.5 w-3.5" /> : i + 1}
                             </span>
                             <span className="flex-1">{c.title}</span>
-                            <ArrowRight className="h-4 w-4 text-muted-foreground" />
+                            <ArrowRight className="rtl:rotate-180 h-4 w-4 text-muted-foreground" />
                           </Link>
                         </li>
                       ))}
                     </ol>
                     {user && p.list.length > 0 && passed === p.list.length && (
                       <div className="mt-4 inline-flex items-center gap-1.5 rounded-md bg-emerald-600/10 px-3 py-1.5 text-sm font-semibold text-emerald-700">
-                        <Check className="h-4 w-4" /> Path complete: all {p.list.length} certificates earned
+                        <Check className="h-4 w-4" /> {t("paths.complete").replace("{n}", String(p.list.length))}
                       </div>
                     )}
                     {next && (
                       <Link to="/c/$slug" params={{ slug: next.slug }} className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-emerald-700 hover:underline">
-                        {passed ? "Continue" : "Start"} with {next.title} <ArrowRight className="h-4 w-4" />
+                        {passed ? t("paths.continue") : t("paths.start")} {next.title} <ArrowRight className="rtl:rotate-180 h-4 w-4" />
                       </Link>
                     )}
                   </section>

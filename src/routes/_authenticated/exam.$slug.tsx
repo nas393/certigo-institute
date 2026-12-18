@@ -70,9 +70,9 @@ function Exam() {
     return (
       <div className="min-h-screen bg-background"><Header />
         <div className="mx-auto max-w-2xl px-5 py-16 text-center sm:px-8">
-          <h1 className="font-display text-3xl font-black tracking-tighter">You're already certified.</h1>
+          <h1 className="font-display text-3xl font-black tracking-tighter">{t("exam.already")}</h1>
           <Button asChild className="mt-6 bg-emerald-600 text-white hover:bg-emerald-700">
-            <Link to="/issued/$serial" params={{ serial: start.serial }}>View certificate</Link>
+            <Link to="/issued/$serial" params={{ serial: start.serial }}>{t("exam.viewCert")}</Link>
           </Button>
         </div>
       </div>
@@ -82,12 +82,12 @@ function Exam() {
     return (
       <div className="min-h-screen bg-background"><Header />
         <div className="mx-auto max-w-2xl px-5 py-16 text-center sm:px-8">
-          <h1 className="font-display text-3xl font-black tracking-tighter">Pass the mission first.</h1>
+          <h1 className="font-display text-3xl font-black tracking-tighter">{t("exam.missionFirst")}</h1>
           <p className="mt-3 text-sm text-muted-foreground">
-            Play the free role mission for this course. Pass it to unlock the certificate exam; your skill profile goes on the certificate.
+            {t("exam.missionText")}
           </p>
           <Button asChild className="mt-6 bg-emerald-600 text-white hover:bg-emerald-700">
-            <Link to="/c/$slug/mission" params={{ slug }}>Play the mission</Link>
+            <Link to="/c/$slug/mission" params={{ slug }}>{t("exam.playMission")}</Link>
           </Button>
         </div>
       </div>
@@ -97,12 +97,12 @@ function Exam() {
     return (
       <div className="min-h-screen bg-background"><Header />
         <div className="mx-auto max-w-2xl px-5 py-16 text-center sm:px-8">
-          <h1 className="font-display text-3xl font-black tracking-tighter">Finish the lessons first.</h1>
+          <h1 className="font-display text-3xl font-black tracking-tighter">{t("exam.lessonsFirst")}</h1>
           <p className="mt-3 text-sm text-muted-foreground">
-            Pass the lesson check in {start.remaining} more lesson{start.remaining === 1 ? "" : "s"} to unlock the exam. The lessons are free.
+            {t("exam.lessonsLeft").replace("{n}", String(start.remaining))}
           </p>
           <Button asChild className="mt-6 bg-emerald-600 text-white hover:bg-emerald-700">
-            <Link to="/c/$slug" params={{ slug }}>Continue the lessons</Link>
+            <Link to="/c/$slug" params={{ slug }}>{t("exam.continue")}</Link>
           </Button>
         </div>
       </div>
@@ -112,10 +112,10 @@ function Exam() {
     return (
       <div className="min-h-screen bg-background"><Header />
         <div className="mx-auto max-w-2xl px-5 py-16 text-center sm:px-8">
-          <h1 className="font-display text-3xl font-black tracking-tighter">Unlock this exam first.</h1>
-          <p className="mt-3 text-sm text-muted-foreground">Buy this certificate exam or a monthly pass on the course page. The lessons stay free.</p>
+          <h1 className="font-display text-3xl font-black tracking-tighter">{t("exam.unlockFirst")}</h1>
+          <p className="mt-3 text-sm text-muted-foreground">{t("exam.unlockText")}</p>
           <Button asChild className="mt-6 bg-emerald-600 text-white hover:bg-emerald-700">
-            <Link to="/c/$slug" params={{ slug }}>Back to the course</Link>
+            <Link to="/c/$slug" params={{ slug }}>{t("exam.backCourse")}</Link>
           </Button>
         </div>
       </div>
@@ -126,10 +126,10 @@ function Exam() {
     return (
       <div className="min-h-screen bg-background"><Header />
         <div className="mx-auto max-w-2xl px-5 py-16 text-center sm:px-8">
-          <h1 className="font-display text-3xl font-black tracking-tighter">Your next attempt opens soon.</h1>
+          <h1 className="font-display text-3xl font-black tracking-tighter">{t("exam.nextSoon")}</h1>
           <p className="mt-3 text-sm text-muted-foreground">
-            You can retake this exam from <strong>{when.toLocaleString()}</strong>.
-            The second attempt opens 24 hours after the first; later attempts need 7 days between them.
+            {t("exam.retakeFrom")} <strong>{when.toLocaleString()}</strong>.
+            {t("exam.retakeRule")}
           </p>
         </div>
       </div>
@@ -140,9 +140,9 @@ function Exam() {
     return (
       <div className="min-h-screen bg-background"><Header />
         <div className="mx-auto max-w-2xl px-5 py-16 text-center sm:px-8">
-          <h1 className="font-display text-3xl font-black tracking-tighter">This exam is not open yet.</h1>
-          <p className="mt-3 text-muted-foreground">The lessons for this course are still being prepared. The exam opens when they are ready.</p>
-          <Button asChild variant="outline" className="mt-6"><Link to="/catalog">Browse courses</Link></Button>
+          <h1 className="font-display text-3xl font-black tracking-tighter">{t("exam.notOpen")}</h1>
+          <p className="mt-3 text-muted-foreground">{t("exam.notOpenText")}</p>
+          <Button asChild variant="outline" className="mt-6"><Link to="/catalog">{t("auth.start")}</Link></Button>
         </div>
       </div>
     );
@@ -154,7 +154,7 @@ function Exam() {
     if (!user || !cert || submitting) return;
     const total = questions.length;
     if (!timeUp && Object.keys(answers).length < total) {
-      toast.error("Answer every question first."); return;
+      toast.error(t("exam.answerAll")); return;
     }
     setSubmitting(true);
     const { data: profile } = await supabase
@@ -183,13 +183,13 @@ function Exam() {
     const score = row?.score ?? 0;
     if (!row?.passed || !row?.serial) {
       setSubmitting(false);
-      toast.error(`You scored ${score}%. Pass mark is ${cert.pass_score}%.`);
+      toast.error(t("exam.failed").replace("{s}", String(score)).replace("{p}", String(cert.pass_score)));
       setAnswers({});
       const { data: st } = await supabase.rpc("start_exam", { _certification_id: cert.id });
       if (st) setStart(st as unknown as Start);
       return;
     }
-    toast.success("Certificate issued.");
+    toast.success(t("exam.issued"));
     nav({ to: "/issued/$serial", params: { serial: row.serial } });
   }
 
@@ -197,16 +197,16 @@ function Exam() {
     <div className="min-h-screen bg-background">
       <Header />
       <div className="mx-auto max-w-2xl px-5 py-12 sm:px-8">
-        <div className="font-mono text-[10px] uppercase tracking-[0.32em] text-muted-foreground">◆ Exam</div>
+        <div className="font-mono text-[10px] uppercase tracking-[0.32em] text-muted-foreground">◆ {t("exam.kicker")}</div>
         <h1 className="mt-3 font-display text-4xl font-black tracking-tighter">{translation?.title ?? cert.title}</h1>
         {translating && (
           <p className="mt-2 flex items-center gap-2 text-xs text-muted-foreground">
             <Loader2 className="h-3 w-3 animate-spin" /> {t("course.translating")}
           </p>
         )}
-        <p className="mt-2 text-sm text-muted-foreground">{questions.length} questions · pass at {cert.pass_score}%{start.time_limit_seconds ? ` · ${Math.round(start.time_limit_seconds / 60)} min` : ""}</p>
+        <p className="mt-2 text-sm text-muted-foreground">{t("exam.meta").replace("{n}", String(questions.length)).replace("{p}", String(cert.pass_score))}{start.time_limit_seconds ? ` · ${Math.round(start.time_limit_seconds / 60)} min` : ""}</p>
         <div className={`sticky top-16 z-30 mt-4 rounded-lg border px-4 py-2 text-center font-mono text-sm backdrop-blur ${left <= 60 ? "border-red-500 bg-red-50/90 text-red-700" : "border-border bg-background/90"}`} aria-live="polite">
-          Time left {String(Math.floor(left / 60)).padStart(2, "0")}:{String(left % 60).padStart(2, "0")} · unanswered questions score zero
+          {t("exam.timeLeft")} {String(Math.floor(left / 60)).padStart(2, "0")}:{String(left % 60).padStart(2, "0")} · {t("exam.zero")}
         </div>
 
         <div className="mt-8 space-y-6">
@@ -219,7 +219,7 @@ function Exam() {
                   <button
                     key={j}
                     onClick={() => setAnswers({ ...answers, [i]: j })}
-                    className={"block w-full rounded-md border px-3 py-2 text-left text-sm transition " + (answers[i] === j ? "border-emerald-600 bg-emerald-50 text-emerald-900" : "border-border hover:border-foreground/40")}
+                    className={"block w-full rounded-md border px-3 py-2 text-start text-sm transition " + (answers[i] === j ? "border-emerald-600 bg-emerald-50 text-emerald-900" : "border-border hover:border-foreground/40")}
                   >
                     {opt}
                   </button>
@@ -230,7 +230,7 @@ function Exam() {
         </div>
 
         <Button onClick={() => submit()} disabled={submitting} className="mt-8 bg-emerald-600 text-white hover:bg-emerald-700">
-          {submitting ? "Issuing…" : "Submit & issue certificate"}
+          {submitting ? t("exam.issuing") : t("exam.submit")}
         </Button>
       </div>
     </div>

@@ -190,7 +190,7 @@ function AdminPanel() {
             className="min-h-[44px] bg-emerald-600 text-white hover:bg-emerald-700"
             onClick={() => { setTab("courses"); setEditing("new"); setForm({ ...blank }); }}
           >
-            <Plus className="mr-2 h-4 w-4" /> New course
+            <Plus className="me-2 h-4 w-4" /> New course
           </Button>
         </div>
 
@@ -263,7 +263,7 @@ function AdminPanel() {
             </div>
             <div className="mt-5 flex flex-wrap gap-3">
               <Button onClick={save} disabled={saving} className="min-h-[44px] bg-emerald-600 text-white hover:bg-emerald-700">
-                {saving ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : null}Save course
+                {saving ? <Loader2 className="me-2 h-4 w-4 animate-spin" /> : null}Save course
               </Button>
               <Button variant="outline" className="min-h-[44px]" onClick={() => setEditing(null)}>Cancel</Button>
             </div>
@@ -281,7 +281,7 @@ function AdminPanel() {
                 <div key={c.id} className="rounded-2xl border border-border bg-card p-5 shadow-card">
                   <div className="flex flex-wrap items-start justify-between gap-4">
                     <div className="min-w-0">
-                      <div className="font-mono text-[10px] uppercase tracking-[0.28em] text-muted-foreground">◆ {c.category} · {formatPrice(c.price_cents)}{c.published === false && <span className="ml-2 rounded bg-amber-100 px-1.5 py-0.5 text-amber-800">Hidden · awaiting approval</span>}</div>
+                      <div className="font-mono text-[10px] uppercase tracking-[0.28em] text-muted-foreground">◆ {c.category} · {formatPrice(c.price_cents)}{c.published === false && <span className="ms-2 rounded bg-amber-100 px-1.5 py-0.5 text-amber-800">Hidden · awaiting approval</span>}</div>
                       <div className="mt-1 font-display text-xl font-extrabold tracking-tight">{c.title}</div>
                       <div className="mt-1 text-xs text-muted-foreground">/{c.slug} · {c.question_count} questions · pass {c.pass_score}%</div>
                     </div>
@@ -302,10 +302,10 @@ function AdminPanel() {
                         />
                       </div>
                       <Button size="sm" variant="outline" onClick={() => void toggleResults(c)}>
-                        <Users className="mr-1.5 h-3.5 w-3.5" /> Results <ChevronDown className={"ml-1 h-3 w-3 transition " + (openResults === c.id ? "rotate-180" : "")} />
+                        <Users className="me-1.5 h-3.5 w-3.5" /> Results <ChevronDown className={"ms-1 h-3 w-3 transition " + (openResults === c.id ? "rotate-180" : "")} />
                       </Button>
                       <Button size="sm" variant={c.published === false ? "default" : "outline"} onClick={() => void togglePublished(c)}>{c.published === false ? "Approve & publish" : "Unpublish"}</Button>
-                      <Button size="sm" variant="outline" onClick={() => startEdit(c)}><Pencil className="mr-1.5 h-3.5 w-3.5" /> Edit</Button>
+                      <Button size="sm" variant="outline" onClick={() => startEdit(c)}><Pencil className="me-1.5 h-3.5 w-3.5" /> Edit</Button>
                       <Link to="/c/$slug" params={{ slug: c.slug }} className="inline-flex items-center gap-1 text-xs font-medium text-muted-foreground hover:text-foreground">
                         View <ExternalLink className="h-3 w-3" />
                       </Link>
@@ -321,7 +321,7 @@ function AdminPanel() {
                       ) : (
                         <table className="w-full text-sm">
                           <thead>
-                            <tr className="border-b border-border bg-muted/40 text-left font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
+                            <tr className="border-b border-border bg-muted/40 text-start font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
                               <th className="p-3">Learner</th><th className="p-3">Attempts</th><th className="p-3">Best score</th>
                               <th className="p-3">Outcome</th><th className="p-3">Credential</th>
                             </tr>

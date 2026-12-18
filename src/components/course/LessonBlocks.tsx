@@ -57,7 +57,7 @@ function Part({ p, index }: { p: PartT; index: number }) {
   const L = useLessonLabels();
   if (p.kind === "h") return <h3 className="pt-3 font-display text-lg font-extrabold tracking-tight">{p.text}</h3>;
   if (p.kind === "p") return <p>{p.text}</p>;
-  if (p.kind === "ul") return <ul className="list-disc space-y-1.5 pl-5">{p.items.map((it, j) => <li key={j}>{it}</li>)}</ul>;
+  if (p.kind === "ul") return <ul className="list-disc space-y-1.5 ps-5">{p.items.map((it, j) => <li key={j}>{it}</li>)}</ul>;
   const { type, args, lines } = p;
   if (type === "terms") return <Terms items={lines.map(kv)} />;
   if (type === "slides") return <LessonSlides lessonTitle={L.walkthrough} slides={lines.filter((l) => l.startsWith("SLIDE ")).map(toSlide)} />;
@@ -88,7 +88,7 @@ function Terms({ items }: { items: string[][] }) {
       <div className="grid gap-2 sm:grid-cols-2">
         {items.map(([term, def], i) => (
           <button key={i} onClick={() => setOpen((o) => ({ ...o, [i]: !o[i] }))} aria-expanded={!!open[i]}
-            className={"min-h-[84px] rounded-xl border p-4 text-left transition " + (open[i] ? "border-emerald-600/40 bg-emerald-50" : "border-border bg-card hover:border-emerald-600/40")}>
+            className={"min-h-[84px] rounded-xl border p-4 text-start transition " + (open[i] ? "border-emerald-600/40 bg-emerald-50" : "border-border bg-card hover:border-emerald-600/40")}>
             <div className="font-semibold">{term}</div>
             {open[i] ? <div className="mt-1 text-sm text-foreground/80">{def}</div> : <div className="mt-1 text-xs text-muted-foreground">{L.tapReveal}</div>}
           </button>
@@ -120,7 +120,7 @@ function Choice({ title, lines, isCase = false, id }: { title: string; lines: st
           return (
             <div key={j}>
               <button role="radio" aria-checked={chosen} onClick={() => setPicked(j)} name={`c${id}`}
-                className={"w-full rounded-lg border px-3 py-2.5 text-left text-sm transition " +
+                className={"w-full rounded-lg border px-3 py-2.5 text-start text-sm transition " +
                   (show ? (o.right ? "border-emerald-600 bg-emerald-50" : "border-red-400 bg-red-50") : "border-border bg-background hover:border-foreground/30")}>
                 <span className="inline-flex items-start gap-2">
                   {show ? (o.right ? <Check className="mt-0.5 h-4 w-4 text-emerald-700" /> : <X className="mt-0.5 h-4 w-4 text-red-600" />) : null}

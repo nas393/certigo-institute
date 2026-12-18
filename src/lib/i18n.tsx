@@ -1,4 +1,5 @@
 import { createContext, useContext, useEffect, useMemo, useState } from "react";
+import { UI } from "./ui-strings";
 
 export const LANGS = [
   { code: "en", label: "English", native: "English", dir: "ltr" },
@@ -404,6 +405,29 @@ const DICT: Record<LangCode, Record<string, string>> = {
 
 const STORAGE_KEY = "certigo.lang";
 
+/** Look up a key in the core dictionary, then the page strings, falling back to English. */
+export function lookup(lang: LangCode, key: string): string {
+  const ui = UI[key] as Record<string, string> | undefined;
+  return DICT[lang]?.[key] ?? ui?.[lang] ?? DICT.en[key] ?? ui?.en ?? key;
+}
+
+/**
+ * First-visit language. Portuguese is the primary language: visitors in Angola's time zone get it,
+ * as does anyone whose browser prefers it. Otherwise the browser's language if we support it, else Portuguese.
+ */
+export function detectLang(tz?: string, langs?: readonly string[]): LangCode {
+  try {
+    const zone = tz ?? Intl.DateTimeFormat().resolvedOptions().timeZone;
+    if (zone === "Africa/Luanda") return "pt";
+    const prefs = langs ?? (typeof navigator !== "undefined" ? navigator.languages ?? [navigator.language] : []);
+    for (const p of prefs) {
+      const code = p?.slice(0, 2).toLowerCase();
+      if (isLang(code)) return code;
+    }
+  } catch { /* fall through */ }
+  return "pt";
+}
+
 interface Ctx {
   lang: LangCode;
   setLang: (l: LangCode) => void;
@@ -425,7 +449,7 @@ export function I18nProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     try {
       const saved = localStorage.getItem(STORAGE_KEY);
-      if (isLang(saved)) setLangState(saved);
+      setLangState(isLang(saved) ? saved : detectLang());
     } catch { /* storage unavailable */ }
   }, []);
 
@@ -446,7 +470,7 @@ export function I18nProvider({ children }: { children: React.ReactNode }) {
       try { localStorage.setItem(STORAGE_KEY, l); } catch { /* storage unavailable */ }
     },
     t: (key, vars) => {
-      const raw = DICT[lang]?.[key] ?? DICT.en[key] ?? key;
+      const raw = lookup(lang, key);
       if (!vars) return raw;
       return Object.entries(vars).reduce((s, [k, v]) => s.replaceAll(`{${k}}`, String(v)), raw);
     },
@@ -465,7 +489,7 @@ export function useI18n(): Ctx {
     locale: LOCALES.en,
     setLang: () => {},
     t: (key, vars) => {
-      const raw = DICT.en[key] ?? key;
+      const raw = lookup("en", key);
       return vars ? Object.entries(vars).reduce((s, [k, v]) => s.replaceAll(`{${k}}`, String(v)), raw) : raw;
     },
   };

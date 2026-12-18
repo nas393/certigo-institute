@@ -127,7 +127,7 @@ function Passport() {
                 </span>
               </div>
               <div className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-emerald-700">
-                Open verification record <ArrowRight className="h-3 w-3" />
+                Open verification record <ArrowRight className="rtl:rotate-180 h-3 w-3" />
               </div>
             </Link>
           ))}

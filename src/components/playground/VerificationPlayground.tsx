@@ -58,7 +58,7 @@ export function VerificationPlayground() {
             data-testid="playground-input"
           />
           <Button onClick={() => run(serial)} className="bg-foreground text-background hover:bg-foreground/90" data-testid="playground-verify">
-            <Search className="mr-2 h-4 w-4" /> Verify
+            <Search className="me-2 h-4 w-4" /> Verify
           </Button>
         </div>
         {sample && (
@@ -96,7 +96,7 @@ export function VerificationPlayground() {
                 params={{ id: hit.serial }}
                 className="mt-3 inline-flex items-center gap-1 text-sm font-medium underline-offset-4 hover:underline"
               >
-                Open public record <ArrowRight className="h-3 w-3" />
+                Open public record <ArrowRight className="rtl:rotate-180 h-3 w-3" />
               </Link>
             </div>
           )}

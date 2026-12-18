@@ -27,7 +27,7 @@ export function LinkedInButton(p: Props) {
       className={"bg-[#0A66C2] text-white hover:bg-[#0a4f96] " + (p.className ?? "")}
     >
       <a href={url} target="_blank" rel="noopener noreferrer" data-testid="linkedin-add">
-        <Linkedin className="mr-2 h-4 w-4" /> Add to LinkedIn
+        <Linkedin className="me-2 h-4 w-4" /> Add to LinkedIn
       </a>
     </Button>
   );

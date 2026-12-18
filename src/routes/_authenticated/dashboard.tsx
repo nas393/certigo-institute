@@ -5,6 +5,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/lib/auth";
 import { formatReference } from "@/lib/cert";
 import { courseProgress, usePortalCourses } from "@/lib/portal";
+import { useI18n } from "@/lib/i18n";
 import { ArrowRight, Pencil, User as UserIcon } from "lucide-react";
 
 export const Route = createFileRoute("/_authenticated/dashboard")({
@@ -13,6 +14,7 @@ export const Route = createFileRoute("/_authenticated/dashboard")({
 });
 
 function Dashboard() {
+  const { t } = useI18n();
   const { user } = useAuth();
   const [certs, setCerts] = useState<any[]>([]);
   const [profile, setProfile] = useState<{ display_name: string | null; headline: string | null; linkedin_url: string | null } | null>(null);
@@ -49,8 +51,8 @@ function Dashboard() {
     <div className="min-h-screen bg-background">
       <Header />
       <div className="mx-auto max-w-5xl px-5 py-12 sm:px-8">
-        <div className="font-mono text-[10px] uppercase tracking-[0.32em] text-muted-foreground">◆ Your credentials</div>
-        <h1 className="mt-3 font-display text-4xl font-black tracking-tighter">Dashboard</h1>
+        <div className="font-mono text-[10px] uppercase tracking-[0.32em] text-muted-foreground">◆ {t("dash.kicker")}</div>
+        <h1 className="mt-3 font-display text-4xl font-black tracking-tighter">{t("nav.dashboard")}</h1>
 
         {/* Profile card — the name printed on every certificate */}
         <div className="mt-8 grid gap-4 md:grid-cols-3">
@@ -61,7 +63,7 @@ function Dashboard() {
                   <UserIcon className="h-5 w-5" />
                 </div>
                 <div>
-                  <div className="font-mono text-[10px] uppercase tracking-[0.32em] text-muted-foreground">◆ Certificate name</div>
+                  <div className="font-mono text-[10px] uppercase tracking-[0.32em] text-muted-foreground">◆ {t("dash.certName")}</div>
                   <div className="mt-1 font-display text-xl font-extrabold">{certName}</div>
                   <div className="text-xs text-muted-foreground">{profile?.headline || user?.email}</div>
                 </div>
@@ -75,41 +77,41 @@ function Dashboard() {
             </div>
             {!profile?.display_name && (
               <p className="mt-4 rounded-md bg-amber-50 px-3 py-2 text-xs text-amber-900 dark:bg-amber-900/20 dark:text-amber-200">
-                Heads up — this name was pulled from your sign-in provider. <Link to="/profile" className="underline">Set your official name</Link> before issuing more certificates.
+                {t("dash.nameWarn")} <Link to="/profile" className="underline">{t("dash.setName")}</Link>
               </p>
             )}
           </div>
           <div className="rounded-xl border border-border bg-card p-6">
-            <div className="font-mono text-[10px] uppercase tracking-[0.32em] text-muted-foreground">◆ Stats</div>
+            <div className="font-mono text-[10px] uppercase tracking-[0.32em] text-muted-foreground">◆ {t("dash.stats")}</div>
             <div className="mt-3 grid grid-cols-2 gap-3">
               <div>
                 <div className="font-display text-2xl font-black">{certs.length}</div>
-                <div className="text-xs text-muted-foreground">Earned</div>
+                <div className="text-xs text-muted-foreground">{t("dash.earned")}</div>
               </div>
               <div>
                 <div className="font-display text-2xl font-black">{avgScore}%</div>
-                <div className="text-xs text-muted-foreground">Avg score</div>
+                <div className="text-xs text-muted-foreground">{t("dash.avg")}</div>
               </div>
               <div>
                 <div className="font-display text-2xl font-black">{enrolled.length}</div>
-                <div className="text-xs text-muted-foreground">Enrolled</div>
+                <div className="text-xs text-muted-foreground">{t("dash.enrolled")}</div>
               </div>
               <div>
                 <div className="font-display text-2xl font-black">{overall}%</div>
-                <div className="text-xs text-muted-foreground">Progress</div>
+                <div className="text-xs text-muted-foreground">{t("dash.progress")}</div>
               </div>
             </div>
             <div className="mt-4 flex flex-col gap-1.5">
               <Link to="/portal" className="inline-flex items-center gap-1 text-xs font-medium text-emerald-700">
-                My learning <ArrowRight className="h-3 w-3" />
+                My learning <ArrowRight className="rtl:rotate-180 h-3 w-3" />
               </Link>
               {user && (
                 <Link to="/p/$id" params={{ id: user.id }} className="inline-flex items-center gap-1 text-xs font-medium text-muted-foreground hover:text-foreground">
-                  My credential passport <ArrowRight className="h-3 w-3" />
+                  My credential passport <ArrowRight className="rtl:rotate-180 h-3 w-3" />
                 </Link>
               )}
               <Link to="/catalog" className="inline-flex items-center gap-1 text-xs font-medium text-muted-foreground hover:text-foreground">
-                Browse catalog <ArrowRight className="h-3 w-3" />
+                Browse catalog <ArrowRight className="rtl:rotate-180 h-3 w-3" />
               </Link>
             </div>
           </div>
@@ -118,12 +120,12 @@ function Dashboard() {
         {/* Courses in progress */}
         <div className="mt-8">
           <div className="flex items-center justify-between gap-3">
-            <h2 className="font-display text-lg font-extrabold">In progress</h2>
-            <Link to="/portal" className="text-xs font-medium text-emerald-700 hover:underline">Open my learning →</Link>
+            <h2 className="font-display text-lg font-extrabold">{t("dash.inProgress")}</h2>
+            <Link to="/portal" className="text-xs font-medium text-emerald-700 hover:underline">{t("dash.openLearning")}</Link>
           </div>
           {enrolled.length === 0 ? (
             <p className="mt-3 text-sm text-muted-foreground">
-              You have not enrolled in a course yet. <Link to="/catalog" className="text-emerald-700 hover:underline">Pick one from the catalog</Link>.
+              {t("dash.noneYet")} <Link to="/catalog" className="text-emerald-700 hover:underline">{t("dash.pick")}</Link>
             </p>
           ) : (
             <div className="mt-4 grid gap-3 sm:grid-cols-2">
@@ -146,12 +148,12 @@ function Dashboard() {
           )}
         </div>
 
-        <h2 className="mt-10 font-display text-lg font-extrabold">Certificates</h2>
+        <h2 className="mt-10 font-display text-lg font-extrabold">{t("dash.certs")}</h2>
         {certs.length === 0 ? (
           <div className="mt-4 rounded-xl border border-dashed border-border p-10 text-center">
-            <p className="text-sm text-muted-foreground">No certificates yet.</p>
+            <p className="text-sm text-muted-foreground">{t("dash.noCerts")}</p>
             <Link to="/catalog" className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-emerald-700">
-              Browse catalog <ArrowRight className="h-3 w-3" />
+              Browse catalog <ArrowRight className="rtl:rotate-180 h-3 w-3" />
             </Link>
           </div>
         ) : (

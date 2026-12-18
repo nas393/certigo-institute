@@ -39,7 +39,7 @@ function AboutPage() {
         </Block>
 
         <Block title="2. How the exam works">
-          <ul className="list-disc space-y-1.5 pl-5">
+          <ul className="list-disc space-y-1.5 ps-5">
             <li>Questions are drawn at random from a larger question bank, and the order of questions and answers is shuffled for every attempt.</li>
             <li>Answers are graded on our servers. The correct answers are never sent to your browser.</li>
             <li>Each course has a published pass mark, shown on the course page and on the certificate.</li>

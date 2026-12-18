@@ -80,17 +80,17 @@ function Catalog() {
       <main className="mx-auto max-w-6xl px-5 py-12 sm:px-8">
         <div className="font-mono text-[10px] uppercase tracking-[0.32em] text-muted-foreground">◆ {t("catalog.eyebrow")}</div>
         <h1 className="mt-3 font-display text-4xl font-black tracking-tighter sm:text-5xl">{t("catalog.h1")}</h1>
-        <p className="mt-2 max-w-xl text-sm text-muted-foreground">Lessons are free. Take the exam when you're ready and get a certificate anyone can verify.</p>
+        <p className="mt-2 max-w-xl text-sm text-muted-foreground">{t("cat.sub")}</p>
 
         {/* Search + sort */}
         <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
           <label className="relative flex-1">
-            <span className="sr-only">Search courses</span>
-            <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden />
+            <span className="sr-only">{t("cat.search")}</span>
+            <Search className="pointer-events-none absolute start-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden />
             <input
               type="search" value={query} onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search courses, skills or topics"
-              className="h-11 w-full rounded-lg border border-input bg-background pl-9 pr-3 text-sm outline-none focus-visible:ring-2 focus-visible:ring-emerald-600/40"
+              placeholder={t("cat.ph")}
+              className="h-11 w-full rounded-lg border border-input bg-background ps-9 pe-3 text-sm outline-none focus-visible:ring-2 focus-visible:ring-emerald-600/40"
             />
           </label>
           <label className="flex items-center gap-2 text-sm text-muted-foreground">
@@ -101,7 +101,7 @@ function Catalog() {
               className="h-11 rounded-lg border border-input bg-background px-3 text-sm text-foreground"
             >
               <option value="az">A to Z</option>
-              <option value="short">Shortest first</option>
+              <option value="short">{t("cat.short")}</option>
             </select>
           </label>
         </div>
@@ -127,7 +127,7 @@ function Catalog() {
         </nav>
 
         <div className="mt-6 flex items-center justify-between text-xs text-muted-foreground" aria-live="polite">
-          <span>{rows ? `${shown.length} course${shown.length === 1 ? "" : "s"}` : "Loading courses…"}{category ? ` in ${category}` : ""}{q ? ` matching "${q}"` : ""}</span>
+          <span>{rows ? t("cat.count").replace("{n}", String(shown.length)) : t("cat.loading")}{category ? ` · ${category}` : ""}{q ? ` · "${q}"` : ""}</span>
           {(category || q) && (
             <button className="inline-flex items-center gap-1 underline-offset-4 hover:underline" onClick={() => { setQuery(""); nav({ search: {} }); }}>
               <X className="h-3 w-3" /> Clear filters
@@ -141,8 +141,8 @@ function Catalog() {
           </div>
         ) : shown.length === 0 ? (
           <div className="mt-10 rounded-xl border border-dashed border-border p-10 text-center">
-            <p className="font-semibold">No courses match these filters.</p>
-            <p className="mt-1 text-sm text-muted-foreground">Try another category or a shorter search.</p>
+            <p className="font-semibold">{t("cat.none")}</p>
+            <p className="mt-1 text-sm text-muted-foreground">{t("cat.noneHint")}</p>
           </div>
         ) : (
           <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -157,9 +157,9 @@ function Catalog() {
                   <div className="flex items-center justify-between gap-2 font-mono text-[10px] uppercase tracking-[0.24em]">
                     <span className="text-emerald-700">{r.category}</span>
                     {r.published === false ? (
-                      <span className="rounded border border-amber-500 px-1.5 py-0.5 text-amber-700" title="Unpublished: only admins see this course">Draft</span>
+                      <span className="rounded border border-amber-500 px-1.5 py-0.5 text-amber-700" title="Unpublished: only admins see this course">{t("cat.draft")}</span>
                     ) : (
-                      <span className="text-muted-foreground">◆ Mission</span>
+                      <span className="text-muted-foreground">◆ {t("cat.mission")}</span>
                     )}
                   </div>
                   <h2 className="mt-2 font-display text-lg font-extrabold leading-snug tracking-tight">{r.title}</h2>
@@ -175,9 +175,9 @@ function Catalog() {
                       <span className="inline-flex items-center gap-1"><ShieldCheck className="h-3 w-3" aria-hidden /> {r.question_count} Qs · {r.pass_score}% to pass</span>
                     </div>
                     <div className="mt-2 flex items-center justify-between sm:mt-3">
-                      <span className="text-sm font-bold">{formatPrice(r.price_cents)} <span className="font-normal text-muted-foreground">certificate</span></span>
+                      <span className="text-sm font-bold">{formatPrice(r.price_cents)} <span className="font-normal text-muted-foreground">{t("cat.certificate")}</span></span>
                       <span className="inline-flex items-center gap-1 text-sm font-medium text-emerald-700">
-                        View course <ArrowRight className="h-3 w-3 transition group-hover:translate-x-0.5" aria-hidden />
+                        View course <ArrowRight className="rtl:rotate-180 h-3 w-3 transition group-hover:translate-x-0.5" aria-hidden />
                       </span>
                     </div>
                   </div>

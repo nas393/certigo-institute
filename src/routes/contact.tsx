@@ -85,7 +85,7 @@ function ContactPage() {
               <Textarea name="message" required rows={6} placeholder="Tell us about your use case, cohort size, or compliance requirements." className="mt-2" />
             </div>
             <Button type="submit" disabled={busy} size="lg" className="mt-6 gradient-hero text-white border-0 hover:opacity-95">
-              {busy ? "Sending…" : "Send message"} <Send className="ml-2 h-4 w-4" />
+              {busy ? "Sending…" : "Send message"} <Send className="ms-2 h-4 w-4" />
             </Button>
           </form>
         </div>

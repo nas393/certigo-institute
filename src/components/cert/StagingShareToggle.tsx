@@ -55,11 +55,11 @@ export function StagingShareToggle({ serial }: { serial: string }) {
             <span className="truncate" data-testid="staging-share-url">{url}</span>
           </div>
           <Button size="sm" variant="outline" onClick={copy}>
-            <Copy className="mr-1 h-3.5 w-3.5" /> Copy
+            <Copy className="me-1 h-3.5 w-3.5" /> Copy
           </Button>
           <Button size="sm" asChild>
             <a href={url} target="_blank" rel="noopener noreferrer">
-              <ExternalLink className="mr-1 h-3.5 w-3.5" /> Open
+              <ExternalLink className="me-1 h-3.5 w-3.5" /> Open
             </a>
           </Button>
         </div>

@@ -115,7 +115,7 @@ function MissionPage() {
           params={{ slug }}
           className="inline-flex min-h-[44px] items-center gap-2 text-sm text-muted-foreground hover:text-foreground"
         >
-          <ArrowLeft className="h-4 w-4" /> Back to the course
+          <ArrowLeft className="rtl:rotate-180 h-4 w-4" /> Back to the course
         </Link>
         {children}
       </main>
@@ -168,7 +168,7 @@ function MissionPage() {
               className="bg-emerald-600 text-white hover:bg-emerald-700"
               onClick={() => nav({ to: "/exam/$slug", params: { slug } })}
             >
-              Go to the certificate exam <ArrowRight className="ml-2 h-4 w-4" />
+              Go to the certificate exam <ArrowRight className="rtl:rotate-180 ms-2 h-4 w-4" />
             </Button>
           ) : (
             <Button size="lg" variant="outline" asChild>
@@ -178,7 +178,7 @@ function MissionPage() {
             </Button>
           )}
           <Button size="lg" variant="ghost" onClick={start}>
-            <RotateCcw className="mr-2 h-4 w-4" /> Play again
+            <RotateCcw className="me-2 h-4 w-4" /> Play again
           </Button>
         </div>
       </section>,
@@ -220,7 +220,7 @@ function MissionPage() {
                 role="listitem"
                 disabled={!!fb || busy}
                 onClick={() => answer(i)}
-                className={`min-h-[52px] rounded-lg border-2 px-4 py-3 text-left text-[15px] transition ${tone} ${fb && !chosen ? "opacity-50" : ""}`}
+                className={`min-h-[52px] rounded-lg border-2 px-4 py-3 text-start text-[15px] transition ${tone} ${fb && !chosen ? "opacity-50" : ""}`}
               >
                 {c}
               </button>
@@ -242,7 +242,7 @@ function MissionPage() {
             <p className="mt-2 text-[15px] leading-relaxed">{fb.text}</p>
             <Button size="lg" className="mt-4 w-full" onClick={next}>
               {fb.result ? "See my debrief" : "Next decision"}{" "}
-              <ArrowRight className="ml-2 h-4 w-4" />
+              <ArrowRight className="rtl:rotate-180 ms-2 h-4 w-4" />
             </Button>
           </div>
         )}
@@ -292,7 +292,7 @@ function MissionPage() {
               : info.signed_in
                 ? "Start the mission"
                 : "Sign in to start"}{" "}
-            <ArrowRight className="ml-2 h-4 w-4" />
+            <ArrowRight className="rtl:rotate-180 ms-2 h-4 w-4" />
           </>
         )}
       </Button>

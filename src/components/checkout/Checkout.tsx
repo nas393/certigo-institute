@@ -5,6 +5,7 @@ import { toast } from "sonner";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/lib/auth";
 import { Button } from "@/components/ui/button";
+import { useI18n } from "@/lib/i18n";
 import { Input } from "@/components/ui/input";
 
 export interface CheckoutInfo {
@@ -35,6 +36,7 @@ interface Pending { order_id: string; total_cents: number; currency: string; kin
 export function CheckoutPanel({ certificationId, info, onPaid, showSingle = true }: {
   certificationId?: string | null; info: CheckoutInfo; onPaid: () => void; showSingle?: boolean;
 }) {
+  const { t } = useI18n();
   const { user } = useAuth();
   const nav = useNavigate();
   const [code, setCode] = useState("");
@@ -50,7 +52,7 @@ export function CheckoutPanel({ certificationId, info, onPaid, showSingle = true
     });
     setBusy(null);
     if (error) return toast.error(error.message);
-    if (data.status === "paid") { toast.success("Done. Your access is active."); onPaid(); return; }
+    if (data.status === "paid") { toast.success(t("co.active")); onPaid(); return; }
     setPending({ order_id: data.order_id, total_cents: data.total_cents, currency: data.currency, kind });
   }
 
@@ -61,12 +63,12 @@ export function CheckoutPanel({ certificationId, info, onPaid, showSingle = true
     setBusy(null);
     if (error) return toast.error(error.message);
     setPending(null);
-    toast.success("Test payment recorded. Your access is active.");
+    toast.success(t("co.testDone"));
     onPaid();
   }
 
   if (info.mode === "off") {
-    return <p className="rounded-lg border border-border p-4 text-sm text-muted-foreground">Certificate purchases open soon.</p>;
+    return <p className="rounded-lg border border-border p-4 text-sm text-muted-foreground">{t("co.soon")}</p>;
   }
 
   if (pending) {
@@ -76,18 +78,18 @@ export function CheckoutPanel({ certificationId, info, onPaid, showSingle = true
         {info.mode === "test" ? (
           <>
             <p className="mt-1 text-xs text-muted-foreground">
-              Test mode (staging): no real payment is taken. Confirm to simulate a successful payment.
+              {t("co.testMode")}
             </p>
             <Button className="mt-3 bg-emerald-600 text-white hover:bg-emerald-700" disabled={busy === "test"} onClick={() => void testPay()}>
-              {busy === "test" && <Loader2 className="mr-2 h-4 w-4 animate-spin" />} Confirm test payment
+              {busy === "test" && <Loader2 className="me-2 h-4 w-4 animate-spin" />} Confirm test payment
             </Button>
           </>
         ) : (
           <p className="mt-1 text-xs text-muted-foreground">
-            Online payment is being connected. Your order is saved; we'll email you when you can complete it.
+            {t("co.pending")}
           </p>
         )}
-        <button className="ml-3 mt-3 text-xs text-muted-foreground underline" onClick={() => setPending(null)}>Cancel</button>
+        <button className="ms-3 mt-3 text-xs text-muted-foreground underline" onClick={() => setPending(null)}>{t("common.cancel")}</button>
       </div>
     );
   }
@@ -97,33 +99,33 @@ export function CheckoutPanel({ certificationId, info, onPaid, showSingle = true
       <div className={"grid gap-3 " + (showSingle ? "sm:grid-cols-2" : "")}>
         {showSingle && (
           <div className="rounded-xl border border-border p-5">
-            <div className="font-mono text-[10px] uppercase tracking-[0.24em] text-muted-foreground">This certificate</div>
+            <div className="font-mono text-[10px] uppercase tracking-[0.24em] text-muted-foreground">{t("co.single")}</div>
             <div className="mt-1 text-3xl font-black">{money(info.single_cents, info.currency)}</div>
             <ul className="mt-2 space-y-1 text-xs text-muted-foreground">
-              <li className="flex gap-1.5"><Check className="h-3.5 w-3.5 text-emerald-600" /> Exam + verified certificate and transcript</li>
-              <li className="flex gap-1.5"><Check className="h-3.5 w-3.5 text-emerald-600" /> Retakes included until you pass</li>
+              <li className="flex gap-1.5"><Check className="h-3.5 w-3.5 text-emerald-600" /> {t("co.single1")}</li>
+              <li className="flex gap-1.5"><Check className="h-3.5 w-3.5 text-emerald-600" /> {t("co.single2")}</li>
             </ul>
             <Button className="mt-4 w-full bg-emerald-600 text-white hover:bg-emerald-700" disabled={!!busy} onClick={() => void buy("single")}>
-              {busy === "single" && <Loader2 className="mr-2 h-4 w-4 animate-spin" />} {user ? "Buy certificate exam" : "Sign in to buy"}
+              {busy === "single" && <Loader2 className="me-2 h-4 w-4 animate-spin" />} {user ? t("co.buySingle") : t("co.signIn")}
             </Button>
           </div>
         )}
         <div className="rounded-xl border-2 border-emerald-600/40 p-5">
-          <div className="font-mono text-[10px] uppercase tracking-[0.24em] text-emerald-700">Monthly pass</div>
-          <div className="mt-1 text-3xl font-black">{money(info.pass_cents, info.currency)}<span className="text-sm font-medium text-muted-foreground"> / {info.pass_days} days</span></div>
+          <div className="font-mono text-[10px] uppercase tracking-[0.24em] text-emerald-700">{t("co.pass")}</div>
+          <div className="mt-1 text-3xl font-black">{money(info.pass_cents, info.currency)}<span className="text-sm font-medium text-muted-foreground"> / {info.pass_days} {t("co.days")}</span></div>
           <ul className="mt-2 space-y-1 text-xs text-muted-foreground">
-            <li className="flex gap-1.5"><Check className="h-3.5 w-3.5 text-emerald-600" /> Every certificate exam, open for {info.pass_days} days</li>
-            <li className="flex gap-1.5"><Check className="h-3.5 w-3.5 text-emerald-600" /> No auto-renewal: renew only if you want</li>
+            <li className="flex gap-1.5"><Check className="h-3.5 w-3.5 text-emerald-600" /> {t("co.pass1").replace("{n}", String(info.pass_days))}</li>
+            <li className="flex gap-1.5"><Check className="h-3.5 w-3.5 text-emerald-600" /> {t("co.pass2")}</li>
           </ul>
           <Button variant={showSingle ? "outline" : "default"} className={"mt-4 w-full " + (showSingle ? "" : "bg-emerald-600 text-white hover:bg-emerald-700")} disabled={!!busy} onClick={() => void buy("pass")}>
-            {busy === "pass" && <Loader2 className="mr-2 h-4 w-4 animate-spin" />} {user ? "Get the monthly pass" : "Sign in to buy"}
+            {busy === "pass" && <Loader2 className="me-2 h-4 w-4 animate-spin" />} {user ? t("co.buyPass") : t("co.signIn")}
           </Button>
         </div>
       </div>
       {showCode ? (
         <div className="flex max-w-sm gap-2">
-          <Input placeholder="Promo code" value={code} onChange={(e) => setCode(e.target.value.toUpperCase())} />
-          <span className="self-center text-xs text-muted-foreground">applied when you buy</span>
+          <Input placeholder={t("co.promo")} value={code} onChange={(e) => setCode(e.target.value.toUpperCase())} />
+          <span className="self-center text-xs text-muted-foreground">{t("co.applied")}</span>
         </div>
       ) : (
         <button className="inline-flex items-center gap-1.5 text-xs text-muted-foreground underline-offset-4 hover:underline" onClick={() => setShowCode(true)}>

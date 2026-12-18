@@ -59,10 +59,10 @@ export function OfficialDocumentButtons({ doc, className = "" }: { doc: Certific
   return (
     <>
       <Button onClick={() => void run("pdf")} disabled={!!busy} className={"min-h-[44px] bg-emerald-600 text-white hover:bg-emerald-700 " + className}>
-        {busy === "pdf" ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : <Download className="mr-2 h-4 w-4" />} Download official PDF
+        {busy === "pdf" ? <Loader2 className="me-2 h-4 w-4 animate-spin" /> : <Download className="me-2 h-4 w-4" />} Download official PDF
       </Button>
       <Button variant="outline" onClick={() => void run("print")} disabled={!!busy} className={"min-h-[44px] " + className}>
-        {busy === "print" ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : <Printer className="mr-2 h-4 w-4" />} Official print
+        {busy === "print" ? <Loader2 className="me-2 h-4 w-4 animate-spin" /> : <Printer className="me-2 h-4 w-4" />} Official print
       </Button>
     </>
   );

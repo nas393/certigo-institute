@@ -112,7 +112,7 @@ export function DiscountCodes({ courses, userId }: { courses: CourseOption[]; us
             className="min-h-[44px] bg-emerald-600 text-white hover:bg-emerald-700"
             onClick={() => setCreating((v) => !v)}
           >
-            <Plus className="mr-2 h-4 w-4" /> New code
+            <Plus className="me-2 h-4 w-4" /> New code
           </Button>
         </div>
       </div>
@@ -164,7 +164,7 @@ export function DiscountCodes({ courses, userId }: { courses: CourseOption[]; us
           </div>
           <div className="mt-4 flex gap-3">
             <Button onClick={() => void create()} disabled={saving} className="min-h-[44px] bg-emerald-600 text-white hover:bg-emerald-700">
-              {saving ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : <Ticket className="mr-2 h-4 w-4" />} Create code
+              {saving ? <Loader2 className="me-2 h-4 w-4 animate-spin" /> : <Ticket className="me-2 h-4 w-4" />} Create code
             </Button>
             <Button variant="outline" className="min-h-[44px]" onClick={() => { setCreating(false); setForm({ ...blank }); }}>Cancel</Button>
           </div>
@@ -182,7 +182,7 @@ export function DiscountCodes({ courses, userId }: { courses: CourseOption[]; us
           <div className="overflow-x-auto rounded-xl border border-border">
             <table className="w-full text-sm">
               <thead>
-                <tr className="border-b border-border bg-muted/40 text-left font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
+                <tr className="border-b border-border bg-muted/40 text-start font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
                   <th className="p-3">Code</th><th className="p-3">Off</th><th className="p-3">Applies to</th>
                   <th className="p-3">Used</th><th className="p-3">Expires</th><th className="p-3">Status</th><th className="p-3" />
                 </tr>

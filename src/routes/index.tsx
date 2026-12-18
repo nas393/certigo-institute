@@ -51,7 +51,7 @@ function Home() {
           <p className="mt-5 max-w-xl text-base text-muted-foreground sm:text-lg">{t("home.sub")}</p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Button asChild size="lg" className="bg-emerald-600 text-white hover:bg-emerald-700">
-              <Link to="/catalog">{t("home.ctaBrowse")} <ArrowRight className="ml-2 h-4 w-4" /></Link>
+              <Link to="/catalog">{t("home.ctaBrowse")} <ArrowRight className="rtl:rotate-180 ms-2 h-4 w-4" /></Link>
             </Button>
             <Button asChild size="lg" variant="outline"><Link to="/about">{t("home.ctaHow")}</Link></Button>
           </div>
@@ -73,7 +73,7 @@ function Home() {
                       <span className="block truncate font-semibold group-hover:text-emerald-700">{r.title}</span>
                       <span className="block truncate text-[11px] text-muted-foreground">{r.category} · {Array.isArray(r.modules) ? r.modules.length : 6} lessons</span>
                     </span>
-                    <ArrowRight className="h-4 w-4 shrink-0 text-muted-foreground transition group-hover:translate-x-0.5 group-hover:text-emerald-700" />
+                    <ArrowRight className="rtl:rotate-180 h-4 w-4 shrink-0 text-muted-foreground transition group-hover:translate-x-0.5 group-hover:text-emerald-700" />
                   </Link>
                 </li>
               ))}

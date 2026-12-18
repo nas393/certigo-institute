@@ -8,6 +8,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { toast } from "sonner";
+import { useI18n } from "@/lib/i18n";
 import { Loader2, ArrowLeft } from "lucide-react";
 
 export const Route = createFileRoute("/_authenticated/profile")({
@@ -23,6 +24,7 @@ type ProfileRow = {
 };
 
 function ProfilePage() {
+  const { t } = useI18n();
   const { user } = useAuth();
   const nav = useNavigate();
   const [loading, setLoading] = useState(true);
@@ -59,8 +61,8 @@ function ProfilePage() {
   async function save() {
     if (!user) return;
     const name = (form.display_name ?? "").trim();
-    if (!name) { toast.error("Full legal name is required."); return; }
-    if (name.length > 120) { toast.error("Name is too long (120 chars max)."); return; }
+    if (!name) { toast.error(t("prof.nameReq")); return; }
+    if (name.length > 120) { toast.error(t("prof.nameLong")); return; }
     setSaving(true);
     const { error } = await supabase.from("profiles").upsert(
       {
@@ -74,7 +76,7 @@ function ProfilePage() {
     );
     setSaving(false);
     if (error) { toast.error(error.message); return; }
-    toast.success("Profile saved. Future certificates will use this name.");
+    toast.success(t("prof.saved"));
   }
 
   if (loading) {
@@ -90,18 +92,17 @@ function ProfilePage() {
       <Header />
       <div className="mx-auto max-w-2xl px-5 py-10 sm:px-8">
         <Link to="/dashboard" className="inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-foreground">
-          <ArrowLeft className="h-3 w-3" /> Back to dashboard
+          <ArrowLeft className="rtl:rotate-180 h-3 w-3" /> Back to dashboard
         </Link>
-        <div className="mt-4 font-mono text-[10px] uppercase tracking-[0.32em] text-muted-foreground">◆ Profile</div>
-        <h1 className="mt-2 font-display text-4xl font-black tracking-tighter">Your credential identity</h1>
+        <div className="mt-4 font-mono text-[10px] uppercase tracking-[0.32em] text-muted-foreground">◆ {t("nav.profile")}</div>
+        <h1 className="mt-2 font-display text-4xl font-black tracking-tighter">{t("prof.title")}</h1>
         <p className="mt-2 text-sm text-muted-foreground">
-          This is the name printed on every certificate and transcript you earn on CERTIGO.
-          Edit it here once — it persists for all future exams.
+          {t("prof.sub")}
         </p>
 
         <div className="mt-8 space-y-5 rounded-xl border border-border bg-card p-6">
           <div className="space-y-2">
-            <Label htmlFor="name">Full legal name <span className="text-red-500">*</span></Label>
+            <Label htmlFor="name">{t("prof.legal")} <span className="text-red-500">*</span></Label>
             <Input
               id="name"
               value={form.display_name ?? ""}
@@ -109,11 +110,11 @@ function ProfilePage() {
               placeholder="Jane A. Doe"
               maxLength={120}
             />
-            <p className="text-xs text-muted-foreground">Appears on the certificate exactly as typed.</p>
+            <p className="text-xs text-muted-foreground">{t("prof.asTyped")}</p>
           </div>
 
           <div className="space-y-2">
-            <Label htmlFor="headline">Professional headline</Label>
+            <Label htmlFor="headline">{t("prof.headline")}</Label>
             <Input
               id="headline"
               value={form.headline ?? ""}
@@ -124,7 +125,7 @@ function ProfilePage() {
           </div>
 
           <div className="space-y-2">
-            <Label htmlFor="linkedin">LinkedIn URL</Label>
+            <Label htmlFor="linkedin">{t("prof.linkedin")}</Label>
             <Input
               id="linkedin"
               type="url"
@@ -136,7 +137,7 @@ function ProfilePage() {
           </div>
 
           <div className="space-y-2">
-            <Label htmlFor="avatar">Avatar image URL</Label>
+            <Label htmlFor="avatar">{t("prof.avatar")}</Label>
             <Textarea
               id="avatar"
               rows={2}
@@ -148,16 +149,16 @@ function ProfilePage() {
           </div>
 
           <div className="space-y-1 rounded-lg border border-dashed border-border bg-muted/40 p-4">
-            <div className="font-mono text-[10px] uppercase tracking-[0.32em] text-muted-foreground">Account</div>
+            <div className="font-mono text-[10px] uppercase tracking-[0.32em] text-muted-foreground">{t("prof.account")}</div>
             <div className="text-sm font-medium">{user?.email}</div>
-            <div className="text-xs text-muted-foreground">Signed in via your identity provider.</div>
+            <div className="text-xs text-muted-foreground">{t("prof.signedIn")}</div>
           </div>
 
           <div className="flex items-center justify-end gap-2">
-            <Button variant="ghost" onClick={() => nav({ to: "/dashboard" })}>Cancel</Button>
+            <Button variant="ghost" onClick={() => nav({ to: "/dashboard" })}>{t("common.cancel")}</Button>
             <Button onClick={save} disabled={saving}>
-              {saving ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : null}
-              Save profile
+              {saving ? <Loader2 className="me-2 h-4 w-4 animate-spin" /> : null}
+              {t("prof.save")}
             </Button>
           </div>
         </div>

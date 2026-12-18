@@ -8,6 +8,7 @@ import { OfficialDocumentButtons } from "@/components/cert/CertificateView";
 import { useAuth } from "@/lib/auth";
 import { buildCertificateDocument, fetchCertificateRecord, type CertificateDocument } from "@/lib/certificate-data";
 import { formatReference } from "@/lib/cert";
+import { useI18n } from "@/lib/i18n";
 import { computeTrust, formatLongDate, type VerificationRecord } from "@/lib/trust";
 
 export const Route = createFileRoute("/verify/$id")({
@@ -39,6 +40,7 @@ function Row({ label, value, ok = true }: { label: string; value: React.ReactNod
 }
 
 function VerifyOne() {
+  const { t } = useI18n();
   const { id } = Route.useParams();
   const [state, setState] = useState<"loading" | "ok" | "miss" | "revoked">("loading");
   const [r, setR] = useState<VerificationRecord | null>(null);
@@ -69,8 +71,8 @@ function VerifyOne() {
         <div className="mx-auto max-w-2xl px-5 py-12 sm:px-8">
           <div className="rounded-2xl border-2 border-destructive bg-destructive/5 p-6 text-destructive shadow-card">
             <ShieldX className="h-5 w-5" />
-            <div className="mt-2 font-display text-xl font-black">No credential record matches {id}.</div>
-            <p className="mt-1 text-sm">Nothing in the CERTIGO. registry carries this reference. Treat the claim as unverified.</p>
+            <div className="mt-2 font-display text-xl font-black">{t("v.noMatch")} {id}</div>
+            <p className="mt-1 text-sm">{t("v.noMatchText")}</p>
           </div>
         </div>
       </div>
@@ -88,7 +90,7 @@ function VerifyOne() {
       <div className="relative mx-auto max-w-3xl px-5 py-10 sm:px-8 sm:py-14 print:py-0">
         <div className="mb-6 flex flex-wrap gap-2 print:hidden">
           <Button variant="outline" onClick={() => window.print()} className="min-h-[44px]">
-            <Printer className="mr-2 h-4 w-4" /> Print verification summary
+            <Printer className="me-2 h-4 w-4" /> {t("v.print")}
           </Button>
           {ownerDoc && <OfficialDocumentButtons doc={ownerDoc} />}
         </div>
@@ -97,18 +99,18 @@ function VerifyOne() {
         </p>
         <div className={"flex items-center gap-2 rounded-xl border-2 px-4 py-3 font-mono text-[10px] uppercase tracking-[0.32em] " + (revoked ? "border-destructive bg-destructive/5 text-destructive" : "border-emerald-600 bg-emerald-600/5 text-emerald-700")}>
           {revoked ? <ShieldX className="h-4 w-4" /> : <ShieldCheck className="h-4 w-4" />}
-          CERTIGO<span>.</span> {revoked ? "REVOKED — do not accept" : "VERIFIED"}
+          CERTIGO<span>.</span> {revoked ? t("v.revoked") : t("v.verified")}
         </div>
 
         <h1 className="mt-6 font-display text-4xl font-black tracking-tighter sm:text-5xl">{r.cert_title}</h1>
         <p className="mt-2 text-sm text-muted-foreground">
-          Awarded to <span className="font-semibold text-foreground">{r.recipient_name}</span> · {r.issuer_name}
+          {t("v.awarded")} <span className="font-semibold text-foreground">{r.recipient_name}</span> · {r.issuer_name}
         </p>
 
         {/* Trust status */}
         <div className="mt-8 rounded-2xl border border-border bg-card p-6 shadow-card">
           <div className="flex items-baseline justify-between gap-4">
-            <div className="font-mono text-[10px] uppercase tracking-[0.32em] text-muted-foreground">CERTIGO. trust status</div>
+            <div className="font-mono text-[10px] uppercase tracking-[0.32em] text-muted-foreground">{t("v.trust")}</div>
             <div className="font-display text-3xl font-black tracking-tighter">
               {trust.score}<span className="text-base text-muted-foreground">/100</span>
             </div>
@@ -136,32 +138,32 @@ function VerifyOne() {
 
         {/* Verification record */}
         <div className="mt-6 rounded-2xl border border-border bg-card p-6 shadow-card">
-          <div className="font-mono text-[10px] uppercase tracking-[0.32em] text-muted-foreground">Verification record</div>
+          <div className="font-mono text-[10px] uppercase tracking-[0.32em] text-muted-foreground">{t("v.record")}</div>
           <div className="mt-3">
-            <Row label="Credential authentic" value="Signed record found in the CERTIGO. registry" />
-            <Row label="Issuer verified" value={r.issuer_name} />
-            <Row label="Recipient verified" value={r.recipient_name} />
-            <Row label="Credential status" value={revoked ? "REVOKED" : "ACTIVE"} ok={!revoked} />
-            <Row label="Issue date" value={formatLongDate(r.issued_at)} />
-            <Row label="Validity" value="No expiry — credential does not lapse" />
+            <Row label={t("v.authentic")} value={t("v.authenticVal")} />
+            <Row label={t("v.issuer")} value={r.issuer_name} />
+            <Row label={t("v.recipient")} value={r.recipient_name} />
+            <Row label={t("v.status")} value={revoked ? t("v.stRevoked") : t("v.stActive")} ok={!revoked} />
+            <Row label={t("v.date")} value={formatLongDate(r.issued_at)} />
+            <Row label={t("v.validity")} value={t("v.validityVal")} />
             <Row
-              label="Verification checks"
+              label={t("hr.s3")}
               value={
                 <span data-testid="scan-count">
                   {(r.scan_count ?? 1) === 1 ? "1 check — this one" : `${r.scan_count} checks, including this one`}
                 </span>
               }
             />
-            <Row label="Verification ID" value={<span className="font-mono">{formatReference(r.serial)}</span>} />
-            <Row label="Course" value={`${r.cert_title} · ${r.category}`} />
+            <Row label={t("v.id")} value={<span className="font-mono">{formatReference(r.serial)}</span>} />
+            <Row label={t("v.course")} value={`${r.cert_title} · ${r.category}`} />
             <Row
-              label="Assessment method"
+              label={t("v.method")}
               value={`Multiple-choice examination · ${r.question_count} questions · pass mark ${r.pass_score}% · scored ${r.score}%`}
               ok={r.score >= r.pass_score}
             />
-            <Row label="Hours" value={r.hours > 0 ? `${r.hours} guided learning hours` : "Assessment-only credential"} />
+            <Row label={t("v.hours")} value={r.hours > 0 ? `${r.hours} guided learning hours` : "Assessment-only credential"} />
             <Row
-              label="Competencies"
+              label={t("v.comp")}
               value={
                 (r.competencies?.length ?? 0) > 0 ? (
                   <span className="flex flex-wrap gap-1.5">
@@ -174,7 +176,7 @@ function VerifyOne() {
               ok={(r.competencies?.length ?? 0) > 0}
             />
             <Row
-              label="Evidence / syllabus"
+              label={t("v.syllabus")}
               value={
                 modules.length > 0 ? (
                   <ol className="mt-1 space-y-1 text-sm text-muted-foreground">
@@ -194,13 +196,13 @@ function VerifyOne() {
 
         <div className="mt-6 flex flex-wrap gap-4 text-sm print:hidden">
           <Link to="/certificate/$id" params={{ id: r.serial }} className="inline-flex items-center gap-1 font-medium text-emerald-700 hover:underline">
-            Open certificate <ArrowRight className="h-3 w-3" />
+            Open certificate <ArrowRight className="rtl:rotate-180 h-3 w-3" />
           </Link>
           <Link to="/p/$id" params={{ id: r.recipient_id }} className="inline-flex items-center gap-1 font-medium text-emerald-700 hover:underline">
-            Credential passport <ArrowRight className="h-3 w-3" />
+            Credential passport <ArrowRight className="rtl:rotate-180 h-3 w-3" />
           </Link>
           <Link to="/hr" className="inline-flex items-center gap-1 font-medium text-muted-foreground hover:text-foreground">
-            Check a CV <ArrowRight className="h-3 w-3" />
+            Check a CV <ArrowRight className="rtl:rotate-180 h-3 w-3" />
           </Link>
         </div>
       </div>
