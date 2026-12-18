@@ -1,0 +1,450 @@
+{
+  "slug": "workplace-hse-fundamentals",
+  "minutes": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    20
+  ],
+  "bodies": [
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- explicar a diferença entre perigo e risco, com exemplos do seu local de trabalho;\n- classificar acontecimentos como acidentes, incidentes ou quase-acidentes;\n- usar o modelo do queijo suíço para explicar porque acontecem os incidentes;\n- calcular uma taxa de frequência de lesões com baixa e escolher indicadores proativos úteis.\n\n## Termos-chave\n\n::: terms\nPerigo (hazard): tudo o que tem potencial para causar dano, como um empilhador em movimento, um produto químico ou a eletricidade\nRisco (risk): a combinação da probabilidade de um perigo causar dano e da gravidade desse dano\nIncidente (incident): qualquer acontecimento não planeado que causou, ou poderia ter causado, lesão, doença, danos materiais ou danos ambientais\nQuase-acidente (near miss): um incidente em que ninguém ficou ferido e nada ficou danificado, mas em que o dano poderia facilmente ter acontecido\nIndicador reativo (lagging indicator): uma medida de danos que já aconteceram\nIndicador proativo (leading indicator): uma medida das atividades que previnem danos\n:::\n\n## 1. Perigo, risco e tipos de acontecimento\n\nHSE significa saúde (health), segurança (safety) e ambiente (environment): danos que se desenvolvem ao longo do tempo (como a perda de audição), danos súbitos (como as quedas) e danos ao ar, à água e ao solo.\n\nUm perigo é aquilo que pode causar dano. Um risco descreve a probabilidade do dano e a sua gravidade. Um tambor de gasóleo é um perigo. O risco é baixo quando o tambor está fechado, sobre uma bacia de retenção, num armazém ventilado. O risco é alto quando o mesmo tambor está aberto ao lado de um trabalho de soldadura. O perigo é o mesmo, mas o risco não. O seu trabalho como supervisor é manter o risco tão baixo quanto razoavelmente possível.\n\nA segunda distinção é entre tipos de acontecimento:\n\n- Acidente: um incidente que causou dano, como um corte na mão com uma cinta de palete.\n- Quase-acidente: um incidente sem dano, como uma caixa que cai a um metro de um preparador de encomendas.\n- Condição insegura: por exemplo, uma saída de emergência bloqueada.\n- Ato inseguro: por exemplo, andar em cima dos garfos de um empilhador.\n\nAs causas do quase-acidente de hoje podem causar a lesão grave de amanhã, por isso comunique e investigue os quase-acidentes.\n\n::: quiz\n? Uma garrafa de GPL (LPG) fechada está guardada numa jaula fechada à chave e ventilada, fora do edifício. Que afirmação está correta?\n- Não há perigo, porque a garrafa está fechada || O gás continua a poder causar dano, por isso o perigo mantém-se.\n* O gás é um perigo, e o armazenamento mantém o risco baixo || Correto. O perigo não muda, mas um bom armazenamento reduz a probabilidade e a gravidade.\n- O risco é alto porque o GPL é inflamável || A inflamabilidade torna-o um perigo, mas os controlos tornam o risco baixo.\n:::\n\n## 2. Porque acontecem os incidentes: o modelo do queijo suíço\n\nÉ tentador culpar a última pessoa envolvida. O modelo do queijo suíço, desenvolvido pelo psicólogo James Reason, mostra porque é que essa raramente é a resposta completa. Cada defesa num local de trabalho (conceção dos equipamentos, procedimentos, formação, supervisão, EPI) é como uma fatia de queijo com buracos, porque nenhuma defesa é perfeita. Um incidente acontece quando os buracos de várias camadas se alinham no mesmo momento.\n\nReason descreveu dois tipos de buracos. As falhas ativas são atos inseguros na linha da frente, como um condutor que salta a verificação antes da utilização, com efeito imediato. As condições latentes são fraquezas criadas anteriormente pela conceção, pelo planeamento ou pela gestão, como uma proteção em falta ou uma meta de produção irrealista, e podem ficar escondidas durante meses.\n\n::: slides\nSLIDE Pergunta 1: Que defesas deviam ter impedido isto? | Liste os equipamentos, os procedimentos, a formação, a supervisão e o EPI | Identifique todas as camadas\nSLIDE Pergunta 2: Que defesas falharam, e porquê? | Separe as falhas ativas das condições latentes | Olhe para além da pessoa\nSLIDE Pergunta 3: O que tornou a falha provável? | Planeamento, conceção, metas ou recursos | As condições latentes são aquilo que os gestores podem corrigir\n:::\n\n::: quiz\n? Um preparador de encomendas é atingido por um porta-paletes num corredor sem passadeira marcada, durante um turno em que três camiões descarregam ao mesmo tempo. Qual é uma condição latente?\n- O preparador estava a andar depressa || É uma falha ativa na linha da frente.\n- O condutor não tocou a buzina || Também é uma falha ativa.\n* O plano de cargas põe três camiões no cais ao mesmo tempo || Correto. É uma decisão de planeamento tomada anteriormente que tornou o incidente provável.\n:::\n\n## 3. Medir o desempenho em HSE: indicadores reativos e proativos\n\nOs indicadores reativos contam os danos depois de terem acontecido. O mais comum é a taxa de frequência de lesões com baixa (LTIFR, lost-time injury frequency rate):\n\nLTIFR = número de lesões com baixa x 1.000.000 / total de horas trabalhadas\n\nAlgumas organizações usam uma base de 200.000 horas, por isso verifique antes de comparar. Os indicadores reativos só se alteram depois de alguém ficar ferido, e uma taxa baixa pode esconder riscos graves.\n\nOs indicadores proativos medem a prevenção: quase-acidentes comunicados, inspeções realizadas, ações corretivas fechadas no prazo, conversas de segurança realizadas, pessoal formado. O aumento das comunicações de quase-acidentes é muitas vezes um bom sinal de confiança.\n\n## 4. Cultura de segurança e sistemas de gestão\n\nA cultura de segurança é a forma como as pessoas se comportam em relação à segurança quando ninguém está a ver. A escada da cultura de segurança associada a Patrick Hudson descreve cinco fases: patológica (\"desde que não sejamos apanhados\"), reativa (atenção apenas depois de incidentes), calculativa (sistemas conduzidos pela gestão), proativa (as pessoas procuram os problemas antes de haver danos) e generativa (a segurança faz parte da forma como todos trabalham). Os supervisores fazem a equipa subir na escada ao parar o trabalho inseguro, agradecer a quem comunica e resolver os problemas rapidamente.\n\nAs normas internacionais ISO 45001 (saúde e segurança no trabalho) e ISO 14001 (gestão ambiental) assentam ambas no ciclo Plan-Do-Check-Act (Planear-Executar-Verificar-Agir), que pode usar na sua própria equipa sem um sistema certificado.\n\n::: diagram cycle | Plan-Do-Check-Act em HSE\nPlanear (Plan): avaliar os riscos e definir objetivos de HSE\nExecutar (Do): implementar controlos, formação e procedimentos\nVerificar (Check): inspecionar, medir indicadores e investigar incidentes\nAgir (Act): corrigir os problemas e melhorar o sistema\n:::\n\n## Exemplo prático: um armazém de distribuição alimentar em Luanda\n\nUm distribuidor alimentar gere um armazém em Viana com 180 trabalhadores. No ano passado, houve 2 lesões com baixa: uma lesão nas costas ao levantar sacos de arroz e um pé esmagado por um porta-paletes. Cada trabalhador fez, em média, 2.200 horas.\n\nTotal de horas = 180 x 2.200 = 396.000. LTIFR = 2 x 1.000.000 / 396.000 = cerca de 5,1 por milhão de horas.\n\n::: case | Poucas lesões no armazém de Viana\nA supervisora Carla calculou uma LTIFR de 5,1. O seu chefe diz que o armazém é seguro porque houve apenas duas lesões. A Carla quase não viu comunicações de quase-acidentes e viu muitas inspeções por fazer.\n? O que deve a Carla propor para o próximo trimestre?\n- Continuar a acompanhar apenas a LTIFR e ter como objetivo zero lesões || A LTIFR, por si só, só se altera depois de haver danos e esconde a fraqueza do trabalho de prevenção.\n* Acrescentar indicadores proativos: 10 comunicações de quase-acidentes por mês, 100% das inspeções semanais, ações fechadas em 30 dias || Correto. Estes indicadores medem a prevenção e vão revelar os riscos antes de as lesões acontecerem.\n- Aplicar disciplina aos dois trabalhadores lesionados para passar uma mensagem || A culpabilização desencoraja a comunicação e ignora as condições latentes.\n- Deixar de comunicar os casos de primeiros socorros para manter os números baixos || Esconder dados torna o armazém menos seguro, e não mais.\n:::\n\nAo fim de três meses, as comunicações de quase-acidentes subiram para 14 por mês, sobretudo sobre o congestionamento do cais de carga, o que levou a um novo plano de marcação de camiões.\n\n## Ferramenta: modelo de painel de indicadores de HSE\n\n- Período e total de horas trabalhadas:\n- Lesões com baixa e LTIFR (indique a base):\n- Casos de primeiros socorros:\n- Quase-acidentes e condições inseguras comunicados:\n- Inspeções planeadas realizadas (%):\n- Ações corretivas fechadas no prazo (%):\n- Conversas de segurança realizadas:\n- Três principais questões e ações acordadas:\n\n## Erros comuns\n\n- Usar perigo e risco como se significassem a mesma coisa.\n- Medir apenas as lesões. Uma LTIFR baixa não prova que um local de trabalho é seguro.\n- Culpar a última pessoa envolvida em vez de procurar as condições latentes.\n- Tratar a HSE como trabalho exclusivo do técnico de segurança.\n\n## Autoavaliação\n\n- Uma palete cai de uma estante durante a noite e ninguém fica ferido. Que tipo de acontecimento é este? (Resposta: um quase-acidente, que é um tipo de incidente.)\n- Indique uma falha ativa e uma condição latente. (Resposta: por exemplo, saltar a verificação antes da utilização, e uma proteção em falta.)\n- Um local tem 1 lesão com baixa em 250.000 horas. Qual é a LTIFR numa base de 1.000.000 de horas? (Resposta: 4.)\n\n## Tarefa prática\n\nReúna os registos de lesões do ano passado e as horas trabalhadas na sua área e calcule a LTIFR. Escolha três indicadores proativos adequados à sua equipa, defina uma meta mensal para cada um e partilhe-os na próxima reunião de equipa.\n\n## Resumo\n\n- Um perigo pode causar dano. O risco é a probabilidade e a gravidade desse dano, e o seu trabalho é controlar o risco.\n- Os incidentes acontecem quando várias defesas falham ao mesmo tempo. Procure as condições latentes, e não apenas a pessoa.\n- Acompanhe indicadores reativos como a LTIFR, mas faça a gestão com indicadores proativos que mostrem o trabalho de prevenção.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- explicar os cinco passos de uma avaliação de riscos no local de trabalho;\n- identificar perigos através de visitas ao local, observação de tarefas e registos;\n- classificar riscos com uma matriz 5 x 5 de probabilidade x gravidade, antes e depois dos controlos;\n- registar uma avaliação de riscos e decidir quando tem de ser revista.\n\n## Termos-chave\n\n::: terms\nAvaliação de riscos (risk assessment): uma análise cuidadosa e documentada do que pode causar dano no seu trabalho e de se fez o suficiente para o prevenir\nProbabilidade (likelihood): a probabilidade de ocorrer um dano na situação atual\nGravidade (severity): a seriedade do dano, caso venha a ocorrer\nClassificação do risco (risk rating): a pontuação que combina a probabilidade e a gravidade, usada para definir prioridades\nRisco residual (residual risk): o risco que se mantém depois de os controlos estarem implementados\nAnálise de segurança da tarefa (job safety analysis, JSA): um método que divide uma tarefa em passos e identifica os perigos e os controlos de cada passo\n:::\n\n## 1. Os cinco passos da avaliação de riscos\n\nA maioria dos formatos de avaliação de riscos segue a mesma lógica. Uma versão muito usada é a abordagem em cinco passos publicada pelo Health and Safety Executive do Reino Unido.\n\n::: diagram steps | Cinco passos para a avaliação de riscos\nIdentificar os perigos: percorrer a área, observar a tarefa, verificar os registos\nQuem pode ser afetado e como: trabalhadores, outras pessoas nas proximidades, pessoas vulneráveis\nAvaliar e controlar: classificar a probabilidade x gravidade, escolher os controlos\nRegistar e implementar: pôr por escrito, atribuir ações, informar os trabalhadores\nRever: depois de incidentes, mudanças ou preocupações, ou numa data definida\n:::\n\nPasso 1: identificar os perigos. Não o faça a partir do escritório. Percorra a área e observe a tarefa do início ao fim. Pergunte aos trabalhadores o que corre mal, porque eles conhecem os atalhos. Verifique os relatórios de incidentes, os manuais dos equipamentos e as fichas de dados de segurança. Pense no trabalho de rotina, no trabalho que não é de rotina, como a limpeza e a manutenção, e nas emergências, como os cortes de energia.\n\nPasso 2: decidir quem pode ser afetado e como. Comece pelas pessoas que fazem a tarefa, depois as pessoas nas proximidades e depois as que são facilmente esquecidas: pessoal de limpeza, seguranças, motoristas de camiões, visitantes e prestadores de serviços. Dê atenção redobrada aos recém-chegados, aos trabalhadores jovens, às trabalhadoras grávidas e às pessoas que trabalham sozinhas. Descreva o dano: \"preparador de encomendas atingido pela queda de caixas\", e não apenas \"preparadores de encomendas\".\n\n::: quiz\n? Um supervisor escreve uma avaliação de riscos para um cais de carga usando apenas o formulário do ano passado, sem visitar o cais. Qual é o principal problema?\n- O formulário é demasiado curto || O tamanho não é o problema. A exatidão é.\n* Os perigos encontram-se observando a tarefa real e falando com os trabalhadores || Correto. O passo 1 exige ver o trabalho tal como é feito hoje.\n- Só o pessoal de HSE pode escrever avaliações de riscos || Os supervisores são muitas vezes as pessoas mais indicadas para avaliar as suas próprias áreas.\n:::\n\n## 2. Avaliar o risco com uma matriz de probabilidade x gravidade\n\nO passo 3 pergunta qual é a dimensão de cada risco, para tratar primeiro os maiores. Uma ferramenta comum é a matriz 5 x 5. A probabilidade vai de 1 rara, 2 improvável, 3 possível, 4 provável, a 5 quase certa. A gravidade vai de 1 ligeira (primeiros socorros), 2 moderada (tratamento médico), 3 séria (lesão com baixa), 4 grave (incapacidade permanente), a 5 catastrófica (uma ou mais mortes).\n\n::: slides\nSLIDE Classifique a probabilidade | 1 rara a 5 quase certa | Com base nos controlos de hoje\nSLIDE Classifique a gravidade | 1 primeiros socorros a 5 morte | Use o resultado grave mais provável\nSLIDE Multiplique | Classificação do risco = probabilidade x gravidade | Pontuação de 1 a 25\nSLIDE Compare com os escalões | Exemplo: 1-4 baixo, 5-9 médio, 10-16 alto, 20-25 muito alto | Cada organização define os seus próprios escalões\nSLIDE Classifique de novo após os controlos | A nova pontuação é o risco residual | Se continuar alto, os controlos não são suficientes\n:::\n\nNos escalões do exemplo, os riscos baixos são geridos com os procedimentos normais, os riscos médios exigem melhores controlos dentro de um prazo acordado, os riscos altos exigem ação urgente e os riscos muito altos significam parar o trabalho. Faça a classificação em pequeno grupo, idealmente um supervisor e dois trabalhadores, para que não seja uma única opinião a decidir tudo.\n\n::: quiz\n? Uma tarefa tem probabilidade 3 e gravidade 5. Com os escalões do exemplo, qual é a classificação?\n- 8, médio || Somou as pontuações. A classificação é a probabilidade multiplicada pela gravidade.\n- 15, médio || 15 está correto, mas fica no escalão alto (10-16).\n* 15, alto || Correto. 3 x 5 = 15, que está no escalão alto de 10-16.\n:::\n\n## 3. Análise de segurança da tarefa, registo e revisão\n\nPara uma tarefa específica que não é de rotina ou que é de alto risco, uma análise de segurança da tarefa dá mais detalhe: escreva a tarefa, divida-a em 5 a 10 passos, liste o que pode correr mal em cada passo e escreva o controlo. Por exemplo, trocar uma lâmpada do teto: passo 1, posicionar a plataforma (perigo: tombar num piso irregular; controlo: verificar o piso, travar as rodas); passo 2, isolar o circuito (perigo: choque elétrico; controlo: desligar, bloquear, etiquetar e testar a ausência de tensão).\n\nO passo 4 é registar: perigo, quem pode ser afetado, controlos existentes, classificação, controlos adicionais, responsável, prazo e risco residual. Partilhe-a com os trabalhadores, porque uma avaliação guardada numa gaveta não protege ninguém. O passo 5 é rever: depois de um incidente, quando algo muda (equipamento, disposição do espaço, produtos químicos, pessoal), quando os trabalhadores manifestam preocupações e num intervalo fixo, por exemplo uma vez por ano.\n\n## Exemplo prático: uma obra em Benguela\n\nUm empreiteiro está a construir um edifício de escritórios de três pisos em Benguela. A supervisora Rosa avalia a atividade \"transportar blocos para o primeiro piso\". Encontra trabalhadores a subir uma escada de mão com blocos, um bordo de laje sem proteção, blocos empilhados perto do bordo e a zona do guincho aberta às pessoas que passam por baixo.\n\nEla classifica o bordo da laje: os trabalhadores estão perto dele o dia todo sem qualquer barreira, probabilidade 4; uma queda de 3 metros sobre entulho pode causar uma lesão grave, gravidade 4. Risco = 16, alto. Queda de blocos: probabilidade 3 x gravidade 4 = 12, alto.\n\n::: case | O bordo de laje desprotegido em Benguela\nA Rosa classificou o bordo da laje em 16 (alto) e a queda de blocos em 12 (alto). O encarregado quer continuar a trabalhar hoje porque o camião do betão chega amanhã.\n? O que deve a Rosa fazer?\n- Permitir que o trabalho continue se os trabalhadores prometerem manter-se afastados do bordo || Isto depende apenas do comportamento e deixa um risco alto sem controlo.\n- Dar capacetes a todos e continuar || Os capacetes ajudam contra a queda de objetos, mas não fazem nada contra as quedas do bordo.\n* Instalar guarda-corpos com rodapés e vedar a área por baixo do guincho antes de o trabalho continuar || Correto. Estes controlos físicos reduzem os dois riscos altos antes de alguém ficar exposto.\n- Registar o risco e revê-lo no próximo mês || Um risco alto exige ação urgente, e não uma revisão mais tarde.\n:::\n\nCom guarda-corpos, o guincho usado em vez da escada de mão, as pilhas mantidas a 2 metros do bordo e uma zona de exclusão, as novas classificações foram 1 x 4 = 4 (baixo) e 2 x 4 = 8 (médio). A Rosa registou as ações, informou a equipa e marcou uma revisão para o segundo piso.\n\n## Ferramenta: modelo de registo da avaliação de riscos\n\n- Atividade ou área, avaliadores e data:\n- Perigo:\n- Quem pode ser afetado e como:\n- Controlos existentes:\n- Probabilidade x gravidade = classificação do risco:\n- Controlos adicionais, responsável e prazo:\n- Classificação do risco residual:\n- Trabalhadores informados (data e assinaturas):\n- Data ou motivo da próxima revisão:\n\n## Erros comuns\n\n- Copiar uma avaliação genérica em vez de avaliar a tarefa real.\n- Avaliar a partir da secretária sem observar o trabalho.\n- Classificar apenas o pior resultado imaginável, de modo que nada fica priorizado.\n- Nunca rever após mudanças ou incidentes, ou não partilhar as conclusões com os trabalhadores.\n\n## Autoavaliação\n\n- Quais são os cinco passos da avaliação de riscos? (Resposta: identificar os perigos, quem pode ser afetado e como, avaliar e controlar, registar e implementar, rever.)\n- O que é o risco residual? (Resposta: o risco que se mantém depois de os controlos estarem implementados.)\n- Indique dois motivos para rever uma avaliação. (Resposta: dois quaisquer de entre um incidente, uma mudança, uma preocupação de um trabalhador ou um intervalo fixo.)\n\n## Tarefa prática\n\nEscolha uma tarefa da sua área sem avaliação de riscos escrita ou com uma avaliação antiga. Observe-a, fale com dois trabalhadores e preencha o modelo com as classificações antes e depois dos controlos. Informe a equipa sobre o resultado.\n\n## Resumo\n\n- Siga os cinco passos: identificar, quem e como, avaliar, registar, rever.\n- Classifique cada risco com probabilidade x gravidade, atue primeiro sobre as pontuações mais altas e classifique de novo para obter o risco residual.\n- Uma avaliação de riscos só é útil se refletir a tarefa real, for partilhada com os trabalhadores e for mantida atualizada.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- indicar os cinco níveis da hierarquia de controlos pela ordem correta;\n- explicar porque é que os controlos no topo da hierarquia são mais fiáveis do que os da base;\n- escolher uma combinação de controlos para um perigo real no local de trabalho;\n- aplicar corretamente as regras de autorização de trabalho, de bloqueio e etiquetagem e de EPI.\n\n## Termos-chave\n\n::: terms\nMedida de controlo (control measure): uma ação ou dispositivo que reduz a probabilidade ou a gravidade do dano\nHierarquia de controlos (hierarchy of controls): uma lista ordenada de tipos de controlo, do mais eficaz (eliminação) ao menos eficaz (EPI)\nControlo de engenharia (engineering control): uma alteração física que separa as pessoas de um perigo, como uma proteção ou ventilação\nAutorização de trabalho (permit-to-work): um sistema escrito que autoriza um trabalho específico de alto risco, em condições definidas, durante um período definido\nBloqueio e etiquetagem (lockout-tagout, LOTO): um procedimento que isola e bloqueia as fontes de energia para que o equipamento não possa arrancar durante a manutenção\n:::\n\n## 1. Os cinco níveis da hierarquia\n\nDepois de uma avaliação de riscos mostrar que riscos exigem ação, tem de decidir como os controlar. A hierarquia de controlos, promovida por organismos como o National Institute for Occupational Safety and Health (NIOSH) dos EUA e usada na ISO 45001, indica a ordem pela qual as opções devem ser consideradas.\n\n::: diagram pyramid | Hierarquia de controlos\nEliminação: remover o perigo, p. ex. entregar as mercadorias ao nível do chão para que ninguém trabalhe em altura\nSubstituição: substituí-lo, p. ex. um produto de limpeza à base de água em vez de um solvente inflamável, sacos de 25 kg em vez de 50 kg\nControlos de engenharia: isolar as pessoas, p. ex. proteções de máquinas, guarda-corpos, ventilação por exaustão localizada\nControlos administrativos: mudar o trabalho, p. ex. procedimentos, autorizações, formação, sinais, rotação\nEPI: proteger o trabalhador, p. ex. botas, luvas, proteção auditiva, arneses, respiradores\n:::\n\nTrabalhe a partir do topo. Para cada nível, pergunte: \"Isto é razoavelmente praticável aqui?\" Só desça de nível quando o nível superior não for possível ou não reduzir o risco o suficiente.\n\n::: quiz\n? Um armazém substitui os sacos de açúcar de 50 kg por sacos de 25 kg para reduzir as lesões nas costas. Que nível de controlo é este?\n- Eliminação || O levantamento continua a acontecer, por isso o perigo não é removido.\n* Substituição || Correto. Uma carga mais leve substitui uma mais perigosa.\n- Controlo administrativo || Isto muda a própria carga, e não a forma como as pessoas trabalham.\n:::\n\n## 2. Porque é que a ordem é importante\n\nOs controlos do topo funcionam sem depender das pessoas. Se o perigo desapareceu, ninguém pode ser ferido por ele, mesmo num mau dia. Uma proteção fixa protege todos os operadores em todos os turnos. Os controlos administrativos e o EPI dependem de as pessoas se comportarem corretamente todas as vezes, e são enfraquecidos pela fadiga, pela pressão do tempo e por uma supervisão fraca.\n\nO EPI protege apenas quem o usa, apenas quando está bem ajustado e é usado corretamente, e falha sem aviso: uma máscara contra poeiras que não veda à volta de uma barba dá pouca proteção, mas o trabalhador sente-se protegido. Num verão quente em Luanda, o EPI também é desconfortável, o que é uma das razões pelas quais as pessoas o tiram.\n\nNa prática, normalmente combinam-se níveis. Para o ruído de um compressor, pode comprar um modelo mais silencioso (substituição), encapsular o existente (engenharia), limitar o tempo passado perto dele (administrativo) e fornecer proteção auditiva para a manutenção (EPI). Verifique também se um controlo não cria um novo perigo: uma proteção que dificulta a limpeza pode levar as pessoas a retirá-la.\n\n## 3. Autorizações, bloqueio e etiquetagem e EPI\n\nUma autorização de trabalho é usada para trabalhos de alto risco que não são de rotina, como trabalhos a quente, espaços confinados, trabalhos em altura e trabalhos elétricos. Indica o trabalho, o local, os perigos, os controlos e isolamentos necessários, os resultados dos testes de gases quando necessários, quem emite, quem aceita e quem executa o trabalho, os limites de tempo e a devolução quando a área está segura. Quem emite a autorização deve visitar o local e verificar os controlos antes de assinar.\n\nO bloqueio e etiquetagem é usado quando um equipamento é limpo, reparado ou ajustado.\n\n::: slides\nSLIDE Preparar e avisar | Identifique todas as fontes de energia: elétrica, hidráulica, pneumática, gravidade, pressão; Avise as pessoas afetadas | Conheça toda a energia\nSLIDE Parar e isolar | Pare a máquina normalmente; Isole cada fonte no seu ponto de isolamento | Isole, não se limite a desligar\nSLIDE Bloquear e etiquetar | Cada trabalhador coloca um cadeado pessoal e uma etiqueta com o seu nome | Uma pessoa, um cadeado\nSLIDE Libertar a energia acumulada | Alivie a pressão, calce as peças elevadas | A energia escondida também mata\nSLIDE Verificar | Tente pôr a máquina a trabalhar e teste a ausência de tensão antes de tocar | Só o dono do cadeado o retira\n:::\n\nQuando o EPI é necessário, siga quatro passos: selecione-o para o perigo específico (consulte a secção 8 da ficha de dados de segurança no caso de produtos químicos), ajuste-o a cada trabalhador, forme as pessoas para o usarem, verificarem e guardarem, e faça a sua manutenção e exija o seu uso, substituindo os itens danificados e corrigindo quem não o estiver a usar, todas as vezes.\n\n::: quiz\n? Um mecânico isolou e bloqueou um transportador. O que tem de acontecer antes de ele pôr as mãos lá dentro?\n- O supervisor assina o livro de registo || A papelada não prova que a máquina está segura.\n- Ele retira rapidamente a proteção antes que alguém repare || Isso ignora os restantes passos do LOTO.\n* Ele liberta a energia acumulada e testa que a máquina não consegue arrancar || Correto. A verificação é o passo que prova que o isolamento funcionou.\n:::\n\n## Exemplo prático: uma base de apoio ao petróleo e gás no Soyo\n\nUma empresa no Soyo limpa peças de equipamento de perfuração. Os trabalhadores desengorduram as peças à mão num tanque aberto de solvente inflamável. Queixam-se de dores de cabeça e pele seca, e houve um pequeno incêndio quando se usou uma rebarbadora nas proximidades. O incêndio foi classificado em 3 x 5 = 15 (alto) e a exposição ao solvente em 4 x 3 = 12 (alto).\n\n::: case | Limpeza com solvente na base do Soyo\nO supervisor Mateus tem orçamento para uma melhoria este mês. Os trabalhadores usam luvas de algodão e existe um sinal de \"Proibido fumar\". Um fornecedor oferece um desengordurante à base de água que, nos ensaios, limpa a maioria das peças.\n? Que primeiro passo dá a maior redução de risco?\n- Comprar melhores luvas e máscaras para todos || O EPI é a última linha e deixa o risco de incêndio igual.\n- Acrescentar mais sinais de aviso à volta do tanque || Os sinais não mudam o perigo nem a exposição.\n* Passar a maior parte da limpeza para o desengordurante à base de água || Correto. A substituição elimina a maior parte do solvente, reduzindo tanto o risco de incêndio como o de exposição.\n- Fazer rodar os trabalhadores para que cada um passe menos tempo junto ao tanque || A rotação distribui a exposição, mas mantém o perigo de incêndio.\n:::\n\nDepois, o Mateus acrescentou uma máquina de lavar peças com tampa e ventilação por exaustão localizada para o solvente restante, afastou-a 10 metros da zona de rebarbagem, passou a exigir autorizações de trabalhos a quente dentro dessa zona e distribuiu luvas de nitrilo e óculos. Novas classificações: incêndio 1 x 5 = 5, exposição 2 x 2 = 4.\n\n## Ferramenta: lista de verificação para a escolha de controlos\n\n- Perigo e classificação atual do risco:\n- Eliminação: podemos remover o perigo ou a tarefa?\n- Substituição: existe um material, processo ou equipamento menos perigoso?\n- Engenharia: podemos proteger, encapsular, ventilar, separar ou acrescentar barreiras?\n- Administrativo: que procedimento, autorização, formação ou supervisão é necessário?\n- EPI: o quê exatamente, para quem e segundo que norma?\n- Algum controlo cria um novo perigo?\n- Classificação do risco residual e quem verifica os controlos:\n\n## Erros comuns\n\n- Passar diretamente para o EPI porque é rápido e barato.\n- Chamar controlo a um sinal de aviso quando este não muda o perigo.\n- Permitir que se retirem proteções ou se contornem encravamentos para manter a produção a andar.\n- Emitir uma autorização sem visitar o trabalho, ou nunca verificar se os controlos continuam a funcionar.\n\n## Autoavaliação\n\n- Ordene por eficácia: EPI, substituição, engenharia, eliminação, administrativo. (Resposta: eliminação, substituição, engenharia, administrativo, EPI.)\n- Indique dois trabalhos que normalmente exigem uma autorização de trabalho. (Resposta: dois quaisquer de entre trabalhos a quente, espaço confinado, trabalhos em altura, trabalhos elétricos.)\n- Quem pode retirar um cadeado pessoal? (Resposta: apenas a pessoa que o colocou.)\n\n## Tarefa prática\n\nEscolha um risco da sua área em que o principal controlo atual seja o EPI ou um sinal. Use a lista de verificação com dois trabalhadores para encontrar pelo menos um controlo de um nível superior e apresente-o ao seu chefe esta semana, com o seu custo e a nova classificação do risco.\n\n## Resumo\n\n- Escolha os controlos por esta ordem: eliminação, substituição, engenharia, administrativo, EPI.\n- Os controlos superiores protegem todos sem depender do comportamento.\n- Use autorizações de trabalho e bloqueio e etiquetagem para os trabalhos de alto risco, e garanta que o EPI é selecionado, ajustado, acompanhado de formação e de uso obrigatório.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- avaliar uma tarefa de movimentação manual de cargas com o método TILE;\n- escolher controlos para os trabalhos em altura e a circulação de veículos;\n- aplicar um isolamento elétrico seguro e usar uma ficha de dados de segurança para manusear produtos químicos;\n- selecionar o extintor certo para um determinado tipo de incêndio.\n\n## Termos-chave\n\n::: terms\nMovimentação manual de cargas (manual handling): levantar, transportar, empurrar, puxar ou segurar uma carga à mão ou com a força do corpo\nTrabalho em altura (work at height): trabalho em qualquer local de onde uma pessoa possa cair de uma certa distância e ferir-se, incluindo de uma escada de mão ou da caixa de um camião\nCapacidade nominal (rated capacity): a carga máxima que um empilhador ou um equipamento de elevação foi concebido para movimentar com segurança, indicada na sua placa de características\nFicha de dados de segurança (FDS) (safety data sheet, SDS): um documento do fornecedor que descreve os perigos de um produto químico e como usá-lo, armazená-lo e manuseá-lo com segurança\nTriângulo do fogo (fire triangle): os três elementos de que um incêndio precisa: combustível, calor e oxigénio\n:::\n\n## 1. Movimentação manual de cargas e trabalho em altura\n\nA movimentação manual de cargas é uma das causas mais comuns de lesões em armazéns, fábricas e obras, sobretudo nas costas, nos ombros e nas mãos. Evite-a sempre que possível (porta-paletes, transportadores, guinchos), avalie o que resta e reduza o risco.\n\n::: slides\nSLIDE T de Task (tarefa) | Torções, inclinações, alcançar acima dos ombros; Grandes distâncias de transporte ou muitas repetições | Como se está a mover o corpo\nSLIDE I de Individual (indivíduo) | Força, formação e saúde; Novo na função ou a recuperar de uma lesão | Quem está a levantar\nSLIDE L de Load (carga) | Pesada, volumosa, difícil de agarrar, instável ou quente | O que está a ser levantado\nSLIDE E de Environment (ambiente) | Piso irregular ou escorregadio, espaço apertado, pouca luz, calor | Onde é feito o levantamento\n:::\n\nOs controlos incluem sacos mais leves, guardar os itens pesados entre a altura dos joelhos e a dos ombros, levantamentos a duas pessoas e uma boa técnica: planear o levantamento, manter a carga perto da cintura, dobrar os joelhos e não fazer torções.\n\nPara o trabalho em altura, use esta ordem: evitar (trabalhar a partir do chão, por exemplo com varas extensíveis), prevenir (plataformas, andaimes com guarda-corpos, plataformas elevatórias móveis de pessoal) e depois mitigar (redes de segurança ou um arnês antiqueda num ponto de ancoragem adequado). As escadas de mão servem apenas para tarefas curtas e leves: inspecione-as primeiro, coloque-as em terreno firme e nivelado, use a regra de 1 para 4 (uma unidade de afastamento por cada quatro de altura, cerca de 75 graus), mantenha três pontos de contacto e não se estique demasiado.\n\n::: quiz\n? Os trabalhadores transportam sacos de 50 kg ao longo de 15 metros, num pátio irregular. Que fatores TILE estão claramente envolvidos?\n- Apenas o Indivíduo || O problema está sobretudo na tarefa, na carga e no ambiente.\n* Tarefa, Carga e Ambiente || Correto. A distância de transporte, a carga pesada e o piso irregular aumentam o risco.\n- Apenas o Ambiente || O peso e a distância de transporte também contam.\n:::\n\n## 2. Veículos e empilhadores\n\nOs empilhadores, os camiões e os veículos em marcha-atrás são um perigo importante em armazéns, pátios e portos. Principais controlos: separação (passadeiras marcadas, barreiras, portas separadas para pessoas e veículos); apenas condutores formados e autorizados, sem passageiros; verificações antes da utilização em cada turno (travões, direção, buzina, luzes, pneus, garfos, sistema hidráulico, cinto de segurança); nunca exceder a capacidade nominal; circular com os garfos em baixo; e meios de visibilidade, como espelhos, alarmes de marcha-atrás, luzes de aviso e vestuário de alta visibilidade.\n\n## 3. Perigos elétricos e químicos\n\nA eletricidade pode causar choque elétrico, queimaduras e incêndios. Inspecione os cabos e as fichas antes de os usar e retire os itens danificados. Use dispositivos diferenciais residuais (RCD), que cortam rapidamente a corrente se houver fuga para a terra, sobretudo para ferramentas portáteis e trabalho em ambiente húmido. Não sobrecarregue as tomadas. Só eletricistas competentes trabalham nas instalações, usando isolamento, bloqueio e etiquetagem e teste de ausência de tensão.\n\nSegundo o Sistema Mundial Harmonizado (GHS), usado em muitos países, os rótulos dos produtos químicos têm pictogramas em losango vermelho com a palavra-sinal \"Perigo\" (Danger) ou \"Atenção\" (Warning). A ficha de dados de segurança do GHS tem 16 secções. As mais úteis no trabalho são a secção 2 (identificação dos perigos), a secção 4 (primeiros socorros), a secção 7 (manuseamento e armazenagem) e a secção 8 (controlo da exposição e proteção individual). Tenha uma FDS para cada produto químico num local onde os trabalhadores a possam consultar, armazene separadamente os produtos químicos incompatíveis e nunca faça trasfegas para recipientes sem rótulo ou garrafas de bebidas.\n\n## 4. Incêndio\n\nUm incêndio precisa de combustível, calor e oxigénio. A prevenção controla os três: boa arrumação e limpeza, controlo das fontes de ignição, como os trabalhos a quente, o tabaco e as instalações elétricas defeituosas, e líquidos inflamáveis em recipientes fechados em áreas ventiladas.\n\n::: diagram steps | Classes de fogo e extintores adequados\nClasse A, sólidos comuns (madeira, papel, cartão): água, espuma ou pó químico\nClasse B, líquidos inflamáveis (gasóleo, solventes): espuma, CO2 ou pó químico\nClasse C, gases inflamáveis (GPL): pó químico, e isolar o fornecimento de gás\nEquipamento elétrico sob tensão: CO2 ou pó químico, nunca água\nClasse F, óleos e gorduras de cozinha: agente químico húmido\n:::\n\nEste é um sistema comum, mas as classificações diferem entre países, por isso leia sempre o rótulo do extintor. Se houver um incêndio, dê primeiro o alarme. Só o combata se for pequeno, se tiver formação e se tiver uma via de fuga desimpedida. Use o método PASS: Pull (puxe a cavilha), Aim (aponte para a base), Squeeze (aperte o manípulo), Sweep (varra de um lado para o outro).\n\n::: quiz\n? Começa um incêndio num quadro elétrico de distribuição. Que extintor deve usar?\n- Água || A água conduz a eletricidade e pode eletrocutar quem a usa.\n- Espuma || A maioria dos extintores de espuma não é adequada para equipamento elétrico sob tensão.\n* CO2 || Correto. O CO2 é adequado para incêndios elétricos e não deixa resíduos.\n:::\n\n## Exemplo prático: um armazém de distribuição no Lobito\n\nUm distribuidor perto do porto do Lobito armazena açúcar, óleo alimentar e produtos de limpeza. Num mês, houve duas distensões nas costas e um quase-acidente com um empilhador. O supervisor encontrou sacos de 50 kg transportados ao longo de 15 metros, preparadores de encomendas a atravessar o corredor dos empilhadores em qualquer ponto, lixívia armazenada ao lado de um desincrustante ácido e apenas extintores de água junto ao óleo alimentar.\n\n::: case | Quatro perigos no armazém do Lobito\nO supervisor Joaquim tem de escolher que constatação corrigir hoje. Ontem, um empilhador fez marcha-atrás a menos de um metro de um preparador, e os preparadores continuam a atravessar o corredor principal em qualquer ponto.\n? Sobre o que deve o Joaquim atuar primeiro?\n- Encomendar novos extintores para a zona do óleo || É importante, mas pode esperar um dia sem deixar as pessoas expostas ao maior risco atual.\n* Marcar uma passadeira e criar pontos de travessia com barreiras no corredor dos empilhadores || Correto. O quase-acidente de ontem mostra um risco grave e imediato de um peão ser atingido.\n- Fazer uma sessão de formação sobre técnicas de levantamento || A formação é útil, mas é um controlo mais fraco e não é a questão mais urgente.\n- Escrever um novo procedimento de armazenagem de produtos químicos || Separar os produtos químicos é rápido, mas o risco dos empilhadores é mais grave.\n:::\n\nEle também instalou um transportador de rolos e pediu aos fornecedores sacos de 25 kg, separou os produtos químicos como exigia a secção 7 das duas FDS e substituiu os extintores de água por extintores de espuma, acrescentando um de CO2 junto ao quadro elétrico.\n\n## Ferramenta: lista de verificação para a ronda de perigos\n\n- Há cargas pesadas ou difíceis levantadas à mão? Foi feita a análise TILE?\n- Trabalho em altura: as plataformas e os guarda-corpos estão instalados? As escadas de mão foram inspecionadas?\n- As passadeiras para peões estão marcadas e são respeitadas?\n- As verificações dos empilhadores antes da utilização foram feitas hoje? Os condutores estão autorizados?\n- Os cabos, as fichas e os quadros estão em bom estado? São usados RCD?\n- Todos os produtos químicos estão rotulados, com FDS disponível e com os incompatíveis separados?\n- Os extintores certos estão presentes, inspecionados e desobstruídos?\n- As saídas de emergência e as vias de fuga estão desimpedidas?\n\n## Erros comuns\n\n- Levantar sem verificar primeiro o peso e a estabilidade da carga.\n- Usar escadas de mão para tarefas longas ou pesadas em vez de uma plataforma.\n- Permitir peões nos corredores dos empilhadores porque \"é mais rápido\".\n- Usar um extintor de água num incêndio elétrico ou de óleo.\n\n## Autoavaliação\n\n- O que significa TILE? (Resposta: Task, Individual, Load, Environment, ou seja, Tarefa, Indivíduo, Carga, Ambiente.)\n- Que secção da FDS indica o EPI a usar? (Resposta: a secção 8.)\n- O que significa PASS? (Resposta: Pull, Aim, Squeeze, Sweep, ou seja, puxar, apontar, apertar, varrer.)\n\n## Tarefa prática\n\nUse esta semana a lista de verificação para a ronda de perigos na sua área. Para cada \"não\", escreva o perigo, um controlo do nível mais alto praticável, um responsável e uma data, e partilhe a lista com o seu chefe.\n\n## Resumo\n\n- Avalie a movimentação manual de cargas com o TILE e, para o trabalho em altura, siga a ordem evitar, prevenir, mitigar.\n- Separe as pessoas dos veículos, verifique os empilhadores em cada turno e nunca exceda a capacidade nominal.\n- Isole a eletricidade antes de trabalhar, leia a FDS antes de usar produtos químicos e escolha o extintor adequado ao tipo de incêndio.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- explicar porque é importante comunicar os quase-acidentes e como incentivar essa comunicação;\n- tomar as medidas imediatas corretas depois de um incidente;\n- usar o método dos 5 Porquês para encontrar a causa raiz de um incidente;\n- escrever ações corretivas com um responsável, um prazo e uma verificação da eficácia.\n\n## Termos-chave\n\n::: terms\nCausa imediata (immediate cause): o ato ou a condição que levou diretamente ao incidente, como uma proteção em falta\nCausa subjacente (underlying cause): o motivo pelo qual a causa imediata existia, como a ausência de inspeção das proteções\nCausa raiz (root cause): a falha básica do sistema que, se for corrigida, impede que volte a acontecer o mesmo tipo de incidente\nAção corretiva (corrective action): uma ação tomada para eliminar a causa de um incidente e evitar que se repita\nCultura justa (just culture): uma abordagem em que as pessoas não são culpabilizadas por erros honestos, mas em que as violações imprudentes ou deliberadas continuam a ser tratadas\n:::\n\n## 1. Comunicação de quase-acidentes\n\nOs quase-acidentes têm as mesmas causas que os incidentes graves, por isso cada um é uma oportunidade gratuita de corrigir um problema antes de alguém se ferir. As pessoas só comunicam se for fácil e seguro. Simplifique a comunicação, com um cartão curto ou uma mensagem de telemóvel que indique o que aconteceu, onde, quando e uma sugestão. Aplique uma cultura justa, para que quem comunica de forma honesta nunca seja alvo de medidas disciplinares. Dê retorno, no prazo de cerca de uma semana, sobre o que foi feito, e agradeça publicamente a quem comunicou.\n\n## 2. Medidas imediatas e recolha de factos\n\nQuando acontece um incidente, o supervisor atua por uma ordem fixa.\n\n::: diagram steps | Medidas imediatas após um incidente\nTornar seguro: parar as máquinas, isolar a energia, delimitar a área com barreiras\nCuidar das pessoas: primeiros socorros e assistência médica\nPreservar o local: fotografias, guardar os equipamentos, não limpar\nComunicar: chefia e HSE, seguindo o procedimento da empresa\nInvestigar: começar rapidamente, enquanto as memórias estão frescas\n:::\n\nOs incidentes graves também podem ter de ser comunicados às autoridades, por isso siga o procedimento da sua organização. A equipa de investigação deve incluir o supervisor, alguém de HSE e, sempre que possível, um trabalhador que conheça a tarefa. Recolha factos de quatro fontes, muitas vezes chamadas os quatro P (four Ps): pessoas (people: entreviste a pessoa lesionada e as testemunhas separadamente, com perguntas abertas e sem culpabilizar), local (place: fotografias, medições, um esboço, condições de iluminação e do piso), peças (parts: equipamentos, ferramentas, EPI e materiais, guardados à parte) e papel (paper: procedimentos, avaliações de riscos, autorizações, registos de formação e de manutenção, escalas). Depois, escreva uma cronologia do antes, do durante e do depois.\n\n::: quiz\n? A mão de um trabalhador é cortada por uma máquina. Depois dos primeiros socorros, um colega começa a limpar o sangue e a reparar a proteção. O que deve o supervisor fazer?\n- Deixá-lo continuar para que a produção recomece rapidamente || As reparações feitas agora destroem as provas necessárias para encontrar a causa.\n* Parar a limpeza, manter a área delimitada com barreiras e fotografá-la primeiro || Correto. O local tem de ser preservado assim que as pessoas estejam em segurança.\n- Mandar todos para casa nesse dia || Isto não preserva as provas nem dá início à investigação.\n:::\n\n## 3. Encontrar a causa raiz com os 5 Porquês\n\nOs 5 Porquês são um método simples de análise da causa raiz que vem do Sistema de Produção Toyota. Começa com uma descrição clara do problema e pergunta \"Porquê?\" repetidamente, respondendo de cada vez com um facto.\n\n::: slides\nSLIDE Escreva a descrição do problema | O quê, onde, quando | \"Luva puxada pelo rolo 3 a 4 de março\"\nSLIDE Pergunte porquê e responda com evidências | Um facto por resposta | Sem suposições\nSLIDE Continue a perguntar | Pergunte porquê sobre cada resposta | Siga cada ramo separadamente\nSLIDE Pare numa causa do sistema | Procedimento em falta, responsabilidade pouco clara, fraqueza de conceção ou de planeamento | Muitas vezes, cerca de cinco porquês\nSLIDE Verifique a lógica de trás para a frente | \"Por causa disto, aconteceu aquilo\" em cada passo | Tem de fazer sentido no sentido inverso\n:::\n\nUma ferramenta relacionada, o diagrama de espinha de peixe desenvolvido por Kaoru Ishikawa, agrupa as causas possíveis em categorias como pessoas, métodos, máquinas, materiais e ambiente, e ajuda uma equipa a gerar ideias antes de usar os 5 Porquês. Nunca pare no \"erro humano\": as pessoas cometem erros, por isso pergunte porque é que o sistema permitiu que o erro causasse dano.\n\n::: quiz\n? Uma investigação termina com \"Causa raiz: o operador não seguiu o procedimento.\" O que está errado?\n* Para na pessoa em vez de perguntar porque é que o procedimento não foi seguido || Correto. Pergunte de novo porquê: era pouco claro, impraticável ou não era supervisionado?\n- Devia indicar o nome do operador no relatório || Indicar nomes não explica nem previne o incidente.\n- Os 5 Porquês têm de ter sempre exatamente cinco respostas || O número é uma orientação. O essencial é chegar a uma causa do sistema.\n:::\n\n## 4. Ações corretivas que funcionam\n\nEscreva ações que tratem as causas imediatas, subjacentes e raiz. Use a hierarquia de controlos, preferindo as proteções e as alterações de conceção aos lembretes. Torne cada ação específica, com um responsável e um prazo: \"Instalar uma proteção fixa no rolo 3, supervisor de manutenção, até 15 de março\" é claro, ao passo que \"ter mais cuidado\" não é. Acompanhe as ações num registo, verifique a eficácia depois do fecho e partilhe as lições com outros turnos e locais.\n\n## Exemplo prático: uma fábrica de plásticos no Huambo\n\nNuma fábrica de embalagens de plástico no Huambo, um operador que limpava um transportador em funcionamento teve a luva arrancada por um rolo. Não ficou ferido e comunicou o sucedido. Os 5 Porquês concluíram: o rolo estava sem proteção porque a proteção tinha sido retirada para a limpeza e não tinha sido recolocada; os operadores limpam com a máquina em funcionamento porque o rearranque demora 20 minutos e os turnos são avaliados apenas pela produção; e não havia procedimento de limpeza nem tempo de limpeza planeado, e as proteções não constavam da lista de verificação de inspeção.\n\n::: case | O quase-acidente no transportador no Huambo\nO diretor de produção Domingos recebe o relatório dos 5 Porquês. Tem de aprovar hoje um conjunto de ações corretivas.\n? Que conjunto deve ele aprovar?\n- Dar uma advertência escrita ao operador e voltar a formar todos os operadores || A culpabilização desencoraja a comunicação e deixa por corrigir as causas ligadas à proteção e ao planeamento.\n- Colocar no transportador um sinal \"Não limpar com a máquina em funcionamento\" || Um sinal é um controlo fraco e ignora a pressão da produção que está por trás do comportamento.\n* Recolocar a proteção hoje, instalar uma proteção com encravamento, escrever um procedimento de limpeza com LOTO e tempo planeado, e acrescentar as proteções à lista de verificação || Correto. Isto corrige as causas imediatas, subjacentes e raiz, com responsáveis claros.\n- Pedir ao técnico de HSE que vigie a linha durante uma semana || A supervisão temporária não muda o sistema.\n:::\n\nCada ação recebeu um responsável e uma data, e o supervisor agradeceu ao operador na conversa de segurança e partilhou as lições com as outras duas linhas.\n\n## Ferramenta: modelo de investigação de incidentes\n\n- Data, hora, local e tipo de acontecimento:\n- Descrição do problema:\n- Medidas imediatas tomadas:\n- Factos (pessoas, local, peças, papel) e cronologia:\n- 5 Porquês (do porquê 1 ao porquê 5):\n- Causas imediatas, subjacentes e raiz:\n- Ações corretivas (ação, nível de controlo, responsável, prazo):\n- Verificação da eficácia (data e resultado):\n- Lições partilhadas com:\n\n## Erros comuns\n\n- Concluir \"erro humano\" e parar aí.\n- Escrever ações fracas, como \"ter mais cuidado\".\n- Limpar ou reparar antes de as provas serem recolhidas.\n- Castigar quem comunica quase-acidentes, ou fechar ações sem verificar se funcionam.\n\n## Autoavaliação\n\n- Quais são os quatro P da recolha de factos? (Resposta: pessoas, local, peças, papel, em inglês people, place, parts, paper.)\n- Quando deve parar de perguntar \"Porquê?\" (Resposta: quando chegar a uma causa do sistema que possa ser corrigida para evitar que o incidente se repita.)\n- O que deve incluir cada ação corretiva? (Resposta: uma ação específica, um responsável, um prazo e uma verificação posterior da eficácia.)\n\n## Tarefa prática\n\nEscolha um quase-acidente ou um incidente ligeiro recente na sua área. Com um colega, preencha o modelo, incluindo uma análise dos 5 Porquês e pelo menos duas ações corretivas, e acorde os responsáveis e as datas com o seu chefe.\n\n## Resumo\n\n- Torne a comunicação de quase-acidentes fácil, segura e reconhecida, e dê sempre retorno.\n- Depois de um incidente: tornar seguro, prestar cuidados, preservar o local, comunicar e depois recolher factos das pessoas, do local, das peças e do papel.\n- Use os 5 Porquês para chegar às causas do sistema e escreva ações específicas com responsáveis, prazos e verificações da eficácia.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- identificar os aspetos e os impactes ambientais no seu local de trabalho;\n- separar corretamente os resíduos com base na hierarquia dos resíduos;\n- responder a um pequeno derrame com um método em quatro passos;\n- preparar um plano de emergência, realizar um simulacro e conduzir uma conversa de segurança.\n\n## Termos-chave\n\n::: terms\nAspeto ambiental (environmental aspect): uma atividade, um produto ou um serviço que pode interagir com o ambiente, como o armazenamento de combustível\nImpacte ambiental (environmental impact): a alteração no ambiente causada por um aspeto, como a contaminação do solo ou da água\nResíduos perigosos (hazardous waste): resíduos que podem causar danos às pessoas ou ao ambiente, como os óleos usados, as baterias e os solventes\nPlano de emergência (emergency plan): um plano escrito que descreve como as pessoas vão responder às emergências previsíveis\nConversa de segurança (toolbox talk): um briefing de segurança curto e informal, feito no local de trabalho, normalmente antes de um turno ou de uma tarefa\n:::\n\n## 1. Aspetos ambientais, impactes e resíduos\n\nOs incidentes ambientais podem causar danos às comunidades, ao abastecimento de água e à reputação de uma empresa. A norma internacional ISO 14001 usa uma ideia simples que qualquer supervisor pode aplicar: listar as atividades da sua área e identificar os respetivos aspetos e impactes. O armazenamento de combustível pode ter fugas para o solo e para as águas subterrâneas. A lavagem de veículos pode enviar água oleosa para os esgotos. Os geradores produzem emissões e ruído e consomem gasóleo. As embalagens geram resíduos sólidos. Controle os aspetos significativos como controlaria os riscos de segurança: bacias de retenção e armazenamento em zona com bacia de contenção para o combustível, separadores de óleos para a água de lavagem, manutenção dos geradores e uma boa gestão de resíduos.\n\n::: diagram pyramid | A hierarquia dos resíduos\nReduzir: usar menos, p. ex. comprar a granel para reduzir as embalagens\nReutilizar: voltar a usar as paletes e os tambores\nReciclar: transformar cartão, filme plástico e metal em novo material\nValorizar: extrair energia ou valor dos resíduos\nEliminar: local de deposição autorizado, a última opção\n:::\n\nA separação na origem é o que faz a hierarquia funcionar. Disponibilize contentores identificados e com código de cores para pelo menos três fluxos: indiferenciados, recicláveis (cartão, filme plástico, metal) e perigosos (óleos usados, panos com óleo, baterias, lâmpadas fluorescentes, embalagens de produtos químicos, absorventes usados). Armazene os resíduos perigosos numa zona coberta e com bacia de contenção e entregue-os apenas a operadores licenciados, guardando os registos de transferência.\n\n::: quiz\n? \"Armazenar 5.000 litros de gasóleo\" é um aspeto ou um impacte?\n* Um aspeto || Correto. É uma atividade que pode interagir com o ambiente.\n- Um impacte || O impacte seria a contaminação do solo ou da água, caso houvesse uma fuga.\n- Nenhum dos dois, porque o tanque está fechado || O armazenamento fechado reduz o risco, mas continua a ser um aspeto a gerir.\n:::\n\n## 2. Resposta a derrames\n\nTodas as áreas que armazenam líquidos devem ter um kit de derrames por perto: almofadas absorventes, barreiras absorventes (socks), granulado, coberturas para sumidouros, luvas, óculos de proteção e sacos para eliminação. Escolha o kit certo: os kits só para óleos absorvem hidrocarbonetos, mas repelem a água, ao passo que para outros líquidos são necessários kits universais ou para produtos químicos.\n\n::: slides\nSLIDE Parar | Pare a fonte, se for seguro: feche a válvula, endireite o tambor; Consulte a FDS, retire as fontes de ignição | Primeiro a sua segurança\nSLIDE Conter | Barreiras absorventes à volta do derrame; Tape os sumidouros próximos | Impeça que se espalhe\nSLIDE Limpar | Almofadas e granulado, de fora para dentro; Ensaque os materiais usados como resíduos perigosos | Identifique os sacos\nSLIDE Comunicar | Informe o supervisor, registe e investigue | Descubra porque aconteceu\n:::\n\nNo caso de grandes derrames, derrames para a água ou derrames que não consegue tratar com segurança, evacue, dê o alarme e siga o plano de emergência.\n\n## 3. Preparação para emergências e conversas de segurança\n\nA ISO 45001 e a ISO 14001 esperam ambas que as organizações se preparem para emergências. Um plano prático abrange os cenários credíveis (incêndio, derrame, fuga de gás, lesão grave, inundação, riscos locais), a forma como o alarme é dado, os papéis (coordenador, chefes de evacuação, socorristas, contagem de pessoas), as vias de fuga e um ponto de encontro afastado das vias de circulação de veículos, um método de contagem de pessoas que inclua os visitantes e os prestadores de serviços, os números de contacto externos verificados e uma planta do local que mostre os extintores e os kits de primeiros socorros e de derrames.\n\nOs planos têm de ser praticados. Um exercício de mesa (tabletop) percorre um cenário em conversa, à volta de uma mesa. Um simulacro parcial testa uma parte, como a evacuação de um edifício. Um simulacro geral envolve todo o local. Depois de cada simulacro, reveja os tempos, a audibilidade do alarme e o desempenho dos chefes de evacuação, e corrija as falhas.\n\nUma conversa de segurança é um briefing de 10 a 15 minutos sobre um tema ligado ao trabalho do dia: diga porque é importante com um exemplo real, dê três regras práticas, faça perguntas como \"Onde está o kit de derrames mais próximo?\" e registe as presenças. Fale na língua do dia a dia da equipa e deixe, por vezes, que sejam os trabalhadores a conduzi-la.\n\n::: quiz\n? A equipa percorre em conversa, à volta de uma mesa, um cenário de fuga de gás para verificar os papéis. Que tipo de exercício é este?\n- Simulacro geral || Um simulacro geral envolve todo o local numa resposta física.\n* Exercício de mesa || Correto. Testa as decisões e os papéis através da discussão.\n- Simulacro parcial || Um simulacro parcial testa fisicamente uma parte do plano.\n:::\n\n## Exemplo prático: um parque logístico no porto de Luanda\n\nUma empresa de logística gere um parque de contentores no porto de Luanda, com reach stackers, um tanque de gasóleo de 20.000 litros e uma oficina. Durante um abastecimento, uma mangueira rompeu-se e cerca de 200 litros de gasóleo escorreram em direção a um sumidouro de águas pluviais.\n\n::: case | Derrame de gasóleo no parque do porto\nO operador de abastecimento Nelson vê o gasóleo a espalhar-se, a partir de uma mangueira rompida, em direção a um sumidouro de águas pluviais a 10 metros. A bomba continua a funcionar e o kit de derrames está ao lado do tanque.\n? O que deve o Nelson fazer primeiro?\n- Correr ao escritório para comunicar o derrame || Comunicar é importante, mas o gasóleo continua a escorrer enquanto ele está ausente.\n* Parar a bomba e, depois, tapar o sumidouro e colocar barreiras absorventes à volta do derrame || Correto. Pare a fonte e depois contenha o derrame antes que chegue ao sumidouro.\n- Lavar o gasóleo com água de mangueira || Isto espalha o gasóleo e envia-o para o sumidouro.\n- Começar logo a absorver o gasóleo com almofadas || Limpar antes de parar e conter deixa o derrame continuar a espalhar-se.\n:::\n\nO Nelson parou, conteve e limpou o derrame, e os resíduos foram entregues a um operador licenciado. A investigação concluiu que não havia um plano de inspeção das mangueiras nem bacia de contenção, por isso foram acrescentadas verificações semanais das mangueiras, uma zona de abastecimento com bacia de contenção e um kit de derrames adicional. Um simulacro parcial, um mês depois, mostrou que um dos kits de derrames estava fechado à chave, por isso foi transferido para um armário aberto.\n\n## Ferramenta: lista de verificação da preparação para emergências\n\n- Cenários de emergência credíveis listados:\n- Alarme testado e audível em todo o lado:\n- Chefes de evacuação e socorristas nomeados, formados e com substitutos:\n- Vias de fuga desimpedidas, ponto de encontro assinalado:\n- A contagem de pessoas inclui os visitantes e os prestadores de serviços:\n- Números externos verificados este mês:\n- Kits de derrames abastecidos, sem cadeado, do tipo certo:\n- Data e tipo do último simulacro e ações fechadas:\n\n## Erros comuns\n\n- Misturar resíduos perigosos com resíduos indiferenciados por não haver contentores separados.\n- Kits de derrames vazios, fechados à chave ou do tipo errado.\n- Planos de emergência que nunca são praticados nem revistos.\n- Ler as conversas de segurança de uma folha, sem discussão.\n\n## Autoavaliação\n\n- Quais são os quatro passos da resposta a derrames? (Resposta: parar, conter, limpar, comunicar.)\n- Indique três fluxos de resíduos a separar. (Resposta: indiferenciados, recicláveis, perigosos.)\n- Indique os três tipos de simulacro de emergência. (Resposta: de mesa, parcial, geral.)\n\n## Tarefa prática\n\nPercorra a sua área com a lista de verificação e corrija uma falha esta semana. Depois, faça uma conversa de segurança de 10 minutos sobre a resposta a derrames ou a evacuação, usando a estrutura da secção 3, e registe as presenças.\n\n## Resumo\n\n- Identifique os aspetos e os impactes e faça a gestão dos resíduos com a hierarquia e a separação na origem.\n- Responda aos derrames com parar, conter, limpar e comunicar, usando o kit certo.\n- Pratique os planos de emergência com simulacros e use as conversas de segurança para manter a HSE como parte do trabalho diário."
+  ],
+  "slides": [
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Distinguir um perigo de um risco",
+          "Classificar acontecimentos como acidentes, incidentes ou quase-acidentes",
+          "Explicar os incidentes com o modelo do queijo suíço",
+          "Calcular uma taxa de frequência de lesões com baixa e escolher indicadores proativos"
+        ],
+        "takeaway": "Quatro competências que vai praticar nesta lição"
+      },
+      {
+        "title": "Perigo versus risco",
+        "points": [
+          "Perigo: algo com potencial para causar dano",
+          "Risco: a probabilidade do dano e a sua gravidade",
+          "Um empilhador é um perigo; um empilhador a fazer marcha-atrás num corredor movimentado é um risco alto"
+        ],
+        "takeaway": "Controle o risco, não apenas o rótulo"
+      },
+      {
+        "title": "Acidente, incidente, quase-acidente",
+        "points": [
+          "Incidente: qualquer acontecimento não planeado que causou ou poderia ter causado dano",
+          "Acidente: um incidente que causou lesão, doença ou danos",
+          "Quase-acidente: um incidente sem dano desta vez"
+        ],
+        "takeaway": "Os quase-acidentes são lições gratuitas"
+      },
+      {
+        "title": "O modelo do queijo suíço",
+        "points": [
+          "James Reason: as defesas são camadas com buracos",
+          "Falhas ativas das pessoas na linha da frente",
+          "Condições latentes criadas pela conceção, pelo planeamento e pela gestão",
+          "O dano acontece quando os buracos se alinham"
+        ],
+        "takeaway": "Procure os buracos por trás da pessoa"
+      },
+      {
+        "title": "Indicadores reativos e proativos",
+        "points": [
+          "Reativos: medem os danos depois de acontecerem, como a LTIFR",
+          "Proativos: medem a atividade de prevenção, como as inspeções e as comunicações de quase-acidentes",
+          "LTIFR = lesões com baixa x 1.000.000 / horas trabalhadas"
+        ],
+        "takeaway": "Use ambos, atue com base nos proativos"
+      },
+      {
+        "title": "Cultura de segurança e sistemas",
+        "points": [
+          "Cultura: como as pessoas se comportam quando ninguém está a ver",
+          "Escada da cultura de segurança: patológica, reativa, calculativa, proativa, generativa",
+          "A ISO 45001 e a ISO 14001 usam o Plan-Do-Check-Act"
+        ],
+        "takeaway": "Os sistemas no papel precisam de cultura na prática"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Usar perigo e risco como a mesma palavra",
+          "Contar apenas as lesões",
+          "Culpar a última pessoa envolvida",
+          "Tratar a HSE como trabalho exclusivo do técnico de segurança"
+        ],
+        "takeaway": "A HSE faz parte da função de todos os supervisores"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Seguir os cinco passos de uma avaliação de riscos",
+          "Identificar perigos com visitas ao local, observação de tarefas e registos",
+          "Classificar o risco com uma matriz 5 x 5 de probabilidade x gravidade",
+          "Registar as conclusões, definir controlos e decidir quando rever"
+        ],
+        "takeaway": "Quatro competências que vai praticar nesta lição"
+      },
+      {
+        "title": "Passo 1: identificar os perigos",
+        "points": [
+          "Percorra o local de trabalho e observe a tarefa",
+          "Pergunte aos trabalhadores o que os preocupa",
+          "Verifique os registos de incidentes, os manuais e as fichas de dados de segurança",
+          "Lembre-se do trabalho de rotina, do que não é de rotina e das emergências"
+        ],
+        "takeaway": "Não pode controlar o que não encontrou"
+      },
+      {
+        "title": "Passo 2: quem pode ser afetado e como",
+        "points": [
+          "Os trabalhadores que fazem a tarefa e as pessoas nas proximidades",
+          "Visitantes, motoristas, pessoal de limpeza e prestadores de serviços",
+          "Pessoas vulneráveis: trabalhadores novos, jovens, grávidas ou que trabalham sozinhos",
+          "Descreva o dano, não apenas a pessoa"
+        ],
+        "takeaway": "Pense para além do operador"
+      },
+      {
+        "title": "Passo 3: avaliar o risco",
+        "points": [
+          "Probabilidade 1 a 5 x gravidade 1 a 5",
+          "Pontuação de 1 a 25",
+          "Escalões de exemplo: 1-4 baixo, 5-9 médio, 10-16 alto, 20-25 muito alto",
+          "Classifique de novo após os controlos para obter o risco residual"
+        ],
+        "takeaway": "A pontuação define a prioridade"
+      },
+      {
+        "title": "Análise de segurança da tarefa",
+        "points": [
+          "Divida a tarefa em passos",
+          "Liste os perigos de cada passo",
+          "Acrescente controlos para cada perigo",
+          "Útil para trabalhos que não são de rotina ou de alto risco"
+        ],
+        "takeaway": "Um passo, um perigo, um controlo"
+      },
+      {
+        "title": "Passos 4 e 5: registar e rever",
+        "points": [
+          "Registe perigos, pessoas, pontuações, controlos, responsável e data",
+          "Diga aos trabalhadores o que a avaliação indica",
+          "Reveja depois de incidentes, mudanças ou numa data definida"
+        ],
+        "takeaway": "Uma avaliação de riscos é um documento vivo"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Copiar avaliações genéricas",
+          "Fazê-la à secretária sem ver a tarefa",
+          "Classificar o risco uma vez e nunca mais",
+          "Não a partilhar com os trabalhadores"
+        ],
+        "takeaway": "Avalie o trabalho real, com a equipa real"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Indicar os cinco níveis da hierarquia de controlos",
+          "Explicar porque é que os controlos superiores são mais fiáveis",
+          "Escolher controlos para um perigo real pela ordem certa",
+          "Usar corretamente as autorizações de trabalho, o bloqueio e etiquetagem e o EPI"
+        ],
+        "takeaway": "Quatro competências que vai praticar nesta lição"
+      },
+      {
+        "title": "A hierarquia de controlos",
+        "points": [
+          "Eliminação: remover o perigo",
+          "Substituição: trocar por algo menos perigoso",
+          "Engenharia: isolar as pessoas do perigo",
+          "Administrativo: mudar a forma como as pessoas trabalham",
+          "EPI: proteger o indivíduo"
+        ],
+        "takeaway": "Trabalhe de cima para baixo"
+      },
+      {
+        "title": "Porque é que a ordem é importante",
+        "points": [
+          "Os níveis superiores funcionam sem depender das pessoas",
+          "Os níveis inferiores dependem do comportamento todos os dias",
+          "O EPI falha em silêncio quando é mal usado",
+          "Combine níveis para uma proteção forte"
+        ],
+        "takeaway": "Elimine pela conceção antes de distribuir equipamento"
+      },
+      {
+        "title": "Controlos de engenharia",
+        "points": [
+          "Proteções de máquinas e encravamentos",
+          "Ventilação por exaustão localizada",
+          "Guarda-corpos e barreiras",
+          "Separação física entre pessoas e veículos"
+        ],
+        "takeaway": "Ponha algo entre a pessoa e o perigo"
+      },
+      {
+        "title": "Controlos administrativos",
+        "points": [
+          "Procedimentos de trabalho seguro e formação",
+          "Autorização de trabalho para trabalhos de alto risco",
+          "Bloqueio e etiquetagem para o isolamento de energia",
+          "Sinais, rotação de tarefas e supervisão"
+        ],
+        "takeaway": "Só são tão bons como as pessoas que os seguem"
+      },
+      {
+        "title": "EPI: a última linha",
+        "points": [
+          "Selecione-o para o perigo específico",
+          "Ajuste, forme e inspecione",
+          "Substitua quando estiver danificado ou fora de prazo",
+          "Os supervisores têm de exigir o seu uso"
+        ],
+        "takeaway": "O EPI protege uma pessoa, e só quando é usado corretamente"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Passar diretamente para o EPI",
+          "Chamar controlo a um sinal",
+          "Esquecer os novos perigos criados pelos controlos",
+          "Não verificar se os controlos continuam a funcionar"
+        ],
+        "takeaway": "Pergunte: podemos removê-lo primeiro?"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Avaliar a movimentação manual de cargas com o TILE",
+          "Controlar os riscos do trabalho em altura e dos veículos",
+          "Usar um isolamento seguro e ler uma ficha de dados de segurança",
+          "Escolher o extintor certo"
+        ],
+        "takeaway": "Quatro competências que vai praticar nesta lição"
+      },
+      {
+        "title": "Movimentação manual de cargas: TILE",
+        "points": [
+          "Tarefa: torções, alcance, distância de transporte",
+          "Indivíduo: força, formação, saúde",
+          "Carga: peso, tamanho, pega, estabilidade",
+          "Ambiente: piso, espaço, luz, calor"
+        ],
+        "takeaway": "Evitar, avaliar, reduzir"
+      },
+      {
+        "title": "Trabalho em altura",
+        "points": [
+          "Evite o trabalho em altura sempre que possível",
+          "Previna as quedas com guarda-corpos e plataformas",
+          "Mitigue com redes ou arneses antiqueda",
+          "Escadas de mão: tarefas curtas, 3 pontos de contacto, ângulo de 1 para 4"
+        ],
+        "takeaway": "Proteção coletiva antes da individual"
+      },
+      {
+        "title": "Veículos e empilhadores",
+        "points": [
+          "Separe os peões dos veículos",
+          "Apenas condutores formados e autorizados",
+          "Verificações diárias antes da utilização",
+          "Nunca exceda a capacidade nominal nem transporte passageiros"
+        ],
+        "takeaway": "Mantenha as pessoas e os veículos separados"
+      },
+      {
+        "title": "Perigos elétricos e químicos",
+        "points": [
+          "Isole, bloqueie e teste antes de trabalhar",
+          "Inspecione cabos e fichas, use dispositivos diferenciais residuais",
+          "Pictogramas do GHS nos rótulos",
+          "FDS: 16 secções, consulte a 2, a 4, a 7 e a 8"
+        ],
+        "takeaway": "Leia a FDS antes de usar um produto químico"
+      },
+      {
+        "title": "Incêndio",
+        "points": [
+          "Triângulo do fogo: combustível, calor, oxigénio",
+          "Retire um dos lados para parar um incêndio",
+          "Escolha o extintor adequado à classe de fogo",
+          "PASS: Pull, Aim, Squeeze, Sweep"
+        ],
+        "takeaway": "Dê primeiro o alarme e só combata o fogo se for seguro"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Levantar sem verificar a carga",
+          "Apoiar escadas de mão em superfícies instáveis",
+          "Andar nos corredores dos empilhadores",
+          "Usar água em incêndios elétricos ou de óleo"
+        ],
+        "takeaway": "Conheça o perigo, use o controlo"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Explicar porque é importante comunicar os quase-acidentes",
+          "Tomar as medidas imediatas certas depois de um incidente",
+          "Encontrar causas raiz com os 5 Porquês",
+          "Escrever ações corretivas que evitem a repetição"
+        ],
+        "takeaway": "Quatro competências que vai praticar nesta lição"
+      },
+      {
+        "title": "Porquê comunicar os quase-acidentes",
+        "points": [
+          "As mesmas causas que os incidentes graves",
+          "Oportunidade gratuita de corrigir problemas",
+          "A comunicação tem de ser fácil e rápida",
+          "Agradeça a quem comunica e dê retorno"
+        ],
+        "takeaway": "Nenhuma culpa pelas comunicações honestas"
+      },
+      {
+        "title": "Medidas imediatas",
+        "points": [
+          "Torne a área segura",
+          "Preste primeiros socorros e obtenha assistência médica",
+          "Preserve o local e as provas",
+          "Comunique ao supervisor e à HSE",
+          "Comece rapidamente a investigação"
+        ],
+        "takeaway": "Primeiro a segurança, depois os factos"
+      },
+      {
+        "title": "Recolha os factos",
+        "points": [
+          "Pessoas: testemunhas e envolvidos",
+          "Local: fotografias e esboços do local",
+          "Peças: equipamentos, ferramentas, materiais",
+          "Papel: procedimentos, autorizações, registos de formação"
+        ],
+        "takeaway": "Factos antes de opiniões"
+      },
+      {
+        "title": "Os 5 Porquês",
+        "points": [
+          "Comece pela descrição do problema",
+          "Pergunte porquê e responda com factos",
+          "Repita até chegar a uma causa que possa corrigir",
+          "Normalmente 3 a 5 níveis"
+        ],
+        "takeaway": "Pare numa causa do sistema, não numa pessoa"
+      },
+      {
+        "title": "Ações corretivas",
+        "points": [
+          "Corrija as causas imediatas, subjacentes e raiz",
+          "Use a hierarquia de controlos",
+          "Responsável, prazo e verificação da eficácia",
+          "Partilhe as lições entre locais"
+        ],
+        "takeaway": "Uma ação por fechar é um perigo ainda em aberto"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Concluir \"erro humano\" e parar",
+          "Ações como \"ter mais cuidado\"",
+          "Alterar o local antes de as provas serem recolhidas",
+          "Nunca verificar se as ações funcionaram"
+        ],
+        "takeaway": "Corrija o sistema, não a pessoa"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Identificar aspetos e impactes ambientais",
+          "Separar os resíduos com base na hierarquia dos resíduos",
+          "Responder a um derrame em quatro passos",
+          "Planear emergências, realizar simulacros e conduzir conversas de segurança"
+        ],
+        "takeaway": "Quatro competências que vai praticar nesta lição"
+      },
+      {
+        "title": "Aspetos e impactes",
+        "points": [
+          "Aspeto: uma atividade que interage com o ambiente",
+          "Impacte: a alteração que provoca",
+          "O armazenamento de gasóleo cria o risco de contaminação do solo",
+          "A ISO 14001 usa esta abordagem"
+        ],
+        "takeaway": "Controle o aspeto para prevenir o impacte"
+      },
+      {
+        "title": "Hierarquia e separação dos resíduos",
+        "points": [
+          "Reduzir, reutilizar, reciclar, valorizar, eliminar",
+          "Separe os resíduos indiferenciados, recicláveis e perigosos",
+          "Perigosos: óleos usados, baterias, panos com óleo, embalagens de produtos químicos",
+          "Identifique os contentores e forme o pessoal"
+        ],
+        "takeaway": "Separe na origem"
+      },
+      {
+        "title": "Resposta a derrames",
+        "points": [
+          "Pare a fonte, se for seguro",
+          "Contenha com o kit de derrames e coberturas de sumidouros",
+          "Limpe com absorventes",
+          "Comunique e elimine como resíduo perigoso"
+        ],
+        "takeaway": "Saiba onde está o kit de derrames"
+      },
+      {
+        "title": "Planos de emergência",
+        "points": [
+          "Cenários credíveis: incêndio, derrame, lesão, fuga de gás",
+          "Papéis: chefes de evacuação, socorristas, contagem de pessoas",
+          "Alarmes, vias de fuga, ponto de encontro",
+          "Contactos externos e planta do local"
+        ],
+        "takeaway": "Um plano que ninguém conhece não é um plano"
+      },
+      {
+        "title": "Simulacros e conversas de segurança",
+        "points": [
+          "Exercícios de mesa, simulacros parciais e gerais",
+          "Cronometre a evacuação e reveja",
+          "Conversa de segurança: 10 a 15 minutos, um tema",
+          "Torne-a prática e faça perguntas"
+        ],
+        "takeaway": "Pratique antes do acontecimento real"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Misturar resíduos perigosos e indiferenciados",
+          "Kits de derrames vazios ou fechados à chave",
+          "Simulacros nunca realizados ou nunca revistos",
+          "Conversas de segurança lidas de uma folha"
+        ],
+        "takeaway": "Equipas preparadas respondem com calma"
+      }
+    ]
+  ]
+}

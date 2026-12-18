@@ -1,0 +1,444 @@
+{
+  "slug": "project-management-essentials",
+  "minutes": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    20
+  ],
+  "bodies": [
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- explicar a diferença entre um projeto e as operações de rotina;\n- descrever os cinco grupos de processos do ciclo de vida do projeto e o que acontece em cada um;\n- aplicar a tripla restrição para explicar as escolhas entre âmbito, prazo e custo;\n- redigir um termo de abertura do projeto de uma página com objetivos SMART.\n\n## Termos-chave\n\n::: terms\nProjeto (Project): um trabalho temporário realizado para criar um produto, serviço ou resultado único\nOperações (Operations): trabalho contínuo e repetitivo, como as entregas diárias\nCiclo de vida do projeto (Project life cycle): a sequência de fases pelas quais um projeto passa do início ao fim\nPatrocinador (Sponsor): o responsável sénior que detém o caso de negócio, financia o projeto e toma as decisões principais\nTermo de abertura do projeto (Project charter): um documento curto que autoriza formalmente o projeto e o gestor de projeto\nEntregável (Deliverable): qualquer produto, resultado ou documento que o projeto tem de produzir\n:::\n\n## 1. O que faz de algo um projeto\n\nO Project Management Institute (PMI) define um projeto como um esforço temporário empreendido para criar um produto, serviço ou resultado único. Temporário significa que tem um início e um fim definidos. Único significa que o resultado nunca foi produzido exatamente desta forma: um novo armazém em Viana, um novo módulo de ERP, o lançamento de um produto.\n\nAs operações são diferentes: receber camiões, processar encomendas e pagar a fornecedores acontecem todos os dias e nunca terminam. Um teste simples: se o trabalho vai ser repetido no próximo mês da mesma forma, são operações; se tem uma meta final e um resultado único, é um projeto. Os projetos envolvem também uma elaboração progressiva: o plano torna-se mais detalhado à medida que se sabe mais, e é por isso que é revisto regularmente.\n\nTodos os projetos estão limitados pela tripla restrição: âmbito (o que será entregue), prazo (quando) e custo (quanto). Se o patrocinador acrescentar âmbito, o prazo ou o custo têm de aumentar, ou a qualidade será afetada. Quando alguém pergunta \"podemos acrescentar também isto?\", a resposta profissional é \"sim, e isto é o que vai custar\".\n\n::: quiz\n? Um distribuidor faz entregas a 300 lojas todas as semanas. Também planeia abrir uma câmara frigorífica no Lubango até junho. Qual é um projeto?\n- As entregas semanais || As entregas semanais repetem-se sem uma meta final. Isso são operações.\n* A abertura da câmara frigorífica || É temporária (termina em junho) e cria um resultado único, por isso é um projeto.\n- Ambos são projetos || Só o trabalho com um fim definido e um resultado único é um projeto. As entregas são rotina.\n- Nenhum, porque ambos são logística || O departamento não importa, apenas se o trabalho é temporário e único.\n:::\n\n## 2. O ciclo de vida do projeto: cinco grupos de processos\n\nO PMBOK Guide do PMI agrupa o trabalho de gestão de projetos em cinco grupos de processos. São um mapa útil para qualquer projeto, grande ou pequeno.\n\n::: diagram steps | Os cinco grupos de processos\nIniciação: definir a necessidade, nomear o patrocinador e o gestor de projeto, aprovar o termo de abertura\nPlaneamento: detalhar o âmbito, o cronograma, o orçamento, os riscos e a comunicação\nExecução: realizar o trabalho, liderar a equipa, comprar e receber o que é necessário\nMonitorização e controlo: comparar o progresso com o plano e corrigir os desvios\nEncerramento: obter a aceitação, fazer a entrega, libertar os recursos e registar as lições aprendidas\n:::\n\nA Iniciação produz um termo de abertura aprovado. O Planeamento produz o âmbito, o cronograma, o orçamento, o registo de riscos e o plano de comunicação, que em conjunto formam o plano de gestão do projeto. A Execução é onde se gasta a maior parte do tempo e do dinheiro. A Monitorização e controlo não é uma fase no fim: decorre em paralelo com a execução desde o primeiro dia. O Encerramento garante que o projeto termina de facto: o resultado é aceite, os contratos são fechados e as lições são registadas. Os grupos sobrepõem-se: num projeto longo, pode planear a etapa seguinte enquanto executa a atual.\n\n::: tip | Certificações internacionais\nO PMP (do PMI) e o PRINCE2 são certificações internacionais amplamente reconhecidas. Este curso ensina conceitos essenciais usados em ambas, mas não o prepara para nenhuma delas.\n:::\n\n## 3. Redigir um termo de abertura do projeto\n\nO termo de abertura é a certidão de nascimento de um projeto: uma ou duas páginas, assinadas pelo patrocinador, que dão ao gestor de projeto autoridade para usar pessoas e dinheiro. Redija-o em cinco passos:\n\n::: slides\nSLIDE Passo 1: Indicar o propósito | Descrever o problema ou a oportunidade; Explicar o caso de negócio num parágrafo; Ligá-lo a um objetivo da empresa | Porque estamos a fazer isto?\nSLIDE Passo 2: Definir objetivos SMART | Específicos, Mensuráveis, Alcançáveis, Relevantes, Temporizados; Exemplo: 2.000 posições de palete em funcionamento até 30 de junho | Objetivos vagos não podem ser controlados\nSLIDE Passo 3: Definir o âmbito geral | Listar os principais entregáveis; Indicar o que está fora do âmbito; Registar os principais pressupostos e restrições | As exclusões evitam discussões mais tarde\nSLIDE Passo 4: Acrescentar marcos, orçamento e riscos | Três a seis datas-chave; Estimativa de orçamento; Os três principais riscos | Números aproximados são melhores do que nenhuns\nSLIDE Passo 5: Nomear os papéis e assinar | Patrocinador e gestor de projeto; Limites de autoridade do gestor de projeto; Assinatura e data do patrocinador | Uma assinatura transforma um plano num mandato\n:::\n\nOs objetivos SMART são o núcleo do termo de abertura. \"Melhorar o armazém\" não é um objetivo. \"Pôr a funcionar o novo armazém de Viana com 2.000 posições de palete e o sistema de armazém operacional até 30 de junho, dentro de um orçamento de 150 milhões de Kz\" é.\n\n::: quiz\n? Que elemento pertence ao termo de abertura do projeto e não ao plano detalhado?\n- A lista diária de tarefas de cada membro da equipa || Esse nível de detalhe vem mais tarde, no planeamento.\n- O guião hora a hora da entrada em funcionamento || Este é um documento de execução detalhado, preparado muito mais tarde.\n* O nome do patrocinador e os limites de autoridade do gestor de projeto || O termo de abertura autoriza formalmente o projeto e diz quem decide o quê.\n- As faturas do fornecedor das estantes || As faturas são registos produzidos durante a execução.\n:::\n\n## Exemplo prático: um novo armazém em Viana\n\nUm distribuidor alimentar em Luanda precisa de mais espaço de armazenagem. Pedem ao Carlos, coordenador de logística, que \"trate do novo armazém\". Primeiro, ele redige um termo de abertura. Propósito: o armazém atual está cheio e são alugados camiões como armazenagem temporária. Objetivo: pôr a funcionar um armazém arrendado em Viana com 2.000 posições de palete e o sistema de armazém operacional até 30 de junho, dentro de 150 milhões de Kz. Dentro do âmbito: reparação do pavimento, estantes, rede informática, formação do pessoal e transferência do stock. Fora do âmbito: compra de novos empilhadores, porque a frota existente será transferida. Marcos: contrato de arrendamento assinado a 15 de fevereiro, estantes instaladas a 15 de maio, entrada em funcionamento a 30 de junho. Riscos: atraso aduaneiro das estantes importadas, fornecimento de energia instável. Patrocinador: o diretor comercial. O Carlos pode aprovar compras até 2 milhões de Kz.\n\n::: case | Pressão para começar de imediato\nDois dias depois da primeira reunião, o patrocinador diz ao Carlos: \"Esqueça a papelada. Encomende hoje as estantes, depois tratamos do resto.\" O fornecedor das estantes apresenta um orçamento de 60 milhões de Kz com um prazo de entrega de 10 semanas.\n? O que deve o Carlos fazer?\n- Encomendar as estantes de imediato para agradar ao patrocinador || Comprometer 60 milhões de Kz sem uma disposição e um âmbito acordados arrisca a compra das estantes erradas.\n* Acordar o termo de abertura de uma página com o patrocinador esta semana e encomendar quando o âmbito e o orçamento estiverem assinados || Um termo de abertura leva horas, não semanas, e protege tanto o patrocinador como o orçamento.\n- Recusar-se a agir até estar concluído um plano detalhado completo || O planeamento detalhado pode vir depois. O termo de abertura é o mínimo.\n- Pedir ao fornecedor que decida a disposição || O fornecedor não é o dono do caso de negócio nem do âmbito.\n:::\n\n## Ferramenta: modelo de termo de abertura do projeto de uma página\n\n- Nome do projeto e data:\n- Propósito e caso de negócio:\n- Objetivos SMART:\n- Dentro do âmbito (principais entregáveis):\n- Fora do âmbito:\n- Marcos principais, pressupostos e restrições:\n- Estimativa de orçamento:\n- Os três principais riscos:\n- Patrocinador, gestor de projeto e limites de autoridade:\n- Assinatura do patrocinador:\n\n## Erros comuns\n\n- Tratar um projeto como trabalho de rotina, sem plano, data de fim ou responsável.\n- Escrever objetivos vagos, como \"melhorar o serviço\", que ninguém consegue medir.\n- Começar sem um patrocinador nomeado, fazendo com que ninguém tome decisões quando surgem problemas.\n- Saltar o encerramento, fazendo com que ninguém confirme que o resultado foi aceite.\n\n## Autoavaliação\n\n- Que duas características definem um projeto? (Resposta: é temporário e cria um resultado único.)\n- Em que grupo de processos é aprovado o termo de abertura? (Resposta: Iniciação.)\n- Se o patrocinador acrescentar âmbito mas o prazo for fixo, o que tem de mudar? (Resposta: o custo tem de subir, por exemplo com mais pessoas, ou a qualidade fica em risco.)\n\n## Trabalho prático\n\nEscolha um trabalho no seu departamento que tenha uma data de conclusão. Redija para ele um termo de abertura de uma página com pelo menos dois objetivos SMART e três elementos fora do âmbito, e peça ao provável patrocinador que o reveja esta semana.\n\n## Resumo\n\n- Um projeto é temporário e único; as operações são repetitivas e contínuas.\n- Os cinco grupos de processos são iniciação, planeamento, execução, monitorização e controlo, e encerramento.\n- Um termo de abertura de uma página assinado, com objetivos SMART, limites de âmbito e papéis nomeados, é o ponto de partida mínimo de qualquer projeto.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- redigir uma declaração de âmbito com critérios de aceitação e exclusões claros;\n- construir uma estrutura analítica do projeto (EAP, em inglês WBS) decompondo os entregáveis em pacotes de trabalho;\n- aplicar a regra dos 100% para verificar se uma EAP está completa;\n- reconhecer a derrapagem do âmbito e o gold plating e explicar como os evitar.\n\n## Termos-chave\n\n::: terms\nÂmbito (Scope): todo o trabalho, e apenas o trabalho, necessário para entregar os resultados do projeto\nCritérios de aceitação (Acceptance criteria): as condições que um entregável tem de cumprir antes de o cliente ou o patrocinador o aceitar\nEstrutura analítica do projeto, EAP (Work breakdown structure, WBS): uma decomposição hierárquica de todos os entregáveis do projeto em partes mais pequenas e geríveis\nPacote de trabalho (Work package): o nível mais baixo da EAP, que pode ser estimado, calendarizado e atribuído a um responsável\nDerrapagem do âmbito (Scope creep): crescimento descontrolado do âmbito sem ajustar o prazo, o custo ou os recursos\nGold plating: acrescentar funcionalidades extra que não foram pedidas, normalmente com boas intenções\n:::\n\n## 1. A declaração de âmbito\n\nA maioria dos problemas tardios de um projeto começa com um âmbito pouco claro. A declaração de âmbito, redigida durante o planeamento, desenvolve o âmbito geral do termo de abertura. Tem duas partes. O âmbito do produto descreve o resultado: por exemplo, uma aplicação de vendas com catálogo de produtos, preços e registo de encomendas. O âmbito do projeto descreve o trabalho necessário para o entregar: configuração, testes, formação e apoio à entrada em funcionamento.\n\nPara cada entregável principal, escreva critérios de aceitação. \"Formação feita\" é fraco. \"Todos os 40 representantes de vendas concluíram uma sessão de duas horas e cada um registou três encomendas de teste sem ajuda\" é forte, porque qualquer pessoa o pode verificar. Depois liste as exclusões (o que não vai fazer), os pressupostos (o que considera verdadeiro, como \"a tabela de preços do ERP está correta\") e as restrições (limites fixos, como \"entrada em funcionamento antes do início da campanha de vendas\").\n\n::: quiz\n? Qual é o melhor critério de aceitação para um novo plano de rotas de entrega?\n- As rotas estão melhoradas e os motoristas estão satisfeitos || Nem \"melhoradas\" nem \"satisfeitos\" podem ser medidos, por isso a aceitação vai transformar-se numa discussão.\n* As 25 rotas estão carregadas no sistema e testadas durante uma semana, com pelo menos 95% das entregas a tempo || É específico e mensurável, por isso qualquer pessoa o pode verificar.\n- O gestor de logística gosta das novas rotas || Uma opinião pessoal não é um critério. Acorde antecipadamente condições mensuráveis.\n- As rotas ficam concluídas o mais depressa possível || Isto é um desejo de prazo, não uma condição de qualidade.\n:::\n\n## 2. Construir uma estrutura analítica do projeto\n\nUma EAP decompõe o âmbito total em partes mais pequenas até cada uma poder ser estimada e atribuída. É a base do cronograma, do orçamento e da análise de riscos. Uma EAP organiza-se em torno de entregáveis (substantivos: \"tablets configurados\"), não de atividades (verbos: \"configurar tablets\"). As atividades vêm mais tarde, quando constrói o cronograma.\n\n::: diagram pyramid | Níveis de uma EAP\nProjeto: o resultado final, por exemplo a implementação da aplicação de vendas\nEntregáveis principais: as partes principais, como dispositivos, formação, entrada em funcionamento\nSubentregáveis: partes mais pequenas de cada entregável principal\nPacotes de trabalho: o nível mais baixo da EAP, com um responsável, uma estimativa e uma definição de concluído\nAtividades: as tarefas para produzir cada pacote de trabalho, listadas no cronograma, não na EAP\n:::\n\nSiga estes passos para a construir:\n\n::: slides\nSLIDE Passo 1: Partir da declaração de âmbito | Escrever o entregável final no topo; Reunir a equipa que vai fazer o trabalho; Usar post-its ou uma folha de cálculo | Quem faz o trabalho vê o que falta\nSLIDE Passo 2: Escolher o nível 2 | Dividir por entregável principal ou por fase; Acrescentar sempre um ramo de gestão de projeto; Numerar cada ramo 1, 2, 3 | Mantenha uma só lógica em cada nível\nSLIDE Passo 3: Decompor | Dividir cada ramo em entregáveis mais pequenos; Parar quando uma parte puder ser estimada e ter um responsável; Regra prática: 8 a 80 horas de esforço | Grande demais não se controla, pequeno demais desperdiça tempo\nSLIDE Passo 4: Verificar a regra dos 100% | Os elementos-filho têm de somar 100% do elemento-pai; Nada fora do âmbito; Nada do âmbito deixado de fora | Leia cada ramo e pergunte o que falta\nSLIDE Passo 5: Redigir o dicionário da EAP | Descrever cada pacote de trabalho; Nomear o responsável; Acrescentar critérios de aceitação e estimativas | O dicionário elimina a ambiguidade\n:::\n\nA regra dos 100% é o teste de qualidade mais importante. A EAP tem de incluir todo o trabalho definido pelo âmbito, incluindo a própria gestão do projeto, e nada fora dele. Em cada nível, os elementos-filho têm de somar exatamente o elemento-pai. Se um elemento está na EAP mas não está no âmbito, retire-o ou apresente um pedido de alteração. Se um trabalho do âmbito não tem lugar na EAP, não será planeado, estimado nem feito.\n\n## Exemplo prático: implementar uma aplicação de vendas em Luanda e Benguela\n\nUm distribuidor de bens de consumo vai dar a 40 representantes de vendas em Luanda e Benguela tablets com uma aplicação de registo de encomendas ligada ao seu ERP. A Inês, coordenadora de operações de vendas, constrói esta EAP com o analista de TI e dois supervisores:\n\n- 1 Gestão do projeto: 1.1 termo de abertura e plano, 1.2 relatórios semanais de ponto de situação, 1.3 relatório de encerramento.\n- 2 Configuração da aplicação: 2.1 catálogo de produtos e preços carregados, 2.2 dados mestre de clientes limpos, 2.3 integração com o ERP a funcionar.\n- 3 Dispositivos: 3.1 40 tablets comprados, 3.2 tablets configurados e testados.\n- 4 Testes: 4.1 guiões de teste, 4.2 teste de aceitação do utilizador assinado.\n- 5 Formação: 5.1 guia de formação em português, 5.2 sessões em Luanda, 5.3 sessões em Benguela.\n- 6 Entrada em funcionamento: 6.1 transição das encomendas em papel, 6.2 quatro semanas de apoio.\n\nAo verificar a regra dos 100%, um supervisor pergunta: \"Quem recolhe os antigos livros de encomendas em papel?\" Não era tarefa de ninguém, por isso a Inês acrescenta 6,3 processo em papel descontinuado. A impressão de faturas a partir do tablet não está no termo de abertura, por isso vai para a lista de exclusões.\n\n::: case | Um novo pedido durante os testes\nNa semana 6, durante os testes com os utilizadores, o diretor de vendas diz: \"Já que estão com a mão na massa, acrescentem um ecrã de pontos de fidelização de clientes. Deve ser fácil.\" O analista de TI estima duas semanas extra e 3 milhões de Kz.\n? O que deve a Inês fazer?\n- Acrescentá-lo discretamente, porque o diretor é sénior || Isto é derrapagem do âmbito: o prazo e o custo crescem sem uma decisão, e a data de entrada em funcionamento fica em risco.\n- Recusar, porque o âmbito está fechado || O âmbito pode mudar, mas apenas através de uma decisão controlada.\n* Registar um pedido de alteração com o impacto de duas semanas e 3 milhões de Kz e pedir ao patrocinador que decida || O controlo de alterações torna a escolha visível, e o patrocinador decide com toda a informação.\n- Pedir ao analista de TI que o desenvolva à noite || O trabalho extra escondido continua a custar dinheiro e esconde o impacto real.\n:::\n\n## Ferramenta: lista de verificação da qualidade da EAP\n\n- O nível superior corresponde ao objetivo do termo de abertura.\n- O nível 2 usa uma só lógica: entregáveis ou fases.\n- A gestão do projeto tem o seu próprio ramo.\n- Cada pacote de trabalho tem um responsável.\n- Cada pacote de trabalho pode ser estimado em prazo e custo.\n- Os elementos-filho somam 100% de cada elemento-pai.\n- Existe uma entrada no dicionário da EAP para cada pacote de trabalho.\n\n::: quiz\n? A EAP do lançamento de um produto tem estes elementos de nível 2: embalagem, publicidade, distribuição às lojas. Que problema da regra dos 100% é o mais provável?\n- Tem níveis a mais || A pergunta é sobre a completude, não sobre a profundidade.\n- A embalagem devia ser uma atividade || A embalagem é um entregável, por isso está corretamente na EAP como substantivo.\n- Os elementos têm de ter todos o mesmo custo || A regra dos 100% diz respeito à completude, não a custos iguais.\n* Faltam a gestão do projeto e os elementos regulamentares, como a aprovação dos rótulos || A regra dos 100% exige todo o trabalho, incluindo a gestão e quaisquer aprovações obrigatórias.\n:::\n\n## Erros comuns\n\n- Listar atividades em vez de entregáveis, o que transforma a EAP numa longa lista de tarefas.\n- Construir a EAP sozinho, fazendo com que as pessoas que vão fazer o trabalho não possam apontar o que falta.\n- Esquecer o ramo de gestão do projeto: as reuniões, os relatórios e o encerramento levam tempo real.\n- Aceitar pequenos acréscimos de forma informal até somarem semanas de atraso.\n\n## Autoavaliação\n\n- Qual é a diferença entre o âmbito do produto e o âmbito do projeto? (Resposta: o âmbito do produto descreve o resultado, o âmbito do projeto descreve o trabalho para o entregar.)\n- O que exige a regra dos 100%? (Resposta: a EAP contém todo o âmbito e nada fora dele, com os elementos-filho a somarem cada elemento-pai.)\n- O que é o gold plating? (Resposta: acrescentar extras que ninguém pediu.)\n\n## Trabalho prático\n\nPegue no termo de abertura que redigiu na Lição 1. Com dois colegas que vão fazer o trabalho, construa uma EAP com pelo menos três níveis, verifique-a face à regra dos 100% e escreva uma linha do dicionário para cinco pacotes de trabalho.\n\n## Resumo\n\n- Uma declaração de âmbito com critérios de aceitação e exclusões evita a maioria das discussões tardias.\n- Uma EAP decompõe os entregáveis em pacotes de trabalho que podem ser estimados e ter um responsável.\n- A regra dos 100% e o controlo de alterações protegem o projeto do trabalho em falta e da derrapagem do âmbito.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- transformar pacotes de trabalho numa lista de atividades com durações;\n- escolher o tipo de dependência certo entre duas atividades;\n- calcular o caminho crítico e a folga através de um cálculo progressivo e de um cálculo regressivo;\n- construir um diagrama de Gantt simples e explicar como encurtar um cronograma.\n\n## Termos-chave\n\n::: terms\nAtividade (Activity): uma tarefa com uma duração que produz parte de um pacote de trabalho\nDependência (Dependency): uma ligação lógica que controla a ordem de duas atividades\nCaminho crítico (Critical path): o caminho mais longo da rede, que determina a duração mais curta possível do projeto\nFolga (Float, slack): o tempo que uma atividade pode atrasar sem atrasar a data de fim do projeto\nMarco (Milestone): um ponto ou acontecimento significativo com duração zero, como \"estantes instaladas\"\nDiagrama de Gantt (Gantt chart): um gráfico de barras que mostra as atividades ao longo de uma linha temporal\n:::\n\n## 1. Atividades e dependências\n\nPara cada pacote de trabalho, liste as atividades necessárias e estime a duração de cada uma com a pessoa que vai fazer o trabalho. Depois ligue-as. Existem quatro tipos de dependência:\n\n- Fim-início (Finish-to-start, FS): B não pode começar antes de A terminar. As estantes não podem ser instaladas antes de o pavimento ser reparado. É o tipo mais comum.\n- Início-início (Start-to-start, SS): B não pode começar antes de A começar. A etiquetagem do stock pode começar assim que a transferência do stock tiver começado.\n- Fim-fim (Finish-to-finish, FF): B não pode terminar antes de A terminar. Os testes não podem terminar antes de a configuração terminar.\n- Início-fim (Start-to-finish, SF): B não pode terminar antes de A começar. É raro; por exemplo, o sistema antigo mantém-se ligado até o novo arrancar.\n\nUm desfasamento (lag) é uma espera obrigatória, por exemplo sete dias para a cura de um pavimento de betão. Uma antecipação (lead) permite que a atividade seguinte comece mais cedo. Registe também porque existe cada ligação: obrigatória (fisicamente necessária), discricionária (uma prática preferida) ou externa (alfândega, um senhorio, uma entidade que emite licenças). As dependências externas exigem um acompanhamento antecipado.\n\n::: quiz\n? O antigo sistema de stock não pode ser desligado antes de o novo sistema de armazém arrancar. Que dependência descreve isto?\n- Fim-início || No fim-início, a segunda tarefa espera que a primeira termine completamente.\n- Início-início || O início-início liga os inícios de duas tarefas, não o fim de uma ao início da outra.\n* Início-fim || O sistema antigo não pode terminar antes de o novo começar, o que é um início-fim.\n- Fim-fim || O fim-fim liga dois pontos finais, não um fim a um início.\n:::\n\n## 2. O método do caminho crítico (CPM)\n\nO CPM identifica as atividades que controlam a data de fim. Desenhe as atividades como caixas, com setas para as dependências (um diagrama de rede), e depois calcule.\n\n::: diagram steps | Método do caminho crítico\nListar as atividades: durações e predecessoras de cada uma\nDesenhar a rede: caixas para as atividades, setas para as dependências\nCálculo progressivo: início mais cedo e fim mais cedo, da esquerda para a direita\nCálculo regressivo: fim mais tarde e início mais tarde, da direita para a esquerda\nCalcular a folga: início mais tarde menos início mais cedo\nAssinalar o caminho crítico: a cadeia com folga zero\n:::\n\n::: slides\nSLIDE Cálculo progressivo | Início mais cedo das primeiras atividades = 0; Fim mais cedo = início mais cedo + duração; Com duas predecessoras, use o maior fim mais cedo | O fim do projeto = o maior fim mais cedo\nSLIDE Cálculo regressivo | Fim mais tarde da última atividade = fim do projeto; Início mais tarde = fim mais tarde - duração; Com duas sucessoras, use o menor início mais tarde | Trabalhe da direita para a esquerda\nSLIDE Folga | Folga total = início mais tarde - início mais cedo; Folga zero = crítica; Folga positiva = pode atrasar sem atrasar o fim | Vigie também os caminhos quase críticos\nSLIDE Agir com base no resultado | Gerir diariamente as tarefas críticas; Usar a folga para nivelar os recursos; Recalcular quando as datas mudam | O caminho crítico pode mudar\n:::\n\n## Exemplo prático: o cronograma do armazém de Viana\n\nO Carlos, o coordenador da Lição 1, simplifica o seu plano em seis atividades (durações em semanas):\n\n- A Reparar e pintar o pavimento: 3, sem predecessora.\n- B Encomendar e importar as estantes: 5, sem predecessora.\n- C Instalar as estantes: 2, depois de A e B.\n- D Instalar a rede informática e o sistema de armazém: 3, depois de A.\n- E Formar o pessoal no sistema: 2, depois de D.\n- F Transferir o stock e entrar em funcionamento: 1, depois de C e E.\n\nCálculo progressivo: A decorre de 0 a 3, B de 0 a 5. C espera por ambas, por isso começa em 5 (o maior) e termina em 7. D decorre de 3 a 6, E de 6 a 8. F espera por C (7) e E (8), por isso começa em 8 e termina na semana 9.\n\nCálculo regressivo a partir da semana 9: início mais tarde de F 8. Fim mais tarde de E e C 8, início mais tarde 6. Fim mais tarde de D 6, início mais tarde 3. Fim mais tarde de B 6, início mais tarde 1. A tem de terminar antes de C (início mais tarde 6) e de D (início mais tarde 3), por isso o seu fim mais tarde é 3 e o início mais tarde é 0.\n\nFolga: A 0, B 1, C 1, D 0, E 0, F 0. O caminho crítico é A-D-E-F, 9 semanas. O caminho das estantes B-C-F leva 8 semanas, por isso tem uma semana de folga.\n\nO Carlos desenha depois um diagrama de Gantt numa folha de cálculo, com as barras críticas a vermelho e um losango de entrada em funcionamento na semana 9.\n\n::: case | Más notícias de dois fornecedores\nNa semana 2, o importador das estantes informa que o contentor vai ser desalfandegado com uma semana de atraso. No mesmo dia, o empreiteiro de TI diz que a rede vai levar quatro semanas em vez de três.\n? Que atraso ameaça a entrada em funcionamento às 9 semanas?\n- Apenas o atraso das estantes, porque as importações são sempre críticas || As estantes (B) têm uma semana de folga, por isso um atraso de uma semana consome a folga, mas não altera a entrada em funcionamento.\n* O atraso de TI, porque D está no caminho crítico || D tem folga zero, por isso cada semana extra adia a entrada em funcionamento. O Carlos tem de a recuperar, por exemplo acrescentando um segundo técnico.\n- Nenhum, porque o plano tem folga suficiente em todo o lado || D, E e F não têm qualquer folga.\n- Os dois atrasos somam duas semanas de atraso no projeto || Cada atraso tem de ser comparado com a folga do seu próprio caminho. Só o atraso de TI adia a data de fim, em uma semana.\n:::\n\n## 3. Diagramas de Gantt e compressão do cronograma\n\nUm diagrama de Gantt, com o nome de Henry Gantt, mostra as atividades como barras numa linha temporal, o que o torna fácil de partilhar. Mostre as dependências como setas, os marcos como losangos e o caminho crítico numa cor diferente, e atualize-o semanalmente.\n\nSe o cronograma for demasiado longo, há duas técnicas padrão. A compressão (crashing) acrescenta recursos às atividades críticas, como uma segunda equipa de instalação, o que normalmente aumenta o custo. A execução em paralelo (fast tracking) realiza em simultâneo atividades que estavam planeadas em sequência, como começar a formação antes de o sistema estar totalmente configurado, o que aumenta o risco. Comprima apenas as atividades do caminho crítico e recalcule depois, porque outro caminho pode tornar-se crítico.\n\n::: quiz\n? Para ganhar uma semana, um coordenador acrescenta uma segunda equipa a uma atividade com três semanas de folga. O que acontece à data de fim?\n- Antecipa-se uma semana || A atividade não era crítica, por isso terminá-la mais cedo não altera a data de fim.\n* Não se altera, e a equipa extra custa dinheiro || Só encurtar as atividades críticas encurta o projeto.\n- Antecipa-se três semanas || A folga mostra quanto uma atividade pode atrasar, não quanto tempo se ganha.\n- Atrasa-se por causa das pessoas extra || Acrescentar pessoas a uma tarefa não crítica não atrasa a data de fim.\n:::\n\n## Ferramenta: lista de verificação para construir o cronograma\n\n- Cada pacote de trabalho tem pelo menos uma atividade.\n- As durações foram estimadas com as pessoas que fazem o trabalho.\n- As dependências externas (alfândega, licenças, senhorios) estão assinaladas.\n- Os cálculos progressivo e regressivo estão concluídos.\n- O caminho crítico está destacado no diagrama de Gantt.\n- Os marcos correspondem às datas do termo de abertura.\n- A linha de base foi guardada antes de o trabalho começar.\n\n## Erros comuns\n\n- Listar tarefas com datas, mas sem dependências.\n- Ignorar dependências externas, como o desalfandegamento ou as licenças.\n- Gastar esforço a acelerar tarefas não críticas.\n- Nunca atualizar o diagrama de Gantt, que fica a mostrar o plano e não a realidade.\n\n## Autoavaliação\n\n- Qual é o tipo de dependência mais comum? (Resposta: fim-início.)\n- Uma atividade tem início mais cedo 4 e início mais tarde 6. Qual é a sua folga? (Resposta: 2 unidades de tempo.)\n- Qual é a diferença entre a compressão e a execução em paralelo? (Resposta: a compressão acrescenta recursos e custo, a execução em paralelo sobrepõe atividades e acrescenta risco.)\n\n## Trabalho prático\n\nPegue em seis a dez atividades do seu próprio projeto, escreva as respetivas durações e predecessoras e faça um cálculo progressivo e um cálculo regressivo em papel. Assinale o caminho crítico e mostre-o ao seu patrocinador num diagrama de Gantt simples.\n\n## Resumo\n\n- As dependências definem a ordem das atividades, e as externas exigem um acompanhamento antecipado.\n- O caminho crítico é o caminho mais longo, com folga zero, e determina a data de fim.\n- Um diagrama de Gantt comunica o cronograma, e só a compressão das tarefas críticas o encurta.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- escolher entre estimativa análoga, paramétrica, ascendente e de três pontos;\n- construir um orçamento ascendente com uma reserva de contingência;\n- calcular PV, EV, AC, CPI e SPI e interpretar os resultados;\n- prever o custo final de um projeto usando o valor ganho.\n\n## Termos-chave\n\n::: terms\nLinha de base de custos (Cost baseline): o orçamento aprovado e distribuído no tempo, usado para medir o desempenho de custos\nReserva de contingência (Contingency reserve): dinheiro reservado para riscos identificados\nReserva de gestão (Management reserve): dinheiro detido pelo patrocinador para trabalho imprevisto dentro do âmbito\nValor planeado, PV (Planned value): o valor orçamentado do trabalho previsto até uma data\nValor ganho, EV (Earned value): o valor orçamentado do trabalho efetivamente concluído até essa data\nCusto real, AC (Actual cost): o dinheiro efetivamente gasto no trabalho concluído até essa data\n:::\n\n## 1. Métodos de estimativa\n\nEscolha o método em função do que sabe:\n\n- Análoga: usar um projeto semelhante do passado. \"A adaptação do depósito do Huambo custou cerca de 90 milhões de Kz, e este tem uma dimensão semelhante.\" Rápida, mas aproximada.\n- Paramétrica: usar um preço unitário multiplicado por uma quantidade. \"Estantes a um preço cotado por posição de palete, vezes 2.000 posições.\" Boa quando existem preços unitários fiáveis.\n- Ascendente (bottom-up): estimar cada pacote de trabalho da EAP e somá-los. A mais lenta, mas a mais exata e a mais fácil de defender.\n- De três pontos: para elementos incertos, estimar o valor otimista (O), o mais provável (M) e o pessimista (P) e depois calcular (O + 4M + P) / 6. Esta média ponderada é a fórmula PERT.\n\nExemplo de uma estimativa de três pontos: o desalfandegamento e o transporte local das estantes importadas podem custar 2 milhões de Kz (O), 2,5 milhões (M) ou 4 milhões (P). Estimativa = (2 + 10 + 4) / 6 = 2,67 milhões de Kz.\n\nPara artigos importados com preço em USD, registe a taxa de câmbio que assumiu, porque uma alteração da taxa do kwanza altera o orçamento.\n\n## 2. Construir o orçamento\n\nComece de forma ascendente a partir da EAP. Acrescente uma reserva de contingência para os riscos do seu registo de riscos; depois, o patrocinador pode deter uma reserva de gestão para o desconhecido. A linha de base de custos corresponde às estimativas dos pacotes de trabalho mais a contingência, distribuídas no tempo. O orçamento total do projeto é a linha de base mais a reserva de gestão. O gestor de projeto controla a contingência; usar a reserva de gestão exige a aprovação do patrocinador.\n\n::: quiz\n? Um coordenador reserva dinheiro para um risco conhecido: o desalfandegamento pode demorar mais e custar mais. Como se chama este dinheiro?\n- Reserva de gestão || A reserva de gestão cobre acontecimentos imprevistos e é detida pelo patrocinador.\n* Reserva de contingência || O dinheiro para riscos identificados é contingência, parte da linha de base de custos.\n- Valor ganho || O valor ganho mede o trabalho concluído, não o dinheiro reservado.\n- Custo real || O custo real é o dinheiro já gasto.\n:::\n\n## 3. Gestão do valor ganho (EVM)\n\nComparar os gastos com o orçamento é enganador. Se já gastou metade do orçamento, isso é bom? Só se metade do trabalho estiver feito. A EVM responde a isto comparando três números numa data de reporte.\n\n::: slides\nSLIDE Passo 1: Encontrar o PV | Consultar a linha de base distribuída no tempo; Somar o orçamento do trabalho previsto até à data | O que devia estar feito até agora?\nSLIDE Passo 2: Encontrar o EV | Medir a percentagem concluída de cada pacote de trabalho; EV = percentagem concluída x orçamento desse pacote; Somar todos os pacotes | O que está efetivamente feito, em termos de orçamento?\nSLIDE Passo 3: Encontrar o AC | Retirar os custos reais das faturas e das folhas de horas; Incluir os custos comprometidos de forma consistente | Quanto custou o trabalho feito?\nSLIDE Passo 4: Calcular e interpretar | CPI = EV / AC; SPI = EV / PV; Abaixo de 1 significa acima do orçamento ou atrasado | Depois, prever EAC = BAC / CPI\n:::\n\nUse regras objetivas para a percentagem concluída, como 0/100 (nenhum crédito até terminar) ou 50/50 (metade no início, metade no fim) para pacotes de trabalho curtos, em vez de \"parece estar cerca de 70% feito\".\n\n::: diagram matrix | Ler o CPI e o SPI em conjunto | SPI: prazo (atrasado → adiantado) | CPI: custo (acima do orçamento → abaixo do orçamento)\nAtrasado, abaixo do orçamento: verificar se o trabalho está a ser adiado para poupar dinheiro\nAdiantado, abaixo do orçamento: bom desempenho, confirmar as medições\nAtrasado, acima do orçamento: é necessário um plano de recuperação urgente\nAdiantado, acima do orçamento: está a comprar-se rapidez, verificar se é necessária\n:::\n\n::: quiz\n? Numa data de reporte, o PV é 5 milhões de Kz, o EV é 4 milhões de Kz e o AC é 4 milhões de Kz. O que mostram os índices?\n- Acima do orçamento e atrasado || CPI = 4 / 4 = 1,0, por isso o custo está exatamente de acordo com o plano.\n* Dentro do orçamento, mas atrasado || CPI = 1,0 mostra o custo de acordo com o plano, e SPI = 4 / 5 = 0,8 mostra menos trabalho feito do que o planeado.\n- Abaixo do orçamento e adiantado || O SPI é 0,8, abaixo de 1, por isso o projeto está atrasado.\n- Dentro do orçamento e dentro do prazo || O EV é inferior ao PV, por isso o cronograma derrapou.\n:::\n\n## Exemplo prático: a implementação de um módulo de ERP em Benguela\n\nUma empresa de logística em Benguela está a implementar um novo módulo financeiro do ERP. O orçamento no término (BAC) é de 20 milhões de Kz, distribuídos uniformemente por 10 semanas. A Rosa, coordenadora do projeto, reporta no fim da semana 4:\n\n- PV: estavam planeadas 4 de 10 semanas, por isso 40% x 20 milhões = 8 milhões de Kz.\n- EV: o trabalho concluído é avaliado em 30%, por isso 30% x 20 milhões = 6 milhões de Kz.\n- AC: os custos reais até à data são 7,5 milhões de Kz.\n\nDesvio de custo CV = EV - AC = 6 - 7,5 = -1,5 milhões de Kz. Desvio de prazo SV = EV - PV = 6 - 8 = -2 milhões de Kz.\n\nCPI = 6 / 7,5 = 0,80: por cada 1 Kz gasto, o projeto obtém 0,80 Kz de trabalho planeado. SPI = 6 / 8 = 0,75: o projeto está a avançar a 75% do ritmo planeado.\n\nPrevisão: EAC = BAC / CPI = 20 / 0,80 = 25 milhões de Kz. Se nada mudar, o projeto vai custar mais 5 milhões de Kz do que o orçamento.\n\n::: case | Reportar maus números\nO gestor financeiro da Rosa diz: \"Só gastámos 7,5 milhões de 20 milhões, por isso diga ao patrocinador que está tudo bem.\" Os números da Rosa mostram um CPI de 0,80 e um SPI de 0,75.\n? O que deve a Rosa reportar?\n- Que o projeto está bem, porque só foi gasto 37,5% do orçamento || Os gastos, por si sós, ignoram quanto trabalho foi feito. Só 30% do trabalho está concluído.\n- Que o projeto está 2 milhões de Kz acima do orçamento || O CV é -1,5 milhões de Kz, e os -2 milhões são o desvio de prazo.\n* Que o projeto está atrasado e acima do orçamento, com uma previsão de 25 milhões de Kz, e uma proposta de recuperação || A EVM mostra ambos os problemas cedo, quando ainda há tempo para agir.\n- Nada até à semana 8, quando os números forem mais claros || Os índices iniciais são um aviso. Esperar elimina as opções de recuperação.\n:::\n\n## Ferramenta: modelo de orçamento e EVM\n\n- Pacote de trabalho, responsável, estimativa (Kz ou USD) e método de estimativa:\n- Taxa de câmbio assumida para os artigos em USD:\n- Contingência para cada risco principal:\n- Linha de base de custos por semana ou por mês:\n- Reserva de gestão detida pelo patrocinador:\n- Data de reporte, PV, EV, AC:\n- CV, SV, CPI, SPI:\n- EAC e ação se o CPI ou o SPI estiver abaixo de 0,95:\n\n## Erros comuns\n\n- Reportar os gastos face ao orçamento sem medir o trabalho feito.\n- Estimar apenas de forma descendente e depois descobrir pacotes de trabalho em falta.\n- Esconder a contingência dentro das estimativas, fazendo com que ninguém conheça a reserva real.\n- Ignorar a exposição cambial em equipamento importado.\n- Avaliar a percentagem concluída por intuição em vez de regras acordadas.\n\n## Autoavaliação\n\n- Que método de estimativa soma todos os pacotes de trabalho? (Resposta: ascendente.)\n- O EV é 9 milhões de Kz e o AC é 10 milhões de Kz. Qual é o CPI? (Resposta: 0,9, por isso o projeto está acima do orçamento.)\n- O que significa um SPI abaixo de 1? (Resposta: foi feito menos trabalho do que o planeado até esta data.)\n\n## Trabalho prático\n\nPegue em três pacotes de trabalho do seu projeto. Estime cada um com um método diferente (análogo, paramétrico, de três pontos), acrescente uma linha de contingência para o seu maior risco e calcule o CPI e o SPI na sua próxima data de reporte.\n\n## Resumo\n\n- As estimativas ascendentes mais a contingência formam uma linha de base de custos que pode defender.\n- PV, EV e AC mostram o que foi planeado, o que foi feito e quanto custou.\n- Um CPI e um SPI abaixo de 1 são avisos antecipados, e EAC = BAC / CPI prevê o custo final.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- redigir um risco do projeto como uma declaração clara de causa, acontecimento e efeito;\n- pontuar os riscos com uma matriz de probabilidade x impacto e ordená-los num registo de riscos;\n- escolher uma resposta adequada para ameaças e oportunidades;\n- mapear as partes interessadas numa grelha de poder e interesse e construir um plano de comunicação.\n\n## Termos-chave\n\n::: terms\nRisco (Risk): um acontecimento incerto que, se acontecer, tem um efeito positivo ou negativo nos objetivos do projeto\nProblema (Issue): uma situação que já está a acontecer e exige ação imediata\nRegisto de riscos (Risk register): uma lista dos riscos identificados com as respetivas pontuações, respostas, responsáveis e estado\nResponsável pelo risco (Risk owner): a pessoa encarregada de monitorizar um risco e de executar a resposta\nParte interessada (Stakeholder): qualquer pessoa ou grupo que possa afetar o projeto ou ser afetado por ele\nPlano de comunicação (Communication plan): uma tabela que mostra quem recebe que informação, como, com que frequência e de quem\n:::\n\n## 1. Identificar e pontuar riscos\n\nUm risco é incerto; um problema já está a acontecer. \"O contentor das estantes pode ficar retido no porto\" é um risco. \"O contentor está retido no porto\" é um problema. Gira os riscos cedo para que não se transformem em problemas.\n\nRedija cada risco em três partes: devido a uma causa, pode acontecer um acontecimento, que levaria a um efeito. Por exemplo: \"Como as estantes são importadas, o desalfandegamento no porto de Luanda pode demorar mais do que o planeado, o que atrasaria a instalação e a entrada em funcionamento.\" Isto torna a resposta mais clara, porque pode agir sobre a causa ou sobre o efeito.\n\nPontue cada risco de 1 (muito baixo) a 5 (muito alto) quanto à probabilidade e quanto ao impacto no prazo, no custo ou na qualidade. Multiplique: P x I dá uma pontuação de 1 a 25. Acorde antecipadamente os escalões com o patrocinador. Nos exemplos deste curso, 15 a 25 é vermelho (agir já), 8 a 14 é âmbar (planear uma resposta) e 1 a 7 é verde (monitorizar).\n\n::: slides\nSLIDE Passo 1: Identificar | Workshop com a equipa; Rever as lições aprendidas de projetos anteriores; Verificar cada ramo da EAP | Pergunte o que pode correr mal e o que pode correr melhor\nSLIDE Passo 2: Avaliar | Pontuar a probabilidade de 1 a 5; Pontuar o impacto de 1 a 5; Multiplicar e ordenar | A pontuação mais alta primeiro\nSLIDE Passo 3: Planear as respostas | Evitar, transferir, mitigar ou aceitar; Custo da resposta inferior ao do risco | Escolha uma resposta que possa pagar\nSLIDE Passo 4: Atribuir responsáveis e rever | Um responsável por risco; Rever o registo todas as semanas ou de duas em duas semanas; Fechar os riscos que já passaram | Um registo que ninguém revê é decoração\n:::\n\n## 2. Responder aos riscos\n\nPara as ameaças, há quatro respostas comuns. Evitar: alterar o plano para que o risco não possa acontecer, por exemplo comprando as estantes a um revendedor local em vez de as importar. Transferir: passar o impacto financeiro para um terceiro, por exemplo através de um seguro ou de um contrato a preço fixo. Mitigar: reduzir a probabilidade ou o impacto, por exemplo encomendando cedo e recorrendo a um despachante experiente. Aceitar: não fazer nada por agora, mas monitorizar e ter um plano alternativo.\n\nPara as oportunidades (riscos positivos), as respostas são explorar, melhorar, partilhar e aceitar. Se um fornecedor puder oferecer um desconto por pagamento antecipado, pode melhorar essa probabilidade preparando antecipadamente a aprovação do pagamento.\n\n::: quiz\n? Um coordenador faz um seguro para o equipamento importado contra danos no transporte. Que resposta ao risco é esta?\n- Evitar || Evitar significaria alterar o plano para que o risco não possa ocorrer.\n- Mitigar || A mitigação reduz a probabilidade ou o impacto. O seguro passa a perda financeira para a seguradora.\n* Transferir || O seguro transfere o impacto financeiro para um terceiro.\n- Aceitar || Aceitar significa não tomar nenhuma ação além da monitorização.\n:::\n\n## 3. Partes interessadas e comunicação\n\nListe todos os que podem afetar o projeto ou ser afetados por ele: patrocinador, utilizadores, finanças, TI, fornecedores, senhorio, autoridades e clientes. Depois coloque-os numa grelha de poder e interesse, muitas vezes chamada matriz de Mendelow.\n\n::: diagram matrix | Grelha de poder e interesse | Interesse (baixo → alto) | Poder (baixo → alto)\nManter satisfeitos: poder alto, interesse baixo – atualizações breves e focadas e aviso antecipado das decisões\nGerir de perto: poder alto, interesse alto – envolver nas decisões principais e reunir regularmente\nMonitorizar: poder baixo, interesse baixo – informação geral, esforço mínimo\nManter informados: poder baixo, interesse alto – atualizações regulares, ouvir as suas preocupações\n:::\n\nDepois construa um plano de comunicação com uma linha por grupo de partes interessadas: o que precisam, formato, canal (reunião, email, grupo de WhatsApp, quadro de avisos), frequência e remetente. Uma matriz RACI também pode clarificar os papéis nos principais entregáveis: Responsible (Responsável, faz o trabalho), Accountable (Aprovador, uma única pessoa que aprova), Consulted (Consultado) e Informed (Informado).\n\n## Exemplo prático: lançar uma nova marca de arroz em Benguela\n\nUm distribuidor alimentar vai lançar um novo arroz de marca própria na província de Benguela dentro de oito semanas. A Teresa, coordenadora da marca, conduz um workshop de riscos. Os dois principais riscos:\n\n- Como a embalagem é impressa no estrangeiro, a entrega pode atrasar-se, o que atrasaria o lançamento. P 4, I 4 = 16 (vermelho). Resposta: mitigar, aprovando a arte final duas semanas mais cedo e pedindo um envio parcial por via aérea. Responsável: técnico de compras.\n- Como as lojas têm espaço de prateleira limitado, os principais retalhistas podem recusar uma marca nova, o que reduziria as vendas. P 3, I 4 = 12 (âmbar). Resposta: mitigar com uma oferta de expositor de lançamento. Responsável: supervisor de vendas.\n\nA sua grelha de partes interessadas: o patrocinador e o diretor de vendas estão em gerir de perto; a diretora financeira está em manter satisfeita; os representantes de vendas e a equipa do armazém estão em manter informados; a empresa de transportes está em monitorizar.\n\n::: case | A diretora financeira silenciosa\nNa semana 5, a diretora financeira recusa-se a libertar o pagamento dos expositores de lançamento porque \"ninguém me falou deste custo\". A Teresa tinha enviado atualizações apenas à equipa de vendas.\n? O que deve a Teresa mudar primeiro?\n- Apresentar uma queixa sobre a diretora financeira ao CEO || A verdadeira falha foi de comunicação. Escalar prejudica uma relação importante.\n* Informar já a diretora financeira e acrescentar ao plano de comunicação uma breve atualização quinzenal de custos para ela || Ela tem poder alto e interesse baixo, por isso tem de ser mantida satisfeita com informação focada.\n- Incluir a diretora financeira em todas as reuniões do projeto || Detalhe a mais para uma parte interessada com pouco interesse. As atualizações focadas funcionam melhor.\n- Pagar os expositores com o orçamento de vendas sem informar as finanças || Isto esconde o custo e viola os controlos financeiros.\n:::\n\n## Ferramenta: colunas do registo de riscos e do plano de comunicação\n\n- ID do risco e declaração (causa, acontecimento, efeito):\n- Probabilidade (1–5), impacto (1–5), pontuação e cor:\n- Tipo de resposta e ações:\n- Responsável e data de revisão:\n- Estado (aberto, fechado, transformou-se num problema):\n- Parte interessada, posição na grelha e o que precisa:\n- Formato, canal, frequência e remetente:\n\n::: quiz\n? Uma equipa de armazém vai usar diariamente um novo sistema, mas tem pouca voz nas decisões. Onde fica na grelha?\n- Gerir de perto || Têm interesse alto, mas não poder alto.\n- Manter satisfeitos || Manter satisfeitos aplica-se às partes interessadas com poder alto e interesse baixo.\n- Monitorizar || Têm interesse alto, por isso o esforço mínimo não chega.\n* Manter informados || Interesse alto e poder baixo significa atualizações regulares e ouvir as suas preocupações.\n:::\n\n## Erros comuns\n\n- Redigir os riscos como palavras vagas, como \"orçamento\" ou \"TI\", em vez de causa, acontecimento e efeito.\n- Preencher o registo uma vez e nunca o rever.\n- Atribuir os riscos à \"equipa\" em vez de a um responsável nomeado.\n- Comunicar apenas com as pessoas que vê todos os dias.\n\n## Autoavaliação\n\n- Qual é a diferença entre um risco e um problema? (Resposta: um risco pode acontecer, um problema já está a acontecer.)\n- Um risco tem probabilidade 3 e impacto 5. Qual é a sua pontuação? (Resposta: 15.)\n- Que quadrante exige mais atenção? (Resposta: poder alto, interesse alto, gerir de perto.)\n\n## Trabalho prático\n\nRealize um workshop de riscos de 30 minutos com a sua equipa. Redija cinco riscos como causa, acontecimento e efeito, pontue-os e atribua um responsável a cada um. Depois coloque dez partes interessadas numa grelha de poder e interesse e preencha uma linha do plano de comunicação para cada quadrante.\n\n## Resumo\n\n- Redija os riscos como causa, acontecimento e efeito, e pontue-os com probabilidade x impacto.\n- Escolha evitar, transferir, mitigar ou aceitar para as ameaças, e nomeie um responsável por risco.\n- Posicione as partes interessadas por poder e interesse e planeie quem recebe o quê, como e quando.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- organizar uma reunião de arranque e um ritmo semanal de controlo para a execução;\n- redigir um relatório de ponto de situação de uma página usando regras RAG claras;\n- aplicar um processo de controlo de alterações a um pedido de alteração;\n- encerrar um projeto com aceitação, entrega e lições aprendidas.\n\n## Termos-chave\n\n::: terms\nReunião de arranque (Kick-off meeting): a primeira reunião de toda a equipa para acordar objetivos, papéis, plano e regras de trabalho\nRelatório de ponto de situação (Status report): um resumo regular do progresso, do desempenho, dos riscos, dos problemas e das decisões necessárias\nEstado RAG (RAG status): uma classificação vermelha, âmbar ou verde (red, amber, green) de um projeto ou de parte dele, segundo regras acordadas\nTolerância (Tolerance): o desvio ao plano permitido antes de o patrocinador ter de ser envolvido\nPedido de alteração (Change request): uma proposta formal para alterar o âmbito, o cronograma, o orçamento ou outra linha de base\nLições aprendidas (Lessons learned): o conhecimento adquirido durante o projeto que deve ser aplicado em projetos futuros\n:::\n\n## 1. Executar com ritmo\n\nA execução começa com uma reunião de arranque. Apresente os objetivos do termo de abertura, a EAP, o cronograma com o seu caminho crítico, os principais riscos, os papéis (uma matriz RACI ajuda) e as regras de trabalho: como vão reunir, reportar e escalar. Depois mantenha um ritmo constante: uma reunião semanal de equipa de 30 a 45 minutos sobre o progresso, os bloqueios e as duas semanas seguintes, e uma atualização regular ao patrocinador.\n\nMantenha três registos simples: o registo de problemas (problemas que estão a acontecer, com responsável e prazo), o registo de decisões (o que foi decidido, por quem e quando) e o registo de alterações. Muitas disputas no fim de um projeto resolvem-se em minutos quando existe um registo de decisões.\n\n## 2. Relatórios de ponto de situação e RAG\n\nUm bom relatório de ponto de situação cabe numa página e usa sempre o mesmo formato: RAG global, progresso face aos marcos, CPI e SPI do valor ganho, principais riscos e problemas e decisões necessárias do patrocinador.\n\nO RAG só funciona se as regras forem definidas antecipadamente com números. Acorde as tolerâncias com o patrocinador, por exemplo mais ou menos uma semana na data de entrada em funcionamento e 5% no orçamento. Depois:\n\n- Verde: de acordo com o plano, dentro da tolerância.\n- Âmbar: fora do plano, mas a equipa consegue recuperar dentro da tolerância.\n- Vermelho: fora da tolerância, ou prestes a ficar, e o patrocinador tem de decidir.\n\nEsta é uma forma de gestão por exceção, um dos princípios do PRINCE2: o patrocinador não precisa de gerir todos os detalhes, mas tem de ser informado de imediato quando as tolerâncias estão ameaçadas. Cuidado com os \"relatórios melancia\": verdes por fora, vermelhos por dentro.\n\n::: quiz\n? A tolerância acordada é de mais ou menos 5% no orçamento. A previsão mostra agora um excesso de 8%, e a equipa não tem forma de o recuperar. Qual é o estado RAG do custo?\n- Verde, porque ainda há dinheiro disponível || A previsão já está fora da tolerância acordada.\n- Âmbar, para não alarmar o patrocinador || Âmbar significa que a equipa consegue recuperar dentro da tolerância, o que aqui não é verdade.\n* Vermelho, com um pedido de decisão ao patrocinador || Fora da tolerância significa vermelho e uma decisão do patrocinador.\n- Nenhuma classificação até o projeto terminar || O RAG é uma ferramenta de alerta. Só é útil se for reportado cedo.\n:::\n\n## 3. Controlo de alterações\n\nAs alterações são normais. As alterações descontroladas é que prejudicam os projetos. Todas as alterações ao âmbito, ao cronograma ou ao orçamento seguem o mesmo processo:\n\n::: diagram steps | Processo de controlo de alterações\nRegistar: registar o pedido, quem o fez e porquê\nAvaliar: impacto no âmbito, no prazo, no custo, na qualidade e no risco\nRecomendar: opções, incluindo não fazer nada\nDecidir: o patrocinador ou o comité de alterações aprova, rejeita ou adia\nAtualizar e comunicar: rever as linhas de base, os planos e o registo de alterações e informar a equipa\n:::\n\nO gestor de projeto não aprova alterações fora da sua autoridade; quem o faz é o patrocinador ou um comité de alterações. As alterações aprovadas atualizam a linha de base, para que o desempenho posterior seja medido face ao novo plano. As alterações rejeitadas também são registadas, para que não voltem todos os meses.\n\n::: quiz\n? Um gestor de vendas pede no corredor a um membro da equipa que acrescente um novo relatório ao sistema. O membro da equipa aceita e começa o trabalho. O que correu mal?\n- Nada, porque as pequenas alterações não precisam de controlo || As pequenas alterações somam-se, e ninguém avaliou o prazo e o custo.\n- O membro da equipa devia ter perguntado primeiro ao fornecedor || O fornecedor não decide sobre o âmbito.\n* A alteração não foi registada, avaliada e aprovada pelo patrocinador ou pelo comité de alterações || Todas as alterações têm de seguir o processo de controlo de alterações antes de o trabalho começar.\n- O relatório devia ter sido acrescentado depois do encerramento || O momento não é o problema. A decisão em falta é que é.\n:::\n\n## 4. Encerrar o projeto\n\nO encerramento é muitas vezes saltado porque a equipa já está ocupada com a tarefa seguinte. Faça-o nestes passos:\n\n::: slides\nSLIDE Passo 1: Confirmar a aceitação | Verificar cada entregável face aos seus critérios de aceitação; Obter a aprovação escrita do patrocinador ou do cliente | Sem aprovação, não há encerramento\nSLIDE Passo 2: Fazer a entrega | Formar a equipa de operações; Transferir documentos, palavras-passe e garantias; Acordar o apoio para as primeiras semanas | As operações têm de assumir o resultado\nSLIDE Passo 3: Fechar os elementos comerciais e administrativos | Pagar as faturas finais; Fechar os contratos e as notas de encomenda; Libertar o pessoal e o equipamento | Encomendas não fechadas tornam-se problemas futuros\nSLIDE Passo 4: Lições aprendidas | O que correu bem; O que correu mal; O que faríamos de forma diferente | Escreva ações, não queixas\nSLIDE Passo 5: Reportar e arquivar | Relatório final face aos objetivos, ao orçamento e às datas; Arquivar os ficheiros onde outros os possam encontrar; Agradecer à equipa | Celebre e reconheça a equipa\n:::\n\n## Exemplo prático: o armazém de Viana, da execução ao encerramento\n\nDe volta ao armazém de Viana, o Carlos realiza uma reunião de arranque com o empreiteiro de TI, o instalador das estantes, o supervisor do armazém e as finanças. Todas as sextas-feiras envia um relatório de uma página. Na semana 6, a rede informática está uma semana atrasada, mas o empreiteiro acrescentou um técnico, por isso a TI está em âmbar. Na semana 7, o patrocinador pede mais 200 posições de palete. O Carlos regista a alteração: 9 milhões de Kz, uma semana extra, estantes do mesmo fornecedor. O patrocinador aprova o custo, mas pede para manter a data de entrada em funcionamento. O Carlos executa em paralelo, formando o pessoal enquanto as estantes extra são instaladas, atualiza a linha de base e informa a equipa.\n\nA entrada em funcionamento acontece a 30 de junho. O Carlos obtém a aprovação face aos objetivos do termo de abertura, entrega os manuais do sistema e as garantias ao gestor do armazém, fecha as notas de encomenda e conduz uma sessão de lições aprendidas de uma hora. Surgem três ações: iniciar a documentação aduaneira antes de a encomenda ser confirmada, incluir o supervisor do armazém desde a fase do termo de abertura e ter um gerador no local desde o primeiro dia.\n\n::: case | Pressão para reportar verde\nNa semana 8, o instalador das estantes está dez dias atrasado. A tolerância na entrada em funcionamento é de uma semana, e o instalador não consegue acrescentar uma equipa. O patrocinador tem uma reunião importante do conselho de administração na segunda-feira e diz: \"Por favor, mantenha tudo a verde esta semana.\"\n? O que deve o Carlos reportar?\n- Verde, e recuperar discretamente na semana seguinte || Isto é um relatório melancia. O conselho seria induzido em erro e o patrocinador perderia opções.\n- Âmbar, porque o atraso talvez possa ser recuperado || Âmbar significa que a equipa consegue recuperar dentro da tolerância. Aqui não consegue.\n* Vermelho, com duas opções de recuperação e o respetivo custo, para que o patrocinador possa decidir antes da reunião do conselho || Estar fora da tolerância exige uma decisão do patrocinador. Apresentar opções transforma más notícias numa decisão.\n- Retirar a secção do cronograma do relatório desta semana || Esconder informação quebra a confiança e o propósito do reporte.\n:::\n\n## Ferramenta: modelo de relatório de ponto de situação de uma página\n\n- Projeto, data do relatório, RAG global:\n- Marcos: data planeada, data prevista, RAG:\n- Orçamento: BAC, AC, EAC, CPI, SPI:\n- Realizado neste período:\n- Planeado para o próximo período:\n- Os três principais riscos e problemas, com responsáveis:\n- Pedidos de alteração: pendentes, aprovados, rejeitados:\n- Decisões necessárias do patrocinador:\n\n## Erros comuns\n\n- Atribuir o RAG em função do estado de espírito em vez de tolerâncias acordadas.\n- Aceitar alterações nos corredores ou no WhatsApp sem as registar e avaliar.\n- Declarar o projeto concluído na entrada em funcionamento sem aceitação nem entrega.\n- Conduzir as lições aprendidas como uma sessão de atribuição de culpas, ou não as fazer de todo.\n\n## Autoavaliação\n\n- O que significa vermelho segundo regras RAG claras? (Resposta: fora da tolerância, é necessária uma decisão do patrocinador.)\n- Quais são os cinco passos do controlo de alterações? (Resposta: registar, avaliar, recomendar, decidir, atualizar e comunicar.)\n- Indique três atividades de encerramento. (Resposta: quaisquer três de entre aprovação da aceitação, entrega, fecho dos contratos, libertação do pessoal, lições aprendidas, relatório final e arquivo.)\n\n## Trabalho prático\n\nRedija o relatório de ponto de situação da próxima semana para o seu projeto usando o modelo acima. Acorde por escrito as tolerâncias RAG com o seu patrocinador e crie um registo de alterações com, pelo menos, o pedido, o impacto, a decisão e a data.\n\n## Resumo\n\n- A execução precisa de uma reunião de arranque, de um ritmo semanal e de registos de problemas, decisões e alterações.\n- Um RAG baseado em tolerâncias acordadas apoia a gestão por exceção e um reporte honesto.\n- Todas as alterações passam pelo controlo de alterações, e todos os projetos terminam com aceitação, entrega e lições aprendidas."
+  ],
+  "slides": [
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Distinguir um projeto das operações de rotina",
+          "Nomear os cinco grupos de processos do ciclo de vida do projeto",
+          "Explicar escolhas com a tripla restrição",
+          "Redigir um termo de abertura do projeto de uma página"
+        ],
+        "takeaway": "Quatro competências para começar bem qualquer projeto"
+      },
+      {
+        "title": "O que é um projeto",
+        "points": [
+          "Temporário: um início e um fim claros",
+          "Único: cria um resultado específico",
+          "Elaboração progressiva: os detalhes tornam-se mais claros com o tempo",
+          "As operações repetem-se, os projetos terminam"
+        ],
+        "takeaway": "Se nunca termina, são operações"
+      },
+      {
+        "title": "A tripla restrição",
+        "points": [
+          "Âmbito, prazo e custo estão ligados",
+          "Se mudar um, pelo menos outro altera-se",
+          "A qualidade fica no centro"
+        ],
+        "takeaway": "Cada pedido extra tem um preço"
+      },
+      {
+        "title": "Cinco grupos de processos",
+        "points": [
+          "Iniciação",
+          "Planeamento",
+          "Execução",
+          "Monitorização e controlo",
+          "Encerramento"
+        ],
+        "takeaway": "A monitorização decorre em paralelo com o trabalho desde o primeiro dia"
+      },
+      {
+        "title": "O termo de abertura do projeto",
+        "points": [
+          "Propósito e caso de negócio",
+          "Objetivos SMART",
+          "Âmbito geral e exclusões",
+          "Marcos, orçamento e principais riscos",
+          "Patrocinador, gestor de projeto e autoridade"
+        ],
+        "takeaway": "Sem termo de abertura, não há projeto"
+      },
+      {
+        "title": "Papéis principais",
+        "points": [
+          "Patrocinador: detém o caso de negócio e o financiamento",
+          "Gestor de projeto: planeia e lidera o trabalho",
+          "Membros da equipa: realizam o trabalho",
+          "Partes interessadas: afetadas pelo projeto ou capazes de o afetar"
+        ],
+        "takeaway": "Nomeie cada papel por escrito"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Começar o trabalho sem termo de abertura",
+          "Objetivos vagos",
+          "Nenhum patrocinador nomeado",
+          "Saltar a fase de encerramento"
+        ],
+        "takeaway": "Um termo de abertura de uma página evita a maioria destes erros"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Redigir uma declaração de âmbito com critérios de aceitação",
+          "Construir uma estrutura analítica do projeto (EAP/WBS)",
+          "Aplicar a regra dos 100%",
+          "Reconhecer a derrapagem do âmbito e o gold plating"
+        ],
+        "takeaway": "O âmbito é a base de qualquer plano"
+      },
+      {
+        "title": "A declaração de âmbito",
+        "points": [
+          "Âmbito do produto: as características do resultado",
+          "Âmbito do projeto: o trabalho necessário para o entregar",
+          "Critérios de aceitação para cada entregável",
+          "Exclusões, pressupostos, restrições"
+        ],
+        "takeaway": "Se não está escrito, não está no âmbito"
+      },
+      {
+        "title": "O que é uma EAP",
+        "points": [
+          "Uma hierarquia de entregáveis",
+          "Construída por decomposição",
+          "Nível mais baixo: pacotes de trabalho",
+          "Foco em substantivos (entregáveis), não em verbos"
+        ],
+        "takeaway": "A EAP é o mapa de todo o trabalho"
+      },
+      {
+        "title": "A regra dos 100%",
+        "points": [
+          "A EAP contém todo o trabalho, e apenas esse trabalho",
+          "Os elementos-filho somam 100% do elemento-pai",
+          "Inclua a própria gestão do projeto"
+        ],
+        "takeaway": "Nada em falta, nada a mais"
+      },
+      {
+        "title": "Bons pacotes de trabalho",
+        "points": [
+          "Um responsável",
+          "Podem ser estimados em prazo e custo",
+          "Regra prática: cerca de 8 a 80 horas de esforço",
+          "Definição clara de concluído"
+        ],
+        "takeaway": "Pequenos o suficiente para gerir, grandes o suficiente para importar"
+      },
+      {
+        "title": "O dicionário da EAP",
+        "points": [
+          "Descrição de cada pacote de trabalho",
+          "Responsável e critérios de aceitação",
+          "Estimativas e dependências"
+        ],
+        "takeaway": "Uma linha por pacote evita confusões"
+      },
+      {
+        "title": "Derrapagem do âmbito e gold plating",
+        "points": [
+          "Derrapagem: acréscimos descontrolados",
+          "Gold plating: extras que ninguém pediu",
+          "Ambos consomem tempo e dinheiro"
+        ],
+        "takeaway": "Todas as alterações passam pelo controlo de alterações"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Transformar pacotes de trabalho numa lista de atividades",
+          "Usar os quatro tipos de dependência",
+          "Calcular o caminho crítico e a folga",
+          "Ler e construir um diagrama de Gantt"
+        ],
+        "takeaway": "O cronograma transforma o âmbito em datas"
+      },
+      {
+        "title": "Tipos de dependência",
+        "points": [
+          "Fim-início: o mais comum",
+          "Início-início: as tarefas começam em conjunto",
+          "Fim-fim: as tarefas terminam em conjunto",
+          "Início-fim: raro"
+        ],
+        "takeaway": "Saiba porque existe cada ligação"
+      },
+      {
+        "title": "Antecipações e desfasamentos",
+        "points": [
+          "Desfasamento: uma espera obrigatória, como a cura do betão",
+          "Antecipação: a tarefa seguinte começa mais cedo",
+          "Dependências externas: alfândega, licenças, fornecedores"
+        ],
+        "takeaway": "As ligações externas exigem atenção extra"
+      },
+      {
+        "title": "Método do caminho crítico",
+        "points": [
+          "O cálculo progressivo dá as datas mais cedo",
+          "O cálculo regressivo dá as datas mais tarde",
+          "Folga = início mais tarde menos início mais cedo"
+        ],
+        "takeaway": "Caminho crítico = caminho mais longo, folga zero"
+      },
+      {
+        "title": "Resultado do exemplo",
+        "points": [
+          "Caminhos: 6, 8 e 9 semanas",
+          "Caminho crítico A-D-E-F = 9 semanas",
+          "A encomenda e a instalação das estantes têm 1 semana de folga"
+        ],
+        "takeaway": "Um atraso no caminho crítico atrasa o projeto"
+      },
+      {
+        "title": "Diagramas de Gantt",
+        "points": [
+          "As barras mostram a duração das atividades numa linha temporal",
+          "As setas mostram as dependências",
+          "Os losangos mostram os marcos",
+          "As tarefas críticas estão destacadas"
+        ],
+        "takeaway": "Fácil de ler, fácil de partilhar"
+      },
+      {
+        "title": "Comprimir o cronograma",
+        "points": [
+          "Compressão (crashing): acrescentar recursos, custa mais",
+          "Execução em paralelo (fast tracking): sobrepor tarefas, acrescenta risco",
+          "Comprimir apenas as atividades críticas"
+        ],
+        "takeaway": "Encurtar uma tarefa não crítica não muda nada"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Escolher um método de estimativa",
+          "Construir um orçamento ascendente com contingência",
+          "Calcular PV, EV, AC, CPI e SPI",
+          "Prever o custo final"
+        ],
+        "takeaway": "Orçamentos que pode defender e controlar"
+      },
+      {
+        "title": "Métodos de estimativa",
+        "points": [
+          "Análoga: comparar com um projeto anterior",
+          "Paramétrica: preço unitário x quantidade",
+          "Ascendente: somar todos os pacotes de trabalho",
+          "De três pontos: (O + 4M + P) / 6"
+        ],
+        "takeaway": "Mais detalhe = mais exatidão"
+      },
+      {
+        "title": "Reservas",
+        "points": [
+          "Reserva de contingência: para riscos identificados",
+          "Reserva de gestão: para o inesperado",
+          "Linha de base de custos = estimativas + contingência",
+          "Orçamento = linha de base + reserva de gestão"
+        ],
+        "takeaway": "As reservas são planeadas, não escondidas"
+      },
+      {
+        "title": "Termos do valor ganho",
+        "points": [
+          "PV: valor planeado do trabalho previsto",
+          "EV: valor planeado do trabalho feito",
+          "AC: custo real do trabalho feito",
+          "BAC: orçamento total"
+        ],
+        "takeaway": "Compare o que fez com o que planeou"
+      },
+      {
+        "title": "Índices de desempenho",
+        "points": [
+          "CPI = EV / AC",
+          "SPI = EV / PV",
+          "Acima de 1 = bom, abaixo de 1 = problema",
+          "CV = EV - AC, SV = EV - PV"
+        ],
+        "takeaway": "Dois números respondem a duas perguntas"
+      },
+      {
+        "title": "Previsão",
+        "points": [
+          "EAC = BAC / CPI se as tendências se mantiverem",
+          "Aja cedo quando o CPI ou o SPI estiver abaixo de 1",
+          "Reporte a previsão, não apenas os gastos até à data"
+        ],
+        "takeaway": "Os primeiros números preveem o fim"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Comparar apenas os gastos com o orçamento",
+          "Esquecer a contingência",
+          "Ignorar a exposição cambial",
+          "Medir a percentagem concluída por intuição"
+        ],
+        "takeaway": "Meça o progresso com regras objetivas"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Redigir os riscos como causa, acontecimento e efeito",
+          "Pontuar os riscos com probabilidade x impacto",
+          "Escolher uma resposta ao risco",
+          "Mapear as partes interessadas e planear a comunicação"
+        ],
+        "takeaway": "Menos surpresas, menos conflitos"
+      },
+      {
+        "title": "Risco ou problema?",
+        "points": [
+          "Risco: incerto, pode acontecer",
+          "Problema: já está a acontecer",
+          "Os riscos vão para o registo de riscos, os problemas para o registo de problemas"
+        ],
+        "takeaway": "Gira os riscos antes de se transformarem em problemas"
+      },
+      {
+        "title": "Probabilidade x impacto",
+        "points": [
+          "Pontue cada um de 1 a 5",
+          "Pontuação = P x I, de 1 a 25",
+          "Acorde antecipadamente os escalões de classificação"
+        ],
+        "takeaway": "Concentre-se primeiro nas pontuações mais altas"
+      },
+      {
+        "title": "Respostas às ameaças",
+        "points": [
+          "Evitar: alterar o plano para o eliminar",
+          "Transferir: passar a um terceiro, por exemplo através de um seguro",
+          "Mitigar: reduzir a probabilidade ou o impacto",
+          "Aceitar: monitorizar e ter um plano alternativo"
+        ],
+        "takeaway": "Cada risco precisa de um responsável"
+      },
+      {
+        "title": "Respostas às oportunidades",
+        "points": [
+          "Explorar: torná-la certa",
+          "Melhorar: aumentar a probabilidade ou o impacto",
+          "Partilhar: estabelecer parcerias com outros",
+          "Aceitar: aproveitá-la se surgir"
+        ],
+        "takeaway": "Os riscos também podem ser positivos"
+      },
+      {
+        "title": "Grelha de poder e interesse",
+        "points": [
+          "Gerir de perto: poder alto, interesse alto",
+          "Manter satisfeitos: poder alto, interesse baixo",
+          "Manter informados: poder baixo, interesse alto",
+          "Monitorizar: poder baixo, interesse baixo"
+        ],
+        "takeaway": "O esforço segue a posição na grelha"
+      },
+      {
+        "title": "Plano de comunicação",
+        "points": [
+          "Quem precisa de quê",
+          "Formato e canal",
+          "Frequência",
+          "Quem envia"
+        ],
+        "takeaway": "A mensagem certa, à pessoa certa, no momento certo"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Conduzir a execução com uma reunião de arranque e um ritmo semanal",
+          "Redigir um relatório de ponto de situação com classificações RAG",
+          "Controlar as alterações com um processo de pedidos de alteração",
+          "Encerrar um projeto e registar as lições aprendidas"
+        ],
+        "takeaway": "Termine o que começa"
+      },
+      {
+        "title": "Arranque e ritmo",
+        "points": [
+          "Reunião de arranque: objetivos, papéis, plano, regras",
+          "Reunião semanal de equipa",
+          "Atualização quinzenal ao patrocinador",
+          "Registos de problemas, decisões e alterações"
+        ],
+        "takeaway": "Um ritmo constante mantém o controlo"
+      },
+      {
+        "title": "Relatórios de ponto de situação",
+        "points": [
+          "RAG global",
+          "Progresso face aos marcos",
+          "CPI e SPI",
+          "Principais riscos e problemas",
+          "Decisões necessárias"
+        ],
+        "takeaway": "Uma página, todas as semanas, o mesmo formato"
+      },
+      {
+        "title": "Regras RAG",
+        "points": [
+          "Verde: de acordo com o plano, dentro da tolerância",
+          "Âmbar: fora do plano, mas recuperável pela equipa",
+          "Vermelho: fora da tolerância, é necessária uma decisão do patrocinador"
+        ],
+        "takeaway": "Defina o RAG em números, não em estados de espírito"
+      },
+      {
+        "title": "Controlo de alterações",
+        "points": [
+          "Registar o pedido",
+          "Avaliar o impacto no âmbito, no prazo, no custo e no risco",
+          "Decidir: patrocinador ou comité de alterações",
+          "Atualizar o plano e informar todos"
+        ],
+        "takeaway": "Nenhuma alteração sem uma decisão"
+      },
+      {
+        "title": "Encerramento",
+        "points": [
+          "Aprovação da aceitação",
+          "Entrega às operações",
+          "Fechar os contratos e libertar o pessoal",
+          "Lições aprendidas e arquivo"
+        ],
+        "takeaway": "Um projeto não está concluído enquanto não for encerrado"
+      },
+      {
+        "title": "Lições aprendidas",
+        "points": [
+          "O que correu bem",
+          "O que correu mal",
+          "O que faríamos de forma diferente",
+          "Partilhar com o projeto seguinte"
+        ],
+        "takeaway": "Aprenda uma vez, use muitas vezes"
+      }
+    ]
+  ]
+}

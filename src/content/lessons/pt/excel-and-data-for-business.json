@@ -1,0 +1,435 @@
+{
+  "slug": "excel-and-data-for-business",
+  "minutes": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    20
+  ],
+  "bodies": [
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- explicar as regras dos dados organizados (tidy data) e aplicá-las a uma lista de vendas ou de finanças;\n- converter um intervalo numa Tabela do Excel e usar referências estruturadas;\n- identificar tipos de dados errados, sobretudo números e datas guardados como texto;\n- ordenar, filtrar e usar a validação de dados para manter os dados limpos no momento da introdução.\n\n## Termos-chave\n\n::: terms\nRegisto (Record): um elemento de dados completo, como uma linha de fatura ou uma entrega, guardado numa linha\nCampo (Field): um atributo de um registo, como a data, o cliente ou o valor, guardado numa coluna\nTabela do Excel (Excel Table): um intervalo estruturado e com nome, criado com Ctrl+T, que se expande automaticamente e suporta referências estruturadas\nTipo de dados (Data type): o tipo de valor numa célula, sobretudo número, texto, data ou lógico (TRUE ou FALSE)\nValidação de dados (Data validation): uma funcionalidade do Excel que restringe o que pode ser escrito numa célula\n:::\n\n## 1. As regras dos dados organizados\n\nA maioria dos problemas no Excel começa na forma como os dados foram introduzidos, não nas fórmulas. O estatístico Hadley Wickham descreveu os \"dados organizados\" (tidy data, 2014): cada variável forma uma coluna, cada observação forma uma linha e cada tipo de unidade de observação forma uma tabela. Em linguagem de escritório:\n\n- Uma linha de cabeçalho no topo, com um nome curto e único para cada coluna.\n- Um registo por linha: uma linha de fatura, uma entrega, um pagamento.\n- Um campo por coluna: não coloque \"Luanda - Cliente X\" numa só célula quando a região e o cliente são dois campos.\n- Sem linhas em branco, sem células unidas e sem linhas de subtotal dentro dos dados.\n- Um só tipo de dados por coluna: uma coluna de quantidades contém apenas números.\n\nOs relatórios e os totais pertencem a uma folha separada. Todas as ferramentas deste curso (SUMIFS, XLOOKUP, Tabelas Dinâmicas, gráficos) partem do princípio de que os dados têm esta forma.\n\n::: quiz\n? Um assistente de vendas tem uma folha com uma linha de subtotal a negrito depois de cada província. Qual é o principal problema?\n- O negrito torna o Excel mais lento || A formatação não é o problema. As linhas de subtotal é que são.\n* As linhas de subtotal dentro dos dados serão contadas outra vez pelas ordenações, pelos filtros e pelas Tabelas Dinâmicas || Correto. Os totais pertencem a um relatório, não à lista de dados.\n- As províncias deviam estar em ficheiros separados || Uma só lista com uma coluna Província é mais fácil de analisar.\n:::\n\n## 2. Tabelas do Excel e tipos de dados\n\nQuando a sua lista estiver organizada, clique em qualquer célula dela, prima Ctrl+T, confirme \"My table has headers\" (A minha tabela tem cabeçalhos) e clique em OK. No separador Table Design (Estrutura da Tabela), dê-lhe um nome, por exemplo Sales.\n\nUma Tabela expande-se automaticamente quando acrescenta uma linha por baixo dela, por isso as fórmulas, os gráficos e as Tabelas Dinâmicas que nela se baseiam incluem os novos dados. Uma fórmula escrita numa linha preenche a coluna inteira. Pode usar referências estruturadas, que são mais fáceis de ler do que endereços de células: =SUM(Sales[Amount]) soma a coluna Amount, e =[@Qty]*[@Price] multiplica valores da mesma linha. Por fim, a Total Row (Linha de Totais) (Table Design, Total Row) acrescenta totais que respeitam os filtros.\n\n::: slides\nSLIDE Passo 1: Organizar o intervalo | Remover linhas em branco e células unidas; Uma linha de cabeçalho com nomes únicos | Estrutura antes das ferramentas\nSLIDE Passo 2: Criar a Tabela | Clicar dentro dos dados; Premir Ctrl+T e confirmar os cabeçalhos | Um só atalho\nSLIDE Passo 3: Dar-lhe um nome | Table Design e depois Table Name; Usar um nome claro, como Sales | Os nomes tornam as fórmulas legíveis\nSLIDE Passo 4: Verificar os tipos de dados | Por predefinição, números à direita e texto à esquerda; Corrigir números e datas guardados como texto | Tipos errados estragam as fórmulas\n:::\n\nO Excel trata o texto e os números de forma diferente. Quando não foi aplicado nenhum alinhamento, os números alinham à direita e o texto à esquerda. Um número que fica à esquerda, muitas vezes com um pequeno triângulo verde, está provavelmente guardado como texto e a função SUM (SOMA) vai ignorá-lo. As datas também são números: o Excel guarda cada data como um número de série (no sistema de datas padrão do Windows, 1 de janeiro de 1900 é 1), e é por isso que pode subtrair datas. =C2-B2 dá os dias entre a data de uma fatura em B2 e a data de pagamento em C2, e =TODAY()-B2 dá a antiguidade de uma fatura por pagar. Uma data que alinha à esquerda é texto. Vai corrigir estes problemas na Lição 4.\n\n## 3. Ordenar, filtrar e validar dados\n\nPara ordenar por mais do que um nível, use Data, Sort e depois Add Level (Dados, Ordenar, Adicionar Nível): por exemplo, Província de A a Z e depois Valor do maior para o menor. Selecione uma célula dentro da Tabela, não uma coluna, caso contrário vai separar os valores das respetivas linhas.\n\nPrima Ctrl+Shift+L para ativar ou desativar as setas de filtro. Uma SUM normal continua a somar as linhas ocultas. A Total Row da Tabela usa a função SUBTOTAL, por exemplo =SUBTOTAL(109,Sales[Amount]), que soma apenas as linhas visíveis.\n\nA validação de dados trava os dados errados antes de entrarem. Selecione a coluna, escolha Data, Data Validation (Dados, Validação de Dados) e defina o que permitir:\n\n- List (Lista): uma lista pendente de valores permitidos, escrita como Luanda,Benguela,Huambo ou retirada de um intervalo.\n- Whole number ou Decimal (Número inteiro ou Decimal): por exemplo, uma quantidade entre 1 e 10000.\n- Date (Data): por exemplo, apenas datas do ano em curso.\n\nNo separador Error Alert (Aviso de Erro), escolha Stop (Parar) para que as entradas erradas sejam recusadas. Para encontrar erros já existentes, use Circle Invalid Data.\n\n::: diagram steps | Preparar uma folha de dados limpa\nOrganizar: uma linha de cabeçalho, um registo por linha, sem linhas em branco nem células unidas\nTabela: premir Ctrl+T e dar um nome à Tabela\nTipos: verificar se os números, o texto e as datas estão guardados corretamente\nValidar: acrescentar listas pendentes e limites nas colunas principais\nUsar: ordenar, filtrar e totalizar com a Total Row\n:::\n\n::: quiz\n? Os clientes estão escritos como \"Cliente A\", \"CLIENTE A\" e \"Cliente A Lda\" na mesma coluna. O que evita isto no futuro?\n- Ordenar a coluna alfabeticamente todas as semanas || A ordenação mostra o problema, mas não o evita.\n- Pôr a coluna a negrito || A formatação não controla o que as pessoas escrevem.\n* Acrescentar uma lista de validação de dados baseada na lista oficial de clientes || Correto. Os utilizadores só podem escolher nomes válidos na lista pendente.\n:::\n\n## Exemplo prático: um distribuidor de bebidas em Luanda\n\nUm distribuidor de bebidas em Luanda tem uma folha diária de encomendas preenchida por quatro assistentes de vendas. Tem células de título unidas, uma linha em branco depois de cada dia e províncias escritas de várias formas (\"Luanda\", \"LDA\", \"luanda \"). A assistente financeira, Joana, obtém uma SUM mensal de 18.400.000 Kz, enquanto o sistema de faturação mostra 21.150.000 Kz.\n\nEla encontra 14 valores alinhados à esquerda: colados a partir de um email e guardados como texto, por isso a SUM ignorou-os. Elimina as linhas de título e as linhas em branco, cria uma Tabela chamada Orders, converte os valores e acrescenta uma lista pendente de Província. O total passa a coincidir.\n\n::: case | A folha de encomendas que não bate certo\nA SUM da Joana é 2.750.000 Kz inferior ao relatório de faturação. Ela vê números alinhados à esquerda na coluna Valor e três grafias de Luanda na coluna Província.\n? O que deve a Joana fazer primeiro?\n- Somar manualmente 2.750.000 Kz ao total || Isto esconde o problema e o erro vai voltar no próximo mês.\n* Encontrar e converter os valores guardados como texto e depois reconstruir a folha como Tabela || Correto. Os valores em texto são ignorados pela SUM. Corrigir os tipos e a estrutura resolve a causa.\n- Refazer o relatório num ficheiro novo || Os mesmos dados errados seriam copiados.\n:::\n\n## Ferramenta: lista de verificação de uma folha de dados limpa\n\n- Uma linha de cabeçalho, nomes curtos e únicos, sem células unidas\n- Sem linhas em branco, subtotais ou notas dentro dos dados\n- Dados convertidos numa Tabela com um nome claro\n- Números e datas alinhados à direita (guardados como valores, não como texto)\n- Listas pendentes em campos de texto como província, produto e vendedor\n- Limites nas colunas de quantidade, preço e data\n\n## Erros comuns\n\n- Unir células ou deixar linhas em branco dentro de uma lista de dados.\n- Permitir escrita livre em campos de nomes, o que cria várias grafias do mesmo cliente.\n- Ordenar uma só coluna e separar os valores das respetivas linhas.\n- Usar SUM em dados filtrados e esperar somar apenas as linhas visíveis.\n\n## Autoavaliação\n\n- Porque é que uma SUM às vezes ignora valores que parecem números? (Resposta: estão guardados como texto.)\n- Que atalho cria uma Tabela do Excel? (Resposta: Ctrl+T.)\n- Que opção da validação de dados impede um utilizador de introduzir um valor errado? (Resposta: um Error Alert definido como Stop.)\n\n## Trabalho prático\n\nEscolha uma lista que use todas as semanas, como encomendas, pagamentos ou stock. Aplique as regras dos dados organizados, converta-a numa Tabela com nome e acrescente uma lista pendente a pelo menos uma coluna de texto. Registe quantos erros encontrou e corrigiu.\n\n## Resumo\n\n- Mantenha os dados como uma lista organizada: uma linha de cabeçalho, um registo por linha, um campo por coluna.\n- As Tabelas do Excel expandem-se automaticamente, preenchem as fórmulas para baixo e tornam as fórmulas legíveis.\n- Verifique os tipos de dados e depois use a ordenação, os filtros e a validação de dados para manter os dados limpos.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- escrever fórmulas com SUM, AVERAGE e IF e aplicar a ordem das operações;\n- calcular totais e contagens com condições usando SUMIFS e COUNTIFS;\n- explicar e escolher entre referências de células relativas, absolutas e mistas;\n- verificar uma fórmula antes de partilhar um relatório.\n\n## Termos-chave\n\n::: terms\nFórmula (Formula): um cálculo que começa com = e devolve um resultado\nFunção (Function): uma fórmula pré-definida com um nome, como SUM ou IF, que recebe argumentos entre parênteses\nArgumento (Argument): um dado de entrada de uma função, separado do seguinte por uma vírgula\nCritérios (Criteria): uma condição usada para decidir que linhas incluir, como \"Luanda\" ou \">=1000000\"\nReferência absoluta (Absolute reference): uma referência de célula com sinais $, como $F$1, que não muda quando é copiada\n:::\n\n## 1. Noções básicas de fórmulas: SUM, AVERAGE e ordem das operações\n\nTodas as fórmulas começam com um sinal de igual. O Excel segue a ordem habitual das operações: primeiro os parênteses, depois a multiplicação e a divisão e, por fim, a adição e a subtração. =100+50*2 dá 200, mas =(100+50)*2 dá 300. Em caso de dúvida, acrescente parênteses.\n\n=SUM(C2:C200) soma todos os números do intervalo. =AVERAGE(C2:C200) (MÉDIA) dá a média. A AVERAGE ignora células vazias e texto, mas inclui os zeros, por isso um zero escrito para \"ainda sem venda\" vai baixar a média. =MAX e =MIN dão o valor mais alto e o mais baixo, e =COUNT (CONTAR) conta as células que contêm números.\n\nUma regra fundamental das boas folhas de cálculo é: coloque os dados de entrada em células, não dentro das fórmulas. Se a taxa de IVA ou a taxa de comissão estiver escrita dentro de cem fórmulas, alguém vai esquecer-se de uma quando ela mudar. Coloque a taxa numa célula identificada e faça referência a ela.\n\n::: tip | O Excel em português\nNo Excel em português, os nomes das funções são traduzidos (IF é SE, SUMIFS é SOMA.SE.S) e os argumentos são separados por ponto e vírgula. A lógica é a mesma.\n:::\n\n## 2. IF, SUMIFS e COUNTIFS\n\nA função IF (SE) faz uma pergunta e dá uma de duas respostas:\n\n=IF(logical_test, value_if_true, value_if_false)\n\nPor exemplo, com as vendas reais em D2 e o objetivo em E2: =IF(D2>=E2,\"Target met\",\"Below target\"). O teste usa operadores de comparação: = igual, <> diferente, >, <, >= e <=. Os resultados em texto têm de estar entre aspas. A função IF também pode calcular: =IF(D2>=E2,D2*2%,0) paga um bónus de 2% apenas quando o objetivo é atingido.\n\nA função SUMIFS (SOMA.SE.S) soma os valores que cumprem uma ou mais condições. O intervalo a somar vem primeiro:\n\n=SUMIFS(sum_range, criteria_range1, criteria1, criteria_range2, criteria2, ...)\n\nCom a Província na coluna A, o Produto na coluna B e o Valor na coluna C:\n\n- =SUMIFS(C:C,A:A,\"Luanda\") dá o total de vendas em Luanda.\n- =SUMIFS(C:C,A:A,\"Luanda\",B:B,\"Rice 25kg\") dá as vendas de um produto em Luanda.\n- =SUMIFS(C:C,A:A,H2) usa a província escrita na célula H2, o que é melhor do que escrevê-la dentro da fórmula.\n\nA função COUNTIFS (CONTAR.SE.S) conta as linhas que cumprem condições e não tem intervalo a somar:\n\n- =COUNTIFS(A:A,\"Benguela\") conta as encomendas de Benguela.\n- =COUNTIFS(A:A,\"Luanda\",C:C,\">=1000000\") conta as encomendas de Luanda de 1.000.000 Kz ou mais.\n\nOs operadores ficam dentro das aspas. Para usar uma célula, junte-os com &: =COUNTIFS(C:C,\">=\"&H1). A AVERAGEIFS funciona da mesma forma que a SUMIFS.\n\n::: slides\nSLIDE Passo 1: Definir a pergunta | O que somar ou contar e em que condições; Exemplo: vendas de Rice 25kg em Luanda | Diga-o primeiro por palavras\nSLIDE Passo 2: Escolher o intervalo a somar | A coluna de valores a somar, como C:C; A COUNTIFS não tem intervalo a somar | Na SUMIFS, o intervalo a somar vem primeiro\nSLIDE Passo 3: Acrescentar pares de critérios | Intervalo e depois condição, A:A e depois \"Luanda\"; Acrescentar um par por cada condição | Cada par é um filtro\nSLIDE Passo 4: Usar células para os critérios | =SUMIFS(C:C,A:A,H2); Alterar H2 para alterar o resultado | Fórmulas reutilizáveis\nSLIDE Passo 5: Verificar à mão | Filtrar os dados e comparar com a Total Row | Nunca salte a verificação\n:::\n\n::: quiz\n? Que fórmula dá o valor total (coluna C) das encomendas de Huambo do produto \"Sugar 50kg\" (coluna B), com a província na coluna A?\n- =SUMIFS(A:A,C:C,\"Huambo\",B:B,\"Sugar 50kg\") || O intervalo a somar tem de ser a coluna Valor, C:C.\n* =SUMIFS(C:C,A:A,\"Huambo\",B:B,\"Sugar 50kg\") || Correto. Primeiro o intervalo a somar, depois cada intervalo de critérios com a sua condição.\n- =COUNTIFS(C:C,A:A,\"Huambo\",B:B,\"Sugar 50kg\") || A COUNTIFS conta linhas e não tem intervalo a somar.\n:::\n\n## 3. Referências relativas, absolutas e mistas\n\nQuando copia uma fórmula, o Excel ajusta as referências das células. Uma referência relativa como C2 passa a C3 quando é copiada uma linha para baixo. É isso que pretende para cálculos linha a linha.\n\nPor vezes, uma célula tem de ficar fixa, como uma taxa de comissão em F1 ou um total geral. Uma referência absoluta usa cifrões: $F$1 não muda quando é copiada. Uma referência mista bloqueia apenas uma parte: F$1 bloqueia a linha, $F1 bloqueia a coluna. As referências mistas são úteis em tabelas copiadas tanto para baixo como para o lado. Enquanto edita uma fórmula, clique numa referência e prima F4 para alternar entre C2, $C$2, C$2 e $C2.\n\nExemplo: os valores estão em C2:C50 e o total geral está em C51. Em D2, a percentagem do total é =C2/$C$51. Copiada para baixo, passa a =C3/$C$51, =C4/$C$51 e assim por diante. Sem os cifrões, a segunda linha dividiria por C52, que está vazia, e mostraria #DIV/0!.\n\n::: diagram matrix | Os quatro tipos de referência | Coluna bloqueada (não → sim) | Linha bloqueada (não → sim)\nF$1: linha bloqueada, a coluna muda quando é copiada para o lado\n$F$1: absoluta, nada muda quando é copiada\nF1: relativa, a linha e a coluna mudam ambas\n$F1: coluna bloqueada, a linha muda quando é copiada para baixo\n:::\n\n::: quiz\n? Uma taxa de comissão está na célula H1. Que fórmula em D2 pode ser copiada para baixo para todos os vendedores?\n- =C2*H1 || Quando é copiada, H1 passa a H2, H3 e assim por diante, que estão vazias.\n* =C2*$H$1 || Correto. A célula da taxa fica bloqueada, enquanto C2 se ajusta a cada linha.\n- =$C$2*H1 || Isto bloqueia o valor de vendas e deixa a taxa mover-se, o contrário do que é necessário.\n:::\n\n## Exemplo prático: resumo mensal de vendas em Benguela\n\nA filial de um distribuidor alimentar em Benguela tem uma Tabela com 1.240 linhas de encomendas de outubro: Vendedor (coluna A), Produto (B) e Valor em Kz (C). O gestor da filial quer, para cada um dos cinco vendedores, o total de vendas, o número de encomendas, o valor médio por encomenda e se o objetivo de 15.000.000 Kz foi atingido.\n\nO assistente de vendas, Mário, lista os cinco nomes em H2:H6 e escreve o objetivo em K1. Em I2 escreve =SUMIFS(C:C,A:A,H2), em J2 =COUNTIFS(A:A,H2), em L2 =I2/J2 para o valor médio por encomenda e em M2 =IF(I2>=$K$1,\"Met\",\"Not met\"). Copia a linha para baixo. Para o primeiro vendedor, I2 mostra 16.800.000 Kz e J2 mostra 280 encomendas, por isso a encomenda média é 16.800.000 / 280 = 60.000 Kz e o objetivo foi atingido.\n\n::: case | A coluna do objetivo que está errada\nO Mário copiou =IF(I2>=K1,\"Met\",\"Not met\") cinco linhas para baixo. Três vendedores com menos de 15.000.000 Kz aparecem agora como \"Met\".\n? Qual é a causa e a correção?\n- A função IF não consegue comparar números || A IF compara números sem qualquer problema.\n- Os valores têm de ser arredondados primeiro || O arredondamento não muda o lado do objetivo em que eles ficam.\n* K1 passou a K2, K3 e assim por diante quando foi copiada, por isso deve ser bloqueada como $K$1 || Correto. As células vazias contam como zero, por isso todos os valores parecem acima do objetivo.\n- O texto \"Met\" precisa de plicas || O Excel usa aspas para texto, que já estão corretas.\n:::\n\n## Ferramenta: lista de verificação da qualidade das fórmulas\n\n- Dados de entrada, como taxas e objetivos, em células identificadas, não dentro das fórmulas\n- Células fixas bloqueadas com $ antes de copiar\n- Critérios retirados de células sempre que possível\n- Um resultado verificado à mão ou com um filtro e a Total Row\n- Fórmulas mostradas com Ctrl+` para procurar linhas inconsistentes\n- Trace Precedents (Rastrear Precedentes) usado nos totais principais (separador Formulas)\n\n## Erros comuns\n\n- Esquecer o $ numa célula de taxa ou de total, fazendo com que as fórmulas copiadas apontem para células vazias.\n- Colocar o intervalo de critérios em primeiro lugar na SUMIFS em vez do intervalo a somar.\n- Escrever números dentro das fórmulas em vez de fazer referência a células de entrada.\n- Comparar texto com espaços extra ocultos, fazendo com que \"Luanda \" não corresponda a \"Luanda\".\n\n## Autoavaliação\n\n- Qual é o resultado de =(10+20)*3? (Resposta: 90.)\n- Que argumento vem primeiro na SUMIFS? (Resposta: o intervalo a somar.)\n- O que faz a tecla F4 quando está a editar uma referência? (Resposta: alterna entre referências relativas, absolutas e mistas.)\n\n## Trabalho prático\n\nPegue numa lista de vendas ou de despesas do seu trabalho e construa uma tabela-resumo com SUMIFS, COUNTIFS e um teste IF face a um objetivo numa célula de entrada separada. Verifique um resultado à mão usando um filtro.\n\n## Resumo\n\n- SUM, AVERAGE e IF cobrem a maioria dos cálculos diários, e os dados de entrada pertencem às células.\n- SUMIFS e COUNTIFS totalizam e contam as linhas que cumprem várias condições.\n- Bloqueie as células fixas com $ (F4) para que as fórmulas sejam copiadas corretamente.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- explicar as três partes de qualquer pesquisa: valor de pesquisa, matriz de pesquisa e matriz de retorno;\n- usar a XLOOKUP para trazer preços, nomes ou regiões de uma lista para outra;\n- usar corretamente a VLOOKUP em versões mais antigas do Excel, incluindo a correspondência exata e a aproximada;\n- tratar valores em falta com a IFERROR e com o argumento if_not_found da XLOOKUP.\n\n## Termos-chave\n\n::: terms\nValor de pesquisa (Lookup value): o valor que procura, como um código de produto ou um número de cliente\nMatriz de pesquisa (Lookup array): a coluna onde se procura o valor de pesquisa\nMatriz de retorno (Return array): a coluna que contém o resultado pretendido, como o preço\nCorrespondência exata (Exact match): uma pesquisa que só devolve um resultado quando o valor é encontrado exatamente\nCorrespondência aproximada (Approximate match): uma pesquisa que devolve o escalão mais próximo, usada para níveis como os descontos\n#N/A: o erro que o Excel mostra quando um valor de pesquisa não é encontrado\n:::\n\n## 1. Como funciona uma pesquisa\n\nMuitas tarefas de escritório combinam duas listas. Uma exportação de encomendas tem códigos de produto, mas não tem preços. Um ficheiro de pagamentos tem números de cliente, mas não tem o vendedor. Copiar valores à mão é lento e cria erros. Uma função de pesquisa faz isto automaticamente: \"encontra este valor naquela coluna e devolve o valor correspondente de outra coluna.\"\n\nQualquer pesquisa tem três partes: o que procura (o valor de pesquisa), onde procura (a matriz de pesquisa) e o que traz de volta (a matriz de retorno). O valor de pesquisa tem de estar guardado da mesma forma nas duas listas. Se o código for 1050 como número numa lista e \"1050\" como texto na outra, a pesquisa falha.\n\nMantenha as listas de referência, como a tabela de preços ou a lista de clientes, nas suas próprias Tabelas numa folha separada, com uma linha por código e sem duplicados.\n\n## 2. XLOOKUP e VLOOKUP\n\nA XLOOKUP (PROCX) está disponível no Microsoft 365, no Excel 2021 e versões posteriores e no Excel para a web. A sua estrutura é:\n\n=XLOOKUP(lookup_value, lookup_array, return_array, [if_not_found], [match_mode], [search_mode])\n\nCom uma Tabela de preços chamada Prices que tem as colunas Code e Price, e o código de produto da encomenda em A2:\n\n=XLOOKUP(A2,Prices[Code],Prices[Price],\"Not found\")\n\nA XLOOKUP usa a correspondência exata por predefinição, pode devolver uma coluna à esquerda ou à direita da coluna de pesquisa e não deixa de funcionar quando se inserem colunas.\n\nNo Excel 2019 e em versões mais antigas, use a VLOOKUP (PROCV):\n\n=VLOOKUP(lookup_value, table_array, col_index_num, [range_lookup])\n\nPor exemplo, =VLOOKUP(A2,$F$2:$H$500,3,FALSE) procura A2 na primeira coluna de F2:H500 e devolve o valor da terceira coluna (H). Três regras: a coluna de pesquisa tem de ser a primeira coluna do intervalo, o intervalo tem de ser bloqueado com $ antes de copiar e o último argumento tem de ser FALSE para a correspondência exata. Se o omitir, a VLOOKUP usa a correspondência aproximada e pode devolver um preço errado sem mostrar qualquer erro.\n\n::: slides\nSLIDE Passo 1: Preparar a lista de referência | Uma linha por código, sem duplicados; Converter numa Tabela, como Prices | Lista limpa, pesquisa fiável\nSLIDE Passo 2: Verificar os tipos dos códigos | Códigos como números nas duas listas, ou como texto nas duas; Remover espaços extra | Mesmo valor, mesmo tipo\nSLIDE Passo 3: Escrever a pesquisa | =XLOOKUP(A2,Prices[Code],Prices[Price],\"Not found\"); Excel mais antigo: =VLOOKUP(A2,$F$2:$H$500,3,FALSE) | Correspondência exata para códigos\nSLIDE Passo 4: Rever as falhas | Filtrar por \"Not found\" ou #N/A; Corrigir os códigos ou atualizar a lista | Cada falha tem uma razão\n:::\n\n::: quiz\n? Um colega usa =VLOOKUP(A2,$F$2:$H$500,3) para encontrar os preços de códigos de produto. Qual é o risco?\n- A fórmula não pode ser copiada para baixo || Pode ser copiada, porque o intervalo está bloqueado.\n* Sem FALSE, usa a correspondência aproximada e pode devolver um preço errado sem qualquer erro || Correto. Use sempre FALSE para códigos exatos.\n- A VLOOKUP não consegue devolver a terceira coluna || Consegue devolver qualquer coluna à direita da primeira.\n:::\n\n## 3. Correspondência aproximada para escalões e tratamento de erros\n\nA correspondência aproximada é útil para escalões, como descontos por volume ou níveis de comissão. Construa uma pequena tabela de limites inferiores ordenada do mais pequeno para o maior:\n\n- 0 Kz: 0% de desconto\n- 500.000 Kz: 2% de desconto\n- 2.000.000 Kz: 4% de desconto\n- 5.000.000 Kz: 6% de desconto\n\nCom os limites em J2:J5, as taxas em K2:K5 e o valor da encomenda em D2:\n\n=XLOOKUP(D2,$J$2:$J$5,$K$2:$K$5,,-1)\n\nO modo de correspondência -1 significa \"correspondência exata ou o valor imediatamente inferior\". Uma encomenda de 2.600.000 Kz não está na tabela, por isso a XLOOKUP usa o limite imediatamente inferior, 2.000.000 Kz, e devolve 4%. O desconto é 2.600.000 x 4% = 104.000 Kz. O equivalente mais antigo é =VLOOKUP(D2,$J$2:$K$5,2,TRUE), que exige que os limites estejam ordenados por ordem crescente.\n\nQuando um valor não é encontrado, as pesquisas devolvem #N/A. Outros erros que vai encontrar são #REF! (uma referência que já não existe), #VALUE! (tipo de valor errado, como texto num cálculo), #DIV/0! (divisão por zero) e #NAME? (o nome de uma função mal escrito, ou uma função que a sua versão não tem). A IFERROR (SE.ERRO) substitui qualquer erro por um valor à sua escolha:\n\n=IFERROR(VLOOKUP(A2,$F$2:$H$500,3,FALSE),\"Check code\")\n\nCom a XLOOKUP, use antes o seu próprio argumento if_not_found. Não envolva todas as fórmulas em IFERROR logo desde o início. Primeiro perceba porque aparecem os erros, porque a IFERROR também esconde erros reais, como uma coluna eliminada.\n\n::: diagram steps | Construir uma pesquisa fiável\nLimpar a lista de referência: uma linha por código, sem duplicados\nFazer corresponder os tipos: códigos como números ou como texto nas duas listas\nEscrever a pesquisa: XLOOKUP, ou VLOOKUP com FALSE\nBloquear e copiar: usar nomes de Tabelas ou referências com $\nRever as falhas: investigar antes de acrescentar IFERROR\n:::\n\n::: quiz\n? Usando a tabela de descontos acima, que taxa recebe uma encomenda de 499.000 Kz com o modo de correspondência -1?\n* 0% || Correto. 499.000 Kz está abaixo de 500.000 Kz, por isso o limite imediatamente inferior é 0 Kz.\n- 2% || Os 2% começam exatamente nos 500.000 Kz.\n- #N/A || A correspondência aproximada devolve o escalão imediatamente inferior, não um erro.\n:::\n\n## Exemplo prático: atribuir preços a uma exportação de encomendas no Huambo\n\nA filial de um distribuidor no Huambo recebe diariamente uma exportação de encomendas com 600 linhas que mostram o código de produto e a quantidade, mas não o preço. A Tabela de preços, Prices, tem 180 códigos. A assistente de vendas, Teresa, acrescenta uma coluna Preço com =XLOOKUP([@Code],Prices[Code],Prices[Price],\"Not found\") e uma coluna Valor com =[@Qty]*[@Price].\n\nDoze linhas mostram \"Not found\". A Teresa filtra-as e encontra duas causas: sete códigos foram exportados como texto com um espaço no fim e cinco pertencem a um produto novo que ainda não está na tabela de preços. Ela limpa os códigos e pede o novo preço à equipa comercial.\n\n::: case | Doze encomendas sem preço\nO relatório da Teresa tem de chegar ao gestor da filial até às 10:00. Doze das 600 linhas mostram \"Not found\" e o total é 3.100.000 Kz inferior ao esperado.\n? O que deve a Teresa fazer?\n- Envolver a fórmula em IFERROR para mostrar 0 e enviar o relatório || O total estaria errado e ninguém saberia porquê.\n- Escrever à mão os preços em falta, de memória || Os preços escritos à mão substituem a fórmula e podem estar errados.\n* Filtrar as doze linhas, corrigir o formato dos códigos e comunicar os códigos do produto novo || Correto. Ela elimina a causa e o relatório mantém-se exato.\n- Eliminar as doze linhas da exportação || Encomendas reais desapareceriam do relatório.\n:::\n\n## Ferramenta: lista de verificação para preparar uma pesquisa\n\n- Lista de referência na sua própria Tabela, uma linha por código, sem duplicados\n- Tipo da coluna de códigos verificado nas duas listas (número ou texto)\n- Espaços extra removidos dos códigos\n- XLOOKUP usada quando disponível, VLOOKUP sempre com FALSE para códigos\n- Intervalos bloqueados ou nomes de Tabelas usados\n- Tabelas de escalões ordenadas do mais pequeno para o maior para a correspondência aproximada\n- Falhas revistas antes de acrescentar IFERROR ou if_not_found\n\n## Erros comuns\n\n- Omitir o FALSE na VLOOKUP quando se pesquisam códigos.\n- Copiar uma VLOOKUP sem bloquear o intervalo da tabela.\n- Fazer corresponder um número numa lista com texto na outra.\n- Esconder todos os erros com IFERROR antes de encontrar a sua causa.\n\n## Autoavaliação\n\n- Quais são as três partes de uma pesquisa? (Resposta: valor de pesquisa, matriz de pesquisa e matriz de retorno.)\n- O que significa FALSE como último argumento da VLOOKUP? (Resposta: correspondência exata.)\n- Por que ordem tem de estar ordenada uma tabela de escalões para a correspondência aproximada? (Resposta: do mais pequeno para o maior.)\n\n## Trabalho prático\n\nEncontre um relatório no seu trabalho em que copie preços, nomes ou regiões à mão. Substitua o passo manual pela XLOOKUP ou pela VLOOKUP e liste todos os valores \"não encontrados\" com a respetiva causa.\n\n## Resumo\n\n- Uma pesquisa encontra um valor numa coluna e devolve o valor correspondente de outra.\n- Use a XLOOKUP quando estiver disponível, e a VLOOKUP com FALSE nas versões mais antigas.\n- Use a correspondência aproximada para escalões e investigue os erros antes de os esconder com a IFERROR.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- diagnosticar problemas comuns em dados exportados de sistemas ou recebidos por email;\n- limpar texto com TRIM, CLEAN, SUBSTITUTE, PROPER e UPPER;\n- extrair e converter valores com LEFT, RIGHT, MID, LEN, VALUE e TEXT;\n- usar Remove Duplicates, Text to Columns e Flash Fill com segurança.\n\n## Termos-chave\n\n::: terms\nDados em bruto (Raw data): a exportação ou o ficheiro original, antes de qualquer alteração\nColuna auxiliar (Helper column): uma coluna temporária com uma fórmula de limpeza, ao lado dos dados originais\nDelimitador (Delimiter): um carácter que separa valores numa célula, como uma vírgula, um hífen ou um ponto e vírgula\nDuplicado (Duplicate): um registo que aparece mais do que uma vez, definido pelas colunas que escolher\nEspaço não separável (Non-breaking space): um carácter invisível, muitas vezes vindo de sites ou sistemas, que a TRIM não remove\n:::\n\n## 1. Diagnosticar antes de limpar\n\nOs dados que vêm de sistemas de contabilidade, extratos bancários, emails e colegas raramente estão limpos. Antes de limpar, analise os dados e identifique os problemas. Os mais comuns são:\n\n- Espaços extra: \"Luanda \" ou \"  Cliente B\", que estragam a SUMIFS e as pesquisas.\n- Maiúsculas e minúsculas inconsistentes: \"LUANDA\", \"luanda\", \"Luanda\".\n- Vários valores numa célula: \"1050 - Rice 25kg\" ou \"Silva, Ana\".\n- Números e datas guardados como texto, alinhados à esquerda.\n- Duplicados: a mesma fatura exportada duas vezes.\n\nDepois siga um fluxo de trabalho seguro. Mantenha a exportação em bruto na sua própria folha e nunca a altere. Limpe em colunas auxiliares ao lado dos dados, ou numa cópia. Verifique o número de linhas e os totais depois de cada passo. Quando a coluna limpa estiver correta, copie-a e use Paste Special, Values (Colar Especial, Valores) para substituir as fórmulas e, depois, elimine as colunas auxiliares.\n\n::: diagram cycle | Ciclo seguro de limpeza de dados\nGuardar o original: guardar a exportação original sem alterações\nDiagnosticar: listar espaços, maiúsculas, campos combinados, tipos e duplicados\nLimpar: usar colunas auxiliares, funções e ferramentas\nVerificar: comparar o número de linhas e os totais com a origem\nFinalizar: colar valores e documentar o que alterou\n:::\n\n## 2. Funções de texto\n\nAs funções de texto devolvem uma cópia limpa de um valor. Escreva-as numa coluna auxiliar, copie para baixo e verifique o resultado.\n\n- =TRIM(A2) remove os espaços no início e no fim e reduz a um os espaços duplos entre palavras.\n- =CLEAN(A2) remove os carateres não imprimíveis que alguns sistemas acrescentam.\n- =SUBSTITUTE(A2,CHAR(160),\" \") substitui os espaços não separáveis por espaços normais, por isso =TRIM(SUBSTITUTE(A2,CHAR(160),\" \")) trata ambos os casos.\n- =PROPER(A2) põe a primeira letra de cada palavra em maiúscula, =UPPER(A2) e =LOWER(A2) alteram todas as letras.\n- =LEFT(A2,4) obtém os primeiros 4 carateres, =RIGHT(A2,3) os últimos 3 e =MID(A2,6,10) obtém 10 carateres a partir da posição 6.\n- =LEN(A2) conta os carateres, o que ajuda a detetar espaços ocultos: \"Luanda\" tem 6, \"Luanda \" tem 7.\n- =VALUE(A2) converte um número guardado como texto num número real.\n- =TEXT(B2,\"dd/mm/yyyy\") ou =TEXT(C2,\"#,##0\") transforma um valor em texto formatado, útil para rótulos. Não use a TEXT em colunas com as quais vai fazer cálculos, porque o resultado é texto.\n\nPara juntar valores, use & : =B2&\" - \"&C2 dá \"Luanda - Cliente A\".\n\n::: quiz\n? =LEN(A2) devolve 8 para uma célula que mostra \"Benguela\". O que é que isto lhe diz?\n- A célula contém uma fórmula || A LEN conta os carateres do valor apresentado, não as fórmulas.\n* Não há espaços ocultos, porque Benguela tem 8 letras || Correto. Um número mais alto indicaria espaços extra ou carateres ocultos.\n- A célula está guardada como número || \"Benguela\" é texto, e a LEN funciona com texto.\n:::\n\n## 3. Remove Duplicates, Text to Columns e Flash Fill\n\nTrês ferramentas integradas no separador Data (Dados) fazem em segundos o que as fórmulas fazem em minutos. Alteram os dados uma única vez e não se atualizam quando a origem muda, por isso use-as numa cópia.\n\nRemove Duplicates (Remover Duplicados) (Data, Remove Duplicates) elimina as linhas que se repetem nas colunas que assinalar. Escolha com cuidado: assinalar apenas Cliente eliminaria todas as encomendas de cada cliente exceto a primeira. Para uma lista de faturas, assinalar Número da Fatura e Linha costuma ser o correto. Para rever antes de eliminar, assinale primeiro os duplicados com =COUNTIFS(A:A,A2)>1, que mostra TRUE para os valores repetidos.\n\nText to Columns (Texto para Colunas) (Data, Text to Columns) divide uma coluna em várias. Escolha Delimited (Delimitado) quando um carácter, como um hífen ou uma vírgula, separa as partes, ou Fixed width (Largura fixa) quando cada parte tem o mesmo comprimento. No último passo pode definir o formato de uma coluna: escolha Text para manter os zeros à esquerda em códigos como 00125, ou Date com a ordem DMY para converter datas escritas como dia/mês/ano.\n\nFlash Fill (Preenchimento Rápido) (Data, Flash Fill, ou Ctrl+E, disponível desde o Excel 2013) aprende a partir de exemplos. Escreva o resultado pretendido nas primeiras uma ou duas linhas, como o nome próprio retirado de \"Ana Silva\", e depois prima Ctrl+E. O Excel preenche o resto seguindo o padrão. Verifique sempre os resultados, porque o Flash Fill adivinha o padrão e pode errar em linhas fora do comum.\n\n::: slides\nSLIDE Passo 1: Copiar os dados em bruto | Trabalhar numa folha de cópia; Registar o número de linhas e o total | Proteja a origem\nSLIDE Passo 2: Dividir campos combinados | Text to Columns ou Flash Fill; Definir os códigos como Text para manter os zeros | Um campo por coluna\nSLIDE Passo 3: Limpar o texto | TRIM, CLEAN, SUBSTITUTE e PROPER em colunas auxiliares | Valores normalizados correspondem\nSLIDE Passo 4: Corrigir tipos e duplicados | VALUE para números em texto; Assinalar com COUNTIFS e depois Remove Duplicates | Saiba o que elimina\nSLIDE Passo 5: Verificar e finalizar | Comparar contagens e totais; Colar valores e eliminar as colunas auxiliares | Documente as alterações\n:::\n\n::: quiz\n? Uma coluna de códigos de cliente mostra 125 em vez de 00125 depois de a dividir com Text to Columns. O que devia ter feito?\n- Usado primeiro o Remove Duplicates || Os duplicados não têm relação com os zeros em falta.\n- Usado a PROPER na coluna || A PROPER só altera maiúsculas e minúsculas.\n* Definido o formato da coluna de códigos como Text no último passo do Text to Columns || Correto. O formato Text mantém os zeros à esquerda.\n:::\n\n## Exemplo prático: limpar uma exportação de pagamentos de clientes no Lubango\n\nO escritório de um distribuidor no Lubango recebe todos os meses uma exportação bancária com 2.150 linhas de pagamentos. O assistente financeiro, Rui, precisa do total de pagamentos por cliente. Os resultados da sua SUMIFS são demasiado baixos e alguns clientes aparecem duas vezes.\n\nO Rui copia a exportação para uma folha nova e regista 2.150 linhas e um total de 96.400.000 Kz. A coluna Descrição contém \"CLI-0458 PAGAMENTO FACTURA\". Ele usa Text to Columns com o espaço como delimitador e mantém o código como Text. Encontra 40 códigos com um espaço não separável e corrige-os com =TRIM(SUBSTITUTE(A2,CHAR(160),\" \")). A COUNTIFS na Referência Bancária assinala 36 linhas exportadas duas vezes. Ele remove os duplicados apenas pela Referência Bancária. A folha final tem 2.114 linhas, 2.150 - 36, e o total desce no valor das linhas duplicadas, que ele lista numa nota para o seu chefe.\n\n::: case | Duplicados na exportação de pagamentos\nO Rui quer remover os pagamentos duplicados. A exportação tem Data, Código do Cliente, Valor e Referência Bancária. Alguns clientes pagam de propósito o mesmo valor duas vezes num mês.\n? Que colunas deve o Rui assinalar no Remove Duplicates?\n- Apenas Código do Cliente || Isto eliminaria todos os pagamentos de cada cliente exceto o primeiro.\n- Código do Cliente e Valor || Pagamentos reais repetidos do mesmo valor seriam eliminados.\n* Apenas Referência Bancária, depois de assinalar as repetições com a COUNTIFS || Correto. Cada pagamento real tem uma referência bancária única, por isso as repetições são verdadeiros duplicados.\n- Todas as colunas exceto Data || Pagamentos reais em dias diferentes seriam tratados como um só.\n:::\n\n## Ferramenta: modelo de registo da limpeza de dados\n\n- Nome do ficheiro, origem e data de receção:\n- Linhas e total antes da limpeza:\n- Problemas encontrados (espaços, maiúsculas, campos combinados, tipos, duplicados):\n- Funções e ferramentas usadas, por coluna:\n- Colunas que definem um duplicado:\n- Linhas removidas e porquê:\n- Linhas e total depois da limpeza:\n- Verificado por e data:\n\n## Erros comuns\n\n- Limpar a única cópia dos dados em bruto.\n- Remover duplicados pelas colunas erradas e eliminar registos reais.\n- Aceitar os resultados do Flash Fill sem verificar as linhas fora do comum.\n- Usar a TEXT em números que ainda têm de ser calculados.\n\n## Autoavaliação\n\n- Que função remove os espaços extra, mas não os espaços não separáveis? (Resposta: TRIM.)\n- Que atalho executa o Flash Fill? (Resposta: Ctrl+E.)\n- Porque deve contar as linhas antes e depois da limpeza? (Resposta: para confirmar que nenhum registo real foi perdido ou acrescentado.)\n\n## Trabalho prático\n\nPegue numa exportação que recebe todos os meses. Siga o ciclo seguro de limpeza, use pelo menos duas funções de texto e uma ferramenta integrada e preencha o registo da limpeza.\n\n## Resumo\n\n- Guarde os dados em bruto, diagnostique os problemas e limpe em colunas auxiliares.\n- TRIM, CLEAN, SUBSTITUTE, VALUE e as funções de extração corrigem a maioria dos problemas de texto.\n- Remove Duplicates, Text to Columns e Flash Fill são rápidos, mas verifique as contagens e os resultados.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- explicar as quatro áreas de uma Tabela Dinâmica e a função de cada uma;\n- construir uma Tabela Dinâmica que analise as vendas por região, produto e mês;\n- usar Value Field Settings, Show Values As e o agrupamento de datas;\n- acrescentar segmentações de dados, consultar o detalhe e atualizar corretamente uma Tabela Dinâmica.\n\n## Termos-chave\n\n::: terms\nTabela Dinâmica (PivotTable): um resumo interativo de uma lista de dados que agrupa e totaliza valores sem fórmulas\nCampo (Field): uma coluna dos dados de origem, apresentada na lista PivotTable Fields\nÁrea de valores (Values area): o local onde os números são resumidos, por exemplo como soma, contagem ou média\nSegmentação de dados (Slicer): um conjunto de botões que filtra uma Tabela Dinâmica com um clique\nAtualizar (Refresh): a ação que atualiza uma Tabela Dinâmica depois de os dados de origem mudarem\n:::\n\n## 1. O que faz uma Tabela Dinâmica\n\nUma Tabela Dinâmica responde a perguntas como \"Quanto vendemos por província este trimestre?\" ou \"Que produtos cresceram mês a mês?\" a partir de milhares de linhas, sem escrever uma fórmula. Lê os dados de origem e resume-os numa tabela separada que pode reorganizar arrastando campos.\n\nO painel PivotTable Fields (Campos da Tabela Dinâmica) tem quatro áreas:\n\n- Rows (Linhas): categorias listadas na lateral, como Região ou Produto.\n- Columns (Colunas): categorias ao longo do topo, como Mês.\n- Values (Valores): os números a resumir, como Valor ou Quantidade.\n- Filters (Filtros): um campo usado para filtrar a tabela inteira, como Canal de Vendas.\n\nA origem tem de seguir as regras dos dados organizados da Lição 1: uma linha de cabeçalho, um registo por linha, sem linhas em branco nem subtotais. Converta-a numa Tabela do Excel, para que a Tabela Dinâmica inclua as novas linhas quando a atualizar.\n\n::: diagram steps | Construir uma Tabela Dinâmica de vendas\nPreparar: dados organizados numa Tabela do Excel com nome\nInserir: Insert, PivotTable, nova folha de cálculo\nOrganizar: campos em Rows, Columns, Values e Filters\nDar forma: tipo de resumo, formato numérico, Show Values As, agrupamento\nUsar: ordenar, acrescentar segmentações de dados, atualizar e verificar o total\n:::\n\n## 2. Construir uma Tabela Dinâmica e dar-lhe forma\n\nPara construir uma, clique em qualquer célula da sua Tabela, escolha Insert, PivotTable (Inserir, Tabela Dinâmica), selecione New Worksheet (Nova Folha de Cálculo) e clique em OK. Depois arraste os campos da lista para as áreas. Para \"vendas por região\", arraste Região para Rows e Valor para Values.\n\nO Excel normalmente soma os campos numéricos, mas se a coluna tiver células vazias ou texto pode contá-los em vez de os somar. Verifique o rótulo: \"Sum of Amount\" ou \"Count of Amount\". Para o alterar, clique no campo em Values, escolha Value Field Settings (Definições do Campo de Valor) e selecione Sum, Count, Average, Max ou Min. Na mesma janela, clique em Number Format e defina um separador de milhares sem casas decimais para os kwanzas.\n\nShow Values As (Mostrar Valores Como) (em Value Field Settings ou clicando com o botão direito num valor) altera a forma como os números são apresentados. As opções úteis são % of Grand Total (a quota de cada região), % of Column Total (o mix de produtos em cada mês) e Difference From (a variação face ao mês anterior).\n\nPara ordenar, clique com o botão direito num valor e escolha Sort, Largest to Smallest. Para ver que linhas compõem um número, faça duplo clique nele: o Excel cria uma folha nova com os registos de detalhe. É a forma mais rápida de verificar um resultado surpreendente.\n\n::: slides\nSLIDE Passo 1: Região em Rows | Arrastar Região para Rows; Arrastar Valor para Values | Uma primeira vista em segundos\nSLIDE Passo 2: Corrigir o resumo | Verificar Sum of Amount, não Count; Definir o formato numérico com separador de milhares | Medida certa, números legíveis\nSLIDE Passo 3: Acrescentar os meses | Arrastar Data para Columns; Agrupar por Months e Years | Tendência ao longo do topo\nSLIDE Passo 4: Acrescentar o detalhe do produto | Arrastar Produto para Rows, por baixo de Região; Recolher ou expandir com os botões | Descer da região ao produto\nSLIDE Passo 5: Mostrar as quotas | Show Values As % of Grand Total | Dimensão e quota em conjunto\n:::\n\n::: quiz\n? Uma Tabela Dinâmica mostra \"Count of Amount\" para cada região e os valores parecem demasiado pequenos. O que deve fazer?\n- Eliminar a Tabela Dinâmica e construí-la de novo || Basta uma rápida alteração de definição.\n* Abrir Value Field Settings e mudar o resumo para Sum || Correto. A contagem dá o número de linhas, não o valor total.\n- Mover Valor para a área Rows || Isso listaria cada valor como uma categoria.\n:::\n\n## 3. Datas, segmentações de dados e atualização\n\nOs meses são a forma mais comum de analisar as vendas. Se as datas forem datas reais (não texto), clique com o botão direito em qualquer data da Tabela Dinâmica, escolha Group (Agrupar) e selecione Months e Years. As versões mais recentes podem agrupar as datas automaticamente. Selecionar Years além de Months é essencial quando os dados abrangem mais do que um ano; caso contrário, janeiro de 2025 e janeiro de 2026 são somados.\n\nAs segmentações de dados tornam uma Tabela Dinâmica fácil de usar pelos gestores. Clique dentro dela, vá a PivotTable Analyze, Insert Slicer e assinale campos como Região ou Vendedor. Uma Timeline (Insert Timeline) funciona da mesma forma para as datas.\n\nUma Tabela Dinâmica não se atualiza automaticamente. Depois de acrescentar ou alterar dados de origem, clique nela com o botão direito e escolha Refresh (Atualizar), ou use Data, Refresh All (Dados, Atualizar Tudo). Antes de enviar um relatório, compare o total geral da Tabela Dinâmica com o total da Tabela de origem.\n\n::: quiz\n? Os seus dados de vendas abrangem de janeiro de 2025 a outubro de 2026. Agrupa as datas apenas por Months. O que acontece?\n- O Excel mostra um erro || É permitido agrupar apenas por meses.\n- Cada mês aparece duas vezes, uma por ano || Isso só acontece quando Years também está selecionado.\n* O mesmo mês de anos diferentes é somado || Correto. Selecione Months e Years para manter cada ano separado.\n:::\n\n## Exemplo prático: revisão trimestral de vendas de um distribuidor em Luanda\n\nUm distribuidor de bens de consumo em Luanda tem uma Tabela chamada Sales com 9.800 linhas de encomendas de julho a setembro: Data, Região (Luanda, Benguela, Huambo, Huíla), Produto, Vendedor e Valor. O diretor comercial faz três perguntas à analista de vendas, Helena: vendas por região, o produto mais vendido em cada região e a tendência mensal.\n\nA Helena constrói uma Tabela Dinâmica com Região em Rows e Valor em Values. O total é 480.000.000 Kz, igual ao total da Tabela. Luanda mostra 264.000.000 Kz. Com Show Values As, % of Grand Total, Luanda representa 264.000.000 / 480.000.000 = 55%. Ela acrescenta Produto por baixo de Região e ordena do maior para o menor, e o Rice 25kg é o produto mais vendido em três regiões. Por fim, move Data para Columns, agrupada por Months e Years. Benguela caiu de 42.000.000 Kz em julho para 31.000.000 Kz em setembro, uma descida de 11.000.000 / 42.000.000 = 26%. Ela faz duplo clique no valor de Benguela em setembro para ver o detalhe e descobre que um grande cliente grossista não fez encomendas.\n\n::: case | Uma descida em Benguela\nO diretor comercial vê a descida de 26% em Benguela e quer cortar de imediato o orçamento de vendas de Benguela. A Helena tem a Tabela Dinâmica aberta na reunião.\n? O que deve a Helena fazer primeiro?\n- Concordar, porque o total da Tabela Dinâmica coincide com a origem || O total está certo, mas a causa da descida ainda não é conhecida.\n* Fazer duplo clique no valor de Benguela em setembro e mostrar que clientes não fizeram encomendas || Correto. O detalhe mostra que um cliente grossista causou a maior parte da descida, o que exige uma ação diferente.\n- Retirar Benguela do relatório para evitar confusão || Esconder dados não responde à pergunta do diretor.\n- Mudar o resumo para Average para suavizar a descida || Mudar a medida induziria o diretor em erro.\n:::\n\n## Ferramenta: lista de verificação de um relatório com Tabela Dinâmica\n\n- A origem é uma Tabela do Excel organizada e com nome\n- Tipo de resumo verificado (Sum, não Count) e formato numérico definido\n- Datas agrupadas por Months e Years\n- Ordenada de forma a que os maiores elementos apareçam primeiro\n- Show Values As usado quando as quotas ou as variações são importantes\n- Segmentações de dados acrescentadas para os filtros que os gestores mais usam\n- Atualizada, e total geral verificado face à origem\n\n## Erros comuns\n\n- Construir uma Tabela Dinâmica sobre um intervalo simples, fazendo com que as novas linhas fiquem de fora.\n- Esquecer de atualizar depois de os dados mudarem.\n- Reportar Count of Amount em vez de Sum of Amount.\n- Agrupar por meses sem os anos quando os dados abrangem mais do que um ano.\n\n## Autoavaliação\n\n- Que área contém os números que são resumidos? (Resposta: Values.)\n- Como vê os registos que estão por trás de um valor de uma Tabela Dinâmica? (Resposta: faça duplo clique no valor.)\n- Porque deve selecionar Years quando agrupa datas por mês? (Resposta: para que o mesmo mês de anos diferentes não seja somado.)\n\n## Trabalho prático\n\nConstrua uma Tabela Dinâmica a partir dos dados de vendas ou de despesas da sua equipa que mostre os totais por região ou centro de custo e por mês, com uma segmentação de dados. Verifique o total geral face à origem e partilhe uma conclusão com o seu chefe.\n\n## Resumo\n\n- Uma Tabela Dinâmica resume uma Tabela organizada através de Rows, Columns, Values e Filters.\n- Value Field Settings, Show Values As e o agrupamento de datas transformam totais em respostas.\n- Use segmentações de dados e a consulta do detalhe, e atualize e verifique sempre o total antes de enviar.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- escolher o tipo de gráfico certo para mensagens de comparação, tendência, composição e objetivo;\n- aplicar regras de design que tornam os gráficos rápidos de ler;\n- usar a formatação condicional e os sparklines para destacar exceções e tendências;\n- organizar um dashboard de uma página para um gestor.\n\n## Termos-chave\n\n::: terms\nKPI: indicador-chave de desempenho (key performance indicator), uma medida que mostra o progresso face a um objetivo importante\nTipo de gráfico (Chart type): a forma de um gráfico, como colunas, barras, linhas ou circular\nRácio dados-tinta (Data-ink ratio): a parte da tinta de um gráfico que mostra dados em vez de decoração\nFormatação condicional (Conditional formatting): formatação que muda automaticamente consoante o valor de uma célula\nSparkline: um gráfico minúsculo dentro de uma célula que mostra uma tendência\nDashboard: uma vista de uma página dos principais KPIs para um público específico\n:::\n\n## 1. Escolher o gráfico certo\n\nUm gestor olha para um gráfico durante poucos segundos. Escolha o gráfico a partir da mensagem que quer transmitir, não a partir do que parece atraente. Quatro mensagens cobrem a maioria dos relatórios de escritório:\n\n- Comparação entre categorias (vendas por região, por vendedor): um gráfico de colunas, ou um gráfico de barras horizontais quando os nomes são longos ou há muitos elementos. Ordene do maior para o menor.\n- Tendência ao longo do tempo (vendas mensais, tesouraria semanal): um gráfico de linhas, com o tempo no eixo horizontal da esquerda para a direita.\n- Composição, ou parte de um todo (quota de vendas por canal): um gráfico circular só com poucas fatias; caso contrário, uma barra empilhada a 100%.\n- Real face ao objetivo: um gráfico de colunas com o objetivo como linha (um gráfico de combinação: Insert, Combo Chart, definir Target como Line).\n\nPara criar um gráfico, selecione os dados (ou clique numa Tabela Dinâmica e use PivotChart) e use Insert, Recommended Charts (Inserir, Gráficos Recomendados); depois verifique se o tipo corresponde à sua mensagem.\n\n::: quiz\n? Um supervisor de vendas quer mostrar como as vendas mensais variaram de janeiro a outubro. Que gráfico é o mais adequado?\n- Gráfico circular || Um gráfico circular mostra as partes de um todo, não a variação ao longo do tempo.\n* Gráfico de linhas || Correto. Um gráfico de linhas mostra uma tendência ao longo do tempo com mais clareza.\n- Gráfico de barras horizontais ordenado por valor || Ordenar por valor quebraria a ordem temporal.\n:::\n\n## 2. Regras de design que os gestores compreendem\n\nEdward Tufte, em The Visual Display of Quantitative Information (1983), introduziu o rácio dados-tinta: a maior parte da tinta de um gráfico deve mostrar dados, não decoração. Aplique-o com estes passos:\n\n::: slides\nSLIDE Passo 1: Escrever um título com a mensagem | \"As vendas em Benguela caíram 26% no T3\", não \"Gráfico de vendas\" | O título é a conclusão\nSLIDE Passo 2: Eliminar o excesso | Eliminar efeitos 3D, linhas de grelha pesadas e contornos; Retirar a legenda se houver apenas uma série | Menos decoração, mais dados\nSLIDE Passo 3: Identificar diretamente | Acrescentar rótulos de dados ou identificar as linhas na sua extremidade; Formatar os números em milhões de Kz | Sem adivinhar valores\nSLIDE Passo 4: Usar a cor com um propósito | Cinzento para o contexto, uma cor forte para o foco | A cor aponta para a mensagem\nSLIDE Passo 5: Manter os eixos honestos | Os eixos de barras e colunas começam em zero; A mesma escala quando se comparam gráficos | Escalas honestas criam confiança\n:::\n\nComeçar um eixo de colunas num valor acima de zero faz com que pequenas diferenças pareçam enormes, por isso mantenha-o em zero. Os gráficos de linhas podem começar acima de zero quando o que importa é a variação, mas indique-o no rótulo. Evite usar o vermelho e o verde como único sinal, porque algumas pessoas não os conseguem distinguir facilmente. Acrescente também ícones, rótulos ou posição.\n\n## 3. Formatação condicional e sparklines\n\nA formatação condicional (Home, Conditional Formatting (Base, Formatação Condicional)) torna uma tabela mais fácil de ler sem um gráfico:\n\n- As barras de dados mostram a dimensão de cada valor dentro da sua célula.\n- As escalas de cores sombreiam as células do valor mais baixo para o mais alto, úteis para uma tabela de regiões por mês.\n- Os conjuntos de ícones mostram o estado, como setas para subida, estabilidade e descida.\n- As Highlight Cells Rules marcam valores maiores, menores ou iguais a um número.\n- Uma regra com fórmula (New Rule, Use a formula) destaca linhas inteiras. Com o desvio na coluna F, selecione A2:F20 e use =$F2<0 para colorir todas as linhas em que o real está abaixo do objetivo. O $ bloqueia a coluna F enquanto a linha muda, como aprendeu na Lição 2.\n\nOs sparklines (Insert, Sparklines, Line) colocam um pequeno gráfico de tendência numa célula, por exemplo a tendência de 12 meses ao lado do total de cada produto. Permitem a um gestor analisar muitas tendências numa só coluna.\n\nO desvio é o cálculo de KPI mais comum. Com o real em D2 e o objetivo em E2: =D2-E2 dá o desvio em Kz, e =(D2-E2)/E2, formatado como percentagem, dá o desvio em %. Um real de 27.000.000 Kz face a um objetivo de 30.000.000 Kz dá (27.000.000 - 30.000.000) / 30.000.000 = -10%.\n\n::: diagram pyramid | Estrutura de um dashboard de uma página\nKPIs principais: 3 a 5 números com o desvio face ao objetivo\nTendências: gráficos de linhas dos principais KPIs ao longo do tempo\nDesagregações: gráficos de barras ou de colunas ordenados por região, produto ou vendedor\nDetalhe: uma tabela com formatação condicional e sparklines\n:::\n\n::: quiz\n? Seleciona A2:F20 e cria a regra =$F2<0. O que faz o $?\n- Faz com que a regra se aplique apenas à linha 2 || A linha não está bloqueada, por isso muda com cada linha.\n* Mantém a regra a verificar a coluna F enquanto a linha muda || Correto. Cada célula de uma linha olha para o desvio dessa linha na coluna F.\n- Converte a regra em moeda || O $ numa fórmula bloqueia uma referência e não tem nada a ver com moeda.\n:::\n\n## Exemplo prático: um dashboard mensal para um distribuidor em Cabinda\n\nA filial de um distribuidor em Cabinda envia todos os meses à diretora regional um livro com 6 folhas e 14 gráficos, incluindo gráficos circulares 3D com dez fatias. A diretora diz que não consegue ver se a filial está a cumprir o objetivo. O assistente de vendas, Pedro, redesenha-o numa só página.\n\nNo topo, mostra quatro KPIs: vendas (27.000.000 Kz, -10% face ao objetivo), número de clientes ativos, valor médio por encomenda e valores a receber em atraso. Por baixo, um gráfico de linhas mostra as vendas face ao objetivo nos últimos 12 meses. A seguir, um gráfico de barras ordenado mostra as vendas por vendedor com o objetivo como linha. Na parte inferior, uma tabela de produtos usa barras de dados, um sparkline por produto e a regra =$F2<0 para destacar os produtos abaixo do objetivo. Todos os elementos visuais usam Tabelas Dinâmicas a partir de uma única Tabela Sales, com uma segmentação de dados para o mês, por isso no mês seguinte ele só acrescenta os dados e clica em Refresh All.\n\n::: case | O gráfico circular com dez fatias\nA diretora quer saber quais dos dez grupos de produtos impulsionam as vendas de Cabinda. O relatório atual do Pedro mostra um gráfico circular 3D com dez fatias em cores semelhantes.\n? O que deve o Pedro usar em vez disso?\n- Um gráfico circular 3D maior com uma legenda || Dez fatias continuam difíceis de comparar, e o 3D distorce a sua dimensão.\n* Um gráfico de barras horizontais ordenado do maior para o menor, com rótulos de dados || Correto. As barras são fáceis de comparar e a ordenação mostra de imediato os principais fatores.\n- Um gráfico de linhas dos dez grupos de produtos || Os gráficos de linhas servem para tendências ao longo do tempo, não para uma comparação num único período.\n- Uma tabela com cada célula de uma cor diferente || Demasiadas cores escondem a mensagem.\n:::\n\n## Ferramenta: lista de verificação para rever um dashboard\n\n- O público e as três perguntas a que deve responder estão escritos\n- 3 a 5 KPIs principais, cada um com objetivo e desvio\n- Cada tipo de gráfico corresponde à sua mensagem (comparação, tendência, composição, objetivo)\n- Os títulos indicam a mensagem\n- Os eixos de barras e colunas começam em zero, sem efeitos 3D\n- A formatação condicional destaca apenas as exceções\n- Construído a partir de Tabelas e Tabelas Dinâmicas, atualizado e com os totais verificados\n\n## Erros comuns\n\n- Usar gráficos circulares com muitas fatias ou para tendências ao longo do tempo.\n- Começar os eixos de colunas acima de zero, fazendo com que as diferenças pareçam maiores do que são.\n- Depender apenas do vermelho e do verde para mostrar o estado.\n- Colocar demasiados gráficos numa página sem uma ordem clara.\n\n## Autoavaliação\n\n- Que gráfico mostra melhor uma tendência ao longo do tempo? (Resposta: um gráfico de linhas.)\n- Qual é o desvio em % para um real de 18.000.000 Kz e um objetivo de 20.000.000 Kz? (Resposta: -10%.)\n- O que recomenda o rácio dados-tinta? (Resposta: a maior parte da tinta de um gráfico deve mostrar dados, não decoração.)\n\n## Trabalho prático\n\nPegue num relatório que envia ao seu chefe e redesenhe-o como um dashboard de uma página, com KPIs no topo, um gráfico de tendência, um gráfico de comparação ordenado e uma tabela com formatação condicional. Pergunte ao seu chefe se a mensagem principal fica clara em dez segundos.\n\n## Resumo\n\n- Escolha o gráfico a partir da mensagem: comparação, tendência, composição ou objetivo.\n- Elimine o excesso, escreva títulos com a mensagem e mantenha os eixos honestos.\n- Use a formatação condicional, os sparklines e uma estrutura clara de uma página para mostrar as exceções."
+  ],
+  "slides": [
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Estruturar os dados no formato organizado, uma linha por registo e uma coluna por campo",
+          "Converter um intervalo numa Tabela do Excel e usar referências estruturadas",
+          "Reconhecer e corrigir tipos de dados errados",
+          "Ordenar, filtrar e controlar a introdução com validação de dados"
+        ],
+        "takeaway": "Primeiro uma estrutura limpa, depois a análise"
+      },
+      {
+        "title": "Regras dos dados organizados",
+        "points": [
+          "Uma linha de cabeçalho com nomes únicos",
+          "Um registo por linha, um campo por coluna",
+          "Sem linhas em branco, células unidas ou subtotais dentro dos dados",
+          "Um só tipo de dados por coluna"
+        ],
+        "takeaway": "As ferramentas do Excel partem desta forma"
+      },
+      {
+        "title": "Tabelas do Excel",
+        "points": [
+          "Clique dentro dos dados e prima Ctrl+T",
+          "A Tabela cresce quando acrescenta linhas",
+          "As fórmulas preenchem-se automaticamente para baixo",
+          "Referências estruturadas como =SUM(Sales[Amount])"
+        ],
+        "takeaway": "Dê um nome a cada Tabela"
+      },
+      {
+        "title": "Tipos de dados",
+        "points": [
+          "Por predefinição, os números alinham à direita e o texto à esquerda",
+          "As datas são guardadas como números de série",
+          "Um triângulo verde indica muitas vezes um número guardado como texto"
+        ],
+        "takeaway": "Se alinha à esquerda, verifique"
+      },
+      {
+        "title": "Ordenar e filtrar",
+        "points": [
+          "Data e depois Sort para vários níveis",
+          "Ctrl+Shift+L ativa ou desativa os filtros",
+          "A Total Row usa SUBTOTAL, por isso conta apenas as linhas visíveis"
+        ],
+        "takeaway": "Ordene para ver a sequência, filtre para ver um subconjunto"
+      },
+      {
+        "title": "Validação de dados",
+        "points": [
+          "Data e depois Data Validation",
+          "Permitir uma lista, números inteiros ou datas",
+          "Acrescentar uma mensagem de entrada e um aviso de erro Stop",
+          "Circle Invalid Data encontra erros antigos"
+        ],
+        "takeaway": "Evite os erros no momento da introdução"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Células unidas e linhas em branco dentro dos dados",
+          "Escrever o mesmo nome de três formas",
+          "Datas escritas como texto",
+          "Ordenar uma coluna isoladamente"
+        ],
+        "takeaway": "Corrija a estrutura antes das fórmulas"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Construir fórmulas com SUM, AVERAGE e IF",
+          "Resumir dados com SUMIFS e COUNTIFS",
+          "Usar corretamente referências relativas, absolutas e mistas",
+          "Verificar se as suas fórmulas têm erros"
+        ],
+        "takeaway": "As fórmulas essenciais do trabalho de escritório"
+      },
+      {
+        "title": "Noções básicas de fórmulas",
+        "points": [
+          "Todas as fórmulas começam com =",
+          "Primeiro os parênteses, depois multiplicar e dividir, depois somar e subtrair",
+          "=SUM(C2:C100) soma um intervalo",
+          "=AVERAGE(C2:C100) ignora células vazias, mas conta os zeros"
+        ],
+        "takeaway": "Leia uma fórmula de dentro para fora"
+      },
+      {
+        "title": "A função IF",
+        "points": [
+          "=IF(teste, valor se verdadeiro, valor se falso)",
+          "=IF(D2>=E2,\"Target met\",\"Below target\")",
+          "Os resultados em texto ficam entre aspas"
+        ],
+        "takeaway": "Uma pergunta, duas respostas"
+      },
+      {
+        "title": "SUMIFS e COUNTIFS",
+        "points": [
+          "=SUMIFS(intervalo a somar, intervalo de critérios, critérios)",
+          "=SUMIFS(C:C,A:A,\"Luanda\")",
+          "=COUNTIFS(A:A,\"Luanda\",C:C,\">=1000000\")",
+          "Acrescente mais pares para mais condições"
+        ],
+        "takeaway": "Totais e contagens com condições"
+      },
+      {
+        "title": "Referências de células",
+        "points": [
+          "A relativa A1 muda quando é copiada",
+          "A absoluta $A$1 nunca muda",
+          "A mista A$1 ou $A1 bloqueia uma parte",
+          "Prima F4 para alternar entre elas"
+        ],
+        "takeaway": "Bloqueie o que não se pode mover"
+      },
+      {
+        "title": "Verificar fórmulas",
+        "points": [
+          "Ctrl+` mostra todas as fórmulas",
+          "Formulas e depois Trace Precedents",
+          "Verifique um resultado à mão"
+        ],
+        "takeaway": "Teste antes de confiar"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Esquecer de bloquear uma célula de taxa ou de total",
+          "Escrever os critérios mal ou com espaços extra",
+          "Escrever números fixos dentro das fórmulas"
+        ],
+        "takeaway": "Coloque os dados de entrada em células, não nas fórmulas"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Pesquisar preços, nomes e códigos com a XLOOKUP",
+          "Usar a VLOOKUP com correspondência exata em versões mais antigas do Excel",
+          "Usar a correspondência aproximada para escalões, como os descontos",
+          "Tratar valores em falta com a IFERROR e o argumento if_not_found"
+        ],
+        "takeaway": "Juntar dados de duas listas"
+      },
+      {
+        "title": "Como funciona uma pesquisa",
+        "points": [
+          "Um valor de pesquisa, como um código de produto",
+          "Uma lista onde procurar, como a coluna dos códigos",
+          "Uma coluna a devolver, como o preço"
+        ],
+        "takeaway": "Encontrar isto, devolver aquilo"
+      },
+      {
+        "title": "XLOOKUP",
+        "points": [
+          "=XLOOKUP(A2,Prices[Code],Prices[Price],\"Not found\")",
+          "Correspondência exata por predefinição",
+          "Procura à esquerda ou à direita",
+          "No Microsoft 365 e no Excel 2021 ou posterior"
+        ],
+        "takeaway": "A opção moderna por defeito"
+      },
+      {
+        "title": "VLOOKUP",
+        "points": [
+          "=VLOOKUP(A2,$F$2:$H$500,3,FALSE)",
+          "O código tem de estar na primeira coluna",
+          "FALSE significa correspondência exata",
+          "O número da coluna deixa de estar certo se forem inseridas colunas"
+        ],
+        "takeaway": "Escreva sempre FALSE para códigos"
+      },
+      {
+        "title": "Correspondência aproximada para escalões",
+        "points": [
+          "Tabela de limites inferiores ordenada do mais pequeno para o maior",
+          "O modo de correspondência -1 da XLOOKUP encontra o valor exato ou o imediatamente inferior",
+          "A VLOOKUP com TRUE faz o mesmo"
+        ],
+        "takeaway": "Use para níveis de desconto e de comissão"
+      },
+      {
+        "title": "Erros e IFERROR",
+        "points": [
+          "#N/A significa não encontrado",
+          "=IFERROR(fórmula,\"Check code\")",
+          "Descubra porque falhou antes de o esconder"
+        ],
+        "takeaway": "Esconda os erros só depois de os compreender"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "VLOOKUP sem FALSE",
+          "Não bloquear o intervalo de pesquisa",
+          "Códigos guardados como texto numa lista e como números na outra",
+          "Esconder todos os erros com IFERROR"
+        ],
+        "takeaway": "Mesmo código, mesmo tipo, correspondência exata"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Diagnosticar problemas comuns de qualidade dos dados em exportações",
+          "Limpar texto com TRIM, CLEAN, SUBSTITUTE, PROPER e UPPER",
+          "Extrair e converter valores com LEFT, RIGHT, MID, LEN, TEXT e VALUE",
+          "Usar Remove Duplicates, Text to Columns e Flash Fill"
+        ],
+        "takeaway": "Limpe uma vez, reporte muitas vezes"
+      },
+      {
+        "title": "Um fluxo de limpeza seguro",
+        "points": [
+          "Manter a exportação em bruto sem alterações",
+          "Limpar em colunas auxiliares",
+          "Verificar contagens e totais",
+          "Colar como valores no fim"
+        ],
+        "takeaway": "Nunca limpe a única cópia"
+      },
+      {
+        "title": "Funções de texto",
+        "points": [
+          "=TRIM(A2) remove os espaços extra",
+          "=PROPER(A2) põe a primeira letra de cada palavra em maiúscula",
+          "=SUBSTITUTE(A2,CHAR(160),\" \") substitui os espaços não separáveis",
+          "=CLEAN(A2) remove os carateres não imprimíveis"
+        ],
+        "takeaway": "A maioria das falhas de correspondência são espaços ocultos"
+      },
+      {
+        "title": "Extrair e converter",
+        "points": [
+          "=LEFT(A2,3) e =RIGHT(A2,4)",
+          "=MID(A2,5,2) e =LEN(A2)",
+          "=VALUE(A2) transforma texto num número",
+          "=TEXT(B2,\"dd/mm/yyyy\") transforma uma data em texto"
+        ],
+        "takeaway": "Divida e converta com fórmulas"
+      },
+      {
+        "title": "Ferramentas integradas",
+        "points": [
+          "Data e depois Remove Duplicates",
+          "Data e depois Text to Columns, Delimited ou Fixed width",
+          "Flash Fill com Ctrl+E"
+        ],
+        "takeaway": "As ferramentas são rápidas, mas não se atualizam"
+      },
+      {
+        "title": "Duplicados",
+        "points": [
+          "Decida que colunas definem um duplicado",
+          "Conte antes e depois",
+          "A COUNTIFS maior do que 1 assinala-os primeiro"
+        ],
+        "takeaway": "Saiba o que elimina"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Limpar o ficheiro original",
+          "Remover duplicados pelas colunas erradas",
+          "Confiar no Flash Fill sem verificar",
+          "Transformar números em texto com a TEXT"
+        ],
+        "takeaway": "Verifique cada passo"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Construir uma Tabela Dinâmica a partir de uma Tabela do Excel",
+          "Analisar as vendas por região, produto e mês",
+          "Usar Value Field Settings, Show Values As e o agrupamento de datas",
+          "Acrescentar segmentações de dados e atualizar corretamente"
+        ],
+        "takeaway": "Responda a perguntas de negócio em minutos"
+      },
+      {
+        "title": "O que faz uma Tabela Dinâmica",
+        "points": [
+          "Resume milhares de linhas sem fórmulas",
+          "Áreas Rows, Columns, Values e Filters",
+          "Arraste campos para mudar a vista"
+        ],
+        "takeaway": "Os mesmos dados, muitas vistas"
+      },
+      {
+        "title": "Construir uma",
+        "points": [
+          "Clique na Tabela, Insert e depois PivotTable",
+          "Nova folha de cálculo",
+          "Arraste Região para Rows e Valor para Values"
+        ],
+        "takeaway": "Comece com uma pergunta"
+      },
+      {
+        "title": "Dar forma ao resultado",
+        "points": [
+          "Value Field Settings para Sum, Count ou Average",
+          "Number Format para Kz",
+          "Show Values As % of Grand Total"
+        ],
+        "takeaway": "Escolha a medida certa"
+      },
+      {
+        "title": "Datas e meses",
+        "points": [
+          "Botão direito numa data, Group, Months e Years",
+          "Selecionar ambos mantém os anos separados",
+          "O mês em Columns mostra uma tendência"
+        ],
+        "takeaway": "Agrupe as datas, não as volte a escrever"
+      },
+      {
+        "title": "Segmentações de dados e atualização",
+        "points": [
+          "Insert Slicer para região ou vendedor",
+          "Data e depois Refresh All após novos dados",
+          "Duplo clique num valor para ver as linhas de detalhe"
+        ],
+        "takeaway": "Atualize antes de enviar"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Dados de origem que não estão numa Tabela",
+          "Esquecer de atualizar",
+          "Count em vez de Sum",
+          "Agrupar meses sem os anos"
+        ],
+        "takeaway": "Verifique o total face à origem"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Escolher o gráfico certo para a mensagem",
+          "Criar gráficos que os gestores compreendem rapidamente",
+          "Destacar exceções com formatação condicional e sparklines",
+          "Organizar um dashboard de uma página"
+        ],
+        "takeaway": "Mostre a mensagem, não apenas os números"
+      },
+      {
+        "title": "Escolher pela mensagem",
+        "points": [
+          "Comparar categorias: gráfico de colunas ou de barras",
+          "Tendência ao longo do tempo: gráfico de linhas",
+          "Parte de um todo com poucas partes: circular ou barra empilhada a 100%",
+          "Real face ao objetivo: colunas com uma linha de objetivo"
+        ],
+        "takeaway": "Decida primeiro a mensagem"
+      },
+      {
+        "title": "Regras de design",
+        "points": [
+          "Um título que indica a mensagem",
+          "Começar os eixos das barras em zero",
+          "Eliminar o 3D, o excesso de linhas de grelha e as cores a mais",
+          "Identificar os dados diretamente"
+        ],
+        "takeaway": "Cada marca deve transmitir dados"
+      },
+      {
+        "title": "Formatação condicional",
+        "points": [
+          "Barras de dados e escalas de cores para a dimensão",
+          "Conjuntos de ícones para o estado",
+          "Uma regra com fórmula, como =$F2<0, para as exceções"
+        ],
+        "takeaway": "Torne as exceções visíveis"
+      },
+      {
+        "title": "Sparklines",
+        "points": [
+          "Insert, depois Sparklines e depois Line",
+          "Uma pequena tendência por linha",
+          "Bom para 12 meses por produto"
+        ],
+        "takeaway": "A tendência num relance"
+      },
+      {
+        "title": "Estrutura do dashboard",
+        "points": [
+          "KPIs no topo, tendências ao meio, detalhe em baixo",
+          "Uma página, um público",
+          "As mesmas cores e escalas em todo o dashboard"
+        ],
+        "takeaway": "O mais importante no canto superior esquerdo"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Gráficos circulares com muitas fatias",
+          "Eixos de barras truncados",
+          "Vermelho e verde como único sinal",
+          "Demasiados gráficos numa página"
+        ],
+        "takeaway": "Menos gráficos, mensagem mais clara"
+      }
+    ]
+  ]
+}

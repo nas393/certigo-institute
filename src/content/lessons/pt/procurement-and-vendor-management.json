@@ -1,0 +1,430 @@
+{
+  "slug": "procurement-and-vendor-management",
+  "minutes": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    20
+  ],
+  "bodies": [
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- descrever as sete etapas principais do processo da requisição ao pagamento e o documento produzido em cada etapa;\n- redigir uma especificação de compra que um fornecedor não possa interpretar mal;\n- realizar uma conferência tripla entre uma ordem de compra, uma guia de receção de mercadorias e uma fatura;\n- explicar por que razão a segregação de funções e a regra \"sem PO, não há encomenda\" protegem a empresa.\n\n## Termos-chave\n\n::: terms\nDa requisição ao pagamento (procure-to-pay, P2P): o ciclo completo, desde a identificação de uma necessidade até ao pagamento ao fornecedor\nRequisição de compra (purchase requisition): um pedido interno para comprar algo, aprovado por um responsável orçamental\nOrdem de compra (purchase order, PO): o documento oficial que compromete a empresa a comprar bens ou serviços especificados nas condições acordadas\nGuia de receção de mercadorias (goods received note, GRN): o registo interno do que foi efetivamente recebido, em que quantidade e em que estado\nConferência tripla (three-way match): a verificação de que a PO, a GRN e a fatura do fornecedor coincidem antes do pagamento\nCompras à margem do processo (maverick spend): compras que contornam o processo de aprovisionamento acordado ou os fornecedores preferenciais\n:::\n\n## 1. As sete etapas da requisição ao pagamento\n\nO aprovisionamento é um processo controlado que garante que a empresa compra a coisa certa, ao fornecedor certo, ao custo total certo, e paga apenas aquilo que recebeu. A maioria das organizações segue sete etapas.\n\n::: diagram steps | O ciclo da requisição ao pagamento\nNecessidade: um departamento identifica um requisito e emite uma requisição\nEspecificação: a necessidade é descrita com precisão para que os fornecedores cotem na mesma base\nConsulta ao mercado: é selecionado um fornecedor por catálogo, cotações, RFQ ou concurso\nOrdem de compra: ficam fixados o artigo, a quantidade, o preço, a entrega e as condições de pagamento\nReceção: a entrega é verificada e é registada uma GRN\nConferência tripla: a PO, a GRN e a fatura são comparadas\nPagamento: a fatura é paga nas condições acordadas\n:::\n\nCada etapa tem um responsável e deixa um documento, pelo que qualquer pessoa consegue seguir um pagamento até à necessidade aprovada. Quando se salta uma etapa, por exemplo ao encomendar por telefone sem PO, a empresa perde o controlo do preço, da quantidade e do orçamento.\n\nDois princípios sustentam o ciclo: \"sem PO, não há encomenda nem pagamento\", e a segregação de funções, para que quem pede, aprova, recebe e paga não seja a mesma pessoa. Ambos reduzem os erros e a fraude.\n\n## 2. Redigir uma especificação clara\n\nMuitos problemas de fornecimento começam com uma especificação fraca. \"Sacos de plástico, de boa qualidade\" dá origem a dez propostas que não podem ser comparadas. Existem dois tipos principais:\n\n- Especificação funcional: descreve o que o artigo tem de fazer. Exemplo: \"os sacos devem aguentar 25 kg de arroz sem rasgar quando largados de 1 metro de altura.\"\n- Especificação técnica: descreve exatamente o que o artigo tem de ser. Exemplo: \"polipropileno tecido, 60 x 95 cm, 80 g/m2, impressão a duas cores, com forro interior.\"\n\nUma boa especificação indica o quê, quanto, quando e onde, como será verificado (critérios de aceitação) e que extras são necessários (rotulagem, documentos, garantia). Acorde-a com o utilizador antes da consulta ao mercado.\n\n::: quiz\n? A equipa de manutenção pede \"uma bomba capaz de deslocar 20 m3 de água por hora para um tanque a 15 m\". Que tipo de especificação é esta?\n- Especificação técnica || Uma especificação técnica indica exatamente o que o artigo tem de ser, como a marca, o modelo ou os materiais.\n* Especificação funcional || Correto. Descreve o desempenho exigido e deixa os fornecedores livres para propor uma solução.\n- Ordem de compra || Uma PO é o compromisso de compra, emitido após a consulta ao mercado, e não a descrição da necessidade.\n:::\n\n## 3. A ordem de compra e a receção\n\nA PO é o compromisso legal da empresa, por isso tem de estar completa: número da PO, fornecedor, código e descrição do artigo, quantidade e unidade, preço unitário e moeda, data e morada de entrega, a regra Incoterms® 2020 para importações (por exemplo, CIF Luanda), condições de pagamento e uma referência à especificação.\n\nNa receção, verifique a entrega face à PO, e não face à guia de remessa do fornecedor: conte, inspecione e verifique os lotes e as datas de validade. Escreva as faltas ou os danos na guia de remessa antes de assinar e registe na GRN apenas a quantidade aceite.\n\n## 4. A conferência tripla\n\nAntes do pagamento, as contas a pagar comparam os documentos linha a linha.\n\n::: slides\nSLIDE Passo 1: Ler a PO | Artigo e quantidade acordados; Preço unitário e condições acordados | O que acordámos comprar\nSLIDE Passo 2: Ler a GRN | Quantidade aceite; Unidades rejeitadas ou danificadas | O que recebemos efetivamente\nSLIDE Passo 3: Ler a fatura | Quantidade faturada; Preço unitário faturado | O que o fornecedor nos pede para pagar\nSLIDE Passo 4: Comparar e decidir | Pagar a menor entre a quantidade recebida e a faturada; Não pagar mais do que o preço da PO; Fora da tolerância = fatura retida | Pagar apenas o que foi encomendado e recebido\n:::\n\nMuitas empresas admitem uma pequena tolerância, como 2%, para arredondamentos.\n\nExemplo: uma PO é de 1.000 caixas a 4.500 Kz. A GRN mostra 960 caixas aceites. A fatura é de 1.000 caixas a 4.650 Kz = 4.650.000 Kz. O valor correto a pagar é 960 x 4.500 = 4.320.000 Kz. Pagar a fatura tal como foi recebida resultaria num pagamento em excesso de 330.000 Kz.\n\n::: quiz\n? Uma PO é de 500 unidades a 2 USD. A GRN mostra 500 unidades. A fatura é de 500 unidades a 2,30 USD. A tolerância é de 2%. O que devem fazer as contas a pagar?\n- Pagar a fatura, porque a quantidade coincide || O preço está 15% acima da PO, muito fora da tolerância de 2%.\n- Pagar 1.150 USD e pedir um crédito mais tarde || Pagar primeiro retira-lhe o poder negocial para corrigir o preço.\n* Reter a fatura e pedir ao comprador que resolva o preço || Correto. O preço está fora da tolerância, por isso o comprador tem de obter uma fatura corrigida ou uma nota de crédito.\n:::\n\n## Exemplo prático: um distribuidor alimentar em Luanda\n\nUm distribuidor alimentar em Luanda constatou que a despesa com consumíveis de armazém estava 25% acima do orçamento. A responsável de compras, a Rosa, descobriu que os supervisores telefonavam diretamente aos fornecedores, que os preços variavam de encomenda para encomenda e que várias faturas não tinham GRN.\n\nA Rosa redigiu especificações para os cinco artigos principais, obteve três cotações e emitiu ordens de compra abertas (blanket POs) com preços fixos por seis meses. Introduziu a regra \"sem PO, não há pagamento\", exigiu uma GRN para cada entrega e fixou uma tolerância de conferência de 2%. Seis faturas foram retidas no primeiro mês e os fornecedores emitiram notas de crédito. Em menos de um trimestre, a despesa voltou a estar dentro do orçamento.\n\n::: case | Encomenda urgente de filme no armazém\nNuma sexta-feira à tarde, o supervisor de armazém Manuel fica sem filme extensível. Telefona ao fornecedor habitual, que pode entregar 40 rolos amanhã a 9.800 Kz por rolo, enquanto o preço da PO aberta é de 8.500 Kz. Não foi emitida nenhuma PO.\n? O que deve o Manuel fazer?\n- Aceitar a entrega e emitir uma PO na próxima semana || Emitir a PO depois é uma compra à margem do processo e aceita um preço 15% acima do acordado.\n* Pedir ao comprador que emita um pedido de entrega (call-off) ao abrigo da PO aberta, a 8.500 Kz, antes da entrega || Correto. A PO aberta existe exatamente para isto. A encomenda continua controlada e ao preço acordado.\n- Pagar ao motorista em numerário para ganhar tempo || O pagamento em numerário viola a segregação de funções e não deixa rasto de auditoria.\n- Recusar todas as entregas até segunda-feira || Isto protege o controlo, mas para as operações quando existe uma opção conforme.\n:::\n\n## Ferramenta: lista de verificação do controlo da requisição ao pagamento\n\n- Requisição aprovada pelo responsável orçamental, com a rubrica orçamental\n- Especificação acordada com o utilizador, incluindo os critérios de aceitação\n- PO emitida antes da entrega, com preço, Incoterm, data de entrega e condições de pagamento\n- Entrega verificada face à PO, com as faltas anotadas antes de assinar\n- GRN registada apenas para a quantidade aceite\n- Conferência tripla concluída e dentro da tolerância\n- Quem pede, quem aprova, quem recebe e quem paga são pessoas diferentes\n\n## Erros comuns\n\n- Redigir especificações vagas e depois rejeitar entregas que, tecnicamente, as cumpriam.\n- Assinar guias de remessa sem contar nem inspecionar a mercadoria.\n- Pagar apenas com base na fatura, sem verificar a GRN.\n\n## Autoavaliação\n\n- Que três documentos são comparados numa conferência tripla? (Resposta: a ordem de compra, a guia de receção de mercadorias e a fatura do fornecedor.)\n- Qual é a diferença entre uma especificação funcional e uma especificação técnica? (Resposta: uma especificação funcional indica o que o artigo tem de fazer; uma especificação técnica indica exatamente o que tem de ser.)\n- Uma PO é de 200 unidades a 10 USD, a GRN mostra 180 unidades e a fatura é de 200 unidades a 10 USD. Quanto deve ser pago? (Resposta: 1.800 USD, pelas 180 unidades recebidas.)\n\n## Trabalho prático\n\nEscolha uma compra recente do seu departamento. Reúna a requisição, a PO, a GRN e a fatura e verifique cada etapa do ciclo. Registe qualquer documento em falta ou diferença na conferência e partilhe uma melhoria com a sua chefia esta semana.\n\n## Resumo\n\n- A requisição ao pagamento tem sete etapas, cada uma com um responsável e um documento, para que cada pagamento possa ser rastreado até uma necessidade aprovada.\n- Especificações claras e POs completas evitam a maioria dos litígios com fornecedores.\n- A conferência tripla e a segregação de funções impedem pagamentos em excesso, erros e fraude.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- realizar uma análise de despesa básica e ordenar as categorias por valor;\n- explicar as duas dimensões e os quatro quadrantes da matriz de Kraljic;\n- posicionar categorias de compra na matriz com critérios de pontuação simples;\n- escolher e justificar uma estratégia de aprovisionamento para cada quadrante.\n\n## Termos-chave\n\n::: terms\nCategoria (category): um grupo de bens ou serviços relacionados, comprados num mercado de fornecimento semelhante, como as embalagens ou o combustível\nAnálise de despesa (spend analysis): recolher, limpar e agrupar os dados de compras para ver o que se compra, a quem e por quanto\nImpacto no lucro (profit impact): o quanto uma categoria afeta o custo, a margem, a qualidade ou as receitas\nRisco de fornecimento (supply risk): o grau de dificuldade ou de risco na obtenção da categoria, por exemplo devido a poucos fornecedores ou a prazos de entrega longos\nEstratégia de categoria (category strategy): um plano sobre a forma como a empresa vai comprar uma categoria nos próximos um a três anos\n:::\n\n## 1. Comece por uma análise de despesa\n\nAntes de decidir como gerir as compras, precisa de saber para onde vai o dinheiro. Uma análise de despesa básica utiliza 12 meses de dados de compras do sistema de contabilidade ou do ERP e agrupa-os em categorias.\n\n::: slides\nSLIDE Passo 1: Extrair | Exportar 12 meses de faturas ou POs; Incluir fornecedor, descrição, montante e centro de custo | Obtenha primeiro todos os dados\nSLIDE Passo 2: Limpar | Fundir nomes de fornecedores duplicados; Converter todos os montantes para uma única moeda | Dados sujos escondem despesa\nSLIDE Passo 3: Classificar | Atribuir cada linha a uma categoria; Manter entre 15 e 30 categorias | Listas curtas são listas utilizáveis\nSLIDE Passo 4: Analisar | Ordenar as categorias por despesa; Contar os fornecedores por categoria | Encontre as poucas categorias que mais importam\n:::\n\nNormalmente, verá um padrão de Pareto: algumas categorias representam a maior parte da despesa. Numa engarrafadora de bebidas, o açúcar, as pré-formas, as tampas e o combustível podem representar 75% da despesa. Isto indica-lhe onde o esforço compensa mais, mas a despesa, por si só, não chega. Um artigo barato pode parar uma fábrica se não for possível encontrá-lo.\n\n## 2. A matriz de Kraljic\n\nPeter Kraljic apresentou a sua abordagem de carteira no artigo da Harvard Business Review \"Purchasing must become supply management\" (1983). Esta abordagem classifica as compras em duas dimensões: o impacto no lucro (o valor da categoria e o seu efeito no custo, na qualidade ou nas vendas) e o risco de fornecimento (número de fornecedores qualificados, substitutos, prazos de entrega, dependência das importações e estabilidade do mercado).\n\n::: diagram matrix | Matriz de Kraljic | Risco de fornecimento (baixo → alto) | Impacto no lucro (baixo → alto)\nAlavancagem: impacto alto, risco baixo – usar a concorrência\nEstratégicos: impacto alto, risco alto – construir parcerias\nNão críticos: impacto baixo, risco baixo – simplificar e automatizar\nEstrangulamento: impacto baixo, risco alto – garantir o fornecimento\n:::\n\n- Artigos não críticos, como o material de escritório: reduza o custo de transação com catálogos, acordos-quadro ou um único distribuidor. Não gaste o tempo dos compradores a negociar montantes pequenos.\n- Artigos de alavancagem, como o combustível ou as caixas de cartão normalizadas de muitos fornecedores: lance concursos, consolide volumes, negocie com firmeza e mude de fornecedor quando compensar.\n- Artigos de estrangulamento, como uma peça sobresselente para uma máquina de enchimento importada: mantenha stock de segurança, assine contratos mais longos, qualifique alternativas e, sempre que possível, altere a especificação para um artigo normalizado.\n- Artigos estratégicos, como uma matéria-prima essencial com poucos fornecedores a nível mundial: acorde contratos de longo prazo, partilhe previsões e trabalhe em conjunto sobre o custo e o risco.\n\n::: quiz\n? Um distribuidor compra grandes volumes de caixas de cartão canelado normalizadas a seis fornecedores locais. Que estratégia é a mais adequada?\n- Construir uma parceria de longo prazo com um único fornecedor || A parceria adequa-se aos artigos estratégicos. Aqui, o risco de fornecimento é baixo, porque existem muitos fornecedores.\n* Lançar concursos regularmente e consolidar volumes para obter melhores preços || Correto. Despesa elevada e risco baixo fazem deste um artigo de alavancagem, pelo que a concorrência cria valor.\n- Manter grandes stocks de segurança || O stock de segurança adequa-se aos artigos de estrangulamento, com risco de fornecimento elevado.\n:::\n\n## 3. Como pontuar e posicionar as categorias\n\nPara tornar a matriz objetiva, pontue cada categoria de 1 (baixo) a 5 (alto). Para o impacto no lucro, considere a despesa anual, o peso no custo do produto, o efeito na qualidade e o efeito nas vendas em caso de falta. Para o risco de fornecimento, considere o número de fornecedores qualificados, os substitutos, o prazo de entrega, a dependência das importações ou da moeda e a volatilidade. Calcule a média de cada eixo; acima de 3 conta como alto. Peça a um comprador, a um planeador e a um analista financeiro que pontuem de forma independente e depois discutam as diferenças.\n\nExemplo: o filme de embalagem obtém no impacto 4, 4, 3, 3 (média de 3,5) e no risco 2, 2, 3, 4, 3 (média de 2,8). Impacto alto, risco baixo: um artigo de alavancagem.\n\n## 4. Da matriz ao plano de categoria\n\nPara cada categoria importante, redija um plano de uma página: objetivos, situação atual, estratégia escolhida, ações com responsáveis e datas, e KPIs. As posições mudam: um artigo de alavancagem pode tornar-se um artigo de estrangulamento quando as licenças de importação se tornam mais restritivas ou quando uma crise cambial reduz a base de fornecedores. Reveja a matriz pelo menos uma vez por ano. Um objetivo comum é fazer passar os artigos de estrangulamento para não críticos, normalizando as especificações ou desenvolvendo fornecedores locais.\n\n::: quiz\n? Após novas restrições à importação, apenas um fornecedor ainda consegue entregar um adesivo de rótulos de baixo custo. O que aconteceu a este artigo?\n- Passou de estrangulamento para alavancagem || Alavancagem significa risco baixo. O risco aumentou, não diminuiu.\n- Manteve-se não crítico, porque o custo é baixo || Um custo baixo não o torna não crítico quando o risco de fornecimento é alto.\n* Passou de não crítico para estrangulamento || Correto. O impacto continua baixo, mas o risco de fornecimento é agora alto, pelo que a estratégia tem de mudar para garantir o fornecimento.\n:::\n\n## Exemplo prático: um empreiteiro de construção em Benguela\n\nUma empresa de construção em Benguela gasta cerca de 2,4 milhões de USD por ano. O gestor de compras, o Paulo, pontuou as principais categorias com o engenheiro de obra e o controller financeiro. O cimento e o varão de aço (impacto 4,5, risco 2,5) eram de alavancagem: concurso de seis em seis meses e consolidação de volumes. O material de escritório da obra era não crítico: um único acordo-quadro. As peças hidráulicas de uma escavadora importada eram de estrangulamento: manter em stock os vedantes e filtros críticos e qualificar uma segunda fonte. O betão pronto da única central ao alcance era estratégico: um acordo para toda a duração do projeto, com planos de betonagem partilhados.\n\nA equipa deixou de negociar o material de papelaria e concentrou-se no concurso do cimento, que trouxe melhores preços. Mais tarde, o stock de peças evitou uma paragem de duas semanas quando um vedante avariou.\n\n::: case | Aumento do preço do betão pronto em Benguela\nA única central de betão pronto dentro da distância de entrega do projeto do Paulo anuncia um aumento de preço de 8%. O projeto precisa de 6.000 m3 ao longo de 18 meses e não tem nenhuma alternativa realista.\n? O que deve o Paulo fazer?\n- Lançar um concurso para forçar a descida do preço || Com um único fornecedor, um concurso não cria concorrência real e pode prejudicar a relação.\n- Ameaçar mudar para outra central || O fornecedor sabe que não existe outra central ao alcance, por isso a ameaça não é credível.\n* Reunir com a central, analisar os fatores de custo e acordar um compromisso de volume mais longo com redução conjunta de custos || Correto. Trata-se de um artigo estratégico, pelo que a parceria e o planeamento partilhado funcionam melhor do que a pressão.\n- Aceitar o aumento sem discussão || Parceria não significa aceitação passiva. O Paulo deve, ainda assim, compreender e negociar o aumento.\n:::\n\n## Ferramenta: modelo de pontuação de categorias de Kraljic\n\n- Nome da categoria, despesa anual e número de fornecedores:\n- Pontuações de impacto de 1 a 5 (despesa, peso no custo, qualidade, efeito nas vendas) e média:\n- Pontuações de risco de 1 a 5 (fornecedores, substitutos, prazo de entrega, dependência das importações, volatilidade) e média:\n- Quadrante:\n- Estratégia e as três ações principais:\n- KPI e data de revisão:\n\n## Erros comuns\n\n- Usar apenas a despesa e ignorar artigos de baixo valor que podem parar as operações.\n- Lançar concurso todos os anos a um parceiro estratégico como se fosse um fornecedor de alavancagem.\n- Traçar a matriz uma única vez e nunca a atualizar quando os mercados mudam.\n\n## Autoavaliação\n\n- Quais são as duas dimensões da matriz de Kraljic? (Resposta: o impacto no lucro e o risco de fornecimento.)\n- Uma peça sobresselente é barata, mas só está disponível junto de um único fornecedor estrangeiro, com um prazo de entrega longo. Em que quadrante se encontra? (Resposta: estrangulamento.)\n- Que estratégia se adequa aos artigos de alavancagem? (Resposta: usar a concorrência, consolidar volumes e negociar o preço e as condições.)\n\n## Trabalho prático\n\nExporte 12 meses de compras do seu departamento. Agrupe-as em não mais de 15 categorias, pontue as oito principais quanto ao impacto e ao risco com o modelo e posicione-as na matriz. Escolha uma categoria e redija três ações adequadas ao seu quadrante.\n\n## Resumo\n\n- Uma análise de despesa mostra para onde vai o dinheiro e que categorias merecem atenção.\n- A matriz de Kraljic combina o impacto no lucro e o risco de fornecimento em quatro quadrantes: não críticos, alavancagem, estrangulamento e estratégicos.\n- Cada quadrante exige uma estratégia diferente, registada num plano de categoria e revista quando o mercado muda.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- escolher entre um RFI, um RFQ e um RFP para uma determinada compra;\n- pré-qualificar fornecedores com requisitos mínimos claros;\n- construir e aplicar um modelo de pontuação ponderada, incluindo uma fórmula de pontuação do preço;\n- documentar e comunicar uma decisão de adjudicação a um fornecedor.\n\n## Termos-chave\n\n::: terms\nRFI (pedido de informação, request for information): pede aos fornecedores que descrevam as suas capacidades e é usado para conhecer o mercado\nRFQ (pedido de cotação, request for quotation): pede preços para um produto ou serviço claramente especificado\nRFP (pedido de proposta, request for proposal): pede aos fornecedores que proponham uma solução, quando a abordagem, a qualidade e o serviço contam tanto como o preço\nPré-qualificação (pre-qualification): verificar se um fornecedor cumpre os requisitos mínimos antes de avaliar a sua proposta\nPontuação ponderada (weighted scoring): pontuar cada proposta face a critérios acordados, cada um com um peso percentual\n:::\n\n## 1. Escolher o pedido certo\n\nO tipo de pedido depende de quão bem conhece a necessidade e o mercado.\n\n- Use um RFI quando estiver a explorar. Um distribuidor que esteja a ponderar energia solar para o seu armazém pode perguntar às empresas que sistemas oferecem, sem comparar preços para já.\n- Use um RFQ quando a especificação for clara e os fornecedores concorrerem sobretudo no preço e na entrega, por exemplo 5.000 paletes de uma dimensão definida.\n- Use um RFP quando os fornecedores tiverem de propor como vão satisfazer uma necessidade, por exemplo um contrato de transporte para entregas em 12 províncias.\n\nCada pedido deve indicar o enquadramento, a especificação ou o âmbito, as quantidades, os requisitos de entrega, as condições comerciais (Incoterm, moeda, condições de pagamento), o formato da resposta, o prazo e os critérios de avaliação. Dizer aos fornecedores como vão ser avaliados gera propostas mais comparáveis.\n\n::: quiz\n? Uma empresa quer que um fornecedor conceba e opere um serviço de entregas em cadeia de frio, mas ainda não decidiu os veículos nem as rotas. Que pedido é o adequado?\n- RFQ || Um RFQ exige uma especificação clara. Aqui, a própria solução ainda está em aberto.\n* RFP || Correto. Os fornecedores têm de propor uma solução, e o método e a qualidade do serviço contam tanto como o preço.\n- Ordem de compra || Uma PO é emitida depois de o fornecedor ter sido selecionado.\n:::\n\n## 2. Pré-qualificação\n\nAntes de pontuar, verifique os requisitos eliminatórios: registo comercial e situação fiscal válidos; estabilidade financeira, como contas recentes ou referências bancárias; capacidade e referências de clientes semelhantes; certificados relevantes, por exemplo ISO 9001 para a gestão da qualidade ou ISO 22000 para a segurança alimentar; e aceitação do seu código de conduta de fornecedores, com uma declaração de conflito de interesses. Um fornecedor que não passe não é pontuado, por mais atrativo que seja o seu preço.\n\n## 3. Construir um modelo de pontuação ponderada\n\nA pontuação ponderada torna a decisão transparente e reduz o enviesamento pessoal.\n\n::: diagram steps | Método de pontuação ponderada\nEscolher os critérios: quatro a seis fatores relevantes, como preço, qualidade, prazo de entrega, condições de pagamento, serviço\nDefinir os pesos: atribuir a cada um uma percentagem, num total de 100%\nDefinir a escala: 1 = fraco, 3 = aceitável, 5 = excelente, descritos por escrito\nPontuar as propostas: dois ou três avaliadores pontuam de forma independente e depois chegam a acordo\nCalcular: multiplicar a pontuação pelo peso e somar os resultados\n:::\n\nPara um artigo de alavancagem, o preço pode pesar 50% ou mais. Para um artigo estratégico, a qualidade e a fiabilidade costumam pesar mais. O preço é pontuado com uma fórmula: pontuação do preço = (preço mais baixo ÷ preço da proposta) × pontuação máxima. A proposta mais baixa obtém a nota máxima e as restantes são reduzidas proporcionalmente.\n\nFixe e registe os critérios e os pesos antes de abrir as propostas. Alterar os pesos depois de ver os preços é a forma mais comum de as avaliações se tornarem injustas ou expostas a acusações de favorecimento.\n\n::: quiz\n? A proposta mais baixa é de 80.000 USD. Outra proposta é de 100.000 USD. Com uma pontuação de preço de 5 pontos, quanto obtém a segunda proposta?\n- 5,0 || Só a proposta mais baixa recebe a nota máxima.\n- 3,0 || Verifique a fórmula: 80.000 ÷ 100.000 = 0,8 e depois multiplique por 5.\n* 4,0 || Correto. 80.000 ÷ 100.000 × 5 = 4,0.\n:::\n\n## 4. Adjudicação, aprovação e feedback\n\nRedija um relatório de avaliação curto: o que foi comprado, quem foi convidado e quem respondeu, os resultados da pré-qualificação, a tabela de pontuação, a recomendação e os riscos. Submeta-o a aprovação de acordo com os limites de autoridade. Confirme a adjudicação com um contrato ou uma PO e depois dê um breve feedback aos fornecedores não selecionados, como \"o seu prazo de entrega era 30 dias mais longo do que o do vencedor\". Isto mantém o interesse dos bons fornecedores.\n\n::: slides\nSLIDE Passo 1: Redigir o relatório | Quem foi convidado e quem respondeu; Resultados da pré-qualificação; Tabela de pontuação e recomendação | Fundamentação da decisão\nSLIDE Passo 2: Obter a aprovação | Respeitar os limites de autoridade da empresa; Assinalar riscos e conflitos de interesses | Assina a pessoa certa\nSLIDE Passo 3: Confirmar a adjudicação | Emitir o contrato ou a PO; Reafirmar o preço, a entrega e os níveis de serviço | Ponha o acordo por escrito\nSLIDE Passo 4: Dar feedback aos concorrentes | Informar prontamente os fornecedores não selecionados; Indicar uma ou duas razões concretas | O feedback mantém os bons fornecedores envolvidos\n:::\n\n## Exemplo prático: concurso de transporte num distribuidor em Luanda\n\nUm distribuidor em Luanda precisa de uma transportadora para entregas semanais no Huambo e em Benguela. Lançou um RFP a cinco transportadoras; três passaram a pré-qualificação (uma não tinha seguro automóvel válido). Os pesos foram fixados primeiro: preço 40%, historial de pontualidade 25%, frota 20%, condições de pagamento 15%.\n\nPreços mensais: A 9.000.000 Kz, B 10.000.000 Kz, C 12.000.000 Kz. Pontuações de preço: A 5,0, B 4,5, C 3,75. Outras pontuações (pontualidade, frota, pagamento): A 2, 3, 4; B 5, 4, 3; C 4, 5, 5.\n\n- A: (5,0 x 0,40) + (2 x 0,25) + (3 x 0,20) + (4 x 0,15) = 3,70\n- B: (4,5 x 0,40) + (5 x 0,25) + (4 x 0,20) + (3 x 0,15) = 4,30\n- C: (3,75 x 0,40) + (4 x 0,25) + (5 x 0,20) + (5 x 0,15) = 4,25\n\nA transportadora B ganhou, embora não fosse a mais barata. As referências mostraram que a transportadora A falhava frequentemente as janelas de entrega, o que custaria mais em vendas perdidas do que a diferença de preço.\n\n::: case | Um pedido tardio para alterar os pesos\nDepois de as propostas serem abertas, a gestora de vendas, a Joana, pede ao técnico de compras Nuno que aumente o peso do preço de 40% para 70%, para que ganhe a transportadora mais barata, a A.\n? O que deve o Nuno fazer?\n- Alterar os pesos, porque as vendas são o cliente interno || Alterar os pesos depois de ver os preços torna a avaliação injusta e difícil de defender.\n* Manter os pesos acordados, explicar porquê e registar a preocupação da Joana no relatório de avaliação || Correto. Pesos fixados antecipadamente protegem a equidade. A preocupação dela pode ser registada para futuros concursos.\n- Cancelar o concurso e adjudicar diretamente à transportadora A || Isto ignora o processo acordado e as evidências sobre a fiabilidade.\n- Pedir à transportadora B que iguale o preço da transportadora A || Usar o preço de um concorrente para pressionar outro depois da abertura é injusto para os restantes concorrentes.\n:::\n\n## Ferramenta: lista de verificação de RFQ/RFP e pontuação\n\n- Tipo de pedido escolhido (RFI, RFQ ou RFP) e respetiva razão\n- Especificação ou âmbito acordado com o utilizador\n- Condições comerciais indicadas: Incoterm, moeda, condições de pagamento, validade da proposta\n- Requisitos eliminatórios de pré-qualificação enumerados\n- Critérios, pesos (total de 100%) e escala fixados antes da abertura das propostas\n- Pelo menos dois avaliadores independentes\n- Relatório de avaliação, aprovação e feedback a todos os concorrentes\n\n## Erros comuns\n\n- Alterar os critérios ou os pesos depois de ver as propostas.\n- Comparar propostas baseadas em especificações ou Incoterms diferentes.\n- Escolher apenas pelo preço quando a qualidade, o prazo de entrega ou o serviço afetam o custo total.\n- Não manter nenhum registo escrito de como a decisão foi tomada.\n\n## Autoavaliação\n\n- Que pedido usaria para comprar 1.000 caixas de uma dimensão totalmente definida? (Resposta: um RFQ.)\n- Com a fórmula preço mais baixo ÷ preço da proposta × 5, que pontuação obtém uma proposta de 125 USD se a proposta mais baixa for de 100 USD? (Resposta: 4,0.)\n- Porque é que os pesos têm de ser fixados antes de as propostas serem abertas? (Resposta: para que a avaliação seja justa e não possa ser ajustada para favorecer um determinado fornecedor.)\n\n## Trabalho prático\n\nEscolha uma compra que a sua equipa vá fazer nos próximos três meses. Decida se exige um RFI, um RFQ ou um RFP, enumere os requisitos de pré-qualificação e elabore quatro a seis critérios ponderados com uma escala de pontuação. Peça a um colega que reveja os pesos antes de enviar qualquer pedido.\n\n## Resumo\n\n- Use um RFI para conhecer o mercado, um RFQ para comparar preços com uma especificação clara e um RFP para comparar soluções.\n- Pré-qualifique primeiro os fornecedores e depois pontue as propostas com critérios e pesos fixados antecipadamente.\n- Registe a avaliação, obtenha a aprovação adequada e dê feedback a todos os concorrentes.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- explicar o custo total de propriedade e os seus três grupos de custos;\n- calcular o custo de importação por unidade (landed cost) de um produto importado;\n- explicar como a regra Incoterms® 2020 altera os custos incluídos no preço de um fornecedor;\n- comparar duas propostas de fornecedores com base no custo total, e não no preço unitário.\n\n## Termos-chave\n\n::: terms\nCusto total de propriedade (total cost of ownership, TCO): todos os custos de aquisição, utilização e eliminação de um produto ou serviço ao longo da sua vida útil\nCusto de importação na chegada (landed cost): o custo total de um produto depois de chegar ao armazém do comprador, incluindo preço, transporte, seguro, direitos, impostos e taxas\nIncoterms® 2020: regras da Câmara de Comércio Internacional que definem os custos e os riscos que cabem ao vendedor e ao comprador\nValor CIF (CIF value): custo da mercadoria mais o seguro e o frete até ao porto de destino indicado\nSobre-estadia (demurrage): um encargo por manter um contentor para além do tempo livre concedido pela companhia de navegação\n:::\n\n## 1. Custo total de propriedade\n\nOs compradores são muitas vezes avaliados pelo preço unitário, mas o preço é apenas uma parte do que a empresa paga.\n\n::: diagram pyramid | Custo total de propriedade: o que se vê e o que não se vê\nPreço de compra: a parte visível, que consta da cotação\nCustos de aquisição: frete, seguro, direitos, porto, desalfandegamento, transporte interno\nCustos de posse: armazenagem, financiamento do stock, inspeção, rejeições, manutenção, energia\nCustos de fim de vida: eliminação, reciclagem ou valor de revenda\n:::\n\nO TCO é sobretudo importante para equipamentos e importações. Um empilhador 10% mais barato, mas que consome mais energia e precisa de peças importadas com prazos de entrega longos, pode custar muito mais ao longo de cinco anos. Um fornecedor com um prazo de entrega de 90 dias obriga-o a manter mais stock de segurança, e a imobilizar mais dinheiro, do que um com um prazo de 30 dias. Para usar o TCO, enumere todos os elementos de custo de cada opção para o mesmo período e o mesmo volume e depois compare os totais.\n\n::: quiz\n? O empilhador A custa 20.000 USD e 3.000 USD por ano a funcionar. O empilhador B custa 18.000 USD e 4.000 USD por ano. Ao longo de cinco anos, qual tem o TCO mais baixo?\n- O empilhador B, porque o seu preço é mais baixo || Os custos de funcionamento mais altos de B somam 5.000 USD em cinco anos, mais do que a sua vantagem de 2.000 USD no preço.\n* O empilhador A, com 35.000 USD contra 38.000 USD || Correto. A: 20.000 + 5 x 3.000 = 35.000. B: 18.000 + 5 x 4.000 = 38.000.\n- Custam o mesmo ao longo de cinco anos || Some o preço e cinco anos de custos de funcionamento de cada um para ver a diferença.\n:::\n\n## 2. Incoterms® 2020 e o que o preço inclui\n\nAo comparar propostas de importação, verifique primeiro o Incoterm, porque é ele que determina os custos já incluídos no preço:\n\n- EXW (Ex Works): o comprador recolhe a mercadoria nas instalações do vendedor e paga quase tudo.\n- FOB (Free On Board, apenas transporte marítimo): o vendedor carrega a mercadoria no navio; o comprador paga o frete marítimo e o seguro.\n- CFR (Cost and Freight): o vendedor paga o frete até ao porto de destino; o comprador trata do seguro.\n- CIF (Cost, Insurance and Freight): o vendedor paga o frete e o seguro mínimo até ao porto de destino, mas o risco passa para o comprador quando a mercadoria é carregada na origem.\n- DAP (Delivered at Place): o vendedor entrega num local indicado; o comprador paga os direitos de importação.\n- DDP (Delivered Duty Paid): o vendedor entrega com os direitos e impostos de importação pagos.\n\n::: quiz\n? O fornecedor 1 cota 950 USD por tonelada FOB. O fornecedor 2 cota 1.000 USD por tonelada CIF Luanda. Qual é mais barato?\n- O fornecedor 1, porque 950 é menos do que 1.000 || O preço FOB exclui o frete marítimo e o seguro, por isso os preços ainda não são comparáveis.\n- O fornecedor 2, porque o CIF custa sempre menos || O CIF nem sempre é mais barato. Depende do frete e do seguro que pagaria por conta própria.\n* Não é possível saber até se acrescentar o frete e o seguro à proposta FOB || Correto. Converta as duas propostas para a mesma base antes de comparar.\n:::\n\n## 3. Construir um cálculo do custo de importação\n\n::: slides\nSLIDE Passo 1: Preço | Preço do fornecedor para todo o envio; Convertido para uma única moeda a uma taxa datada | Comece pelo valor da fatura\nSLIDE Passo 2: Valor CIF | Acrescentar o frete e o seguro, se não estiverem incluídos | A mesma base para todas as propostas\nSLIDE Passo 3: Direitos e impostos | O direito é uma percentagem do valor aduaneiro; Confirme a base e a taxa do seu código pautal com um despachante | Nunca copie taxas de processos antigos\nSLIDE Passo 4: Custos locais | Manuseamento e armazenagem no porto; Despachante e inspeção; Encargos bancários; Transporte interno | Pequenas taxas acumulam-se em mercadorias de baixo valor\nSLIDE Passo 5: Por unidade | Dividir o total pelas unidades vendáveis | O custo de importação por unidade determina o seu preço\n:::\n\nMuitos países, seguindo as regras de valor aduaneiro da OMC, baseiam o direito num valor CIF, mas confirme sempre com o seu despachante. Se a sua empresa puder recuperar o IVA na importação ou um imposto semelhante, trata-se de um custo de tesouraria e não de um custo final; pergunte às finanças como o tratar.\n\n## Exemplo prático: importar tomate enlatado para Luanda\n\nUm distribuidor alimentar em Luanda importa um contentor de 2.000 caixas a 10 USD por caixa FOB. Todas as percentagens são valores de exemplo, apenas para fins pedagógicos, e não taxas legais angolanas. As taxas reais dependem do código pautal e da legislação em vigor e têm de ser confirmadas com um despachante oficial.\n\n- Valor da mercadoria FOB: 20.000 USD\n- Frete marítimo (cotação de exemplo): 3.000 USD\n- Seguro (exemplo: 1% do FOB mais frete): 230 USD\n- Valor CIF: 23.230 USD\n- Direitos aduaneiros (exemplo: 10% do CIF): 2.323 USD\n- Outras taxas de importação (exemplo: 2% do CIF): 465 USD\n- Porto, despachante, encargos bancários e transporte interno (exemplos): 2.200 USD\n- Custo total de importação: 28.218 USD, ou seja, 14,11 USD por caixa\n\nO custo de importação é cerca de 41% superior ao preço FOB. Um segundo fornecedor propõe 10,50 USD CIF Luanda (valor CIF de 21.000 USD). Com as mesmas taxas e encargos de exemplo: 21.000 + 2.100 + 420 + 2.200 = 25.720 USD, ou seja, 12,86 USD por caixa. O preço unitário mais alto fica mais barato em 1,25 USD por caixa, e o seu prazo de entrega de 45 dias (contra 75 dias) também reduz o stock de segurança.\n\n::: case | Escolher um fornecedor de farinha no Lobito\nA compradora Teresa tem de importar farinha de trigo para o Lobito. O fornecedor A cota 380 USD por tonelada FOB, com um prazo de entrega de 70 dias. O fornecedor B cota 425 USD por tonelada CIF Lobito, com um prazo de entrega de 35 dias. O frete e o seguro acrescentariam cerca de 55 USD por tonelada ao fornecedor A.\n? O que deve a Teresa concluir?\n- Escolher A, porque o seu preço é 45 USD mais baixo || O preço de A exclui cerca de 55 USD de frete e seguro, por isso não é mais baixo numa base CIF.\n* Escolher B, porque o seu preço equivalente CIF é mais baixo e o prazo de entrega mais curto reduz a manutenção de stock || Correto. A passa a cerca de 435 USD CIF, contra 425 de B, e B precisa de menos stock de segurança.\n- Escolher qualquer um, porque os direitos serão iguais || Os direitos baseados no valor CIF também seriam mais altos para A.\n:::\n\n## Ferramenta: modelo de cálculo do custo de importação\n\n- Produto, código pautal e unidades vendáveis:\n- Preço do fornecedor, Incoterm e taxa de câmbio com data:\n- Frete e seguro (se não incluídos) e valor CIF:\n- Direitos aduaneiros (taxa confirmada pelo despachante):\n- Outros impostos e taxas de importação (recuperáveis ou não):\n- Porto, armazenagem, risco de sobre-estadia, despachante e inspeção:\n- Encargos bancários e transporte interno:\n- Custo total de importação e custo por unidade:\n\n## Erros comuns\n\n- Comparar diretamente uma proposta FOB com uma proposta CIF ou DDP.\n- Esquecer os custos de porto, de despachante e de transporte interno.\n- Usar uma taxa de câmbio antiga ou copiar taxas de direitos de um envio antigo.\n- Ignorar as rejeições e os atrasos, que aumentam o custo real por unidade vendável.\n\n## Autoavaliação\n\n- Quais são os três grupos de custos do custo total de propriedade? (Resposta: custos de aquisição, de posse e de fim de vida.)\n- Em CIF, quem paga o frete marítimo principal? (Resposta: o vendedor, até ao porto de destino indicado.)\n- Um envio tem um custo total de importação de 15.000 USD para 1.000 unidades vendáveis. Qual é o custo de importação por unidade? (Resposta: 15 USD.)\n\n## Trabalho prático\n\nEscolha uma importação recente ou uma compra de valor elevado. Com o modelo, reconstrua o seu custo de importação a partir da fatura do fornecedor, da fatura do frete, dos documentos aduaneiros e de outros encargos. Compare o custo de importação por unidade com o custo unitário usado na sua tabela de preços ou no orçamento e comunique a diferença à sua chefia.\n\n## Resumo\n\n- O custo total de propriedade olha para além do preço, para os custos de aquisição, de posse e de fim de vida.\n- O custo de importação acrescenta ao preço o frete, o seguro, os direitos, as taxas e o transporte interno, por unidade vendável.\n- Verifique sempre o Incoterm e compare as propostas pelo custo de importação, usando taxas confirmadas e não presumidas.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- explicar a BATNA, o ponto de reserva, o objetivo e a ZOPA;\n- calcular a zona de possível acordo numa negociação de preço simples;\n- preparar um plano de negociação de uma página para uma reunião com um fornecedor;\n- usar contrapartidas condicionais em vez de concessões unilaterais.\n\n## Termos-chave\n\n::: terms\nBATNA (best alternative to a negotiated agreement): a melhor alternativa a um acordo negociado, ou seja, o que fará se esta negociação falhar\nPonto de reserva (reservation point): o acordo menos favorável que está disposto a aceitar; para além dele, abandona a negociação\nObjetivo (target): o melhor resultado realista a que aspira\nZOPA (zona de possível acordo, zone of possible agreement): o intervalo entre os pontos de reserva das duas partes, onde é possível um acordo\nInteresses (interests): as necessidades subjacentes a uma posição negocial\nConcessão (concession): algo de que uma das partes abdica para se aproximar de um acordo\n:::\n\n## 1. BATNA: a sua fonte de poder\n\nO termo BATNA foi popularizado por Roger Fisher e William Ury no livro Getting to Yes (1981), no âmbito do Harvard Negotiation Project. A ideia é simples: o seu poder depende, em grande medida, da qualidade das suas alternativas. Se outro fornecedor qualificado puder entregar a um preço semelhante, pode dizer que não. Se não tiver nenhuma alternativa, o fornecedor sabe que terá de aceitar.\n\n::: slides\nSLIDE Passo 1: Enumerar as alternativas | Outro fornecedor; Uma especificação diferente; Importar diretamente; Adiar a compra | O que acontece se não chegarmos a acordo?\nSLIDE Passo 2: Avaliar cada uma | Custo de importação; Prazo de entrega; Risco | Atribua um número a cada opção\nSLIDE Passo 3: Escolher a sua BATNA | A melhor alternativa realista | Isto define o seu ponto de rutura\nSLIDE Passo 4: Melhorá-la | Obter uma segunda cotação por escrito antes da reunião; Estimar também a BATNA do fornecedor | Alternativas mais fortes significam uma posição mais forte\n:::\n\nUm fornecedor com capacidade disponível e poucos outros clientes tem uma BATNA fraca, o que reforça a sua posição.\n\n## 2. Ponto de reserva, objetivo e ZOPA\n\nA sua BATNA define o seu ponto de reserva. Se um segundo fornecedor oferecer 520 USD por tonelada com custo de importação incluído, há pouca razão para pagar mais de 520 USD, pelo que esse é o seu ponto de reserva. O seu objetivo é o melhor resultado realista com base nos preços de mercado, por exemplo 490 USD. A sua oferta inicial é mais baixa, mas tem de ser defensável com factos, por exemplo 470 USD. Nunca revele o seu ponto de reserva.\n\nO fornecedor tem o seu próprio ponto de reserva, o preço mais baixo que está disposto a aceitar. Não o saberá com exatidão, mas pode estimá-lo a partir de dados de mercado e do comportamento passado.\n\n::: diagram steps | Construir a ZOPA (perspetiva do comprador, USD por tonelada)\nOferta inicial do comprador 470: ambiciosa, mas sustentada por factos\nPonto de reserva do vendedor 480: o mínimo que o vendedor aceita\nObjetivo do comprador 490: o melhor resultado realista\nPonto de reserva do comprador 520: definido pela BATNA\nPreço inicial do vendedor 540: a primeira exigência do fornecedor\n:::\n\nA ZOPA é a sobreposição entre os dois pontos de reserva: aqui, de 480 a 520 USD. Qualquer preço dentro dela é melhor para ambas as partes do que não haver acordo. Se o mínimo do vendedor fosse 540 e o máximo do comprador 520, não haveria ZOPA no preço, e as partes teriam de alterar outras condições, como o volume ou as condições de pagamento, para a criar.\n\n::: quiz\n? Um comprador paga, no máximo, 12.000 Kz por unidade. O vendedor não aceita menos de 12.500 Kz. Qual é a ZOPA?\n- De 12.000 a 12.500 Kz || Este intervalo situa-se entre os limites, mas nenhuma das partes aceita um preço dentro dele.\n* Não existe ZOPA considerando apenas o preço || Correto. O mínimo do vendedor está acima do máximo do comprador, por isso é preciso alterar outras condições para haver acordo.\n- 12.250 Kz, o ponto médio || Dividir a diferença não cria acordo quando ambos os limites são ultrapassados.\n:::\n\n## 3. Posições, interesses e variáveis\n\nUma posição é o que alguém diz: \"Precisamos de um aumento de 6%.\" Um interesse é o porquê: talvez os custos do fornecedor tenham subido com a taxa de câmbio, ou o seu banco queira pagamentos mais rápidos. Fisher e Ury recomendam que se foque nos interesses e não nas posições. Faça perguntas abertas, como \"O que está a motivar o aumento?\", e depois enumere as variáveis negociáveis: preço e mecanismo de revisão, volume e duração do contrato, condições de pagamento, entrega e quantidade mínima de encomenda, embalagem, garantia e descontos de volume. As melhores trocas custam-lhe pouco, mas valem muito para o fornecedor.\n\n## 4. Trocar concessões\n\nRedija um plano de uma página e acorde os limites de autoridade com a sua chefia. Na reunião, troque em vez de ceder: \"Se conseguir manter o preço em 495 USD, então podemos comprometer-nos com um volume de 12 meses.\" Faça concessões cada vez menores à medida que se aproxima do seu limite, evite dividir a diferença cedo demais e confirme por escrito, no próprio dia, cada ponto acordado.\n\n::: quiz\n? Qual das afirmações é a melhor forma de fazer uma concessão?\n- \"Está bem, podemos aceitar condições de pagamento a 60 dias.\" || Isto cede valor sem obter nada em troca.\n* \"Se entregarem semanalmente em vez de mensalmente, então podemos aceitar condições de pagamento a 60 dias.\" || Correto. Uma oferta condicional troca uma variável por outra.\n- \"Vamos dividir a diferença e terminar.\" || Dividir cedo recompensa uma abertura extrema e deixa valor por aproveitar.\n:::\n\n## Exemplo prático: negociação do fornecimento de arroz em Luanda\n\nUm importador alimentar em Luanda compra cerca de 2.400 toneladas de arroz por ano. O fornecedor anuncia um aumento de 500 para 540 USD por tonelada CIF. O comprador, o Carlos, prepara-se: um segundo trader cota 525 USD, mas com um prazo de entrega de 60 dias, o que acrescenta cerca de 5 USD por tonelada em custo de stock adicional, pelo que a sua BATNA vale cerca de 530 USD. Ponto de reserva de 530, objetivo de 510, oferta inicial de 500, sustentada pelos preços dos mercados de exportação.\n\nNa reunião, as perguntas abertas revelam que o verdadeiro problema do fornecedor é a tesouraria, com condições de pagamento a 90 dias. Acordam 512 USD por tonelada, pagamento a 45 dias e um compromisso de volume de 12 meses, com revisão se o mercado variar mais de 5%. Face aos 540 USD, o Carlos poupa 28 USD por tonelada, cerca de 67.200 USD por ano. As finanças confirmam que pagar mais cedo custa menos do que a poupança.\n\n::: case | Aumento do preço das embalagens numa engarrafadora em Viana\nUma empresa de bebidas em Viana recebe do seu fornecedor de pré-formas um aumento de preço de 10%. A compradora Sílvia não tem um segundo fornecedor qualificado e o contrato renova-se dentro de três semanas.\n? O que deve a Sílvia fazer primeiro?\n- Aceitar o aumento para proteger o fornecimento || Aceitar sem preparação cede valor e ignora os interesses do fornecedor.\n* Obter uma cotação por escrito de um fornecedor alternativo e perguntar ao fornecedor atual o que está a motivar o aumento || Correto. Isto melhora a sua BATNA e revela os interesses antes de negociar.\n- Recusar qualquer aumento e ameaçar mudar de fornecedor || Uma ameaça sem uma alternativa real não é credível.\n- Propor dividir a diferença em 5% || Dividir antes de compreender os custos recompensa a exigência inicial.\n:::\n\n## Ferramenta: plano de negociação de uma página\n\n- Objetivo:\n- A nossa BATNA e como melhorá-la:\n- O nosso ponto de reserva, objetivo e oferta inicial:\n- BATNA, ponto de reserva e interesses prováveis do fornecedor:\n- ZOPA estimada:\n- Variáveis a trocar (valor para nós, valor para eles):\n- Limites de autoridade acordados com a minha chefia:\n\n## Erros comuns\n\n- Entrar numa negociação sem BATNA, ficando sem capacidade para dizer que não.\n- Revelar cedo o seu ponto de reserva ou o seu orçamento.\n- Negociar apenas o preço e ignorar as condições de pagamento, o volume e o serviço.\n- Terminar a reunião sem um resumo escrito.\n\n## Autoavaliação\n\n- O que significa BATNA? (Resposta: best alternative to a negotiated agreement, a melhor alternativa a um acordo negociado.)\n- O máximo de um comprador é 50 USD e o mínimo de um vendedor é 44 USD. Qual é a ZOPA? (Resposta: de 44 a 50 USD.)\n- Qual é a diferença entre uma posição e um interesse? (Resposta: uma posição é o que alguém diz querer; um interesse é a razão ou a necessidade subjacente.)\n\n## Trabalho prático\n\nEscolha uma negociação com um fornecedor que vá acontecer no próximo mês, como um aumento de preço ou a renovação de um contrato. Preencha o plano de uma página, incluindo a sua BATNA, o ponto de reserva, o objetivo e pelo menos quatro variáveis negociáveis. Reveja-o com a sua chefia antes da reunião.\n\n## Resumo\n\n- A sua BATNA é a sua fonte de poder: desenvolva-a e melhore-a antes de negociar.\n- Só é possível um acordo dentro da ZOPA, entre os dois pontos de reserva.\n- Foque-se nos interesses, troque várias variáveis com ofertas do tipo \"se… então…\" e confirme os acordos por escrito.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- escolher e calcular os principais indicadores de desempenho de fornecedores, incluindo o OTIF;\n- construir uma grelha de avaliação de fornecedores ponderada e usá-la numa reunião de revisão;\n- avaliar riscos de fornecimento com base na probabilidade e no impacto e escolher uma resposta, como o duplo fornecimento;\n- verificar se um contrato de fornecimento contém as principais cláusulas que protegem o comprador.\n\n## Termos-chave\n\n::: terms\nKPI (indicador-chave de desempenho, key performance indicator): um valor mensurável que mostra o desempenho de um fornecedor face a uma meta acordada\nOTIF (no prazo e completo, on time in full): a percentagem de encomendas entregues na data acordada e na quantidade total encomendada\nGrelha de avaliação de fornecedores (supplier scorecard): um relatório periódico que combina vários KPIs numa pontuação ponderada para cada fornecedor\nDuplo fornecimento (dual sourcing): comprar o mesmo artigo a dois fornecedores qualificados para reduzir a dependência de um só\nRegisto de riscos (risk register): uma lista dos riscos identificados, com a respetiva probabilidade, impacto, responsável e resposta\n:::\n\n## 1. Medir o desempenho dos fornecedores\n\nSelecionar um bom fornecedor é apenas o começo. Os KPIs de fornecedores mais úteis são:\n\n- OTIF = encomendas entregues no prazo e completas ÷ total de encomendas × 100. Uma encomenda só conta se a data e a quantidade estiverem ambas corretas.\n- Taxa de qualidade: unidades rejeitadas ÷ unidades recebidas × 100, ou reclamações de qualidade por mês.\n- Prazo de entrega: média de dias desde a PO até à receção, e a sua variabilidade, que determina o stock de segurança.\n- Exatidão das faturas: a percentagem de faturas que passam a conferência tripla à primeira.\n- Capacidade de resposta: a rapidez com que o fornecedor responde a pedidos e resolve problemas.\n\nAcorde antecipadamente as definições e as metas com o fornecedor. \"No prazo\" pode significar o dia acordado ou uma janela de um dia. Sem uma definição partilhada, discutirá os números em vez do desempenho.\n\nExemplo: um fornecedor de embalagens recebeu 40 POs no último trimestre. 34 chegaram no prazo, mas 4 dessas estavam incompletas. OTIF = (34 − 4) ÷ 40 × 100 = 75%.\n\n::: quiz\n? Um fornecedor entregou 50 encomendas. 46 foram entregues no prazo e 3 dessas encomendas entregues no prazo estavam incompletas. Qual é o OTIF?\n- 92% || Esta é apenas a taxa de entrega no prazo. Ignora as 3 encomendas incompletas.\n* 86% || Correto. (46 − 3) ÷ 50 × 100 = 86%.\n- 94% || Verifique o cálculo: apenas 43 encomendas foram entregues no prazo e completas.\n:::\n\n## 2. A grelha de avaliação de fornecedores ponderada\n\nUma grelha de avaliação combina quatro a seis KPIs numa única pontuação, para que os fornecedores possam ser comparados e acompanhados.\n\n::: slides\nSLIDE Passo 1: Escolher os KPIs | Adequar os KPIs à categoria; Entrega para os artigos de estrangulamento; Preço para os artigos de alavancagem | Meça o que importa para este fornecedor\nSLIDE Passo 2: Ponderá-los | Os pesos somam 100% | Mostre o que importa mais\nSLIDE Passo 3: Definir a escala | Exemplo: OTIF de 95% ou mais = 5, de 90 a 94% = 4, de 85 a 89% = 3, de 80 a 84% = 2, abaixo de 80% = 1 | Acorde a escala antecipadamente\nSLIDE Passo 4: Pontuar e classificar | 4,0 ou mais = preferencial; De 3,0 a 3,9 = aceitável; Abaixo de 3,0 = plano de melhoria | Um número, consequências claras\nSLIDE Passo 5: Rever em conjunto | Reunião trimestral; Ações corretivas com responsáveis e datas; Recompensar bons resultados com volume | Uma grelha de avaliação é uma ferramenta de diálogo\n:::\n\n## 3. Gestão do risco de fornecimento e duplo fornecimento\n\nA gestão do risco de fornecimento segue um ciclo repetitivo.\n\n::: diagram cycle | Ciclo de gestão do risco de fornecimento\nIdentificar: enumerar riscos como a falha de um fornecedor, o congestionamento portuário, a escassez de divisas, falhas de qualidade, a fonte única\nAvaliar: pontuar a probabilidade e o impacto de 1 a 5 e multiplicar, obtendo um valor de 1 a 25\nResponder: evitar, reduzir, transferir ou aceitar cada risco\nMonitorizar: rever o registo de riscos pelo menos trimestralmente\n:::\n\nAs quatro respostas: evitar (mudar a especificação ou o fornecedor), reduzir (duplo fornecimento, stock de segurança, auditorias), transferir (seguros, cláusulas contratuais, escolha do Incoterm) ou aceitar (riscos baixos, com monitorização).\n\nO duplo fornecimento, por exemplo 70% para o fornecedor principal e 30% para um segundo, mantém ambos qualificados e garante uma alternativa disponível. Tem um custo: volumes mais pequenos podem significar preços ligeiramente mais altos e mais tempo de gestão. Use-o quando uma rutura de stock for dispendiosa, como nos artigos estratégicos e de estrangulamento.\n\n::: quiz\n? Uma empresa contrata um seguro contra incêndio para o stock do seu armazém. Que resposta ao risco é esta?\n- Evitar || Evitar significa eliminar o risco, por exemplo mudando de fornecedor ou de especificação.\n- Reduzir || Reduzir diminui a probabilidade ou o impacto, por exemplo com aspersores ou stock de segurança.\n* Transferir || Correto. O seguro transfere o impacto financeiro para outra parte.\n:::\n\n## 4. Noções básicas de contratos\n\nOs fornecedores importantes devem ter um acordo-quadro ou um contrato de fornecimento que abranja: partes, âmbito e especificação; preço, moeda, condições de pagamento e revisão de preços; Incoterm, prazo de entrega e documentos de entrega; metas de desempenho, como o OTIF, e consequências do incumprimento; qualidade, inspeção, garantia e mercadoria rejeitada; duração, renovação e rescisão; confidencialidade, força maior, lei aplicável e resolução de litígios. Não se limite a assinar as condições gerais de um fornecedor. Peça ao seu departamento jurídico ou a um advogado qualificado que reveja os contratos importantes.\n\n## Exemplo prático: grelha de avaliação de fornecedores de rótulos em Luanda\n\nUma empresa de bebidas em Luanda compra rótulos a dois fornecedores, com os pesos OTIF 40%, qualidade 30%, prazo de entrega 15%, exatidão das faturas 15%.\n\n- Fornecedor X: pontuações 4, 5, 4, 3 = 1,6 + 1,5 + 0,6 + 0,45 = 4,15 (preferencial)\n- Fornecedor Y: pontuações 1, 3, 3, 4 = 0,4 + 0,9 + 0,45 + 0,6 = 2,35 (plano de melhoria)\n\nO fornecedor Y explicou que os atrasos resultavam da importação do papel para rótulos. Aceitou manter quatro semanas de matéria-prima localmente, com revisões mensais do OTIF durante três meses. O volume passou de 50/50 para 70/30 a favor de X, mas os rótulos são um artigo de estrangulamento, por isso os dois fornecedores mantiveram-se qualificados.\n\n::: case | Fornecedor único de tampas para garrafas\nUma engarrafadora em Luanda compra todas as suas tampas a um único importador. O planeador Edson nota que o OTIF caiu de 95% para 81% em dois trimestres e que uma rutura de stock pararia a linha de enchimento em cinco dias.\n? O que deve o Edson recomendar em primeiro lugar?\n- Rescindir o contrato de imediato || Sem uma alternativa qualificada, a rescisão provoca a rutura de stock que pretende evitar.\n- Esperar pela próxima revisão anual || O risco é alto e está a aumentar, por isso esperar não é aceitável.\n* Realizar uma reunião de revisão da grelha de avaliação com o fornecedor e começar a qualificar uma segunda fonte || Correto. Isto trata o desempenho atual e reduz o risco de fonte única.\n- Duplicar as quantidades encomendadas e não dizer nada || O stock adicional ajuda por pouco tempo, mas a causa de fundo e a dependência mantêm-se.\n:::\n\n## Ferramenta: lista de verificação da revisão de fornecedores\n\n- KPIs definidos e acordados com o fornecedor\n- Pesos com um total de 100% e escala de pontuação registada por escrito\n- Grelha de avaliação calculada mensal ou trimestralmente e partilhada\n- Plano de ações corretivas com responsáveis e datas\n- Registo de riscos atualizado: probabilidade, impacto, responsável, resposta\n- Segunda fonte qualificada para os artigos estratégicos e de estrangulamento\n- Contrato revisto: preço, entrega, qualidade, penalizações, rescisão\n\n## Erros comuns\n\n- Acompanhar demasiados KPIs, de modo que ninguém atua sobre nenhum deles.\n- Calcular grelhas de avaliação, mas nunca as partilhar com os fornecedores.\n- Cair na fonte única por hábito e não por decisão.\n- Assinar as condições gerais de um fornecedor sem as rever.\n\n## Autoavaliação\n\n- Como se calcula o OTIF? (Resposta: encomendas entregues no prazo e completas a dividir pelo total de encomendas, multiplicado por 100.)\n- Um risco tem probabilidade 4 e impacto 5. Qual é a sua pontuação de risco numa escala de 1 a 25? (Resposta: 20.)\n- Indique duas formas de reduzir o risco de depender de um único fornecedor. (Resposta: por exemplo, qualificar um segundo fornecedor e manter stock de segurança.)\n\n## Trabalho prático\n\nEscolha os seus três fornecedores mais importantes. Calcule o OTIF de cada um no último trimestre a partir dos dados das POs e das GRNs, construa uma grelha de avaliação simples com quatro KPIs e identifique os dois principais riscos de fornecimento de cada um. Apresente os resultados e uma ação corretiva à sua chefia esta semana.\n\n## Resumo\n\n- Meça os fornecedores com alguns KPIs acordados, sobretudo o OTIF, a qualidade e o prazo de entrega.\n- Use uma grelha de avaliação ponderada e revisões regulares para impulsionar a melhoria.\n- Gira o risco com um registo de riscos, com duplo fornecimento onde for importante e com contratos que abranjam as cláusulas essenciais."
+  ],
+  "slides": [
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Descrever as sete etapas do processo da requisição ao pagamento",
+          "Redigir uma especificação de compra clara",
+          "Realizar uma conferência tripla antes do pagamento",
+          "Detetar e prevenir compras à margem do processo"
+        ],
+        "takeaway": "Quatro competências para compras controladas e auditáveis"
+      },
+      {
+        "title": "O ciclo da requisição ao pagamento",
+        "points": [
+          "Necessidade → Especificação → Consulta ao mercado → Ordem de compra → Receção → Conferência tripla → Pagamento",
+          "Cada etapa tem um responsável e um documento",
+          "Saltar uma etapa gera risco"
+        ],
+        "takeaway": "Cada pagamento deve poder ser rastreado até uma necessidade aprovada"
+      },
+      {
+        "title": "Necessidade e especificação",
+        "points": [
+          "A requisição de compra indica o quê, quanto, quando e a rubrica orçamental",
+          "Especificação funcional: o que tem de fazer",
+          "Especificação técnica: exatamente o que tem de ser"
+        ],
+        "takeaway": "Especificações pouco claras provocam entregas erradas e litígios"
+      },
+      {
+        "title": "Consulta ao mercado e ordem de compra",
+        "points": [
+          "Escolha o método em função do valor e do risco: catálogo, cotações, RFQ ou concurso",
+          "A PO é o compromisso legal de compra",
+          "A PO indica artigo, quantidade, preço, Incoterm, data de entrega e condições de pagamento"
+        ],
+        "takeaway": "Sem PO, não há encomenda"
+      },
+      {
+        "title": "Receção",
+        "points": [
+          "Verificar quantidade, estado, lote e validade face à PO",
+          "Registar uma guia de receção de mercadorias (GRN)",
+          "Anotar faltas e danos na guia de remessa antes de assinar"
+        ],
+        "takeaway": "Assine apenas pelo que recebeu efetivamente"
+      },
+      {
+        "title": "Conferência tripla",
+        "points": [
+          "Comparar a PO, a GRN e a fatura do fornecedor linha a linha",
+          "Preço, quantidade e condições têm de coincidir dentro da tolerância",
+          "Divergência = fatura retida até ser resolvida"
+        ],
+        "takeaway": "Pague apenas o que foi encomendado, recebido e faturado"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Encomendar antes de existir uma PO",
+          "Especificações vagas",
+          "Assinar guias de remessa sem contar",
+          "Pagar apenas com base na fatura"
+        ],
+        "takeaway": "Separe funções: quem encomenda, quem recebe, quem paga"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Realizar uma análise de despesa básica",
+          "Posicionar categorias de compra na matriz de Kraljic",
+          "Escolher uma estratégia para cada quadrante",
+          "Transformar o resultado num plano de categoria simples"
+        ],
+        "takeaway": "Concentre o seu esforço onde estão o risco e o valor"
+      },
+      {
+        "title": "Primeiro, a análise de despesa",
+        "points": [
+          "Agrupar 12 meses de despesa por categoria",
+          "Ordenar por valor (Pareto: poucas categorias concentram a maior parte da despesa)",
+          "Registar o número de fornecedores e o risco de fornecimento de cada uma"
+        ],
+        "takeaway": "Não é possível definir uma estratégia para despesa que não se vê"
+      },
+      {
+        "title": "A matriz de Kraljic",
+        "points": [
+          "Kraljic (1983), Harvard Business Review",
+          "Eixo 1: impacto no lucro (despesa, efeito na margem ou na qualidade)",
+          "Eixo 2: risco de fornecimento (poucos fornecedores, escassez, prazos de entrega longos)"
+        ],
+        "takeaway": "Quatro quadrantes, quatro estratégias diferentes"
+      },
+      {
+        "title": "Quatro quadrantes",
+        "points": [
+          "Não críticos: impacto baixo, risco baixo → simplificar",
+          "Alavancagem: impacto alto, risco baixo → pôr em concorrência",
+          "Estrangulamento: impacto baixo, risco alto → garantir o fornecimento",
+          "Estratégicos: impacto alto, risco alto → estabelecer parcerias"
+        ],
+        "takeaway": "Artigos diferentes exigem tratamentos diferentes"
+      },
+      {
+        "title": "Pontuar as categorias",
+        "points": [
+          "Pontuar o impacto e o risco de 1 a 5 com critérios definidos",
+          "Recorrer a vários avaliadores para reduzir o enviesamento",
+          "Posicionar e discutir os casos limite"
+        ],
+        "takeaway": "Acorde os critérios antes de pontuar"
+      },
+      {
+        "title": "Da matriz ao plano de categoria",
+        "points": [
+          "Objetivos, situação atual, estratégia, ações, KPIs",
+          "Rever uma vez por ano ou quando o mercado muda",
+          "Sempre que possível, levar os artigos de estrangulamento para não críticos"
+        ],
+        "takeaway": "Uma matriz só é útil se conduzir à ação"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Usar apenas a despesa",
+          "Tratar todos os fornecedores da mesma forma",
+          "Pressionar os fornecedores estratégicos como se fossem de alavancagem",
+          "Nunca voltar a rever a matriz"
+        ],
+        "takeaway": "Volte a traçar a matriz quando os mercados mudam"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Escolher entre RFI, RFQ e RFP",
+          "Construir critérios de avaliação ponderados",
+          "Pontuar e comparar propostas de fornecedores de forma justa",
+          "Documentar a decisão de adjudicação"
+        ],
+        "takeaway": "Uma escolha de fornecedor justa, transparente e defensável"
+      },
+      {
+        "title": "RFI, RFQ ou RFP?",
+        "points": [
+          "RFI: conhecer o que o mercado oferece",
+          "RFQ: preço para um artigo claramente especificado",
+          "RFP: propostas de solução quando a abordagem e a qualidade contam"
+        ],
+        "takeaway": "Adeque o documento ao seu conhecimento da necessidade"
+      },
+      {
+        "title": "Pré-qualificação de fornecedores",
+        "points": [
+          "Registo legal e situação fiscal",
+          "Estabilidade financeira",
+          "Capacidade e referências",
+          "Certificados de qualidade e de segurança alimentar, quando relevantes"
+        ],
+        "takeaway": "Só os fornecedores qualificados passam à fase de pontuação"
+      },
+      {
+        "title": "Pontuação ponderada",
+        "points": [
+          "Definir critérios e pesos antes de abrir as propostas",
+          "Os pesos somam 100%",
+          "Pontuar cada critério de 1 a 5",
+          "Pontuação ponderada = pontuação × peso"
+        ],
+        "takeaway": "Decida o que importa antes de ver as propostas"
+      },
+      {
+        "title": "Pontuar o preço de forma justa",
+        "points": [
+          "O preço mais baixo obtém a nota máxima",
+          "Restantes: preço mais baixo ÷ preço da proposta × pontuação máxima",
+          "Mantém o preço comparável com os outros critérios"
+        ],
+        "takeaway": "Uma fórmula evita discussões"
+      },
+      {
+        "title": "Adjudicação e feedback",
+        "points": [
+          "Redigir um relatório de avaliação",
+          "Obter a aprovação ao nível de autoridade adequado",
+          "Informar vencedores e não selecionados, com feedback"
+        ],
+        "takeaway": "A transparência gera a confiança dos fornecedores"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Alterar os pesos depois de ver as propostas",
+          "Comparar propostas com especificações diferentes",
+          "O preço como único critério",
+          "Nenhum registo escrito"
+        ],
+        "takeaway": "As mesmas perguntas, as mesmas regras, os mesmos registos"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Explicar o custo total de propriedade",
+          "Construir um cálculo do custo de importação de um produto importado",
+          "Comparar fornecedores pelo custo total, e não pelo preço unitário",
+          "Identificar custos ocultos antes de comprar"
+        ],
+        "takeaway": "O preço mais barato nem sempre é o custo mais baixo"
+      },
+      {
+        "title": "Custo total de propriedade",
+        "points": [
+          "Custos de aquisição: preço, frete, direitos, taxas",
+          "Custos de posse: armazenagem, financiamento, falhas de qualidade, manutenção",
+          "Custos de fim de vida: eliminação ou revenda"
+        ],
+        "takeaway": "Olhe para toda a vida útil da compra"
+      },
+      {
+        "title": "Custo de importação (landed cost)",
+        "points": [
+          "Custo da mercadoria entregue no seu armazém",
+          "Preço + frete + seguro + direitos e impostos + porto e despachante + transporte interno",
+          "Dividir pelas unidades para obter o custo por unidade"
+        ],
+        "takeaway": "Conheça o seu custo real antes de definir um preço de venda"
+      },
+      {
+        "title": "Incoterms® 2020 e custo",
+        "points": [
+          "EXW e FOB: o comprador paga o frete principal e o seguro",
+          "CIF e CFR: o vendedor paga o frete principal até ao porto de destino",
+          "DAP e DDP: o vendedor entrega mais longe"
+        ],
+        "takeaway": "O Incoterm determina os custos incluídos no preço"
+      },
+      {
+        "title": "Exemplo de custo de importação",
+        "points": [
+          "FOB 20.000 USD + frete 3.000 + seguro 230 = CIF 23.230",
+          "Acrescentam-se direitos, taxas, porto, despachante e transporte de exemplo",
+          "Valores apenas de exemplo, não são taxas legais"
+        ],
+        "takeaway": "Confirme sempre as taxas reais com o seu despachante"
+      },
+      {
+        "title": "Custos ocultos",
+        "points": [
+          "Variação cambial e encargos bancários",
+          "Sobre-estadia e armazenagem no porto",
+          "Rejeições, envios incompletos e reclamações",
+          "Custo do capital imobilizado em stock"
+        ],
+        "takeaway": "Um fornecedor barato com um prazo de entrega longo pode custar mais"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Comparar propostas FOB com propostas CIF",
+          "Esquecer os custos de porto e de despachante",
+          "Usar taxas de câmbio antigas",
+          "Ignorar os custos de qualidade e de atrasos"
+        ],
+        "takeaway": "Compare o que é comparável, pelo custo de importação por unidade"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Definir BATNA, ponto de reserva e ZOPA",
+          "Calcular uma zona de possível acordo",
+          "Preparar um plano de negociação de uma página",
+          "Usar contrapartidas em vez de concessões unilaterais"
+        ],
+        "takeaway": "A preparação decide a maioria das negociações"
+      },
+      {
+        "title": "BATNA",
+        "points": [
+          "Melhor alternativa a um acordo negociado",
+          "Fisher e Ury, Getting to Yes (1981)",
+          "O seu poder de abandonar a negociação vem das suas alternativas"
+        ],
+        "takeaway": "Melhore a sua BATNA antes de negociar"
+      },
+      {
+        "title": "Ponto de reserva e objetivo",
+        "points": [
+          "Ponto de reserva: o pior acordo que aceita",
+          "Objetivo: o melhor resultado realista",
+          "Oferta inicial: ambiciosa, mas defensável"
+        ],
+        "takeaway": "Nunca revele o seu ponto de reserva"
+      },
+      {
+        "title": "ZOPA",
+        "points": [
+          "Zona de possível acordo",
+          "Só existe quando o máximo do comprador ≥ mínimo do vendedor",
+          "Exemplo: máximo do comprador 520 USD, mínimo do vendedor 480 USD → ZOPA 480–520"
+        ],
+        "takeaway": "Sem ZOPA = sem acordo, ou altere as condições"
+      },
+      {
+        "title": "Interesses e variáveis",
+        "points": [
+          "Posições: o que cada parte diz querer",
+          "Interesses: porque o querem",
+          "Variáveis: preço, volume, condições de pagamento, entrega, duração do contrato"
+        ],
+        "takeaway": "Mais variáveis = mais formas de chegar a acordo"
+      },
+      {
+        "title": "Trocar concessões",
+        "points": [
+          "Use \"Se vocês…, então nós…\"",
+          "Nunca ceda sem obter algo em troca",
+          "Faça concessões cada vez menores"
+        ],
+        "takeaway": "Troque, não ofereça"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Negociar sem alternativa",
+          "Focar-se apenas no preço",
+          "Dividir a diferença cedo demais",
+          "Nenhum resumo escrito"
+        ],
+        "takeaway": "Prepare, troque, confirme por escrito"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Escolher e calcular KPIs de fornecedores",
+          "Construir uma grelha de avaliação de fornecedores ponderada",
+          "Identificar e reduzir riscos de fornecimento",
+          "Verificar as cláusulas essenciais de um contrato de fornecimento"
+        ],
+        "takeaway": "Medir, rever, proteger"
+      },
+      {
+        "title": "KPIs de fornecedores",
+        "points": [
+          "OTIF: encomendas entregues no prazo e completas ÷ total de encomendas",
+          "Qualidade: taxa de defeitos ou de rejeição",
+          "Prazo de entrega e a sua variabilidade",
+          "Capacidade de resposta e exatidão das faturas"
+        ],
+        "takeaway": "Meça apenas aquilo sobre o qual vai agir"
+      },
+      {
+        "title": "A grelha de avaliação de fornecedores",
+        "points": [
+          "Quatro a seis KPIs com pesos",
+          "Pontuar mensal ou trimestralmente",
+          "Partilhar os resultados com o fornecedor",
+          "Acordar planos de ações corretivas"
+        ],
+        "takeaway": "Uma grelha de avaliação é uma ferramenta de diálogo"
+      },
+      {
+        "title": "Gestão do risco de fornecimento",
+        "points": [
+          "Identificar: enumerar o que pode correr mal",
+          "Avaliar: probabilidade × impacto",
+          "Responder: evitar, reduzir, transferir ou aceitar"
+        ],
+        "takeaway": "Concentre-se nos riscos de probabilidade e impacto elevados"
+      },
+      {
+        "title": "Duplo fornecimento e outras respostas",
+        "points": [
+          "Segundo fornecedor qualificado para os artigos críticos",
+          "Stock de segurança para prazos de entrega longos",
+          "Alternativas locais para os artigos dependentes de importação"
+        ],
+        "takeaway": "A fonte única é um risco que deve escolher, e não um hábito em que se cai"
+      },
+      {
+        "title": "Noções básicas de contratos",
+        "points": [
+          "Partes, âmbito e especificação",
+          "Preço, pagamento e revisão de preços",
+          "Entrega, Incoterm e penalizações",
+          "Qualidade, garantia, rescisão e litígios"
+        ],
+        "takeaway": "O que não está escrito é difícil de fazer cumprir"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Demasiados KPIs",
+          "Grelhas de avaliação nunca partilhadas com os fornecedores",
+          "Fonte única por hábito",
+          "Assinar as condições gerais do fornecedor sem as ler"
+        ],
+        "takeaway": "Reveja os fornecedores regularmente, e não só quando algo corre mal"
+      }
+    ]
+  ]
+}

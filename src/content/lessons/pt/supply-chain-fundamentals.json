@@ -1,0 +1,437 @@
+{
+  "slug": "supply-chain-fundamentals",
+  "minutes": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    20
+  ],
+  "bodies": [
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- explicar os três fluxos que percorrem todas as cadeias de abastecimento;\n- mapear a cadeia de abastecimento de um importador-distribuidor com as áreas de processo do SCOR;\n- reconhecer o efeito chicote (bullwhip) e indicar as suas quatro causas principais;\n- descrever o equilíbrio entre nível de serviço, custo e inventário.\n\n## Termos-chave\n\n::: terms\nCadeia de abastecimento: a rede de organizações, atividades e recursos que leva um produto desde a matéria-prima até ao cliente final\nGestão da cadeia de abastecimento: planear e coordenar essa rede para que o produto certo chegue ao local certo, no momento certo e ao custo certo\nPrazo de entrega (lead time): o tempo entre a colocação de uma encomenda e a disponibilidade da mercadoria para utilização ou venda\nA montante e a jusante: a montante significa em direção aos fornecedores; a jusante significa em direção aos clientes\nPonto de stock: um local da cadeia onde se mantém inventário, como um armazém portuário, um armazém central ou um depósito regional\n:::\n\n## 1. Três fluxos, não um\n\nMuitas pessoas pensam que a cadeia de abastecimento são camiões e armazéns. Esse é apenas um de três fluxos, e os problemas começam normalmente nos outros dois.\n\n- Fluxo de produto: a mercadoria desloca-se a jusante, do produtor, passando pelo porto, pelo armazém do importador, pelos depósitos e pelos grossistas, até à prateleira da loja.\n- Fluxo de informação: encomendas, previsões, níveis de stock e documentos de embarque. Circula nos dois sentidos. Uma promoção planeada por um supermercado deve chegar ao comprador semanas antes de a encomenda chegar.\n- Fluxo financeiro: os clientes pagam aos distribuidores, os distribuidores pagam aos importadores ou fornecedores. Num negócio de importação, o dinheiro sai muitas vezes meses antes de regressar.\n\nPerante qualquer problema, pergunte: \"Que fluxo falhou primeiro?\" Uma rutura de stock de óleo alimentar pode parecer um problema de transporte, mas a causa de raiz é muitas vezes informação atrasada ou dinheiro bloqueado.\n\n## 2. O modelo SCOR: uma linguagem comum\n\nO modelo Supply Chain Operations Reference (SCOR) foi desenvolvido pelo Supply Chain Council e é atualmente mantido pela ASCM (Association for Supply Chain Management). A sua versão clássica agrupa o trabalho da cadeia de abastecimento em seis áreas de processo. As versões recentes alteram o nome de algumas e alargam-nas, mas os nomes clássicos continuam a ser muito utilizados.\n\n::: diagram steps | As áreas de processo clássicas do SCOR\nPlanear (Plan): equilibrar a procura e a oferta, definir objetivos de stock, decidir o que comprar e quando\nAprovisionar (Source): selecionar fornecedores, emitir encomendas de compra, receber e pagar\nProduzir (Make): transformar o produto, o que, para um distribuidor, significa reembalar, rotular ou montar embalagens promocionais\nEntregar (Deliver): gerir as encomendas dos clientes, a armazenagem e o transporte até ao cliente\nDevolver (Return): tratar a mercadoria danificada, fora de prazo ou errada que é devolvida, e as devoluções aos fornecedores\nSuportar (Enable): processos de suporte, como dados, contratos, conformidade, medição do desempenho e gestão do risco\n:::\n\nComo mapear a sua própria cadeia com o SCOR, passo a passo:\n\n::: slides\nSLIDE Passo 1: Escolher uma família de produtos | Escolha uma família, por exemplo o açúcar importado | Comece por algo restrito\nSLIDE Passo 2: Desenhar todas as etapas | Porto de origem e transporte marítimo; Porto de Luanda ou do Lobito e desalfandegamento; Armazém central, depósito regional, cliente | Do fornecedor à prateleira\nSLIDE Passo 3: Identificar cada etapa | Processo SCOR em cada etapa; Prazo típico; Stock mantido nesse ponto e quem é o seu proprietário | Uma linha por etapa\nSLIDE Passo 4: Acrescentar a informação e o dinheiro | Encomenda de compra, documentos de embarque, guia de remessa; Momentos e condições de pagamento | Três fluxos num só mapa\nSLIDE Passo 5: Somar os prazos | O total mostra com quanta antecedência tem de planear; Assinale a etapa com maior variação | O seu horizonte de planeamento\n:::\n\n::: quiz\n? Um distribuidor monta embalagens promocionais de óleo alimentar com um saco de 1 kg de arroz oferecido. Que processo SCOR é este?\n- Aprovisionar (Source) || Aprovisionar abrange as compras aos fornecedores, não a alteração do produto.\n* Produzir (Make) || Montar embalagens promocionais transforma o produto, por isso é Produzir.\n- Entregar (Deliver) || Entregar começa quando o produto acabado está pronto para ser enviado aos clientes.\n:::\n\n## 3. O efeito chicote\n\nO efeito chicote descreve como pequenas alterações na procura do consumidor se transformam em oscilações cada vez maiores nas encomendas à medida que se avança a montante. O termo foi popularizado por Lee, Padmanabhan e Whang (1997), que identificaram quatro causas principais:\n\n- Atualização das previsões de procura: cada elo faz previsões com base nas encomendas que recebe, não na procura real do consumidor, e acrescenta a sua própria margem de segurança.\n- Agrupamento de encomendas: os clientes encomendam uma vez por mês ou por camião completo, por isso o fornecedor vê uma procura irregular.\n- Flutuações de preço: as promoções e as subidas de preço esperadas levam os compradores a abastecer-se em excesso e depois a deixar de encomendar.\n- Racionamento e jogo da escassez: quando a oferta é escassa, os clientes encomendam mais do que precisam para obter uma parte maior e, mais tarde, cancelam.\n\nContramedidas: partilhar os dados de sell-out com os fornecedores, encomendar quantidades menores com mais frequência, manter os preços estáveis sempre que possível e atribuir o stock escasso com base nas vendas passadas, e não na dimensão da última encomenda.\n\n::: quiz\n? O açúcar está escasso e um grossista duplica de repente a sua encomenda habitual. Qual é a melhor resposta?\n- Enviar a encomenda completa para manter o cliente satisfeito || Isto premeia o jogo da escassez e deixa os outros clientes sem produto.\n* Atribuir o stock com base nas vendas passadas do cliente || Atribuir com base no histórico elimina o incentivo para encomendar em excesso.\n- Aumentar a próxima encomenda de compra na mesma quantidade || O pico pode não ser procura real, por isso isto alimenta o efeito chicote.\n:::\n\n## 4. O triângulo serviço, custo e inventário\n\nTodas as decisões na cadeia de abastecimento equilibram três aspetos entre si. Mais stock aumenta o serviço, mas imobiliza dinheiro e espaço. A rota marítima mais barata pode alongar o prazo de entrega, o que exige mais stock. A entrega diária aumenta o serviço, mas eleva o custo de transporte. Torne o equilíbrio visível e acorde-o com as áreas comercial e financeira.\n\n## Exemplo prático: mapear o açúcar num distribuidor de Luanda\n\nUm importador-distribuidor alimentar em Luanda vende açúcar branco importado em sacos de 50 kg e embalagens de 1 kg. A área comercial queixa-se de ruturas de stock frequentes, a área financeira queixa-se de demasiado dinheiro empatado em stock, e o armazém está cheio.\n\nO mapa do analista mostra: produção e carregamento no fornecedor, cerca de 2 semanas; transporte marítimo, cerca de 5 semanas; descarga no porto e desalfandegamento em Luanda, 1 a 3 semanas; transferência para o armazém central, 2 dias; reembalagem em embalagens de 1 kg (Produzir), 3 dias; entrega nos depósitos de Benguela e do Huambo, 4 a 6 dias. Prazo total, da encomenda de compra à prateleira do depósito: aproximadamente 9 a 12 semanas.\n\nDestacam-se duas conclusões. O comprador encomenda com base nas encomendas dos depósitos do mês anterior, e não nas vendas reais às lojas, por isso uma grande encomenda de um grossista desencadeou uma compra sobredimensionada (atualização das previsões). E a área comercial fez uma promoção sem avisar o planeamento, esvaziando os depósitos antes do navio seguinte.\n\n::: case | Corrigir a cadeia do açúcar em Luanda\nA analista, Helena, tem de propor à direção uma primeira ação, com base nestas duas conclusões.\n? O que deve a Helena propor primeiro?\n- Encomendar um navio adicional para repor o stock || Isto aumenta a pressão sobre a tesouraria e o armazém sem corrigir a causa das oscilações.\n* Enviar semanalmente ao planeamento os dados de sell-out dos 20 maiores clientes e registar as promoções com 12 semanas de antecedência || Isto corrige o fluxo de informação falhado que está por trás das duas conclusões.\n- Mudar para um fornecedor mais barato || O preço não é o problema aqui, e um novo fornecedor acrescenta risco.\n:::\n\n## Ferramenta: lista de verificação para mapear a cadeia de abastecimento\n\n- Família de produtos escolhida:\n- Etapas do fornecedor ao cliente (por ordem):\n- Processo SCOR em cada etapa (Planear, Aprovisionar, Produzir, Entregar, Devolver, Suportar):\n- Prazo em cada etapa (mínimo e máximo):\n- Pontos de stock e proprietário do stock:\n- Documentos e informação essenciais em cada passagem de testemunho:\n- Momentos e condições de pagamento:\n- Prazo total:\n- Maior risco ou atraso no mapa:\n\n## Erros comuns\n\n- Tratar a cadeia de abastecimento apenas como transporte e armazenagem, ignorando o planeamento e o aprovisionamento.\n- Otimizar um único departamento, por exemplo comprar navios completos para reduzir o custo do frete, enquanto a cadeia paga em excesso de stock.\n- Esquecer os fluxos de informação e financeiro ao analisar uma rutura de stock.\n- Reagir a cada encomenda grande como se fosse uma alteração da procura real.\n\n## Autoavaliação\n\n- Indique as seis áreas de processo do modelo SCOR clássico. (Resposta: Planear, Aprovisionar, Produzir, Entregar, Devolver, Suportar — Plan, Source, Make, Deliver, Return, Enable.)\n- Um distribuidor reembala arroz em sacos mais pequenos. Que processo SCOR é este? (Resposta: Produzir.)\n- Indique duas causas do efeito chicote. (Resposta: quaisquer duas de entre atualização das previsões de procura, agrupamento de encomendas, flutuações de preço, racionamento e jogo da escassez.)\n\n## Trabalho prático\n\nEscolha uma família de produtos importante no seu local de trabalho. Use a lista de verificação para desenhar a sua cadeia de abastecimento do fornecedor ao cliente, incluindo prazos e pontos de stock. Mostre o mapa a um colega das compras e a um das vendas, e pergunte a cada um onde vê o maior atraso.\n\n## Resumo\n\n- Todas as cadeias de abastecimento têm três fluxos: produto, informação e dinheiro.\n- As áreas de processo do SCOR (Planear, Aprovisionar, Produzir, Entregar, Devolver, Suportar) dão uma linguagem comum para mapear a sua cadeia.\n- Esteja atento ao efeito chicote e torne explícito o equilíbrio entre serviço, custo e inventário.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- calcular uma previsão simples por média móvel e ajustá-la a acontecimentos conhecidos;\n- medir a exatidão das previsões com o MAPE e detetar o enviesamento das previsões;\n- converter uma previsão da procura numa necessidade líquida de compra;\n- descrever as etapas de um ciclo mensal de planeamento de vendas e operações (S&OP).\n\n## Termos-chave\n\n::: terms\nPrevisão da procura: uma estimativa de quanto os clientes vão comprar num período futuro\nErro de previsão: a diferença entre a procura real e a previsão para o mesmo período\nMAPE (erro percentual absoluto médio): a dimensão média dos erros de previsão, em percentagem da procura real\nEnviesamento (bias): uma tendência para prever de forma sistemática acima ou abaixo da realidade\nHorizonte de planeamento: o período que o plano abrange, pelo menos tão longo como o prazo total de entrega\nS&OP (planeamento de vendas e operações): um processo mensal que acorda um plano único que liga vendas, abastecimento e finanças\n:::\n\n## 1. Comece pela procura real\n\nUma previsão só é tão boa como o histórico em que se baseia. Limpe os dados em quatro passos:\n\n::: slides\nSLIDE Passo 1: Usar a procura real | Use as vendas ou as expedições para os clientes; Não use as encomendas que fez aos fornecedores | Parta do cliente\nSLIDE Passo 2: Repor as vendas perdidas | As ruturas de stock fazem com que as vendas registadas fiquem demasiado baixas; Estime os dias em falta a partir da média dos dias com stock | Não deixe as ruturas de stock encolher a previsão\nSLIDE Passo 3: Separar os acontecimentos pontuais | Registe as promoções e os concursos à parte da procura de base; Evita que a previsão do próximo ano fique inflacionada | Procura de base mais acontecimentos\nSLIDE Passo 4: Verificar a sazonalidade | Muitos produtos alimentares têm o seu pico em dezembro; Os padrões alteram-se em torno dos feriados | Conheça o seu calendário\n:::\n\n## 2. Métodos de previsão simples\n\nTrês métodos simples cobrem a maioria das necessidades de uma empresa de distribuição.\n\n- Previsão ingénua: o próximo mês é igual ao último. Útil como referência a superar.\n- Média móvel: a média dos últimos n períodos. Uma média móvel de 3 meses reage rapidamente às mudanças. Uma média de 6 meses é mais estável, mas reage mais devagar.\n- Índice sazonal: se as vendas de dezembro forem normalmente 1,4 vezes as de um mês médio, multiplique a previsão de base por 1,4 para dezembro. Calcule o índice a partir de, pelo menos, dois anos de histórico.\n\nDepois, aplique o seu critério aos acontecimentos conhecidos: um novo cliente, uma referenciação perdida, uma promoção planeada ou uma rutura de stock de um concorrente. Registe cada ajustamento e o seu motivo, para mais tarde perceber se o seu critério ajudou.\n\nExemplo: um distribuidor vendeu 2.800, 3.100 e 3.000 caixas de concentrado de tomate nos últimos três meses. A média móvel de 3 meses é (2.800 + 3.100 + 3.000) / 3 = 2.967 caixas. A área comercial confirma uma promoção com uma cadeia de supermercados no próximo mês, que deverá acrescentar 400 caixas, por isso a previsão é de 3.367 caixas, registada como 2.967 de base mais 400 de promoção.\n\n::: quiz\n? As vendas de um produto foram de 900, 1.200 e 1.500 caixas nos últimos três meses. Qual é a média móvel de 3 meses?\n- 1.500 caixas || Essa é a previsão ingénua, que usa apenas o último mês.\n* 1.200 caixas || (900 + 1.200 + 1.500) / 3 = 1.200.\n- 3.600 caixas || Esse é o total, não a média.\n:::\n\n## 3. Medir a exatidão e o enviesamento das previsões\n\nSe não medir a previsão, ela não vai melhorar. Meça mensalmente, por produto, com dois indicadores.\n\n- Erro percentual absoluto de um mês = a diferença entre o real e a previsão, ignorando o sinal, / real x 100.\n- MAPE = a média dos erros percentuais absolutos ao longo de vários meses. Quanto mais baixo, melhor.\n- Enviesamento = a soma de (previsão - real) ao longo de vários meses. Um total positivo elevado significa que prevê acima da realidade, o que cria excesso de stock. Um total negativo elevado significa que prevê abaixo da realidade, o que provoca ruturas de stock.\n\nExemplo ao longo de três meses: previsões de 1.000, 1.200 e 1.100; valores reais de 900, 1.000 e 1.000. Os erros percentuais absolutos são 11,1%, 20,0% e 10,0%, por isso o MAPE é de cerca de 13,7%. O enviesamento é (100 + 200 + 100) = +400 unidades: a previsão está sistematicamente acima da realidade. A exatidão, por si só, não mostraria este padrão.\n\n::: quiz\n? As previsões de um planeador ficam abaixo da procura real todos os meses, durante seis meses. O que mostra isto?\n- Apenas um MAPE elevado || O MAPE mostra a dimensão do erro, não o seu sentido.\n- Boa exatidão || Falhas sistemáticas no mesmo sentido são um problema, não exatidão.\n* Enviesamento negativo, que vai provocar ruturas de stock || Prever abaixo da realidade todos os meses é um enviesamento negativo e leva a faltas.\n:::\n\n## 4. Da previsão ao plano de abastecimento\n\nPara um importador, o plano de abastecimento responde à pergunta: quanto temos de encomendar agora para cobrir a procura até que possa chegar o próximo carregamento? Um cálculo simples da necessidade líquida é:\n\n- Necessidade líquida = procura prevista durante o prazo de entrega e o período de revisão + stock de segurança - stock disponível - stock já encomendado.\n\nDepois, arredonde o resultado ao múltiplo de encomenda do fornecedor, por exemplo contentores completos ou paletes completas. O stock de segurança é tratado em pormenor na lição 4.\n\n## 5. O ciclo de S&OP\n\nO planeamento de vendas e operações reúne todos os meses as áreas de vendas, cadeia de abastecimento e finanças para acordar um plano único. Um ciclo mensal comum em cinco passos é:\n\n::: diagram cycle | O ciclo mensal de S&OP\nRecolha de dados: atualizar o histórico de vendas, o stock e as encomendas em aberto\nRevisão da procura: vendas e marketing acordam a previsão sem restrições, incluindo as promoções\nRevisão do abastecimento: verificar a capacidade dos fornecedores, do porto, do armazém e do transporte, e assinalar as lacunas\nPré-S&OP: resolver as lacunas e preparar opções, como limitar uma promoção\nS&OP executivo: a gestão de topo escolhe as opções e aprova um plano único com o respetivo impacto financeiro\n:::\n\n## Exemplo prático: planeamento de óleo alimentar em Luanda\n\nUm distribuidor importa óleo alimentar em embalagens de 20 litros e de 1 litro. O prazo total de entrega, da encomenda ao armazém, é de 10 semanas, e o comprador encomenda de 4 em 4 semanas, por isso cada encomenda tem de cobrir 14 semanas de procura.\n\nO planeador limpa o histórico. Em agosto, o produto esteve em rutura de stock durante 9 dos 22 dias úteis. As vendas registadas de óleo de 1 litro foram de 13.000 caixas. As vendas médias diárias nos 13 dias com stock foram de 1.000 caixas, por isso a procura real de agosto foi de cerca de 22 x 1.000 = 22.000 caixas, e não de 13.000.\n\nA média móvel de 3 meses, depois da correção, é de 21.000 caixas por mês, cerca de 4.850 por semana. A procura para 14 semanas é de cerca de 67.900 caixas. O stock de segurança é fixado em 8.000 caixas. O stock disponível é de 15.000 caixas e 30.000 caixas já estão em viagem por mar. Necessidade líquida = 67.900 + 8.000 - 15.000 - 30.000 = 30.900 caixas. Arredondado por excesso a contentores completos de 1.800 caixas cada, são 18 contentores (32.400 caixas).\n\n::: case | A decisão dos 18 contentores\nNa reunião de S&OP executivo, o diretor financeiro, Rui, diz que a tesouraria está apertada este mês e pergunta se os 18 contentores são todos necessários agora. O planeador sabe que a procura é incerta nas últimas semanas do horizonte.\n? Qual é a melhor decisão?\n- Encomendar já os 18 para proteger o serviço || Possível, mas ignora um limite real de tesouraria quando parte da necessidade pode esperar.\n- Encomendar apenas 10 para poupar dinheiro || Isto fica muito abaixo da necessidade líquida e arrisca outra rutura de stock.\n* Encomendar 16 agora e confirmar os últimos 2 depois da próxima revisão da procura || Isto cobre a maior parte da necessidade e adia apenas a parte menos certa.\n- Adiar a encomenda para o próximo mês || Com um prazo de entrega de 10 semanas, o atraso significa ruturas de stock certas.\n:::\n\n## Ferramenta: modelo de revisão mensal da previsão\n\n- Produto e período:\n- Procura real dos últimos 3 meses (corrigida das ruturas de stock):\n- Método e resultado da previsão de base:\n- Ajustamentos por critério (acontecimento, quantidade, responsável):\n- Previsão final:\n- Erro percentual absoluto do último mês:\n- MAPE dos últimos 3 a 6 meses:\n- Enviesamento dos últimos 3 a 6 meses (positivo ou negativo):\n- Necessidade líquida e quantidade a encomendar:\n- Decisões necessárias no S&OP:\n\n## Erros comuns\n\n- Fazer previsões com base em vendas registadas que incluem períodos de rutura de stock, de modo que a previsão continua a descer.\n- Cada departamento acrescentar a sua própria margem escondida, de modo que a encomenda final fica demasiado grande.\n- Nunca medir o erro de previsão, de modo que ninguém sabe se o critério ajuda.\n- Vendas, finanças e abastecimento trabalharem com números diferentes.\n\n## Autoavaliação\n\n- As vendas de três meses são de 400, 500 e 600 unidades. Qual é a média móvel de 3 meses? (Resposta: 500 unidades.)\n- Uma previsão está acima da realidade todos os meses num valor semelhante. Que indicador mostra isto? (Resposta: o enviesamento.)\n- No S&OP, que passo verifica se os fornecedores e os armazéns conseguem responder à procura? (Resposta: a revisão do abastecimento.)\n\n## Trabalho prático\n\nEscolha os seus cinco produtos mais vendidos. Para cada um, anote a previsão e a procura real do último mês, calcule o erro percentual absoluto e verifique se houve enviesamento nos últimos três meses. Partilhe os resultados com o seu gestor e acorde uma alteração na forma como as previsões são feitas.\n\n## Resumo\n\n- Faça a previsão com base na procura real e limpa e, depois, acrescente critério documentado para os acontecimentos conhecidos.\n- Meça todas as previsões com o MAPE e o enviesamento, mensalmente.\n- Converta as previsões em planos de abastecimento que cubram todo o prazo de entrega e acorde um plano único através do S&OP.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- seguir um processo de aprovisionamento estruturado em seis passos;\n- classificar as compras com a matriz de Kraljic e escolher uma estratégia para cada quadrante;\n- comparar propostas com base no custo total de propriedade, e não no preço unitário;\n- construir um quadro de avaliação ponderada de fornecedores e decidir entre fonte única, dupla ou múltipla.\n\n## Termos-chave\n\n::: terms\nAprovisionamento (sourcing): encontrar, selecionar e gerir os fornecedores que fornecem bens e serviços\nEspecificação: uma descrição escrita do que está a comprar, incluindo os requisitos de qualidade, embalagem e rotulagem\nCusto total de propriedade (TCO): o custo completo de adquirir, receber, manter e utilizar um produto, e não apenas o seu preço\nRisco de abastecimento: a probabilidade de o abastecimento ser interrompido ou atrasado, por exemplo por haver poucos fornecedores ou prazos de entrega longos\nQuadro de avaliação de fornecedores (scorecard): uma avaliação regular, baseada em dados, do desempenho de um fornecedor face a critérios acordados\n:::\n\n## 1. O processo de aprovisionamento\n\nUm bom aprovisionamento segue um ciclo repetível. Saltar passos é a causa mais comum de problemas posteriores.\n\n::: slides\nSLIDE Passo 1: Definir a necessidade | Escreva uma especificação; Para o arroz: variedade, % de grão partido, humidade, tipo de saco, rotulagem, prazo de validade à chegada | Sem especificação, não há comparação justa\nSLIDE Passo 2: Estudar o mercado | Quem o fornece e de que origens; Prazos de entrega e riscos típicos | Conheça as suas opções\nSLIDE Passo 3: Pedir cotações | A mesma especificação e as mesmas quantidades a vários fornecedores; Prazo claro | Propostas comparáveis\nSLIDE Passo 4: Avaliar e selecionar | Compare o custo total de propriedade; Verifique a capacidade do fornecedor, não apenas o preço | Ganha o menor custo total\nSLIDE Passo 5: Contratar, integrar, acompanhar | Acorde a base de preço, o pagamento, o procedimento de reclamações e os documentos; Acompanhe com um quadro de avaliação e reveja anualmente | As condições de entrega são tratadas num curso separado\n:::\n\n## 2. A matriz de Kraljic\n\nPeter Kraljic (1983) propôs classificar as compras segundo duas dimensões: o impacto do artigo no lucro (quanto gasta nele e quanto afeta os seus resultados) e o risco de abastecimento (quão difícil é garantir o fornecimento). Daqui resultam quatro quadrantes, cada um com uma estratégia diferente.\n\n::: diagram matrix | Matriz de Kraljic | Risco de abastecimento (baixo → alto) | Impacto no lucro (baixo → alto)\nAlavancagem (Leverage): impacto alto, risco baixo – use a concorrência, os concursos e o volume\nEstratégico (Strategic): impacto alto, risco alto – construa parcerias, partilhe previsões, desenvolva uma fonte alternativa\nNão crítico (Non-critical): impacto baixo, risco baixo – simplifique com catálogos ou acordos-quadro\nEstrangulamento (Bottleneck): impacto baixo, risco alto – garanta o abastecimento com stock de segurança ou contratos mais longos\n:::\n\nUm artigo estratégico pode ser o principal produto de base que importa de poucas origens. Um artigo de estrangulamento pode ser um filme de embalagem especial de um único fornecedor. Para aplicar a matriz, pontue de 1 a 5 os seus 30 maiores artigos em despesa quanto ao impacto no lucro e ao risco de abastecimento, posicione-os na grelha e escreva uma linha de estratégia por quadrante.\n\n::: quiz\n? Um distribuidor compra grandes volumes de açúcar normal que muitos exportadores podem fornecer. Que estratégia se adequa?\n- Parceria de longo prazo com fonte única || Isso adequa-se a artigos estratégicos com risco de abastecimento elevado.\n* Usar a concorrência e os concursos para obter o melhor preço || Despesa elevada com risco baixo é um artigo de alavancagem.\n- Manter stock de segurança adicional para garantir o abastecimento || Essa é a estratégia de estrangulamento, para artigos difíceis de substituir.\n:::\n\n## 3. Custo total de propriedade\n\nO preço mais barato muitas vezes não corresponde ao fornecedor mais barato. Compare o custo colocado (landed cost), ou seja, o custo completo de pôr a mercadoria no seu armazém, e acrescente depois os custos de um mau desempenho.\n\n- Preço de compra por unidade.\n- Frete marítimo e seguro (consoante as condições de entrega acordadas).\n- Direitos e impostos de importação, taxas portuárias, desalfandegamento e honorários do despachante.\n- Transporte terrestre do porto até ao armazém.\n- Perdas de qualidade: sacos danificados, falta de peso, lotes rejeitados.\n- Stock adicional necessário por causa de prazos de entrega longos ou pouco fiáveis.\n- Tempo administrativo gasto em reclamações e acompanhamento.\n\nExemplo: o Fornecedor A oferece óleo vegetal a USD 1.000 por tonelada e o Fornecedor B a USD 1.030. Os carregamentos de A chegam, em média, com três semanas de atraso e 2% dos tambores vêm danificados. O distribuidor estima que os atrasos de A o obrigam a manter mais 100 toneladas de stock de segurança, com um custo de cerca de USD 2 por tonelada comprada em financiamento e armazenagem, e que os danos custam USD 20 por tonelada. O custo real de A é de cerca de USD 1.022 por tonelada antes do frete, enquanto B, com entregas fiáveis e danos insignificantes, fica em USD 1.030. A diferença é muito menor do que a tabela de preços sugere, e B pode ser a melhor escolha para um artigo estratégico.\n\n::: quiz\n? Que custo faz parte do custo total de propriedade, mas não do preço unitário?\n- O preço por tonelada do fornecedor || O próprio preço é o ponto de partida, não um custo adicional.\n- A margem de lucro do fornecedor || A margem já está incluída no preço.\n* O stock de segurança adicional necessário porque o fornecedor se atrasa com frequência || Entregas pouco fiáveis obrigam-no a manter e financiar mais stock.\n:::\n\n## 4. Quadros de avaliação de fornecedores e estratégia de aprovisionamento\n\nUm quadro de avaliação transforma opiniões em factos. Escolha quatro critérios, atribua-lhes pesos e pontue todos os trimestres com base em dados.\n\n- Qualidade (por exemplo 30%): percentagem de lotes aceites sem reclamação.\n- Entrega (30%): percentagem de carregamentos pontuais e com os documentos corretos.\n- Custo (25%): preço comparado com o mercado ou com o objetivo, e disponibilidade para comunicar cedo as alterações de custos.\n- Serviço (15%): rapidez de resposta, tratamento das reclamações, flexibilidade.\n\nPontue cada critério de 1 a 5, multiplique pelo respetivo peso e some. Partilhe o resultado com o fornecedor e acorde ações de melhoria.\n\nDepois, decida quantas fontes usar. A fonte única dá melhores preços e uma cooperação mais próxima, mas um risco elevado se o fornecedor falhar. A fonte dupla, por exemplo 70% com um fornecedor principal e 30% com um segundo, mantém a concorrência e protege o abastecimento. A fonte múltipla adequa-se a artigos de alavancagem em que muitos fornecedores são equivalentes.\n\n## Exemplo prático: escolher fornecedores de arroz no Lobito\n\nUm distribuidor da província de Benguela importa arroz através do porto do Lobito. O arroz é a sua maior despesa e um artigo estratégico: compra a um único exportador, e um navio atrasado no ano passado deixou os depósitos vazios durante três semanas.\n\nO comprador envia uma especificação completa a quatro exportadores de duas origens e pontua cada um com base em dados de carregamentos anteriores ou em referências.\n\n- Exportador 1: preço mais baixo, qualidade 3, entrega 2, custo 5, serviço 3. Pontuação ponderada = 0,9 + 0,6 + 1,25 + 0,45 = 3,2.\n- Exportador 2: preço 2% mais alto, qualidade 4, entrega 5, custo 4, serviço 4. Pontuação ponderada = 1,2 + 1,5 + 1,0 + 0,6 = 4,3.\n\n::: case | Decisão de aprovisionamento de arroz no Lobito\nA compradora, Teresa, tem de recomendar à direção uma estratégia de aprovisionamento para o arroz. O Exportador 2 tem 4,3 pontos, mas custa mais 2%. O Exportador 1 tem 3,2 pontos, é o mais barato e expede a partir de outra origem.\n? O que deve a Teresa recomendar?\n- 100% para o Exportador 1, pelo preço mais baixo || Isto repete o risco do ano passado com um fornecedor mais fraco.\n- 100% para o Exportador 2, pela melhor pontuação || Melhor, mas uma fonte única para um artigo estratégico continua a deixar os depósitos expostos.\n* 70% para o Exportador 2 ao abrigo de um acordo de 12 meses, 30% para o Exportador 1 carregamento a carregamento || A fonte dupla, a partir de duas origens, protege o abastecimento e mantém a concorrência.\n- Dividir em partes iguais pelos quatro exportadores || Demasiadas fontes enfraquecem a parceria de que um artigo estratégico precisa.\n:::\n\n## Ferramenta: modelo de avaliação de fornecedores\n\n- Artigo e quadrante de Kraljic:\n- Referência e data da especificação:\n- Fornecedores convidados e prazo para as cotações:\n- Custo colocado por unidade para cada fornecedor:\n- Custo estimado dos atrasos, danos e reclamações:\n- Quadro de avaliação (qualidade, entrega, custo, serviço, com pesos):\n- Pontuação ponderada por fornecedor:\n- Estratégia de aprovisionamento recomendada (fonte única, dupla, múltipla):\n- Pontos do contrato a acordar (pagamento, reclamações, documentos, data de revisão):\n\n## Erros comuns\n\n- Escolher fornecedores apenas pelo preço unitário, ignorando o custo dos atrasos e das perdas.\n- Gerir todos os fornecedores com o mesmo esforço, seja qual for o seu quadrante.\n- Comprar sem uma especificação escrita e depois discutir a qualidade à chegada.\n- Pontuar os fornecedores de memória ou por impressões, em vez de usar dados dos carregamentos.\n\n## Autoavaliação\n\n- Quais são as duas dimensões da matriz de Kraljic? (Resposta: impacto no lucro e risco de abastecimento.)\n- Um filme de embalagem tem uma despesa baixa, mas só um fornecedor o pode fornecer. Em que quadrante está? (Resposta: estrangulamento.)\n- Indique quatro critérios habitualmente usados num quadro de avaliação de fornecedores. (Resposta: qualidade, entrega, custo, serviço.)\n\n## Trabalho prático\n\nListe os dez artigos em que a sua empresa mais gasta. Posicione cada um na matriz de Kraljic com um colega das compras. Para o artigo estratégico mais importante, preencha o modelo de avaliação de fornecedores para o fornecedor atual, com dados reais dos últimos seis meses.\n\n## Resumo\n\n- Siga um ciclo de aprovisionamento em seis passos que começa com uma especificação escrita.\n- Use a matriz de Kraljic para decidir quanto esforço e que estratégia cada compra exige.\n- Escolha os fornecedores pelo custo total de propriedade e gira-os com um quadro de avaliação ponderada.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- explicar a finalidade do stock de ciclo, do stock de segurança e do stock em trânsito;\n- calcular o stock de segurança e o ponto de encomenda de um produto importado;\n- classificar os produtos com a análise ABC para decidir onde concentrar o controlo;\n- escolher entre políticas de revisão contínua e de revisão periódica.\n\n## Termos-chave\n\n::: terms\nStock de ciclo: inventário que resulta de encomendar em lotes e que é consumido entre entregas\nStock de segurança: inventário adicional mantido para proteger contra a variação da procura e do prazo de entrega\nStock em trânsito (pipeline stock): inventário já encomendado e a caminho, por exemplo num navio ou no porto\nNível de serviço: a probabilidade de não ficar sem stock durante um ciclo de reposição\nPonto de encomenda (ROP): o nível de stock em que deve ser feita uma nova encomenda\nSKU (unidade de manutenção de stock): um artigo específico, como arroz de 5 kg de uma determinada marca\n:::\n\n## 1. Porque mantemos inventário\n\nO inventário é dinheiro em forma física. Cada unidade deve ter uma razão clara para existir. Os principais tipos são:\n\n- Stock de ciclo: se encomendar 24.000 sacos de dois em dois meses, o stock começa alto e desce até perto de zero antes da entrega seguinte. Em média, mantém metade da quantidade encomendada. Stock de ciclo médio = Q / 2.\n- Stock de segurança: a procura nunca é exatamente igual à prevista, e os navios atrasam-se por vezes. O stock de segurança cobre esta incerteza.\n- Stock em trânsito: mercadoria em viagem por mar ou à espera no porto de Luanda ou do Lobito. Os prazos de importação longos implicam um grande stock em trânsito, que imobiliza dinheiro antes de o poder vender.\n- Stock sazonal e promocional: constituído antecipadamente para um pico conhecido, como a época festiva.\n\nO inventário médio no armazém é aproximadamente Q / 2 + stock de segurança. Esta fórmula simples mostra as duas principais alavancas: encomendas mais pequenas e mais frequentes reduzem o stock de ciclo, e melhores previsões ou fornecedores mais fiáveis reduzem o stock de segurança.\n\n## 2. Calcular o stock de segurança\n\nQuando a procura varia, mas o prazo de entrega é razoavelmente estável, uma fórmula muito utilizada é:\n\n- Stock de segurança = Z x desvio-padrão da procura diária x raiz quadrada do prazo de entrega em dias.\n\nZ é o fator de serviço da distribuição normal: 1,28 para 90% de serviço, 1,65 para 95%, 2,05 para 98% e 2,33 para 99%.\n\n::: slides\nSLIDE Passo 1: Recolher a procura | Procura diária ou semanal de 3 a 6 meses; Corrigida das ruturas de stock | Primeiro, limpe os dados\nSLIDE Passo 2: Média e variação | Função AVERAGE (MÉDIA) do Excel para a procura média; Função STDEV.S (DESVPAD.A) do Excel para o desvio-padrão | Meça o ruído\nSLIDE Passo 3: Usar o prazo de entrega real | Com base nas encomendas recentes, não na promessa do fornecedor; Inclua o desalfandegamento e o transporte terrestre | Dias reais, não dias cotados\nSLIDE Passo 4: Escolher o nível de serviço | Ajuste-o à importância do artigo; Consulte o valor de Z | Mais serviço, mais stock\nSLIDE Passo 5: Aplicar e arredondar por excesso | SS = Z x desvio-padrão x raiz quadrada do prazo de entrega; Arredonde por excesso a unidades inteiras | Registe-o no sistema\n:::\n\nObjetivos de serviço muito elevados são caros, por isso reserve-os para os artigos mais importantes. Se o prazo de entrega variar muito, o stock de segurança tem de ser maior; fórmulas mais avançadas incluem a variação do prazo de entrega.\n\n::: quiz\n? Um comprador aumenta o objetivo de serviço de um artigo de 95% para 99%. O que acontece ao stock de segurança?\n- Mantém-se igual || O stock de segurança depende diretamente de Z, que muda.\n* Aumenta cerca de 40% || Z passa de 1,65 para 2,33, cerca de 40% mais.\n- Duplica || O aumento é grande, mas bem abaixo do dobro.\n:::\n\n## 3. O ponto de encomenda\n\nO ponto de encomenda indica-lhe quando encomendar. Tem de cobrir a procura esperada durante o prazo de entrega, mais o stock de segurança:\n\n- ROP = procura média diária x prazo de entrega em dias + stock de segurança.\n\nCompare o ROP com a sua posição de inventário, e não apenas com o que está na prateleira. Posição de inventário = stock disponível + stock encomendado - encomendas de clientes ainda não expedidas. Se se esquecer do stock já encomendado, vai encomendar duas vezes.\n\n::: quiz\n? A procura diária é de 100 unidades, o prazo de entrega é de 40 dias e o stock de segurança é de 600 unidades. Qual é o ROP?\n- 4.000 unidades || Isto esquece o stock de segurança.\n* 4.600 unidades || 100 x 40 + 600 = 4.600.\n- 700 unidades || Isto soma a procura e o stock de segurança sem multiplicar pelo prazo de entrega.\n:::\n\n## 4. Análise ABC e políticas de revisão\n\nNão é possível controlar milhares de SKUs com o mesmo esforço. A análise ABC, baseada no princípio de Pareto, ordena os artigos pelo valor de consumo anual (unidades anuais x custo unitário):\n\n::: diagram pyramid | Análise ABC\nArtigos A: muitas vezes cerca de 20% dos SKUs e cerca de 80% do valor – revisão semanal, contagens frequentes\nArtigos B: o grupo intermédio – revisão mensal\nArtigos C: muitos SKUs de pequeno valor – regras simples, revisão menos frequente\n:::\n\nAs percentagens de corte variam entre empresas; o que importa é que o esforço de controlo acompanhe o valor.\n\nDuas políticas de revisão comuns são:\n\n- Revisão contínua: encomendar uma quantidade fixa quando a posição de inventário atinge o ROP. Adequada para os artigos A.\n- Revisão periódica: verificar a intervalos fixos, por exemplo de duas em duas semanas, e encomendar até um nível-alvo. Facilita o enchimento de um contentor de um único fornecedor, mas o stock de segurança tem de cobrir o período de revisão mais o prazo de entrega.\n\n## Exemplo prático: arroz de 25 kg num armazém de Luanda\n\nUm distribuidor vende sacos de 25 kg de arroz importado. A procura diária nos últimos seis meses foi, em média, de 400 sacos, com um desvio-padrão de 80 sacos. As encomendas recentes demoraram 60 dias desde a encomenda de compra até o stock estar disponível no armazém, incluindo cerca de duas semanas no porto. A direção pretende um nível de serviço de 95%.\n\nStock de segurança = 1,65 x 80 x raiz quadrada de 60. A raiz quadrada de 60 é cerca de 7,75, por isso o stock de segurança = 1,65 x 80 x 7,75 = 1.023 sacos.\n\nPonto de encomenda = 400 x 60 + 1.023 = 24.000 + 1.023 = 25.023 sacos.\n\nO comprador encomenda 24.000 sacos de cada vez. Stock de ciclo médio = 24.000 / 2 = 12.000 sacos. O inventário médio no armazém é de cerca de 12.000 + 1.023 = 13.023 sacos.\n\n::: case | Verificação de reposição à segunda-feira\nNa segunda-feira, a compradora, Carla, vê 9.000 sacos em stock, 17.000 sacos num navio e 1.500 sacos em encomendas de clientes ainda não expedidas. O ponto de encomenda é de 25.023 sacos e a quantidade a encomendar é de 24.000.\n? O que deve a Carla fazer?\n- Encomendar mais, porque só há 9.000 sacos na prateleira || Ignorar o navio leva a encomendar demasiado.\n* Encomendar hoje 24.000 sacos, porque a posição de inventário de 24.500 está abaixo do ROP || 9.000 + 17.000 - 1.500 = 24.500, que está abaixo de 25.023.\n- Esperar, porque há 26.000 sacos em stock e encomendados || Isto esquece os 1.500 sacos já prometidos aos clientes.\n:::\n\n## Ferramenta: ficha do ponto de encomenda\n\n- SKU e classe ABC:\n- Procura média diária (últimos 3 a 6 meses, corrigida):\n- Desvio-padrão da procura diária:\n- Prazo de entrega real em dias (da encomenda à disponibilidade):\n- Nível de serviço-alvo e valor de Z:\n- Stock de segurança = Z x desvio-padrão x raiz quadrada do prazo de entrega:\n- Ponto de encomenda = procura diária x prazo de entrega + stock de segurança:\n- Quantidade a encomendar e stock de ciclo médio (Q / 2):\n- Posição de inventário atual (em stock + encomendado - encomendas pendentes):\n- Ação hoje (encomendar ou esperar):\n- Data da próxima revisão dos parâmetros:\n\n## Erros comuns\n\n- Definir o mesmo stock de segurança (por exemplo \"um mês\") para todos os artigos, seja qual for a sua variabilidade.\n- Comparar o ROP apenas com o stock disponível e esquecer o stock encomendado.\n- Usar o prazo de entrega cotado pelo fornecedor em vez do prazo real, incluindo o desalfandegamento.\n- Calcular os parâmetros uma vez e nunca os atualizar quando a procura ou o prazo de entrega mudam.\n\n## Autoavaliação\n\n- A procura diária é, em média, de 200 unidades, o prazo de entrega é de 30 dias e o stock de segurança é de 500 unidades. Qual é o ponto de encomenda? (Resposta: 200 x 30 + 500 = 6.500 unidades.)\n- Qual é o stock de ciclo médio se encomendar 10.000 unidades de cada vez? (Resposta: 5.000 unidades.)\n- Que valor de Z corresponde a um nível de serviço de 95%? (Resposta: 1,65.)\n\n## Trabalho prático\n\nEscolha um artigo A no seu local de trabalho. Recolha a sua procura diária ou semanal dos últimos três meses e os prazos de entrega reais das suas três últimas encomendas. Preencha a ficha do ponto de encomenda e compare o resultado com o nível de reposição atual no seu sistema. Discuta a diferença com o planeador ou o comprador.\n\n## Resumo\n\n- Mantenha stock apenas por uma razão clara: ciclo, segurança, trânsito ou sazonalidade.\n- Stock de segurança = Z x variação da procura x raiz quadrada do prazo de entrega, e ROP = procura diária x prazo de entrega + stock de segurança.\n- Use a análise ABC para concentrar o controlo nos artigos que representam mais valor.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- comparar os principais modos de transporte quanto ao custo, rapidez, flexibilidade e fiabilidade;\n- escolher entre configurações de distribuição direta, hub-and-spoke e cross-docking;\n- calcular o custo por tonelada e explicar como a utilização dos veículos o afeta;\n- planear uma rota de entrega simples com base em zonas, janelas de entrega e densidade de entregas.\n\n## Termos-chave\n\n::: terms\nRede de distribuição: o conjunto de armazéns, depósitos e ligações de transporte usados para levar a mercadoria até aos clientes\nHub-and-spoke: uma configuração em que a mercadoria segue a granel para centros regionais (hubs) e daí sai em cargas mais pequenas para os clientes\nCross-docking: passar a mercadoria dos veículos de chegada diretamente para os veículos de saída, com pouca ou nenhuma armazenagem\nUtilização do veículo: a parte da capacidade de peso ou de volume de um veículo efetivamente utilizada\nDensidade de entregas: o número de entregas que um veículo faz numa determinada zona ou rota\nComprovativo de entrega (POD): um registo assinado ou eletrónico de que o cliente recebeu a mercadoria\n:::\n\n## 1. Modos de transporte\n\nCada modo de transporte tem pontos fortes e pontos fracos. Escolha comparando o custo, a rapidez, a flexibilidade, a fiabilidade e o valor da mercadoria.\n\n- Marítimo: o custo por tonelada mais baixo para longas distâncias e a espinha dorsal das importações alimentares através de Luanda e do Lobito. Lento e exposto aos atrasos portuários.\n- Rodoviário: o mais flexível, porta a porta, mas com um custo por tonelada mais alto do que o ferroviário ou o marítimo, e o estado das estradas afeta os tempos de trânsito.\n- Ferroviário: eficiente para cargas pesadas e volumosas em corredores fixos e longos. Em Angola, o Caminho de Ferro de Benguela liga o porto do Lobito ao interior, o que pode servir fluxos regulares a granel para o interior.\n- Aéreo: muito rápido e muito caro, para artigos urgentes, de valor elevado ou leves.\n\nA maioria das cadeias de abastecimento combina modos: marítimo até ao porto e depois rodoviário ou ferroviário para o interior. Pergunte que combinação dá o menor custo total para o serviço de que precisa.\n\n::: quiz\n? Uma máquina está parada à espera de uma peça sobressalente pequena e cara vinda da Europa. Que modo se adequa melhor?\n- Marítimo, porque é o mais barato por tonelada || As semanas de atraso custam muito mais do que a poupança no frete.\n* Aéreo, porque a peça é urgente, leve e valiosa || O transporte aéreo adequa-se a artigos urgentes, de valor elevado e leves.\n- Ferroviário, porque é eficiente || O ferroviário adequa-se a cargas pesadas a granel em corredores fixos, não a importações urgentes.\n:::\n\n## 2. Configurações da rede de distribuição\n\nQuantos pontos de stock tem, e onde, é uma das maiores decisões da cadeia de abastecimento.\n\n::: diagram steps | Fluxo hub-and-spoke de um importador\nPorto: Luanda ou Lobito, descarga e desalfandegamento\nArmazém central: principal ponto de stock\nTransporte principal: camiões completos ou comboio até às regiões\nDepósito regional ou cross-dock: armazenar por pouco tempo ou transferir no mesmo dia\nEntrega local: carrinhas entregam às lojas por zona\n:::\n\nAs três configurações básicas são:\n\n- Entrega direta a partir de um armazém central: todo o stock está num só local, por isso o inventário total é o mais baixo e o controlo é o mais fácil. Mas as viagens longas até às províncias distantes aumentam o custo de transporte e o prazo de entrega.\n- Hub-and-spoke: camiões ou comboios de grande capacidade levam a mercadoria até depósitos regionais, que fazem as entregas locais. O transporte principal é mais barato por tonelada e o serviço local mais rápido, mas cada depósito precisa do seu próprio stock e pessoal.\n- Cross-docking: a mercadoria sai do depósito no mesmo dia em veículos locais. Isto dá os benefícios do transporte via hub com pouco stock adicional, mas exige informação exata e horários rigorosos.\n\nMais depósitos significam entregas locais mais baratas, mas mais stock total.\n\n## 3. Utilização dos veículos e custo por tonelada\n\nA maioria dos custos de transporte é por viagem, não por tonelada: o motorista, o combustível e o veículo custam o mesmo quer o camião vá cheio, quer não. Por isso, a utilização determina o custo.\n\n- Custo por tonelada = custo total da viagem / toneladas transportadas.\n- Utilização em peso = toneladas carregadas / carga útil legal x 100.\n- Um veículo \"esgota em peso\" quando atinge primeiro o limite de peso (típico do arroz, açúcar ou farinha) e \"esgota em volume\" quando enche primeiro o volume (típico de mercadorias leves, como snacks). Combinar produtos pesados e leves no mesmo veículo permite aproveitar melhor os dois limites.\n\nExemplo: uma viagem de Luanda até um depósito custa 400.000 Kz. Uma carga completa de 20 toneladas dá 400.000 / 20 = 20.000 Kz por tonelada. Se o camião sair apenas com 12 toneladas (60% de utilização), o custo é de 400.000 / 12 = 33.333 Kz por tonelada, dois terços mais alto. Esperar um dia para consolidar as encomendas numa carga completa é muitas vezes mais barato, desde que o serviço ao cliente o permita. As cargas de retorno também reduzem o custo de uma viagem de ida e volta.\n\n::: quiz\n? Uma viagem custa 500.000 Kz. O camião pode transportar 20 toneladas, mas sai com 10. Qual é o custo por tonelada?\n- 25.000 Kz || Esse seria o custo com uma carga completa de 20 toneladas.\n* 50.000 Kz || 500.000 / 10 = 50.000 Kz por tonelada, o dobro do custo com carga completa.\n- 10.000 Kz || Isto divide pelo número errado.\n:::\n\n## 4. Planeamento de rotas para entregas locais\n\nNas rotas com várias entregas numa cidade, a medida-chave é o custo por entrega ou o custo por caixa entregue. Para planear as rotas:\n\n::: slides\nSLIDE Passo 1: Dividir a área em zonas | Divida por município ou por estrada principal; Atribua a cada zona dias de entrega fixos | Agrupe as encomendas, aumente a densidade de entregas\nSLIDE Passo 2: Verificar as janelas de entrega | Muitas lojas só recebem de manhã; Registe a janela de cada cliente | Respeite o horário do cliente\nSLIDE Passo 3: Sequenciar e carregar | Comece pelas janelas mais cedo e evite as horas de ponta; Carregue primeiro a última entrega | A rota sensata mais curta\nSLIDE Passo 4: Confirmar a entrega | Recolha o comprovativo de entrega em cada paragem; Registe de imediato faltas ou danos | Sem POD, não há reclamação\n:::\n\n## Exemplo prático: entregas a partir de depósito na província de Benguela\n\nUm distribuidor entrega produtos alimentares a partir de Luanda a grossistas e lojas da província de Benguela. Atualmente, sai de Luanda todos os dias um camião com o que tiver sido encomendado, muitas vezes 8 a 12 toneladas num camião de 20 toneladas, que entrega diretamente a 15 a 20 clientes espalhados pela província. Cada viagem custa cerca de 600.000 Kz, e as entregas chegam muitas vezes atrasadas.\n\nCusto atual por tonelada: 600.000 / 10 toneladas em média = 60.000 Kz por tonelada.\n\nA gestora de logística propõe uma configuração hub-and-spoke com um pequeno cross-dock num depósito arrendado na cidade de Benguela. Camiões completos de 20 toneladas saem de Luanda três vezes por semana (custo do transporte principal de 550.000 Kz por viagem, ou seja, 27.500 Kz por tonelada). No depósito, a mercadoria passa diretamente para duas carrinhas ligeiras que entregam aos clientes por zona, em dias de entrega fixos, a um custo local de cerca de 15.000 Kz por tonelada. O custo total é de cerca de 42.500 Kz por tonelada, mais a renda do depósito e o pessoal.\n\n::: case | Aprovar o cross-dock de Benguela\nA gestora de logística, Sónia, apresenta o plano. O diretor comercial, Jorge, receia que algumas lojas passem a esperar até dois dias, em vez de receberem camiões diários.\n? O que deve a Sónia fazer a seguir?\n- Abandonar o plano para evitar qualquer reclamação || Isto mantém um custo de 60.000 Kz por tonelada e entregas atrasadas.\n* Acrescentar a renda do depósito e o pessoal à comparação e oferecer dias fixos de entrega de manhã por zona || É o custo total que decide, e os dias fixos dão fiabilidade aos clientes.\n- Manter os camiões diários, mas enchê-los mais com qualquer stock || Empurrar stock não encomendado para os clientes gera devoluções e litígios.\n:::\n\n## Ferramenta: lista de verificação para o planeamento do transporte\n\n- Carregamento ou rota:\n- Modo(s) escolhido(s) e motivo (custo, rapidez, fiabilidade, valor):\n- Configuração de distribuição usada (direta, hub-and-spoke, cross-dock):\n- Carga útil e capacidade de volume do veículo:\n- Carga planeada (toneladas e metros cúbicos) e % de utilização:\n- Custo da viagem e custo por tonelada:\n- Número de entregas e custo por entrega:\n- Janelas de entrega confirmadas:\n- Carga de retorno planeada (sim ou não):\n- Método de comprovativo de entrega:\n\n## Erros comuns\n\n- Escolher a tarifa de frete mais barata em vez do menor custo total, incluindo stock e atrasos.\n- Enviar camiões com carga parcial todos os dias porque \"o cliente está à espera\", sem verificar se a consolidação é aceitável.\n- Entregar sem comprovativo de entrega, de modo que as faltas e as reclamações não podem ser resolvidas.\n- Ignorar as viagens de regresso vazias que poderiam transportar devoluções ou outras cargas.\n\n## Autoavaliação\n\n- Uma viagem custa 300.000 Kz e transporta 15 toneladas. Qual é o custo por tonelada? (Resposta: 20.000 Kz.)\n- O que é o cross-docking? (Resposta: passar a mercadoria dos veículos de chegada para os de saída com pouca ou nenhuma armazenagem.)\n- Que configuração de distribuição tem o inventário total mais baixo? (Resposta: a entrega direta a partir de um único armazém central.)\n\n## Trabalho prático\n\nRecolha os dados das dez viagens de entrega mais recentes da sua empresa: custo da viagem, toneladas transportadas e número de entregas. Calcule a utilização, o custo por tonelada e o custo por entrega de cada uma. Identifique as duas piores viagens e proponha uma alteração ao seu gestor de logística.\n\n## Resumo\n\n- Combine modos de transporte para obter o menor custo total para o serviço exigido.\n- A configuração da distribuição equilibra o custo de transporte e o inventário: direta, hub-and-spoke ou cross-docking.\n- O custo por tonelada desce acentuadamente à medida que a utilização aumenta, por isso planeie primeiro cargas completas e depois rotas eficientes.",
+    "## Objetivos de aprendizagem\n\nNo final desta lição, será capaz de:\n\n- calcular o OTIF e a taxa de satisfação (fill rate) e explicar a diferença entre ambos;\n- calcular a rotação de inventário e os dias de inventário disponível;\n- calcular o ciclo de conversão de caixa (cash-to-cash) e explicar como encurtá-lo;\n- usar o ciclo Planear-Executar-Verificar-Agir (PDCA) e os 5 Porquês para melhorar um KPI da cadeia de abastecimento.\n\n## Termos-chave\n\n::: terms\nKPI (indicador-chave de desempenho): uma medida usada para acompanhar o progresso em direção a um objetivo importante\nOTIF (on time in full): a percentagem de encomendas entregues na data acordada e com a quantidade completa\nTaxa de satisfação (fill rate): a percentagem de unidades (ou linhas) encomendadas que foram entregues\nRotação de inventário: quantas vezes o inventário médio é vendido e reposto num ano\nDIO, DSO e DPO: prazo médio de inventário (days inventory outstanding), prazo médio de recebimento (days sales outstanding) e prazo médio de pagamento (days payables outstanding)\nCiclo de conversão de caixa (cash-to-cash): o número de dias entre o pagamento aos fornecedores e o recebimento dos clientes\n:::\n\n## 1. Indicadores de serviço: OTIF e taxa de satisfação\n\nO serviço deve ser medido do ponto de vista do cliente. Há dois KPIs muito utilizados.\n\n- OTIF = encomendas entregues a tempo e completas / total de encomendas x 100.\n- Taxa de satisfação = unidades entregues / unidades encomendadas x 100. Também pode ser medida por linhas de encomenda.\n\nO OTIF é mais exigente. Antes de medir, acorde definições exatas com os seus clientes: \"a tempo\" significa o dia acordado ou uma janela horária? \"Completa\" admite alguma tolerância? Definições pouco claras são a principal razão pela qual um fornecedor reporta 95% de OTIF enquanto o cliente sente que é 70%.\n\n::: quiz\n? Um cliente encomenda 10 linhas e recebe 9 linhas completas no dia acordado. Como conta esta encomenda?\n- Como um sucesso para o OTIF || Uma linha incompleta faz com que a encomenda não esteja completa.\n* Como uma falha de OTIF, sendo a taxa de satisfação por linhas de 90% || O OTIF conta a encomenda inteira; a taxa de satisfação conta as linhas.\n- Como uma taxa de satisfação de 0% || Foram entregues nove de dez linhas, por isso a taxa de satisfação é de 90%.\n:::\n\n## 2. Indicadores de inventário: rotação e dias de inventário\n\nA rotação de inventário mostra a eficiência com que o stock é utilizado.\n\n- Rotação de inventário = custo anual das mercadorias vendidas / valor do inventário médio (ambos a preço de custo).\n- Dias de inventário (DIO) = 365 / rotação de inventário, ou inventário médio / custo anual das mercadorias vendidas x 365.\n\nUma rotação mais alta significa menos dinheiro imobilizado para as mesmas vendas, mas uma rotação muito alta pode indicar ruturas de stock frequentes. Os importadores com prazos de entrega longos têm naturalmente rotações mais baixas, por isso compare com o seu próprio histórico e acompanhe a rotação por família de produtos, porque uma média pode esconder stock de baixa rotação ou obsoleto.\n\n## 3. O ciclo de conversão de caixa\n\nO ciclo de conversão de caixa (C2C) mede quanto tempo o dinheiro fica preso nas operações, desde o dia em que paga aos fornecedores até ao dia em que os clientes lhe pagam.\n\n::: slides\nSLIDE Passo 1: Dias de inventário | DIO = inventário médio / custo anual das mercadorias vendidas x 365; Desce com melhores previsões e encomendas mais pequenas | Dinheiro parado nas prateleiras\nSLIDE Passo 2: Dias de recebimento | DSO = média das contas a receber / vendas anuais x 365; Desce quando as entregas e os documentos estão corretos | Dinheiro em dívida pelos clientes\nSLIDE Passo 3: Dias de pagamento | DPO = média das contas a pagar / custo anual das mercadorias vendidas x 365; Definido pelas condições de pagamento dos fornecedores | Crédito de fornecedores que utiliza\nSLIDE Passo 4: Combinar | C2C = DIO + DSO - DPO; Quanto mais curto, melhor | Dias em que o seu dinheiro fica preso\n:::\n\nOs importadores que pagam aos fornecedores antes do embarque têm um DPO muito curto ou nulo, o que torna ainda mais importante gerir o DIO e o DSO.\n\n::: quiz\n? O DIO é de 80 dias, o DSO de 30 dias e o DPO de 10 dias. Qual é o ciclo de conversão de caixa?\n- 120 dias || Isto soma o DPO em vez de o subtrair.\n- 60 dias || Isto subtrai o DSO por engano.\n* 100 dias || 80 + 30 - 10 = 100 dias.\n:::\n\n## 4. Um conjunto equilibrado de KPIs\n\nNenhum KPI conta, sozinho, a história toda: stocks enormes podem fazer subir o OTIF, mas prejudicam a rotação e a tesouraria. Use um quadro de avaliação pequeno e equilibrado, com um responsável por KPI:\n\n- Serviço: OTIF e taxa de satisfação.\n- Custo: custo de transporte por tonelada e custo total da cadeia de abastecimento em percentagem das vendas.\n- Ativos e tesouraria: rotação de inventário, dias de inventário e ciclo de conversão de caixa.\n- Qualidade: exatidão da previsão (MAPE) e pontualidade das entregas dos fornecedores.\n\nO SCOR também agrupa os indicadores em atributos de desempenho, incluindo fiabilidade, capacidade de resposta, agilidade, custo e gestão de ativos, o que é uma verificação útil do equilíbrio do seu quadro de avaliação.\n\n## 5. Melhorar o desempenho: PDCA e os 5 Porquês\n\nO ciclo Planear-Executar-Verificar-Agir (PDCA, Plan-Do-Check-Act), associado a W. Edwards Deming, dá uma estrutura simples:\n\n::: diagram cycle | Planear-Executar-Verificar-Agir\nPlanear: escolher uma lacuna num KPI, analisar as causas e planear uma alteração\nExecutar: testar a alteração em pequena escala, por exemplo num depósito ou numa família de produtos\nVerificar: comparar os resultados com a situação de partida ao fim de um período fixo\nAgir: adotar a alteração se funcionar, ajustá-la se não funcionar, e depois escolher a lacuna seguinte\n:::\n\nPara encontrar as causas, ordene as falhas por motivo e conte-as (uma análise de Pareto) e, depois, pergunte \"porquê?\" repetidamente, normalmente cerca de cinco vezes, até chegar a uma causa sobre a qual possa agir.\n\n## Exemplo prático: revisão de KPIs num distribuidor de Luanda\n\nUm distribuidor alimentar em Luanda revê o desempenho do último trimestre. Entregou 1.000 encomendas. 920 chegaram no dia acordado e, dessas, 850 estavam também completas. OTIF = 850 / 1.000 = 85%. Os clientes encomendaram 120.000 caixas e receberam 114.000. Taxa de satisfação = 114.000 / 120.000 = 95%.\n\nO custo anual das mercadorias vendidas é de 6.000 milhões de Kz e o inventário médio é de 1.200 milhões de Kz. Rotação = 6.000 / 1.200 = 5. Dias de inventário = 365 / 5 = 73 dias. O prazo médio de recebimento é de 40 dias e o prazo médio de pagamento é de 20 dias. Ciclo de conversão de caixa = 73 + 40 - 20 = 93 dias.\n\nA equipa faz uma análise de Pareto às 150 encomendas falhadas. 70 falhas são de \"não completa\" devido a ruturas de stock de óleo de 1 litro e de açúcar de 5 kg. Perguntando porquê: os produtos esgotaram porque a encomenda chegou tarde; a encomenda chegou tarde porque o ponto de encomenda se baseava num prazo de entrega de 45 dias; o prazo de entrega real nos últimos seis meses foi de 65 dias por causa dos atrasos no porto; ninguém atualizou o parâmetro. Causa de raiz: os parâmetros de planeamento não são revistos.\n\n::: case | Escolher o teste PDCA\nO gestor da cadeia de abastecimento, Mateus, tem de escolher uma alteração para testar durante dois meses.\n? Que teste deve escolher?\n- Duplicar o stock de segurança de todos os artigos || Isto prejudica a rotação e a tesouraria e não corrige a causa de raiz.\n* Recalcular os pontos de encomenda dos 18 artigos A com os prazos de entrega reais e revê-los trimestralmente || Isto ataca a causa de raiz nos artigos mais importantes.\n- Alterar a definição de OTIF para excluir os atrasos no porto || Isto melhora o número, não a experiência do cliente.\n- Pedir à área comercial que deixe de prometer datas de entrega || Isto esconde o problema e prejudica a confiança dos clientes.\n:::\n\nAo fim de dois meses, o OTIF sobe para 91% e a rotação mantém-se em cerca de 5, por isso a revisão trimestral passa a ser um passo padrão do S&OP.\n\n## Ferramenta: quadro mensal de avaliação da cadeia de abastecimento\n\n- Período:\n- OTIF (definição acordada com os clientes):\n- Taxa de satisfação (unidades ou linhas):\n- Rotação de inventário e dias de inventário (por família de produtos):\n- DSO, DPO e ciclo de conversão de caixa:\n- Custo de transporte por tonelada:\n- MAPE e enviesamento da previsão:\n- Três principais motivos de falha (Pareto):\n- Causa de raiz encontrada (5 Porquês):\n- Ação PDCA, responsável e data de verificação:\n\n## Erros comuns\n\n- Medir o OTIF com a sua própria definição, de modo que os clientes não reconhecem o número.\n- Perseguir um único KPI, como a rotação, enquanto o serviço ou o custo pioram.\n- Reportar médias da empresa que escondem os produtos ou depósitos que causam a maioria das falhas.\n- Ter KPIs sem responsáveis designados nem ações de melhoria.\n\n## Autoavaliação\n\n- De 400 encomendas, 340 foram entregues a tempo e completas. Qual é o OTIF? (Resposta: 85%.)\n- O custo das mercadorias vendidas é de 1.000 milhões de Kz e o inventário médio é de 250 milhões de Kz. Qual é a rotação de inventário? (Resposta: 4 rotações, cerca de 91 dias de inventário.)\n- O DIO é de 60, o DSO de 30 e o DPO de 15 dias. Qual é o ciclo de conversão de caixa? (Resposta: 75 dias.)\n\n## Trabalho prático\n\nCom os dados do mês passado, calcule o OTIF, a taxa de satisfação, a rotação de inventário e o ciclo de conversão de caixa da sua empresa ou departamento. Escolha o KPI mais fraco, faça uma análise de Pareto das suas falhas, aplique os 5 Porquês ao principal motivo e proponha um teste PDCA ao seu gestor.\n\n## Resumo\n\n- Meça o serviço com o OTIF e a taxa de satisfação, usando definições acordadas com os clientes.\n- Acompanhe a rotação de inventário, os dias de inventário e o ciclo de conversão de caixa (DIO + DSO - DPO) para gerir a tesouraria.\n- Use um quadro de avaliação equilibrado e o ciclo PDCA com os 5 Porquês para melhorar uma lacuna de cada vez."
+  ],
+  "slides": [
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Explicar os três fluxos de todas as cadeias de abastecimento",
+          "Mapear uma cadeia de abastecimento com as áreas de processo do SCOR",
+          "Reconhecer o efeito chicote e as suas causas",
+          "Equilibrar custo, serviço e inventário"
+        ],
+        "takeaway": "Quatro competências que vai praticar nesta lição"
+      },
+      {
+        "title": "Três fluxos",
+        "points": [
+          "O produto flui do fornecedor para o cliente",
+          "A informação flui nos dois sentidos",
+          "O dinheiro flui de volta, do cliente para o fornecedor"
+        ],
+        "takeaway": "Gira os três, não apenas os camiões"
+      },
+      {
+        "title": "O modelo SCOR",
+        "points": [
+          "Planear, Aprovisionar, Produzir, Entregar, Devolver, Suportar",
+          "Desenvolvido pelo Supply Chain Council, atualmente mantido pela ASCM",
+          "Para um distribuidor, Produzir significa reembalar, rotular e montar kits"
+        ],
+        "takeaway": "Uma linguagem comum para todos os elos"
+      },
+      {
+        "title": "Mapear a sua cadeia",
+        "points": [
+          "Liste cada etapa, do porto de origem à loja final",
+          "Registe o prazo, o ponto de stock e o proprietário em cada etapa",
+          "Assinale onde circulam a informação e o dinheiro"
+        ],
+        "takeaway": "Não pode melhorar o que não mapeou"
+      },
+      {
+        "title": "O efeito chicote",
+        "points": [
+          "Pequenas alterações na procura do consumidor tornam-se grandes oscilações a montante",
+          "Causas: atualização das previsões, agrupamento de encomendas, promoções de preço, jogo da escassez",
+          "Corrija com dados partilhados, encomendas menores, preços estáveis"
+        ],
+        "takeaway": "Cada elo amplifica o ruído"
+      },
+      {
+        "title": "O triângulo serviço-custo-tesouraria",
+        "points": [
+          "Mais stock aumenta o serviço, mas imobiliza dinheiro",
+          "Transporte mais barato significa muitas vezes prazos mais longos",
+          "Cada decisão troca um vértice por outro"
+        ],
+        "takeaway": "Torne o equilíbrio explícito"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Ver a cadeia de abastecimento apenas como logística",
+          "Otimizar um departamento à custa da cadeia",
+          "Ignorar os fluxos de informação e financeiro",
+          "Reagir a cada pico de encomendas"
+        ],
+        "takeaway": "Pense de ponta a ponta"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Calcular uma previsão por média móvel",
+          "Medir a exatidão e o enviesamento da previsão",
+          "Transformar uma previsão num plano de abastecimento",
+          "Descrever o ciclo mensal de S&OP"
+        ],
+        "takeaway": "Quatro competências que vai praticar nesta lição"
+      },
+      {
+        "title": "Procura vs. encomendas",
+        "points": [
+          "Planeie com base na procura real, não apenas nas encomendas recebidas",
+          "As vendas perdidas por ruturas de stock escondem a procura real",
+          "Separe a procura de base das promoções"
+        ],
+        "takeaway": "Limpe primeiro o histórico"
+      },
+      {
+        "title": "Métodos de previsão simples",
+        "points": [
+          "Ingénua: o próximo mês é igual ao último",
+          "Média móvel: média dos últimos n períodos",
+          "Ajustamento sazonal para os picos festivos",
+          "Critério para acontecimentos conhecidos"
+        ],
+        "takeaway": "Comece pelo simples e depois acrescente critério"
+      },
+      {
+        "title": "Medir a previsão",
+        "points": [
+          "Erro = real menos previsão",
+          "O MAPE mostra a dimensão média do erro",
+          "O enviesamento mostra se prevê sempre acima ou abaixo"
+        ],
+        "takeaway": "Exatidão e enviesamento contam histórias diferentes"
+      },
+      {
+        "title": "Da previsão ao plano de abastecimento",
+        "points": [
+          "Necessidade líquida = previsão + stock de segurança - stock disponível - stock encomendado",
+          "Planeie para todo o prazo de entrega",
+          "Arredonde aos múltiplos de encomenda"
+        ],
+        "takeaway": "O plano tem de cobrir o prazo de entrega"
+      },
+      {
+        "title": "O ciclo de S&OP",
+        "points": [
+          "Recolha de dados",
+          "Revisão da procura",
+          "Revisão do abastecimento",
+          "Conciliação pré-S&OP",
+          "Reunião de S&OP executivo"
+        ],
+        "takeaway": "Um plano acordado para toda a empresa"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Prever a partir de encomendas que incluem ruturas de stock",
+          "Acrescentar margens escondidas em cada passo",
+          "Não registar o erro de previsão",
+          "Vendas e abastecimento a usar números diferentes"
+        ],
+        "takeaway": "Um único número, medido mensalmente"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Classificar as compras com a matriz de Kraljic",
+          "Comparar fornecedores pelo custo total de propriedade",
+          "Avaliar fornecedores com um quadro de avaliação",
+          "Escolher entre fonte única, dupla ou múltipla"
+        ],
+        "takeaway": "Quatro competências que vai praticar nesta lição"
+      },
+      {
+        "title": "O processo de aprovisionamento",
+        "points": [
+          "Definir a necessidade",
+          "Estudar o mercado",
+          "Pedir cotações",
+          "Avaliar e selecionar",
+          "Contratar e integrar",
+          "Acompanhar e rever"
+        ],
+        "takeaway": "O aprovisionamento é um ciclo, não uma compra pontual"
+      },
+      {
+        "title": "A matriz de Kraljic",
+        "points": [
+          "Kraljic (1983): impacto no lucro vs. risco de abastecimento",
+          "Estratégico, Alavancagem, Estrangulamento, Não crítico",
+          "Cada quadrante precisa de uma estratégia diferente"
+        ],
+        "takeaway": "Nem todos os fornecedores merecem o mesmo esforço"
+      },
+      {
+        "title": "Custo total de propriedade",
+        "points": [
+          "O preço unitário é apenas parte do custo",
+          "Acrescente frete, seguro, direitos, custos portuários e de desalfandegamento",
+          "Acrescente perdas, falhas de qualidade e custo de manutenção do stock"
+        ],
+        "takeaway": "Compare o custo colocado e o custo ao longo da vida"
+      },
+      {
+        "title": "Quadro de avaliação de fornecedores",
+        "points": [
+          "Qualidade, entrega, custo, serviço",
+          "Atribua um peso a cada critério",
+          "Pontue mensal ou trimestralmente com dados",
+          "Partilhe os resultados com o fornecedor"
+        ],
+        "takeaway": "Medir, partilhar, melhorar"
+      },
+      {
+        "title": "Fonte única ou múltipla",
+        "points": [
+          "Única: melhor preço e parceria, risco mais elevado",
+          "Dupla: equilíbrio entre poder negocial e segurança",
+          "Múltipla: concorrência, menos fidelidade"
+        ],
+        "takeaway": "Ajuste a escolha ao quadrante de Kraljic"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Escolher apenas pelo preço unitário",
+          "Tratar todos os fornecedores da mesma forma",
+          "Não ter especificação escrita",
+          "Pontuar os fornecedores por opinião"
+        ],
+        "takeaway": "As relações baseadas em dados duram"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Distinguir stock de ciclo, stock de segurança e stock em trânsito",
+          "Calcular o stock de segurança e um ponto de encomenda",
+          "Definir prioridades entre artigos com a análise ABC",
+          "Escolher uma política de revisão"
+        ],
+        "takeaway": "Quatro competências que vai praticar nesta lição"
+      },
+      {
+        "title": "Porque mantemos stock",
+        "points": [
+          "Stock de ciclo: resulta de encomendar em lotes",
+          "Stock de segurança: protege contra a incerteza",
+          "Stock em trânsito: mercadoria a caminho",
+          "Stock sazonal e promocional"
+        ],
+        "takeaway": "Cada unidade de stock precisa de uma razão"
+      },
+      {
+        "title": "Inventário médio",
+        "points": [
+          "Stock de ciclo médio = quantidade encomendada / 2",
+          "Inventário médio = Q/2 + stock de segurança",
+          "Encomendas maiores significam mais stock médio"
+        ],
+        "takeaway": "A dimensão da encomenda determina o nível de stock"
+      },
+      {
+        "title": "Fórmula do stock de segurança",
+        "points": [
+          "SS = Z x variação da procura diária x raiz quadrada do prazo de entrega",
+          "Z = 1,65 para 95% de serviço",
+          "Z = 2,33 para 99% de serviço"
+        ],
+        "takeaway": "Mais serviço custa mais stock"
+      },
+      {
+        "title": "Ponto de encomenda",
+        "points": [
+          "ROP = procura média diária x prazo de entrega + stock de segurança",
+          "Encomende quando o stock disponível mais o encomendado desce até ao ROP",
+          "Recalcule quando a procura ou o prazo de entrega mudam"
+        ],
+        "takeaway": "O gatilho de cada reposição"
+      },
+      {
+        "title": "Análise ABC",
+        "points": [
+          "Artigos A: cerca de 20% dos SKUs, cerca de 80% do valor",
+          "Artigos B: grupo intermédio",
+          "Artigos C: muitos SKUs, pequeno valor",
+          "Controle mais rigorosamente os artigos A"
+        ],
+        "takeaway": "Concentre-se onde está o dinheiro"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "O mesmo stock de segurança para todos os artigos",
+          "Esquecer o stock encomendado",
+          "Usar prazos cotados e não reais",
+          "Nunca atualizar os parâmetros"
+        ],
+        "takeaway": "Reveja os parâmetros todos os trimestres"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Comparar os modos de transporte quanto ao custo, rapidez e fiabilidade",
+          "Escolher uma configuração da rede de distribuição",
+          "Calcular o custo por tonelada e a utilização dos veículos",
+          "Planear rotas de entrega"
+        ],
+        "takeaway": "Quatro competências que vai praticar nesta lição"
+      },
+      {
+        "title": "Modos de transporte",
+        "points": [
+          "Marítimo: menor custo por tonelada, o mais lento",
+          "Rodoviário: flexível, porta a porta",
+          "Ferroviário: eficiente para cargas pesadas em corredores fixos",
+          "Aéreo: o mais rápido, o mais caro"
+        ],
+        "takeaway": "Ajuste o modo ao valor, à urgência e ao volume"
+      },
+      {
+        "title": "Configurações da rede",
+        "points": [
+          "Direta a partir do armazém central",
+          "Hub-and-spoke com depósitos regionais",
+          "Cross-docking sem armazenagem",
+          "Cada uma troca custo de transporte por stock"
+        ],
+        "takeaway": "Menos pontos de stock significam menos stock e viagens mais longas"
+      },
+      {
+        "title": "Utilização dos veículos",
+        "points": [
+          "Esgotar em peso: o limite de peso é atingido primeiro",
+          "Esgotar em volume: o limite de volume é atingido primeiro",
+          "Quilómetros em vazio e cargas de retorno"
+        ],
+        "takeaway": "Um camião meio vazio duplica o custo por tonelada"
+      },
+      {
+        "title": "Custo por tonelada",
+        "points": [
+          "Custo por tonelada = custo da viagem / toneladas transportadas",
+          "Camião de 20 t com carga completa vs. carga a 60%",
+          "Meça o custo por entrega nas rotas com várias entregas"
+        ],
+        "takeaway": "Encha o camião antes de acrescentar camiões"
+      },
+      {
+        "title": "Planeamento de rotas",
+        "points": [
+          "Agrupe os clientes por zona e por dia",
+          "Respeite as janelas de entrega",
+          "Sequencie as entregas para reduzir a distância",
+          "Confirme o comprovativo de entrega"
+        ],
+        "takeaway": "A densidade de entregas é a alavanca principal"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Escolher a tarifa mais barata, não o menor custo total",
+          "Expedir cargas parciais todos os dias",
+          "Não ter comprovativo de entrega",
+          "Ignorar as cargas de retorno"
+        ],
+        "takeaway": "Planeie as cargas, depois as rotas"
+      }
+    ],
+    [
+      {
+        "title": "O que vai aprender",
+        "points": [
+          "Calcular o OTIF e a taxa de satisfação",
+          "Calcular a rotação de inventário e os dias de inventário",
+          "Calcular o ciclo de conversão de caixa",
+          "Conduzir um ciclo de melhoria simples"
+        ],
+        "takeaway": "Quatro competências que vai praticar nesta lição"
+      },
+      {
+        "title": "Indicadores de serviço",
+        "points": [
+          "OTIF: encomendas entregues a tempo e completas / total de encomendas",
+          "Taxa de satisfação: unidades expedidas / unidades encomendadas",
+          "Defina a tempo e completa antes de medir"
+        ],
+        "takeaway": "Meça do ponto de vista do cliente"
+      },
+      {
+        "title": "Indicadores de inventário",
+        "points": [
+          "Rotação de inventário = custo das mercadorias vendidas / inventário médio",
+          "Dias de inventário = 365 / rotação",
+          "Acompanhe por família de produtos"
+        ],
+        "takeaway": "Uma rotação mais rápida liberta dinheiro"
+      },
+      {
+        "title": "Ciclo de conversão de caixa",
+        "points": [
+          "C2C = DIO + DSO - DPO",
+          "Dias de inventário + dias de recebimento - dias de pagamento",
+          "Prazos de importação longos alongam o ciclo"
+        ],
+        "takeaway": "Quanto tempo o seu dinheiro fica preso nas operações"
+      },
+      {
+        "title": "Um quadro de avaliação equilibrado",
+        "points": [
+          "Serviço: OTIF, taxa de satisfação",
+          "Custo: custo por tonelada, custo em % das vendas",
+          "Ativos: rotação, ciclo de conversão de caixa",
+          "Poucos KPIs, responsáveis claros"
+        ],
+        "takeaway": "Equilibre serviço, custo e tesouraria"
+      },
+      {
+        "title": "Melhorar o desempenho",
+        "points": [
+          "Ciclo Planear-Executar-Verificar-Agir",
+          "Encontre as causas de raiz com os 5 Porquês",
+          "Faça uma análise de Pareto aos motivos de falha",
+          "Teste uma alteração de cada vez"
+        ],
+        "takeaway": "Medir, encontrar a causa, corrigir, verificar"
+      },
+      {
+        "title": "Erros comuns",
+        "points": [
+          "Medir o OTIF com a sua própria definição, não com a do cliente",
+          "Perseguir apenas um KPI",
+          "Médias que escondem os produtos problemáticos",
+          "Nenhum responsável por cada KPI"
+        ],
+        "takeaway": "O que é medido e tem responsável melhora"
+      }
+    ]
+  ]
+}
