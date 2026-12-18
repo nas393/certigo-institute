@@ -14,6 +14,7 @@ import { toast } from "sonner";
 import { useI18n } from "@/lib/i18n";
 import { useCourseTranslation } from "@/lib/use-course-translation";
 import { CheckoutPanel, useCheckoutInfo, money } from "@/components/checkout/Checkout";
+import { jsonLd } from "@/lib/json-ld";
 import { loadLessonPack, hasEnglishPack, type LessonPack } from "@/content/lessons";
 
 export const Route = createFileRoute("/c/$slug")({
@@ -146,7 +147,7 @@ function CertDetail() {
           <Link to="/catalog" className="font-mono text-[10px] uppercase tracking-[0.32em] text-muted-foreground hover:text-foreground">{t("course.back")}</Link>
         </div>
         <Link to="/catalog" search={{ category: c.category }} className="mt-4 inline-block font-mono text-[10px] uppercase tracking-[0.32em] text-emerald-700 hover:underline">◆ {c.category}</Link>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd({
           "@context": "https://schema.org", "@type": "Course", name: c.title, description: c.summary,
           provider: { "@type": "Organization", name: "CERTIGO" },
           inLanguage: "en", isAccessibleForFree: true,
