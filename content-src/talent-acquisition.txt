@@ -1,0 +1,816 @@
+=== 20
+SLIDE What you will learn | Run a simple job analysis; Separate a job description from a person specification; Split criteria into essential and desirable; Rank tasks with a criticality score | Every good hire starts with a clear picture of the job
+SLIDE Talent acquisition process | Workforce need and approved requisition; Job analysis and job description; Sourcing, screening and assessment; Offer, onboarding and review | Skip the first steps and every later step gets harder
+SLIDE Job analysis methods | Interview job holders and managers; Observe the work on site; Short questionnaires for larger groups; Critical incident technique (Flanagan, 1954) | Use at least two methods
+SLIDE KSAOs | Knowledge: what the person must know; Skills: what the person must be able to do; Abilities: underlying capacity, e.g. numerical reasoning; Other: licences, availability, values | KSAOs turn tasks into selection criteria
+SLIDE Criticality score | Rate each task for frequency 1–5; Rate each task for importance 1–5; Frequency × importance = criticality | High scores become core selection criteria
+SLIDE Job description vs person specification | Job description: purpose, duties, reporting line, conditions; Person specification: the KSAOs needed to do the job; Essential vs desirable criteria | Describe the job first, then the person
+SLIDE Common mistakes | Copying a job description from the internet; Inflated requirements that exclude good people; Vague duties like "other tasks as required" only | Every requirement must link to a real task
+BODY
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- explain the main steps of the talent acquisition process;
+- apply two job analysis methods to collect facts about a role;
+- calculate a criticality score to find the core tasks of a job;
+- write a job description and a person specification with essential and desirable criteria.
+
+## Key terms
+
+::: terms
+Talent acquisition: the full process of finding, attracting, assessing, hiring and onboarding people a business needs
+Job requisition: an internal request, approved by management, to fill a new or vacant position
+Job analysis: the systematic collection of facts about the tasks, conditions and requirements of a job
+KSAOs: knowledge, skills, abilities and other characteristics a person needs to do the job well
+Job description: a document that states the purpose, main duties, reporting line and conditions of a job
+Person specification: a list of the KSAOs required, divided into essential and desirable criteria
+:::
+
+## 1. The talent acquisition process
+
+Talent acquisition is more than "post an advert and wait". It is a process, and each step depends on the one before.
+
+::: diagram steps | The talent acquisition process
+Workforce need: a vacancy or new role is approved through a job requisition
+Job analysis: collect facts about tasks, conditions and requirements
+Job description and person specification: define the job and the person
+Sourcing: attract candidates through the right channels
+Screening and assessment: interviews, tests and references against the criteria
+Offer and onboarding: agree terms and help the new hire become productive
+Review: measure time, cost and quality of the hire
+:::
+
+The requisition should state why the role is needed, the budget grade, the start date and who approves. When someone leaves, ask: do we still need this job in the same form?
+
+## 2. Job analysis: collecting the facts
+
+Job analysis answers three questions: what does the person do, in what conditions, and what does it take to do it well? Use at least two methods so that one source does not mislead you.
+
+::: slides
+SLIDE Step 1: Interview | Talk to two or three job holders and their manager; Ask what they do daily, weekly and monthly | Ask for examples, not opinions
+SLIDE Step 2: Observe | Spend half a day where the work happens; Note equipment, systems, pressure and safety risks | Observation shows what interviews miss
+SLIDE Step 3: Critical incidents | Ask for examples of very good and very poor performance; Note what the person actually did | These incidents become interview questions later
+SLIDE Step 4: List tasks and KSAOs | Write 8–12 main tasks; For each task, note the KSAOs needed | Tasks first, then requirements
+SLIDE Step 5: Score criticality | Rate frequency and importance 1–5; Multiply them | The top tasks drive your selection criteria
+:::
+
+The critical incident technique was described by John Flanagan in 1954. You collect real examples of behaviour that made a clear difference, good or bad, such as a cashier who spotted a fake note and called the supervisor calmly.
+
+To focus on what matters, give each task a frequency score (1 = rarely, 5 = many times a day) and an importance score (1 = small consequence if done badly, 5 = serious loss or safety risk). Criticality = frequency × importance. A task scored 4 × 5 = 20 is core. A task scored 2 × 2 = 4 is minor and should not drive selection.
+
+::: quiz
+? A storekeeper task has frequency 3 and importance 5. Another has frequency 5 and importance 2. Which is more critical?
+* The first task, with a score of 15 || Correct. 3 × 5 = 15, while 5 × 2 = 10. A task done less often can still be more critical if errors are costly.
+- The second task, because it is done more often || Frequency alone is not enough. Multiply by importance.
+- They are equal, because both add up to about 8 || Criticality multiplies the two scores, it does not add them.
+:::
+
+## 3. Job description and person specification
+
+The job description describes the job. Include: job title, purpose of the role in one or two sentences, 5–8 key responsibilities starting with a verb, reporting line, location, working hours or shifts, and any special conditions such as travel to provinces.
+
+The person specification describes the person. List the KSAOs from your analysis and mark each one essential (the person cannot do the job without it on day one) or desirable (it helps, but can be learned). Keep essential criteria short, and link each one to a task from the analysis. Asking for a degree when the job does not use degree-level knowledge closes the door on capable people.
+
+::: quiz
+? Which criterion is best marked as desirable for a delivery driver?
+- A valid driving licence for the vehicle class || This is essential. The person cannot legally do the job without it.
+- Ability to read delivery notes and addresses || This is essential for daily tasks.
+* Previous experience with a route-planning app || Correct. It helps, but can be taught in the first weeks.
+:::
+
+## Worked example: a warehouse supervisor in Viana
+
+A food distributor in Luanda needs a warehouse supervisor for its Viana site. The old job description was copied from the internet and asked for "a degree in logistics and 10 years' experience".
+
+The HR officer interviews two supervisors and the operations manager, observes the floor for a morning and lists ten tasks. Three score highest: supervising loading so orders ship without errors (5 × 5 = 25), leading the shift team of 14 workers (5 × 4 = 20) and running weekly cycle counts (3 × 5 = 15).
+
+The new person specification has four essential criteria: experience supervising a team in a warehouse or depot, ability to use the stock system, numeracy for counts and reports, and knowledge of safe loading. A degree moves to desirable. The applicant pool becomes larger and more relevant.
+
+::: case | A requirement list in Benguela
+A construction company in Benguela needs a site storekeeper. The project manager, Mário, asks HR to advertise for "a master's degree, 10 years' experience and fluent English". The job analysis shows the main tasks are receiving materials, issuing them against signed requests and keeping stock records.
+? What should the HR officer do?
+- Advertise exactly what Mário asked for || These requirements are not linked to the tasks and will exclude many suitable storekeepers.
+* Show Mário the task list and agree criteria that link to the core tasks || Correct. Each requirement should come from the analysis, which keeps the pool wide and relevant.
+- Remove all requirements so anyone can apply || Without criteria, screening becomes guesswork and takes much longer.
+- Ask a recruitment agency to decide the requirements || The company knows the job best. Agencies need a clear brief from you.
+:::
+
+## Tool: job analysis and specification template
+
+- Job title and department:
+- Purpose of the role (one or two sentences):
+- Methods used (interview, observation, questionnaire, critical incidents):
+- Main tasks with frequency, importance and criticality score:
+- Reporting line and team size:
+- Location, hours and special conditions:
+- Essential criteria (each linked to a core task):
+- Desirable criteria:
+- Approved by (hiring manager and HR) and date:
+
+## Common mistakes
+
+- Copying a job description from another company or the internet instead of analysing the real job.
+- Inflating requirements (degrees, years of experience) that do not link to any task.
+- Writing duties so vague that candidates cannot tell what the job is.
+- Writing the person specification before the job analysis.
+
+## Self-check
+
+- What does KSAO stand for? (Answer: knowledge, skills, abilities and other characteristics.)
+- A task has frequency 4 and importance 4. What is its criticality score? (Answer: 16.)
+- What is the difference between an essential and a desirable criterion? (Answer: essential is needed on day one, desirable helps but can be learned.)
+
+## Practical assignment
+
+Choose one role you will recruit for this year. Interview one job holder and their manager, list the main tasks, score their criticality and rewrite the person specification with essential and desirable criteria.
+
+## Summary
+
+- Talent acquisition is a process: requisition, analysis, sourcing, assessment, offer, onboarding and review.
+- Job analysis uses interviews, observation and critical incidents to find the real tasks and the KSAOs behind them.
+- A short, defendable list of essential criteria, linked to core tasks, gives a wider and better candidate pool.
+=== 20
+SLIDE What you will learn | Define a competency and its behavioural indicators; Use the iceberg model; Build a simple competency framework; Set required proficiency levels for a role | Competencies make "good performance" observable
+SLIDE What is a competency? | A cluster of knowledge, skills and behaviours; Linked to effective performance in a role; Described with observable behavioural indicators | If you cannot see it, you cannot assess it
+SLIDE McClelland and the iceberg | McClelland (1973): test for competence, not only intelligence; Iceberg model (Spencer and Spencer, 1993); Visible: knowledge and skills; Hidden: self-image, traits and motives | Hidden parts are harder to assess and to develop
+SLIDE Types of competency | Core: for everyone, e.g. customer focus; Functional: for a job family, e.g. stock control; Leadership: for people managers | Most roles need 5–8 competencies
+SLIDE Proficiency levels | 1 Basic, 2 Intermediate, 3 Advanced, 4 Expert; Each level has its own indicators; Each role has a required level | Not every role needs level 4
+SLIDE Building a framework | Collect critical incidents; Cluster behaviours into competencies; Write definitions and indicators; Validate with managers | Short and clear beats long and perfect
+SLIDE Common mistakes | Vague labels like "dynamic"; Too many competencies; Framework never used in selection | Link every competency to interview questions
+BODY
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- explain what a competency is and how it differs from a task;
+- use the iceberg model to decide which competencies to assess in selection;
+- write a competency with a definition and positive and negative behavioural indicators;
+- set required proficiency levels for a role and calculate a candidate's gap.
+
+## Key terms
+
+::: terms
+Competency: a cluster of knowledge, skills and behaviours linked to effective performance in a role
+Behavioural indicator: an observable action that shows a competency is present or missing
+Competency framework: an organised set of competencies, definitions and indicators used across a company
+Proficiency level: a defined step of mastery of a competency, for example from basic to expert
+Role profile: the list of competencies and required levels for one specific job
+:::
+
+## 1. Why competencies matter in hiring
+
+A task says what the job does: "receive goods against the purchase order". A competency says how a strong performer behaves: "attention to detail – checks quantities and quality against documents before signing, and raises discrepancies the same day". Competencies make good performance observable, so interviewers can look for the same evidence in every candidate.
+
+The modern idea goes back to David McClelland, who argued in 1973 that employers should test for competence, not only for intelligence or school results. Lyle and Signe Spencer later popularised the iceberg model in their 1993 book Competence at Work.
+
+::: diagram pyramid | The iceberg model (top = visible, easiest to assess)
+Skills: what the person can do, visible in a work test
+Knowledge: what the person knows, checked with questions or tests
+Self-image and social role: how the person sees themselves and their role
+Traits: stable ways of responding, such as self-control under pressure
+Motives: what drives the person, such as achievement or helping others
+:::
+
+The lesson for recruiters: knowledge and skills above the waterline are easier to test and easier to train. Traits and motives are hard to change after hiring, so for customer-facing or leadership roles you must look for them carefully in the interview, using evidence of past behaviour.
+
+::: quiz
+? According to the iceberg model, which is hardest to develop after hiring?
+- Knowledge of the company's product range || Knowledge is visible and can be taught quickly.
+- Skill in using the stock system || Skills can be trained with practice.
+* A strong motive to achieve results || Correct. Motives sit deep in the iceberg and change slowly, so assess them at selection.
+:::
+
+## 2. Types of competency and proficiency levels
+
+Most frameworks use three types. Core competencies apply to everyone, such as integrity, customer focus or safety awareness. Functional competencies apply to a job family, such as negotiation for buyers or stock control for warehouse staff. Leadership competencies apply to people managers, such as developing others or making decisions.
+
+Each competency has proficiency levels. A common four-level scale is: 1 Basic (applies with guidance), 2 Intermediate (applies independently in normal situations), 3 Advanced (handles complex situations and guides others), 4 Expert (sets standards and is a reference for the company). A role profile sets the required level for each competency. A cashier may need customer focus at level 2, while a branch manager needs it at level 3.
+
+## 3. Building a simple framework
+
+::: slides
+SLIDE Step 1: Collect evidence | Use job analysis and critical incidents; Compare top and average performers | What do the best people do differently?
+SLIDE Step 2: Cluster behaviours | Group similar behaviours; Give each group a clear name | Aim for 5–8 competencies per role
+SLIDE Step 3: Write definitions and indicators | One-sentence definition; 3–4 positive and 2–3 negative indicators | Use action verbs that can be observed
+SLIDE Step 4: Set levels and role profiles | Describe each proficiency level; Set the required level per role | Not every role needs expert level
+SLIDE Step 5: Validate and use | Test with managers and job holders; Link each competency to interview questions | A framework is only useful if it is used
+:::
+
+A good indicator is observable and specific. "Is a team player" is a label. "Shares information with colleagues on other shifts before handover" is an indicator. Negative indicators help too: "blames other teams when deliveries are late".
+
+To compare a candidate with a role profile, add the gaps. If the profile needs customer focus 3, planning 3 and teamwork 2, and the candidate is assessed at 3, 2 and 2, the total gap is 0 + 1 + 0 = 1 level. Gaps in trainable competencies are less serious than gaps in deep ones.
+
+::: quiz
+? Which is a well-written behavioural indicator for "customer focus"?
+- Has a positive attitude to customers || This is a vague label, not an observable behaviour.
+* Calls back customers with an answer by the time promised || Correct. It is specific and can be observed or asked about.
+- Is passionate about service excellence || Passion cannot be observed directly and means different things to different people.
+:::
+
+## Worked example: a framework for sales representatives in Luanda
+
+A beverage distributor in Luanda has 40 sales representatives and high turnover. The HR officer and the sales manager collect critical incidents from supervisors about their best and weakest reps.
+
+They agree five competencies: customer focus, planning and organising, persuasion, resilience and integrity. For resilience they write: "keeps a positive, professional approach after rejection or setbacks". Positive indicators include "makes the next planned visit after losing an order" and "asks the customer what would change their decision". A negative indicator is "skips difficult outlets after one refusal".
+
+The role profile sets level 2 for most competencies and level 3 for integrity, because reps collect cash. Each competency now has two interview questions.
+
+::: case | A vague framework at a bank branch in Huambo
+A branch manager in Huambo uses a framework with twelve competencies, including "dynamic", "proactive" and "excellent communicator", with no indicators. Two interviewers rated the same candidate as "excellent" and "weak" on communication.
+? What should the HR officer recommend first?
+- Add more competencies to cover every situation || More labels make the problem worse. The issue is clarity, not quantity.
+- Let each interviewer use their own understanding of the words || That is why the scores differed. Shared meaning is needed.
+* Reduce the list to the key competencies and write observable indicators for each || Correct. Clear indicators give interviewers the same picture of good performance.
+- Replace the interview with a personality test only || A test alone does not fix unclear criteria and may not cover the job.
+:::
+
+## Tool: competency card
+
+- Competency name:
+- Type (core, functional, leadership):
+- Definition (one sentence):
+- Positive indicators (3–4):
+- Negative indicators (2–3):
+- Proficiency levels 1–4 (one line each):
+- Required level for this role:
+- Two interview questions linked to this competency:
+
+## Common mistakes
+
+- Using vague labels without behavioural indicators.
+- Building a framework with too many competencies, so nothing is assessed well.
+- Setting every role at expert level, which no candidate can meet.
+- Building a framework that is never linked to interviews or scoring.
+
+## Self-check
+
+- What is the difference between a task and a competency? (Answer: a task is what the job does, a competency is how a strong performer behaves.)
+- Which parts of the iceberg are visible? (Answer: knowledge and skills.)
+- A profile needs levels 3, 3, 2 and a candidate has 2, 3, 1. What is the total gap? (Answer: 2 levels.)
+
+## Practical assignment
+
+Pick one role you hire for often. Write competency cards for three of its key competencies, with indicators and the required level, and review them with the hiring manager.
+
+## Summary
+
+- Competencies describe how strong performers behave, using observable behavioural indicators.
+- The iceberg model shows that traits and motives are hard to develop, so assess them carefully at selection.
+- A short framework with clear indicators and role profiles makes interviews consistent and fair.
+=== 20
+SLIDE What you will learn | Compare internal and external sourcing channels; Choose channels by volume, speed, cost and quality; Write a Boolean search string; Plan a recruitment funnel with yield ratios | The right channel saves weeks
+SLIDE Internal sourcing | Internal job posting; Promotions and transfers; Talent pool and succession plans | Look inside before you look outside
+SLIDE External channels | Employee referrals; Job boards, LinkedIn and social media; Universities and technical institutes; Agencies and headhunters | Match the channel to the role
+SLIDE Active vs passive candidates | Active: looking now, respond to adverts; Passive: employed, not looking; Passive candidates need direct approach | Many strong people are not applying
+SLIDE Boolean search | AND narrows, OR widens, NOT excludes; Quotes for exact phrases; Brackets group terms | One good string beats hours of scrolling
+SLIDE Yield ratios | Work backwards from hires needed; Hires ÷ acceptance rate = offers; Offers ÷ interview-to-offer rate = interviews | Plan volume before you advertise
+SLIDE Common mistakes | Using one channel for every role; Not tracking source of hire; Slow replies to candidates | Measure what each channel delivers
+BODY
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- compare internal and external sourcing channels and their strengths;
+- choose channels for a role using volume, speed, cost and quality;
+- write a Boolean search string to find passive candidates;
+- calculate how many applicants you need using recruitment yield ratios.
+
+## Key terms
+
+::: terms
+Sourcing: finding and attracting potential candidates before or during a vacancy
+Active candidate: a person who is looking for a job and responds to adverts
+Passive candidate: a person who is employed and not looking, but may move for the right offer
+Employer value proposition (EVP): the reasons a good person should choose to work for your company
+Yield ratio: the percentage of candidates who move from one stage of the recruitment funnel to the next
+Source of hire: the channel through which a hired candidate first came to you
+:::
+
+## 1. Internal and external channels
+
+Start inside. Internal job posting, promotions and transfers are fast, cheap and motivating, and the company already knows the person's performance. The risk is a small pool and a new gap left behind. A talent pool of internal people ready for the next step makes internal hiring planned rather than accidental.
+
+External channels bring new skills and ideas. Each one fits different roles:
+
+- Employee referrals: fast and often good quality, because staff know the job and the culture. Check that referrals still go through the same assessment.
+- Job boards, LinkedIn and social media: wide reach for office, technical and graduate roles.
+- Company careers page: low cost, and it attracts people who already like your brand.
+- Universities and technical institutes: good for graduate trainees and technicians.
+- Recruitment agencies and headhunters: useful for scarce or senior profiles, at a higher cost.
+- Local notices, radio and community networks: useful for operational roles in provinces where online access is limited.
+
+Choose channels with four questions: how many candidates do I need (volume), how soon (speed), what budget (cost), and which channel gave good hires for this role before (quality)?
+
+::: quiz
+? A distributor needs 30 warehouse helpers in Lobito within three weeks. Which channel mix fits best?
+- A headhunter search for each position || Headhunters are slow and expensive and suit scarce senior roles, not volume hiring.
+* Employee referrals plus local notices and community networks in Lobito || Correct. These reach many local operational candidates quickly and at low cost.
+- A LinkedIn campaign only || Many operational candidates in Lobito may not use LinkedIn, so reach would be too small.
+:::
+
+## 2. Finding passive candidates with Boolean search
+
+Many strong people are not looking. To reach them you search LinkedIn, CV databases or search engines and approach them directly. Boolean search uses a few operators:
+
+::: slides
+SLIDE AND | Both terms must appear; "accountant AND IFRS" | Narrows your results
+SLIDE OR | Either term can appear; (contabilista OR accountant) | Widens results, useful for Portuguese and English titles
+SLIDE NOT | Excludes a term; accountant NOT intern | Removes profiles you do not want
+SLIDE Quotes and brackets | "supply chain" finds the exact phrase; Brackets group OR terms | Build the string step by step
+:::
+
+Example for a finance role in Luanda: (contabilista OR accountant OR "técnico de contabilidade") AND (IFRS OR PGC) AND Luanda NOT estagiário. Note that operators may work slightly differently on each platform, so test your string and adjust.
+
+When you approach a passive candidate, be short and personal: why you contacted them, what the role offers and an easy next step such as a 15-minute call. Your EVP matters here: career growth, stability, training, location and pay.
+
+## 3. Planning the funnel with yield ratios
+
+The recruitment funnel shows how many candidates move through each stage. Yield ratios from past campaigns let you plan how many applicants you need.
+
+::: diagram steps | The recruitment funnel
+Applicants: everyone who applies or is sourced
+Screened in: candidates who meet the essential criteria
+Interviewed: candidates assessed in a structured interview
+Offered: candidates who receive an offer
+Accepted: candidates who accept and start
+:::
+
+Work backwards from the hires you need. Divide by each stage's yield ratio and round up.
+
+::: quiz
+? You need 3 hires. Past data shows 75% of offers are accepted. How many offers should you plan?
+- 3 offers || This assumes every offer is accepted, which past data shows is not true.
+* 4 offers || Correct. 3 ÷ 0.75 = 4.
+- 6 offers || This is far more than needed and wastes time and goodwill.
+:::
+
+## Worked example: hiring sales representatives in Luanda
+
+An FMCG distributor in Luanda needs 4 new sales representatives. Last year's data shows: 30% of applicants passed screening, 50% of screened-in candidates were invited to interview, 25% of interviewees received offers, and 80% of offers were accepted.
+
+- Offers needed: 4 ÷ 0.80 = 5.
+- Interviews needed: 5 ÷ 0.25 = 20.
+- Screened-in candidates needed: 20 ÷ 0.50 = 40.
+- Applicants needed: 40 ÷ 0.30 = 133.3, so about 134.
+
+The recruiter now knows one job board advert will not be enough. She adds a referral campaign and a visit to a technical institute, and tracks source of hire for each candidate. Two months later, referrals gave 2 of the 4 hires from only 20 applicants.
+
+::: case | Slow hiring of a maintenance technician in Soyo
+A processing plant in Soyo has been trying to hire an industrial maintenance technician for three months. It placed two adverts on a general job board. Most applicants lack the required electrical certification. Production is losing hours each week.
+? What should the recruiter do next?
+- Place a third advert on the same job board || The same channel has already failed twice for this profile.
+* Search passive candidates with a Boolean string and ask current technicians for referrals || Correct. Scarce skills are usually held by employed people, so direct search and referrals reach them.
+- Lower the essential criteria and drop the certification || Certification is needed for safe work, so it must stay essential.
+- Wait until the next graduation season || Production is losing hours now, so waiting is too costly.
+:::
+
+## Tool: sourcing plan
+
+- Role and number of hires:
+- Deadline and budget:
+- Internal candidates checked (yes or no, names):
+- Channels chosen and why (volume, speed, cost, quality):
+- Boolean search string:
+- Yield ratios used and applicants needed:
+- Short message for passive candidates:
+- Source of hire tracked in (spreadsheet or system):
+
+## Common mistakes
+
+- Using the same channel for every role, whatever the volume or skill.
+- Not tracking source of hire, so you cannot tell which channels work.
+- Replying slowly to candidates, so the best ones accept other offers.
+- Ignoring internal candidates and losing motivated staff.
+
+## Self-check
+
+- What does the operator OR do in a Boolean search? (Answer: it widens the search to include either term.)
+- You need 2 hires and 50% of offers are accepted. How many offers? (Answer: 4.)
+- Name two strengths of internal sourcing. (Answer: faster and cheaper, known performance, motivates staff.)
+
+## Practical assignment
+
+For your next vacancy, write a sourcing plan with at least two channels, a Boolean search string and a funnel calculation based on your past yield ratios. Start tracking source of hire.
+
+## Summary
+
+- Look inside first, then choose external channels by volume, speed, cost and quality.
+- Boolean search and direct approach reach strong passive candidates.
+- Yield ratios let you plan the funnel backwards from the number of hires you need.
+=== 20
+SLIDE What you will learn | Explain why structured interviews work better; Write behavioural and situational questions; Use the STAR method to probe answers; Run a well-organised interview | Same questions, same scale, fair comparison
+SLIDE Structured vs unstructured | Unstructured: free conversation, gut feeling; Structured: same questions, order and scoring for all; Research shows structured interviews predict performance better | Structure reduces guesswork
+SLIDE Question types | Behavioural: "Tell me about a time when…"; Situational: "What would you do if…"; Technical: checks job knowledge | Past behaviour is a strong guide to future behaviour
+SLIDE STAR method | Situation: the context; Task: the goal or problem; Action: what the person did; Result: what happened | Most time should go on Action and Result
+SLIDE Probing questions | What exactly did you do?; What was the result?; What would you do differently? | Probe until you have evidence
+SLIDE Interview plan | Welcome and explain format; Competency questions with notes; Candidate questions; Close with next steps | 45–60 minutes for most roles
+SLIDE Common mistakes | Accepting "we" answers; Talking more than the candidate; Hypothetical answers to behavioural questions | Ask for one real example
+BODY
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- explain why structured interviews give fairer and more accurate decisions;
+- write behavioural, situational and technical interview questions linked to competencies;
+- apply the STAR method and probing questions to collect evidence;
+- plan and run a structured interview from welcome to close.
+
+## Key terms
+
+::: terms
+Structured interview: an interview where all candidates get the same questions in the same order, scored on the same scale
+Competency-based interview: a structured interview whose questions are built around the competencies in the role profile
+Behavioural question: a question about what the candidate actually did in a past situation
+Situational question: a question about what the candidate would do in a realistic future situation
+STAR method: a way to structure and check an answer by Situation, Task, Action and Result
+Probing question: a follow-up question that asks for detail and evidence
+:::
+
+## 1. Why structure the interview?
+
+In an unstructured interview, the interviewer chats, follows interesting topics and decides on a "feeling". Each candidate gets a different interview, so comparison is weak and bias grows. A structured interview gives every candidate the same questions, in the same order, scored against the same scale by trained interviewers who take notes.
+
+Large reviews of selection research, such as the well-known review by Schmidt and Hunter (1998), found that structured interviews predict job performance better than unstructured ones. They are also easier to defend, because every decision is based on recorded evidence against agreed criteria.
+
+A competency-based interview takes this further: each question targets one competency from the role profile you built in lesson 2.
+
+## 2. Writing good questions
+
+There are three main types:
+
+- Behavioural: "Tell me about a time when a customer was angry about a late delivery. What did you do?" It rests on the idea that past behaviour is a strong guide to future behaviour.
+- Situational: "A truck arrives with 20 bags of rice missing and the driver wants you to sign. What would you do?" Useful for graduates with little work history.
+- Technical: "How do you calculate a reorder point?" It checks job knowledge.
+
+Write two questions per competency, plus planned probes. Each question should invite one specific example. Avoid questions that are not job-related, such as questions about religion, marital status, pregnancy plans or ethnic origin. They do not predict performance and they invite discrimination.
+
+::: quiz
+? Which question is a behavioural question for the competency "planning and organising"?
+- How would you plan a busy week of customer visits? || This asks what the candidate would do, so it is situational.
+* Tell me about a week when you had more visits than time. How did you plan it? || Correct. It asks for a real past example.
+- Do you consider yourself an organised person? || This invites a yes or no opinion, not evidence.
+:::
+
+## 3. The STAR method and probing
+
+STAR is a structure for listening. A complete answer has four parts:
+
+::: diagram steps | STAR method
+Situation: where and when, with enough context to understand
+Task: the goal, problem or responsibility the candidate had
+Action: what the candidate personally did, step by step
+Result: what happened, ideally with numbers, and what they learned
+:::
+
+Many candidates give a short situation and jump to a general claim. Your job is to probe until you have all four parts.
+
+::: slides
+SLIDE Probe the Situation | When was this?; What was your role at the time? | Keep this short
+SLIDE Probe the Task | What exactly were you responsible for?; What was the deadline or target? | Clarify the challenge
+SLIDE Probe the Action | What did you do first?; You said "we". What did you do yourself? | Most of the evidence is here
+SLIDE Probe the Result | What was the outcome?; How did you know it worked?; What would you do differently? | Look for facts and learning
+:::
+
+Watch for three warning signs: "we" answers that hide the candidate's own role, general answers ("I always…") instead of one example, and hypothetical answers to behavioural questions. Politely bring the candidate back: "Can you give me one specific example?"
+
+Take notes of what the candidate said and did, not your opinion. "Called the transport company, rearranged the route, delivered by 16:00" is evidence. "Seems confident" is not.
+
+::: quiz
+? A candidate says: "We always solved complaints quickly as a team." What is the best probe?
+- Great, so you are a team player? || This leading question puts words in the candidate's mouth.
+- Why do complaints happen in your company? || This moves away from the candidate's own behaviour.
+* Tell me about one complaint. What did you personally do? || Correct. It asks for one specific example and the candidate's own action.
+:::
+
+## 4. Running the interview
+
+A typical plan for 45–60 minutes: welcome and explain the format (5 minutes), competency questions with notes (30–40 minutes), candidate questions (5–10 minutes), and close with clear next steps and dates (5 minutes). In a panel of two or three, agree roles in advance: one leads the questions, one takes notes, and a technical expert may ask the technical questions.
+
+::: tip | Tell candidates the format
+Saying "I will ask for specific examples from your experience" at the start helps nervous candidates give better evidence.
+:::
+
+## Worked example: interviewing a customer service officer in Luanda
+
+A telecom reseller in Luanda is hiring a customer service officer. The competency is customer focus. The question is: "Tell me about a time a customer was very unhappy with you or your company."
+
+The candidate, Teresa, says: "Customers complain a lot, but I always stay calm." The interviewer probes. Situation: a customer's mobile data package was charged twice. Task: Teresa had to solve it while the customer was shouting in the shop. Action: she listened without interrupting, checked the account, apologised, raised a refund request and promised a call back by 17:00. Result: she called at 16:30 with the refund confirmed, and the customer later bought a new phone there. The interviewer now has full STAR evidence to score.
+
+::: case | A friendly chat in Lubango
+A hiring manager in Lubango interviews three candidates for a supervisor role. He asks each one different questions, talks about football with one of them for twenty minutes, and takes no notes. He wants to hire "the one who felt right".
+? What should the HR officer advise?
+- Accept his choice, because he knows the team || Without evidence the decision cannot be checked and may reflect bias.
+- Ask him to interview more candidates in the same way || More unstructured interviews add more guesswork, not better evidence.
+* Re-interview the shortlist with the same competency questions, STAR probes and notes || Correct. A structured interview gives comparable evidence for a fair decision.
+- Choose the candidate with the most years of experience || Years alone do not show how the person performs in the competencies.
+:::
+
+## Tool: structured interview guide
+
+- Role and competencies to assess:
+- Two questions per competency (behavioural or situational):
+- Planned probes for Situation, Task, Action and Result:
+- Technical questions (if needed):
+- Interviewer roles (lead, notes, technical):
+- Time plan for each section:
+- Space for evidence notes under each question:
+- Closing message and next steps with dates:
+
+## Common mistakes
+
+- Asking different questions to each candidate.
+- Accepting "we" or general answers without probing.
+- Talking more than the candidate.
+- Writing opinions instead of evidence.
+
+## Self-check
+
+- What does STAR stand for? (Answer: Situation, Task, Action, Result.)
+- Which part of a STAR answer should get the most attention? (Answer: the Action and the Result.)
+- What is the difference between a behavioural and a situational question? (Answer: behavioural asks about the past, situational asks what the candidate would do.)
+
+## Practical assignment
+
+Write a structured interview guide for one role you hire for, with two questions and STAR probes for each of four competencies. Use it in your next interview and compare the quality of your notes.
+
+## Summary
+
+- Structured interviews use the same questions, order and scale for all candidates and predict performance better.
+- Behavioural, situational and technical questions each link to a competency.
+- The STAR method and probing turn general claims into evidence you can score.
+=== 20
+SLIDE What you will learn | Build a behaviourally anchored scoring rubric; Recognise common interviewer biases; Apply methods that reduce bias; Combine assessment results with a weighted matrix | Decide on evidence, not on feeling
+SLIDE Scoring rubric | Score 1–5 for each competency; Each score has a behavioural anchor; Score right after each answer | Anchors give everyone the same ruler
+SLIDE Common biases | Halo and horn effect; Similarity bias; First impression and confirmation bias; Contrast effect and central tendency | Everyone has biases, structure controls them
+SLIDE Reducing bias | Same questions and rubric; Independent scoring before discussion; Diverse panels; Remove name and photo at CV screening | Decide the criteria before you meet the candidate
+SLIDE Assessment methods | Work sample and trade tests; Cognitive ability tests; Situational judgement tests; Assessment centres and references | Use more than one method for key roles
+SLIDE Weighted decision matrix | Set weights before assessment; Score each method out of 5 or 100; Multiply and add | The numbers support the decision, they do not replace judgement
+SLIDE Common mistakes | Group discussion before individual scores; Rubric with no anchors; Reference checks skipped | Evidence first, discussion second
+BODY
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- build a 1–5 scoring rubric with behavioural anchors for a competency;
+- recognise six common interviewer biases;
+- apply practical methods that reduce bias in selection;
+- choose assessment methods and combine results with a weighted decision matrix.
+
+## Key terms
+
+::: terms
+Scoring rubric: a scale that describes what each score looks like for a competency
+Behavioural anchor: a short description of typical behaviour at one point on the scale
+Halo effect: letting one positive impression raise scores on unrelated criteria
+Wash-up meeting: the meeting after interviews where assessors share scores and agree a decision
+Work sample test: a task that copies a real part of the job, such as loading a pallet plan or writing a customer reply
+Situational judgement test (SJT): a test where candidates choose the best response to realistic job situations
+:::
+
+## 1. Scoring rubrics with behavioural anchors
+
+A rubric turns evidence into a score that means the same for every interviewer. Each point on the scale has a behavioural anchor. This idea, known as behaviourally anchored rating scales (BARS), was described by Smith and Kendall in 1963.
+
+::: slides
+SLIDE Step 1: Choose the scale | Use 1–5 for each competency; Avoid huge scales like 1–10 | Simple scales are used more consistently
+SLIDE Step 2: Write anchors for 1, 3 and 5 | 1: weak or no evidence; 3: acceptable, meets the role level; 5: strong evidence above the role level | Use real examples from critical incidents
+SLIDE Step 3: Score straight after each answer | Read your evidence notes; Match them to the nearest anchor | Do not wait until the end of the day
+SLIDE Step 4: Record a reason | Write one line of evidence for each score | A score without evidence cannot be defended
+:::
+
+Example for "integrity" in a cash-handling role. Score 1: gives no example, or describes hiding a mistake. Score 3: describes reporting a cash difference to the supervisor as required. Score 5: describes reporting a problem even when it was uncomfortable, and suggesting a control to stop it happening again.
+
+::: quiz
+? Why should each interviewer score straight after each answer?
+- To finish the interview faster || Speed is not the reason. Accuracy is.
+* Because memory fades and later impressions distort earlier evidence || Correct. Scoring while the evidence is fresh reduces halo and contrast effects.
+- So that the candidate can see the score || Scores are not shared with the candidate during the interview.
+:::
+
+## 2. Interviewer biases
+
+Everyone has biases. The goal is not to pretend we have none, but to design the process so they matter less.
+
+- Halo effect: one strong point (good English, a known university) raises all scores. Edward Thorndike described this in 1920. The horn effect is the opposite.
+- Similarity bias: preferring people who are like us in background, school, province or hobbies.
+- First impression: deciding in the first minutes, then hearing only what fits.
+- Confirmation bias: looking for evidence that supports an early opinion and ignoring evidence against it.
+- Contrast effect: judging a candidate against the previous candidate instead of the rubric.
+- Central tendency: giving everyone 3 to avoid hard decisions.
+
+::: diagram steps | Bias-reduction controls across the process
+Before: agree criteria, rubric and weights before seeing any candidate
+Screening: remove name, photo and age from CVs where possible
+Interview: same questions, same order, notes of evidence
+Scoring: each assessor scores independently right after each answer
+Wash-up: share scores first, then discuss differences with evidence
+:::
+
+In the wash-up meeting, each interviewer states their scores before any discussion. Otherwise the most senior person speaks first and others follow. Where scores differ by two points or more, each person explains their evidence.
+
+::: quiz
+? After interviews, the director says "I liked candidate B" before others share scores. Which risk does this create?
+- Central tendency || Central tendency means giving middle scores to everyone.
+* Others may change their views to match the director || Correct. Senior opinions shared first push the group. Scores should be shared independently first.
+- Contrast effect || Contrast compares one candidate with the previous one.
+:::
+
+## 3. Assessment methods and the weighted decision matrix
+
+For important roles, use more than one method. Common methods:
+
+- Work sample and trade tests: a forklift driving test, a sales role-play, an Excel task. Very close to the real job.
+- Cognitive ability tests: numerical or verbal reasoning. Use reputable, validated tools.
+- Situational judgement tests: realistic scenarios with ranked answers.
+- Personality questionnaires: only validated tools, used by trained people, never as the only criterion.
+- Assessment centres: several exercises observed by several assessors, often for graduates or managers.
+- Reference checks: confirm facts and past performance with former managers, with the candidate's consent.
+
+Combine results in a weighted decision matrix. Set the weights before assessment. Multiply each score by its weight and add.
+
+## Worked example: choosing a stock controller in Cacuaco
+
+A food manufacturer in Cacuaco shortlists two candidates for stock controller. Weights: interview 50%, Excel work sample 30%, references 20%. All scores are out of 5.
+
+- Candidate A: interview 4, work sample 3, references 4. Score = 4 × 0.5 + 3 × 0.3 + 4 × 0.2 = 2.0 + 0.9 + 0.8 = 3.7.
+- Candidate B: interview 3, work sample 5, references 4. Score = 1.5 + 1.5 + 0.8 = 3.8.
+
+The panel had "liked" Candidate A more because he was confident and studied at the same institute as the manager, a sign of similarity bias. The matrix shows B is slightly stronger, especially on the core skill of stock analysis. The panel checks the evidence and offers the job to B.
+
+::: case | One assessor decides in Malanje
+At an agribusiness in Malanje, a manager shortlisting field supervisors rejects one candidate in the first five minutes because "he did not look like a leader". He spends the rest of the interview asking hard questions only to that candidate.
+? Which action best addresses the problem?
+- Let the manager continue, as he is experienced || Experience does not remove first-impression and confirmation bias.
+- Remove the interview and decide on CVs only || CVs alone give weaker evidence and have biases of their own.
+* Use a panel with the same questions, an anchored rubric and independent scoring || Correct. Structure and independent scoring limit the effect of one person's first impression.
+- Ask the candidate to come back for a friendlier chat || An unstructured chat adds more bias, not evidence.
+:::
+
+## Tool: scoring sheet
+
+- Candidate and role:
+- Competency 1 with anchors for 1, 3 and 5:
+- Evidence notes and score (1–5) with reason:
+- Repeat for each competency:
+- Other assessment results (work sample, test, references):
+- Weights agreed before assessment:
+- Weighted total:
+- Assessor name, date and signature:
+
+## Common mistakes
+
+- Discussing candidates before each assessor has scored independently.
+- Using a rubric with numbers but no behavioural anchors.
+- Relying on one method only for a key role.
+- Skipping reference checks to save time.
+
+## Self-check
+
+- What is the halo effect? (Answer: one positive impression raises scores on unrelated criteria.)
+- A candidate scores 4 (weight 60%) and 3 (weight 40%). What is the weighted score? (Answer: 3.6.)
+- Why share scores before discussion in a wash-up meeting? (Answer: so that senior or loud voices do not influence the others.)
+
+## Practical assignment
+
+Write a 1–5 rubric with anchors for one competency you assess often. Use it with a colleague on the same interview and compare your independent scores.
+
+## Summary
+
+- Anchored rubrics give every interviewer the same ruler and make scores defendable.
+- Biases such as halo, similarity and first impression are controlled by structure and independent scoring.
+- Several assessment methods, combined with weights agreed in advance, lead to better decisions.
+=== 20
+SLIDE What you will learn | Make and close a job offer; Plan onboarding with the 4 Cs; Explain the probation period rules; Calculate time-to-fill, cost-per-hire and offer acceptance rate | The hire is not done when the offer is signed
+SLIDE The offer | Verbal offer first, then written offer; State role, pay, benefits, start date and conditions; Agree a deadline for the answer | Speed and clarity win candidates
+SLIDE Pre-boarding | Contract and documents before day one; Equipment, access and workspace ready; Welcome message with first-day plan | Silence between offer and start loses people
+SLIDE Bauer's 4 Cs of onboarding | Compliance: rules and policies; Clarification: role and expectations; Culture: how things are done here; Connection: relationships and a buddy | Most companies stop at compliance
+SLIDE 30-60-90 day plan | 30 days: learn; 60 days: contribute; 90 days: perform independently | Review progress at each step
+SLIDE Recruitment metrics | Time-to-fill and time-to-hire; Cost-per-hire = total costs ÷ hires; Offer acceptance rate = accepted ÷ offers × 100 | What gets measured gets improved
+SLIDE Quality of hire | Probation pass rate; Performance at 6–12 months; Early attrition within 90 days | Fast and cheap is not good if hires leave
+BODY
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- make a clear job offer and handle a counter-offer;
+- plan onboarding using the 4 Cs and a 30-60-90 day plan;
+- explain how the probation period works for new hires in Angola;
+- calculate time-to-fill, cost-per-hire, offer acceptance rate and early attrition.
+
+## Key terms
+
+::: terms
+Offer letter: the written document that confirms the job, pay, start date and main conditions offered
+Onboarding: the process of helping a new hire become productive, informed and connected
+Probation period: an initial period in which either party can end the contract under simpler rules
+Time-to-fill: the number of days from the approved requisition to the accepted offer
+Cost-per-hire: total recruitment costs in a period divided by the number of hires
+Offer acceptance rate: the percentage of job offers that candidates accept
+:::
+
+## 1. Making the offer
+
+Move fast once you decide. Good candidates often have other options. Call the candidate first with a verbal offer, then send the written offer the same or next day. The offer letter should state the job title, reporting line, location, base pay, allowances and benefits, start date, probation period, and conditions such as satisfactory references, medical checks or documents.
+
+Agree a reasonable deadline for the answer. If the candidate hesitates, ask what matters most to them. If their current employer makes a counter-offer, remind them calmly of the reasons they wanted to move, such as growth or training, rather than starting a bidding war.
+
+::: case | A counter-offer in Luanda
+A logistics company in Luanda offers a planning analyst role to Celso at 650,000 Kz per month. Two days later he says his current employer will match the salary if he stays. He has told the recruiter that he wants to move because he has had no training or promotion in four years.
+? What should the recruiter do first?
+- Raise the offer immediately to 750,000 Kz || Raising pay at once starts a bidding war and ignores his real reasons for moving.
+* Remind Celso of his reasons for moving and confirm the training and growth the role offers || Correct. Counter-offers rarely fix the reasons people leave, and the role meets his real needs.
+- Withdraw the offer because he is not committed || A counter-offer is normal. Withdrawing may lose a strong candidate.
+- Tell him to decide within one hour || Pressure damages trust and may push him to stay.
+:::
+
+## 2. Onboarding with the 4 Cs
+
+Talya Bauer, in a 2010 guide for the SHRM Foundation, described four levels of onboarding, often called the 4 Cs.
+
+::: diagram pyramid | Bauer's 4 Cs of onboarding (top = most advanced level)
+Connection: relationships with colleagues, a buddy and key contacts
+Culture: how things are really done, values and unwritten norms
+Clarification: clear role, expectations, KPIs and who to ask
+Compliance: contract, policies, safety rules and systems access
+:::
+
+Many companies only do compliance: a contract, a safety briefing and a laptop. People then feel lost and some leave early. Good onboarding starts before day one (pre-boarding: documents, equipment, a welcome message) and continues with a 30-60-90 day plan.
+
+::: slides
+SLIDE First 30 days: learn | Meet key people and customers; Learn systems and products; Shadow experienced colleagues | Goal: understand the job
+SLIDE Days 31–60: contribute | Take on own tasks with support; First KPIs agreed and tracked | Goal: deliver with help
+SLIDE Days 61–90: perform | Work independently; Review against probation criteria | Goal: full contribution
+SLIDE Check-ins | Manager meets the new hire weekly in month one; Formal reviews at 30, 60 and 90 days | Problems found early are easy to fix
+:::
+
+The probation period is part of onboarding. In Angola, the General Labour Law (Lei n.º 12/23, Lei Geral do Trabalho) allows a probation period of the first 60 days in an open-ended contract, which the parties can extend in writing up to 120 days, or up to 180 days for management roles. In a fixed-term contract, a probation period of up to 30 days can be agreed in writing. During probation either party can end the contract without notice, compensation or justification, but the agreed pay must be paid. Always confirm the current rules with your legal adviser. Use probation well: set clear criteria and review them before the period ends, not after.
+
+::: quiz
+? A new sales rep receives a contract and a laptop, but no one explains her targets or introduces her to customers. Which of the 4 Cs is covered?
+* Compliance only || Correct. She has the formal basics, but no clarification, culture or connection.
+- Clarification and compliance || Her targets were not explained, so clarification is missing.
+- Connection only || She was not introduced to anyone, so connection is missing.
+:::
+
+## 3. Recruitment metrics
+
+Measure your recruitment so you can improve it. Agree one definition for each metric and use it every time.
+
+- Time-to-fill: days from approved requisition to accepted offer. Time-to-hire: days from a candidate's first contact to acceptance, which shows how fast your process moves once you find someone.
+- Cost-per-hire: (external costs + internal costs) ÷ number of hires. This formula is used in the cost-per-hire standard published by SHRM and ANSI in 2012. External costs include adverts, agency fees and tests. Internal costs include recruiter time and referral bonuses.
+- Offer acceptance rate: offers accepted ÷ offers made × 100.
+- Early attrition: new hires who leave within 90 days ÷ total hires × 100.
+- Quality of hire: for example, the percentage of new hires who pass probation or meet expectations at their first review.
+
+::: quiz
+? A team made 12 offers and 9 were accepted. What is the offer acceptance rate?
+- 9% || This uses the number of acceptances, not the rate.
+- 133% || This divides offers by acceptances, which is upside down.
+* 75% || Correct. 9 ÷ 12 × 100 = 75%.
+:::
+
+## Worked example: a quarterly recruitment report in Lobito
+
+A logistics company at Lobito port hired 8 people last quarter. External costs: job adverts 600,000 Kz, agency fee for one engineer 1,500,000 Kz, and assessment tests 300,000 Kz, total 2,400,000 Kz. Internal costs: recruiter time and referral bonuses, 800,000 Kz.
+
+- Cost-per-hire = (2,400,000 + 800,000) ÷ 8 = 400,000 Kz.
+- Offers: 10 made, 8 accepted, so the offer acceptance rate = 80%.
+- Time-to-fill: the 8 roles took 30, 35, 40, 28, 45, 50, 32 and 60 days, total 320, so the average is 40 days.
+- Early attrition: 1 of 8 left within 90 days = 12.5%.
+
+The HR officer sees that the engineering role took 60 days and cost the most. She proposes a talent pool for engineers and a referral campaign before the next vacancy.
+
+## Tool: offer and onboarding checklist
+
+- Verbal offer made on (date) and written offer sent on (date):
+- Offer letter covers title, pay, benefits, start date, probation and conditions:
+- Answer deadline agreed:
+- Pre-boarding: documents, equipment, access and welcome message:
+- Buddy assigned:
+- 30-60-90 day plan agreed with the manager:
+- Probation criteria and review dates set:
+- Metrics recorded: time-to-fill, cost, source of hire, accepted or declined:
+
+## Common mistakes
+
+- Slow or unclear offers that give competitors time to win the candidate.
+- Onboarding that stops at compliance.
+- Letting probation end without a review.
+- Measuring only speed and cost, not quality of hire.
+
+## Self-check
+
+- Name Bauer's 4 Cs. (Answer: compliance, clarification, culture, connection.)
+- Total recruitment costs are 1,800,000 Kz for 6 hires. What is the cost-per-hire? (Answer: 300,000 Kz.)
+- What is the difference between time-to-fill and time-to-hire? (Answer: time-to-fill starts at the approved requisition, time-to-hire starts at the candidate's first contact.)
+
+## Practical assignment
+
+Build a simple recruitment dashboard for last quarter with time-to-fill, cost-per-hire, offer acceptance rate and early attrition. Write a 30-60-90 day plan for your next new hire.
+
+## Summary
+
+- Make fast, clear offers and handle counter-offers by returning to the candidate's real reasons for moving.
+- Onboard with all 4 Cs, a 30-60-90 day plan and a real probation review.
+- Track time, cost, acceptance and quality metrics to improve every hire.

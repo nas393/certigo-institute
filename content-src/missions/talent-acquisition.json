@@ -1,0 +1,520 @@
+{
+ "slug": "talent-acquisition",
+ "title": "The hiring sprint",
+ "review": {
+  "learner": 9,
+  "manager": 8,
+  "director": 8,
+  "score_pct": 85,
+  "checked": "2026-12-18",
+  "notes": "Built on the course: job analysis, criticality score, person specification, competency indicators and gaps, channel choice, Boolean search, yield ratios, behavioural questions, STAR probing, evidence notes, independent scoring, halo bias, weighted matrix, counter-offers, 4 Cs, cost-per-hire, offer acceptance. Calculations checked. Fictional company. Probation law kept out of the mission."
+ },
+ "content": {
+  "role": "HR and Talent Acquisition Officer",
+  "company": "Kianda Foods (fictional), a food distributor in Luanda opening a new depot in Lobito",
+  "briefing": "The new Lobito depot opens in eight weeks. You must define the key roles, find candidates, run fair interviews, choose the best people and get them productive. The director will check your decisions, your scores and your numbers.",
+  "skills": {
+   "define": "Job analysis and competencies",
+   "source": "Sourcing and funnel planning",
+   "assess": "Structured interviews and fair scoring",
+   "onboard": "Offer, onboarding and metrics"
+  },
+  "steps": [
+   {
+    "skill": "define",
+    "variants": [
+     {
+      "text": "The operations manager wants a new depot supervisor 'like the last one'. The old job description was copied from the internet. What do you do first?",
+      "choices": [
+       {
+        "t": "Run a quick job analysis with job holders and the manager",
+        "p": 2,
+        "f": "Facts about real tasks come first. Everything else builds on them."
+       },
+       {
+        "t": "Post the old job description today to save time",
+        "p": 0,
+        "f": "A copied description attracts the wrong people and slows screening."
+       },
+       {
+        "t": "Ask an agency to write the requirements for you",
+        "p": 0,
+        "f": "The agency needs your brief. You know the job best."
+       }
+      ]
+     },
+     {
+      "text": "Loading supervision scores frequency 5, importance 5. Filing delivery notes scores frequency 4, importance 1. Which drives your criteria?",
+      "choices": [
+       {
+        "t": "Loading supervision, criticality 25 against 4",
+        "p": 2,
+        "f": "Correct: 5 x 5 = 25 and 4 x 1 = 4."
+       },
+       {
+        "t": "Filing, because it is done almost as often",
+        "p": 0,
+        "f": "Frequency alone is not enough. Multiply by importance."
+       },
+       {
+        "t": "Both equally, they are both daily tasks",
+        "p": 0,
+        "f": "Criticality separates core from minor tasks."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "define",
+    "variants": [
+     {
+      "text": "The manager insists on 'a degree and 10 years' experience' for the supervisor. No core task needs a degree. What do you agree?",
+      "choices": [
+       {
+        "t": "Degree desirable, essentials linked to core tasks",
+        "p": 2,
+        "f": "Defendable essentials keep the pool wide and relevant."
+       },
+       {
+        "t": "Keep both as essential to raise quality",
+        "p": 0,
+        "f": "Inflated requirements exclude capable supervisors."
+       },
+       {
+        "t": "Drop every criterion so anyone can apply",
+        "p": 0,
+        "f": "Without criteria, screening becomes guesswork."
+       }
+      ]
+     },
+     {
+      "text": "Which item belongs in the person specification, not the job description?",
+      "choices": [
+       {
+        "t": "Experience leading a shift team of 10 or more",
+        "p": 2,
+        "f": "The person specification lists the KSAOs needed."
+       },
+       {
+        "t": "Reports to the operations manager",
+        "p": 0,
+        "f": "Reporting line belongs in the job description."
+       },
+       {
+        "t": "Works rotating shifts at the Viana depot",
+        "p": 1,
+        "f": "Conditions belong in the job description, though candidates must accept them."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "define",
+    "variants": [
+     {
+      "text": "For 'resilience', which behavioural indicator will you put on the competency card?",
+      "choices": [
+       {
+        "t": "Makes the next planned visit after losing an order",
+        "p": 2,
+        "f": "Observable and specific. Interviewers can ask about it."
+       },
+       {
+        "t": "Has a strong, positive mindset when things go wrong",
+        "p": 0,
+        "f": "A label, not an observable behaviour."
+       },
+       {
+        "t": "Is passionate and very dynamic",
+        "p": 0,
+        "f": "Vague words mean different things to each interviewer."
+       }
+      ]
+     },
+     {
+      "text": "Profile needs planning 3, teamwork 2, integrity 3. Candidate assessed 2, 2, 2. Total gap?",
+      "choices": [
+       {
+        "t": "2 levels",
+        "p": 2,
+        "f": "Correct: 1 + 0 + 1 = 2."
+       },
+       {
+        "t": "1 level",
+        "p": 0,
+        "f": "You missed the integrity gap."
+       },
+       {
+        "t": "6 levels",
+        "p": 0,
+        "f": "That is the candidate's total, not the gap."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "source",
+    "variants": [
+     {
+      "text": "You need 20 helpers for the Lobito depot within three weeks. Which channel mix do you choose?",
+      "choices": [
+       {
+        "t": "Referrals plus local notices and community networks",
+        "p": 2,
+        "f": "Fast, cheap and reaches local operational candidates."
+       },
+       {
+        "t": "A headhunter search for each of the 20 helpers",
+        "p": 0,
+        "f": "Slow and costly. Headhunters suit scarce senior roles."
+       },
+       {
+        "t": "A LinkedIn campaign on its own",
+        "p": 0,
+        "f": "Many local operational candidates are not on LinkedIn."
+       }
+      ]
+     },
+     {
+      "text": "You must find a certified maintenance technician. Two job board adverts failed. Next step?",
+      "choices": [
+       {
+        "t": "Boolean search for passive candidates plus referrals",
+        "p": 2,
+        "f": "Scarce skills sit with employed people. Go to them."
+       },
+       {
+        "t": "Run the same job board advert a third time this month",
+        "p": 0,
+        "f": "The channel already failed twice for this profile."
+       },
+       {
+        "t": "Drop the certification requirement",
+        "p": 0,
+        "f": "Certification is needed for safe work."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "source",
+    "variants": [
+     {
+      "text": "You need 3 supervisors. 75% of offers are accepted, 25% of interviewees get offers. How many interviews?",
+      "choices": [
+       {
+        "t": "16",
+        "p": 2,
+        "f": "Offers = 3 / 0.75 = 4. Interviews = 4 / 0.25 = 16."
+       },
+       {
+        "t": "12",
+        "p": 0,
+        "f": "You skipped the offer acceptance stage."
+       },
+       {
+        "t": "9",
+        "p": 0,
+        "f": "Work backwards through each stage's yield ratio."
+       }
+      ]
+     },
+     {
+      "text": "You need 4 reps. 80% accept offers, 20% of interviewees get offers. How many interviews?",
+      "choices": [
+       {
+        "t": "25",
+        "p": 2,
+        "f": "Offers = 4 / 0.8 = 5. Interviews = 5 / 0.2 = 25."
+       },
+       {
+        "t": "20",
+        "p": 0,
+        "f": "You used 4 offers instead of 5."
+       },
+       {
+        "t": "16",
+        "p": 0,
+        "f": "Apply both ratios, one stage at a time."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "assess",
+    "variants": [
+     {
+      "text": "Which question will you use for 'planning and organising'?",
+      "choices": [
+       {
+        "t": "Tell me about a week with more visits than time",
+        "p": 2,
+        "f": "Behavioural: it asks for a real past example."
+       },
+       {
+        "t": "Would you call yourself an organised person?",
+        "p": 0,
+        "f": "Invites an opinion, not evidence."
+       },
+       {
+        "t": "How would you plan a perfect week of visits?",
+        "p": 1,
+        "f": "Situational. Useful, but past evidence is stronger for experienced hires."
+       }
+      ]
+     },
+     {
+      "text": "A candidate says: 'We always fixed delivery problems as a team.' Your probe?",
+      "choices": [
+       {
+        "t": "Give one example. What did you do yourself?",
+        "p": 2,
+        "f": "Asks for one case and the candidate's own action."
+       },
+       {
+        "t": "So you are a real team player, right?",
+        "p": 0,
+        "f": "A leading question puts words in their mouth."
+       },
+       {
+        "t": "Why do delivery problems happen so often?",
+        "p": 0,
+        "f": "Moves away from the candidate's behaviour."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "assess",
+    "variants": [
+     {
+      "text": "A STAR answer has a long situation and no result. What do you ask?",
+      "choices": [
+       {
+        "t": "What was the outcome and how did you know?",
+        "p": 2,
+        "f": "Result is half the evidence. Probe for facts."
+       },
+       {
+        "t": "Can you tell me more about the company?",
+        "p": 0,
+        "f": "More situation adds no evidence."
+       },
+       {
+        "t": "Thank you, next question please",
+        "p": 0,
+        "f": "You leave without scoreable evidence."
+       }
+      ]
+     },
+     {
+      "text": "Which note will you write in the interview guide?",
+      "choices": [
+       {
+        "t": "Called transporter, rerouted, delivered by 16:00",
+        "p": 2,
+        "f": "Evidence of what the candidate did."
+       },
+       {
+        "t": "Seems confident and well presented",
+        "p": 0,
+        "f": "An impression, not evidence."
+       },
+       {
+        "t": "Good guy, I think he fits our team",
+        "p": 0,
+        "f": "Opinion. It invites similarity bias."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "assess",
+    "variants": [
+     {
+      "text": "After interviews, the director says 'I liked candidate B' before scores are shared. What do you do?",
+      "choices": [
+       {
+        "t": "Ask everyone to share their own scores first",
+        "p": 2,
+        "f": "Independent scores first stop senior views steering the group."
+       },
+       {
+        "t": "Agree with the director and close the meeting",
+        "p": 0,
+        "f": "The decision then rests on one view, not evidence."
+       },
+       {
+        "t": "Average the scores after the discussion",
+        "p": 0,
+        "f": "Scores given after his comment are already influenced."
+       }
+      ]
+     },
+     {
+      "text": "An interviewer scores a candidate 5 on everything because he studied at a top university. Which bias?",
+      "choices": [
+       {
+        "t": "Halo effect",
+        "p": 2,
+        "f": "One positive impression raised unrelated scores."
+       },
+       {
+        "t": "Central tendency",
+        "p": 0,
+        "f": "That is giving everyone middle scores."
+       },
+       {
+        "t": "Contrast effect",
+        "p": 0,
+        "f": "That is comparing with the previous candidate."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "assess",
+    "variants": [
+     {
+      "text": "Weights: interview 50%, Excel test 30%, references 20%. A scores 4, 3, 4. B scores 3, 5, 4. Who leads?",
+      "choices": [
+       {
+        "t": "B, 3.8 against 3.7",
+        "p": 2,
+        "f": "A: 2.0 + 0.9 + 0.8 = 3.7. B: 1.5 + 1.5 + 0.8 = 3.8."
+       },
+       {
+        "t": "A, 3.7 against 3.6",
+        "p": 0,
+        "f": "Check B: 3 x 0.5 + 5 x 0.3 + 4 x 0.2 = 3.8."
+       },
+       {
+        "t": "A tie, both total 11",
+        "p": 0,
+        "f": "Raw totals ignore the agreed weights."
+       }
+      ]
+     },
+     {
+      "text": "A panel member rejected a candidate in the first five minutes. How do you protect the process?",
+      "choices": [
+       {
+        "t": "Same questions, anchored rubric, independent scores",
+        "p": 2,
+        "f": "Structure limits first-impression and confirmation bias."
+       },
+       {
+        "t": "Let him decide alone, because he is the most senior",
+        "p": 0,
+        "f": "Seniority does not remove bias."
+       },
+       {
+        "t": "Decide on CVs only next time",
+        "p": 0,
+        "f": "CVs give weaker evidence and have biases too."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "onboard",
+    "variants": [
+     {
+      "text": "Your chosen candidate gets a counter-offer. He wanted to move for training. What do you do first?",
+      "choices": [
+       {
+        "t": "Remind him of his reasons and confirm the training",
+        "p": 2,
+        "f": "Counter-offers rarely fix why people leave."
+       },
+       {
+        "t": "Raise the salary by 20% at once to beat his employer",
+        "p": 0,
+        "f": "Starts a bidding war and ignores his real reasons."
+       },
+       {
+        "t": "Withdraw the offer immediately",
+        "p": 0,
+        "f": "Counter-offers are normal. You may lose a strong hire."
+       }
+      ]
+     },
+     {
+      "text": "The new supervisor starts Monday. Contract and laptop are ready. What is missing for good onboarding?",
+      "choices": [
+       {
+        "t": "Clear targets, a buddy and team introductions",
+        "p": 2,
+        "f": "Clarification, culture and connection, not only compliance."
+       },
+       {
+        "t": "A second copy of the safety policy",
+        "p": 0,
+        "f": "That is still compliance only."
+       },
+       {
+        "t": "Nothing, the basics are in place",
+        "p": 0,
+        "f": "Stopping at compliance leaves people lost."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "onboard",
+    "variants": [
+     {
+      "text": "Quarter results: external costs 1,500,000 Kz, internal 300,000 Kz, 6 hires. Cost-per-hire?",
+      "choices": [
+       {
+        "t": "300,000 Kz",
+        "p": 2,
+        "f": "(1,500,000 + 300,000) / 6 = 300,000 Kz."
+       },
+       {
+        "t": "250,000 Kz",
+        "p": 0,
+        "f": "You left out internal costs."
+       },
+       {
+        "t": "1,800,000 Kz",
+        "p": 0,
+        "f": "That is the total cost, not per hire."
+       }
+      ]
+     },
+     {
+      "text": "You made 10 offers and 7 were accepted. Offer acceptance rate?",
+      "choices": [
+       {
+        "t": "70%",
+        "p": 2,
+        "f": "7 / 10 x 100 = 70%."
+       },
+       {
+        "t": "143%",
+        "p": 0,
+        "f": "You divided offers by acceptances."
+       },
+       {
+        "t": "30%",
+        "p": 0,
+        "f": "That is the decline rate."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

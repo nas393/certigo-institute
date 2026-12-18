@@ -1,0 +1,565 @@
+{
+ "slug": "corporate-strategy",
+ "title": "The five-year plan",
+ "review": {
+  "learner": 9,
+  "manager": 9,
+  "director": 8,
+  "score_pct": 87,
+  "checked": "2026-12-18",
+  "notes": "Built on the course: strategy levels, PESTEL scoring, scenario planning and signposts, Porter's Five Forces, generic strategies, VRIO, SWOT and TOWS, Ansoff, growth methods, BCG relative share, SAF, payback, NPV, sensitivity, balanced scorecard, strategy maps, lead and lag indicators, OKR scoring. Calculations checked. Fictional company."
+ },
+ "content": {
+  "role": "Head of Strategy",
+  "company": "Sunvale Group (fictional), a Luanda food and beverage group with rice import, water, dairy desserts and stationery units",
+  "briefing": "The board wants a new five-year plan in ten weeks. You must read the environment, decide where each unit competes, choose which options to fund, and set up a system that turns the plan into action. The CEO wants growth without betting the group on one forecast.",
+  "skills": {
+   "analysis": "Environment and industry",
+   "position": "Capabilities and positioning",
+   "growth": "Growth and portfolio",
+   "execute": "Appraisal and execution"
+  },
+  "steps": [
+   {
+    "skill": "analysis",
+    "variants": [
+     {
+      "text": "The CEO asks for a PESTEL before the five-year plan. Your team returns 46 unranked factors.",
+      "choices": [
+       {
+        "t": "Score impact and likelihood, keep the top five",
+        "p": 2,
+        "f": "Kwanza depreciation (20) and support for local production (16) lead the list. Now the plan has focus."
+       },
+       {
+        "t": "Send all 46 so nothing is missed",
+        "p": 0,
+        "f": "Nobody can act on 46 factors. Without ranking, the analysis changes nothing."
+       },
+       {
+        "t": "Keep the factors the CEO mentioned",
+        "p": 1,
+        "f": "Quick, but it skips evidence. You may miss the biggest driving force."
+       }
+      ]
+     },
+     {
+      "text": "A factor scores impact 5 and likelihood 2. Another scores impact 4 and likelihood 5. Which do you plan for first?",
+      "choices": [
+       {
+        "t": "The second: 4 x 5 = 20 beats 5 x 2 = 10",
+        "p": 2,
+        "f": "Correct. The combined score shows where to focus first."
+       },
+       {
+        "t": "The first, because impact is higher",
+        "p": 0,
+        "f": "Impact alone ignores likelihood. The combined score is only 10."
+       },
+       {
+        "t": "Both equally, each has a score of 5",
+        "p": 0,
+        "f": "The combined scores differ by a factor of two."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "analysis",
+    "variants": [
+     {
+      "text": "The plan assumes a stable kwanza and 8% demand growth. 55% of sales are imported goods.",
+      "choices": [
+       {
+        "t": "Build four scenarios on currency and demand",
+        "p": 2,
+        "f": "Local sourcing works in three of four futures. It becomes the robust core of the plan."
+       },
+       {
+        "t": "Cut the growth forecast to 4% to be safe",
+        "p": 1,
+        "f": "Still one forecast. It does not test a currency fall."
+       },
+       {
+        "t": "Keep the forecast, finance approved it",
+        "p": 0,
+        "f": "One forecast hides the biggest risk to an import-heavy business."
+       }
+      ]
+     },
+     {
+      "text": "You have built four scenarios. The board asks how it will know which future is arriving.",
+      "choices": [
+       {
+        "t": "Agree signposts: FX trend, policy, retail orders",
+        "p": 2,
+        "f": "Signposts give early warning, so contingent options can be triggered on time."
+       },
+       {
+        "t": "Pick the most likely scenario and drop the rest",
+        "p": 0,
+        "f": "That turns scenarios back into a single forecast."
+       },
+       {
+        "t": "Repeat the full scenario exercise every month",
+        "p": 1,
+        "f": "Too heavy. Monthly signposts do the job with less effort."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "analysis",
+    "variants": [
+     {
+      "text": "For packaged rice in Luanda: many importers, same-looking product, two supermarket chains buy 40% of volume. Strongest forces?",
+      "choices": [
+       {
+        "t": "Rivalry and buyer power",
+        "p": 2,
+        "f": "Both take margin. An own brand and service to small shops weaken them."
+       },
+       {
+        "t": "Supplier power and substitutes",
+        "p": 0,
+        "f": "Several traders supply rice and substitutes are only medium."
+       },
+       {
+        "t": "Threat of new entrants only",
+        "p": 0,
+        "f": "Entry needs capital and warehouses. It is not the main pressure."
+       }
+      ]
+     },
+     {
+      "text": "For packaging film you depend on one regional supplier, and switching takes six months. Which force?",
+      "choices": [
+       {
+        "t": "Strong supplier power",
+        "p": 2,
+        "f": "Few suppliers and high switching costs give them power. Start qualifying a second source."
+       },
+       {
+        "t": "Strong buyer power",
+        "p": 0,
+        "f": "Buyers are your customers. This problem is upstream."
+       },
+       {
+        "t": "High threat of substitutes",
+        "p": 0,
+        "f": "No substitute product is involved here."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "position",
+    "variants": [
+     {
+      "text": "A national rival has bigger plants and lower unit costs. Your strength is fast delivery to 2,000 small shops.",
+      "choices": [
+       {
+        "t": "Differentiation focus on small-shop service",
+        "p": 2,
+        "f": "You avoid a price war you cannot win and build switching costs."
+       },
+       {
+        "t": "Cost leadership with a price cut",
+        "p": 0,
+        "f": "With higher costs, a price war hurts you first."
+       },
+       {
+        "t": "Copy the rival's full range and prices",
+        "p": 0,
+        "f": "You end up stuck in the middle: not cheapest, not different."
+       }
+      ]
+     },
+     {
+      "text": "A rival cuts price 5%. Your cost is 18,400 Kz, its cost is 19,200 Kz, and the price was 20,000 Kz.",
+      "choices": [
+       {
+        "t": "Match the price: you still earn 600 Kz per unit",
+        "p": 2,
+        "f": "Your cost advantage lets you defend share while the rival loses money."
+       },
+       {
+        "t": "Cut price 15% to remove the rival",
+        "p": 0,
+        "f": "You give away margin you do not need to lose."
+       },
+       {
+        "t": "Ignore it and keep the old price",
+        "p": 1,
+        "f": "Margin is safe for now, but you lose share you could defend."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "position",
+    "variants": [
+     {
+      "text": "Your new ERP system is valuable, but three rivals installed the same one. VRIO result?",
+      "choices": [
+       {
+        "t": "Competitive parity",
+        "p": 2,
+        "f": "Valuable but common. You need it to compete, but it gives no advantage."
+       },
+       {
+        "t": "Sustained competitive advantage",
+        "p": 0,
+        "f": "It is not rare or hard to copy."
+       },
+       {
+        "t": "Temporary competitive advantage",
+        "p": 0,
+        "f": "Rivals already have it, so there is no lead to exploit."
+       }
+      ]
+     },
+     {
+      "text": "Your exclusive ties with 900 rural retailers are valuable, rare and slow to copy, but no system records them.",
+      "choices": [
+       {
+        "t": "Unused advantage: organise CRM and incentives",
+        "p": 2,
+        "f": "Recording outlets and paying reps on coverage makes it a sustained advantage."
+       },
+       {
+        "t": "Sustained advantage: no action needed",
+        "p": 0,
+        "f": "Without organisation, the advantage is not being used."
+       },
+       {
+        "t": "Parity: rivals can buy trucks too",
+        "p": 0,
+        "f": "The ties, not the trucks, are the resource here."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "position",
+    "variants": [
+     {
+      "text": "The SWOT lists 'currency weakness' under Weaknesses and 'improve IT' under Opportunities.",
+      "choices": [
+       {
+        "t": "Move currency to Threats, IT to Weaknesses",
+        "p": 2,
+        "f": "Internal items go in S and W, external items in O and T."
+       },
+       {
+        "t": "Leave them, the meaning is clear",
+        "p": 0,
+        "f": "Wrong boxes lead to wrong options in TOWS."
+       },
+       {
+        "t": "Delete both to shorten the list",
+        "p": 1,
+        "f": "Shorter, but you lose two important items."
+       }
+      ]
+     },
+     {
+      "text": "Strength: cold-chain fleet. Opportunity: new private clinics. What kind of TOWS option is 'cold-chain packages for clinics'?",
+      "choices": [
+       {
+        "t": "SO: a strength used to seize an opportunity",
+        "p": 2,
+        "f": "Correct. SO options are usually the first to develop."
+       },
+       {
+        "t": "WO: a weakness fixed to seize an opportunity",
+        "p": 0,
+        "f": "The cold chain is a strength, not a weakness."
+       },
+       {
+        "t": "ST: a strength used against a threat",
+        "p": 0,
+        "f": "New clinics are an opportunity, not a threat."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "growth",
+    "variants": [
+     {
+      "text": "Growth ideas: sell current products in Benguela, launch beans to current shops, buy a hotel. Which is riskiest?",
+      "choices": [
+       {
+        "t": "Buying the hotel: unrelated diversification",
+        "p": 2,
+        "f": "New products and new markets with no skills or synergies."
+       },
+       {
+        "t": "Selling current products in Benguela",
+        "p": 0,
+        "f": "Market development uses known products."
+       },
+       {
+        "t": "Launching beans to current shops",
+        "p": 0,
+        "f": "Product development uses known customers and channels."
+       }
+      ]
+     },
+     {
+      "text": "You want to enter Benguela fast, but you lack a local network and want to share the risk.",
+      "choices": [
+       {
+        "t": "A joint venture with a regional distributor",
+        "p": 2,
+        "f": "Shares cost and risk and adds local know-how. Agree control and exit terms."
+       },
+       {
+        "t": "Organic growth from zero",
+        "p": 1,
+        "f": "Full control, but slow and costly to build alone."
+       },
+       {
+        "t": "Buy the biggest local rival with debt",
+        "p": 0,
+        "f": "Fast, but very expensive and risky to integrate."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "growth",
+    "variants": [
+     {
+      "text": "Water: 30% share, next rival 15%, market growth 14%. BCG position?",
+      "choices": [
+       {
+        "t": "Star: relative share 2.0, high growth",
+        "p": 2,
+        "f": "Invest to keep leadership. It becomes a cash cow when growth slows."
+       },
+       {
+        "t": "Cash cow: high share, low growth",
+        "p": 0,
+        "f": "Growth of 14% is high, so it is not a cash cow."
+       },
+       {
+        "t": "Question mark: high growth, low share",
+        "p": 0,
+        "f": "Relative share is 2.0, so it leads the market."
+       }
+      ]
+     },
+     {
+      "text": "Stationery: 5% share, leader 25%, growth 1%. It uses warehouse space other units need.",
+      "choices": [
+       {
+        "t": "Dog: plan to divest and free the space",
+        "p": 2,
+        "f": "Relative share 0.2 and low growth. Freed space supports stronger units."
+       },
+       {
+        "t": "Star: invest to grow share",
+        "p": 0,
+        "f": "Low share and low growth are the opposite of a star."
+       },
+       {
+        "t": "Cash cow: keep it to fund others",
+        "p": 0,
+        "f": "It does not lead its market, so it is no cash cow."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "execute",
+    "variants": [
+     {
+      "text": "A new plant fits the strategy and returns well, but no one can run it and hiring takes two years. SAF?",
+      "choices": [
+       {
+        "t": "Fails feasibility: redesign or drop it",
+        "p": 2,
+        "f": "Without the skills it cannot be done. A partner could fix this."
+       },
+       {
+        "t": "Fails suitability: wrong strategy",
+        "p": 0,
+        "f": "It fits the strategy, so suitability is met."
+       },
+       {
+        "t": "Passes all tests: approve it",
+        "p": 0,
+        "f": "Feasibility fails: there is no one to run the plant."
+       }
+      ]
+     },
+     {
+      "text": "The board asks you to screen 12 options quickly before detailed finance work.",
+      "choices": [
+       {
+        "t": "Apply SAF to each, then appraise the shortlist",
+        "p": 2,
+        "f": "Five options fail feasibility or acceptability. Finance now works on seven."
+       },
+       {
+        "t": "Calculate NPV for all 12 options first",
+        "p": 1,
+        "f": "Thorough, but you waste effort on options that cannot be done."
+       },
+       {
+        "t": "Choose the CEO's favourite three",
+        "p": 0,
+        "f": "No analysis means no defensible choice."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "execute",
+    "variants": [
+     {
+      "text": "Warehouse: invest 800m Kz, payback 3.0 years, NPV at 20% is -80m. Fleet upgrade: invest 300m, payback 2.4 years, NPV +23m.",
+      "choices": [
+       {
+        "t": "Choose the fleet upgrade: positive NPV",
+        "p": 2,
+        "f": "Only the fleet creates value after the required 20% return."
+       },
+       {
+        "t": "Choose the warehouse: it is bigger",
+        "p": 0,
+        "f": "Size is not value. Its NPV is negative."
+       },
+       {
+        "t": "Reject both: paybacks are over two years",
+        "p": 0,
+        "f": "There is no fixed two-year rule. The fleet adds value."
+       }
+      ]
+     },
+     {
+      "text": "A packaging line has NPV +12m Kz, but it turns negative if volume falls 6%.",
+      "choices": [
+       {
+        "t": "Show the risk and reduce it before approval",
+        "p": 2,
+        "f": "A smaller first phase and a supply contract make it robust."
+       },
+       {
+        "t": "Approve it: the NPV is positive",
+        "p": 0,
+        "f": "A 6% shortfall wipes out the value. That is fragile."
+       },
+       {
+        "t": "Raise the volume forecast to be safe",
+        "p": 0,
+        "f": "Changing inputs to fit the answer hides the risk."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "execute",
+    "variants": [
+     {
+      "text": "The sales scorecard has revenue, profit and market share only. What is missing?",
+      "choices": [
+       {
+        "t": "Lead indicators such as OTIF and active outlets",
+        "p": 2,
+        "f": "They give early warning before results fall."
+       },
+       {
+        "t": "More financial ratios such as ROCE",
+        "p": 0,
+        "f": "These are more lag indicators, too late to act."
+       },
+       {
+        "t": "Nothing, results are what matter",
+        "p": 0,
+        "f": "Without drivers, problems show up a quarter too late."
+       }
+      ]
+     },
+     {
+      "text": "You must link 'train route planners' to 'grow gross margin' on one page.",
+      "choices": [
+       {
+        "t": "Draw a strategy map from learning to finance",
+        "p": 2,
+        "f": "Training improves OTIF, OTIF keeps customers, customers grow margin."
+       },
+       {
+        "t": "List all 35 KPIs in one table",
+        "p": 0,
+        "f": "A long list shows no cause and effect."
+       },
+       {
+        "t": "Put each objective in a different report",
+        "p": 0,
+        "f": "Separate reports hide the links between objectives."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "execute",
+    "variants": [
+     {
+      "text": "Draft key result: 'Hold weekly delivery meetings'. How do you fix it?",
+      "choices": [
+       {
+        "t": "Raise OTIF from 84% to 95% by quarter end",
+        "p": 2,
+        "f": "Measurable outcome with a baseline and a target."
+       },
+       {
+        "t": "Hold daily delivery meetings instead",
+        "p": 0,
+        "f": "Still an activity, not an outcome."
+       },
+       {
+        "t": "Improve delivery as much as possible",
+        "p": 0,
+        "f": "No baseline, target or date, so it cannot be scored."
+       }
+      ]
+     },
+     {
+      "text": "Key result: OTIF from 84% to 95%. At quarter end OTIF is 92%. Score?",
+      "choices": [
+       {
+        "t": "0.73",
+        "p": 2,
+        "f": "(92 - 84) / (95 - 84) = 8 / 11 = 0.73. A good result on a stretch goal."
+       },
+       {
+        "t": "0.92",
+        "p": 0,
+        "f": "That is the actual level, not progress from the baseline."
+       },
+       {
+        "t": "0.97",
+        "p": 0,
+        "f": "That compares actual with target and ignores the baseline."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

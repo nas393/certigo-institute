@@ -1,0 +1,475 @@
+{
+ "slug": "esg-and-sustainability",
+ "title": "The first ESG report",
+ "review": {
+  "learner": 8,
+  "manager": 9,
+  "director": 8,
+  "score_pct": 85,
+  "checked": "2026-12-18",
+  "notes": "Built on the course: E, S and G pillars, power-interest grid, impact, financial and double materiality, severity scoring, GHG Protocol scopes and boundaries, emissions and intensity calculations with illustrative factors, GRI 'in accordance' vs 'with reference to', IFRS S2 content areas, OECD due diligence, weighted supplier scoring, CAPs, LTIFR, targets, balance principle. Calculations checked. Fictional company."
+ },
+ "content": {
+  "role": "ESG Manager",
+  "company": "Miradouro Foods (fictional), a Luanda-based FMCG importer and distributor with depots in Benguela and Soyo",
+  "briefing": "A European customer and a development lender both want ESG evidence within three months. You must find what matters, measure emissions, check key suppliers and publish an honest first report. The CEO wants a strong story without risk.",
+  "skills": {
+   "mat": "Stakeholders and materiality",
+   "carbon": "Carbon accounting and targets",
+   "report": "Reporting frameworks",
+   "supply": "Supply chain due diligence"
+  },
+  "steps": [
+   {
+    "skill": "mat",
+    "variants": [
+     {
+      "text": "The CEO asks you to start an ESG programme. You have a long list of 40 possible issues and no data yet.",
+      "choices": [
+       {
+        "t": "Run a materiality assessment with stakeholders",
+        "p": 2,
+        "f": "Scoring issues on impact and financial effect gives a short, defensible list to manage first."
+       },
+       {
+        "t": "Start with the issues the CEO likes",
+        "p": 0,
+        "f": "Personal preference is not evidence and may miss the biggest risks."
+       },
+       {
+        "t": "Work on all 40 issues at the same time",
+        "p": 1,
+        "f": "Effort spreads too thin and nothing improves properly."
+       }
+      ]
+     },
+     {
+      "text": "Your first materiality list was built only from interviews with five directors.",
+      "choices": [
+       {
+        "t": "Approve it; directors know the business",
+        "p": 0,
+        "f": "Without external voices, impacts on people and communities are missed."
+       },
+       {
+        "t": "Add interviews with lenders, staff and communities",
+        "p": 2,
+        "f": "Inclusivity is a core engagement principle. External views often change the ranking."
+       },
+       {
+        "t": "Send a staff survey and skip external groups",
+        "p": 1,
+        "f": "Better, but lenders, customers and communities still have no voice."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "mat",
+    "variants": [
+     {
+      "text": "Road safety scores: scale 5, scope 2, irremediable 5, likelihood 4. Your threshold is 12.",
+      "choices": [
+       {
+        "t": "Material: severity 4 x likelihood 4 = 16",
+        "p": 2,
+        "f": "(5 + 2 + 5) ÷ 3 = 4, then 4 x 4 = 16, above the threshold of 12."
+       },
+       {
+        "t": "Not material: scope is only 2",
+        "p": 0,
+        "f": "Severity averages all three factors. One low factor does not decide it."
+       },
+       {
+        "t": "Material only if finance also scores it high",
+        "p": 1,
+        "f": "Under double materiality, passing on one view is enough."
+       }
+      ]
+     },
+     {
+      "text": "Villagers near your depot complain about dust. They have little formal power.",
+      "choices": [
+       {
+        "t": "Monitor them once a year",
+        "p": 0,
+        "f": "Their interest is high. Ignoring it lets the issue grow."
+       },
+       {
+        "t": "Keep them informed with regular updates",
+        "p": 2,
+        "f": "Low power, high interest means keep informed, and act on what they raise."
+       },
+       {
+        "t": "Manage them closely with board meetings",
+        "p": 1,
+        "f": "Engagement is welcome, but this quadrant is for high power, high interest."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "carbon",
+    "variants": [
+     {
+      "text": "A customer asks for your Scope 1 and 2 emissions. Your trucks used 70,000 litres of diesel. The customer gives an illustrative factor of 2.7 kg CO2e per litre.",
+      "choices": [
+       {
+        "t": "Report 189 t CO2e in Scope 1",
+        "p": 2,
+        "f": "70,000 x 2.7 = 189,000 kg = 189 t, and own trucks are Scope 1."
+       },
+       {
+        "t": "Report 189 t CO2e in Scope 3",
+        "p": 0,
+        "f": "Your own trucks are direct emissions, so Scope 1, not Scope 3."
+       },
+       {
+        "t": "Report 18.9 t CO2e in Scope 1",
+        "p": 1,
+        "f": "Right scope, but the kg to tonne conversion is wrong."
+       }
+      ]
+     },
+     {
+      "text": "A colleague puts the subcontracted hauliers' diesel into your Scope 1 total.",
+      "choices": [
+       {
+        "t": "Keep it; more emissions look honest",
+        "p": 0,
+        "f": "Mixing scopes makes the inventory wrong and not comparable."
+       },
+       {
+        "t": "Move it to Scope 3 upstream transportation",
+        "p": 2,
+        "f": "Third-party transport is Scope 3 for you and Scope 1 for the haulier."
+       },
+       {
+        "t": "Leave it out of the inventory",
+        "p": 1,
+        "f": "Removing it hides a real value chain source customers may ask for."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "carbon",
+    "variants": [
+     {
+      "text": "Generator diesel for two months was bought in cash and never recorded. The deadline is Friday.",
+      "choices": [
+       {
+        "t": "Estimate from run-hour logs and state the method",
+        "p": 2,
+        "f": "A documented estimate keeps the inventory complete and honest."
+       },
+       {
+        "t": "Leave the generators out this year",
+        "p": 0,
+        "f": "Omitting a known source understates emissions."
+       },
+       {
+        "t": "Add 10% to the total as a buffer",
+        "p": 1,
+        "f": "Better than nothing, but an undocumented guess cannot be checked."
+       }
+      ]
+     },
+     {
+      "text": "An engineer offers a grid emission factor from an unnamed website.",
+      "choices": [
+       {
+        "t": "Use it; it is close to last year",
+        "p": 0,
+        "f": "An unsourced factor cannot be verified and may be wrong."
+       },
+       {
+        "t": "Use a factor from an official, dated source",
+        "p": 2,
+        "f": "Recorded, official factors make the result checkable."
+       },
+       {
+        "t": "Use it but add a note that it is rough",
+        "p": 1,
+        "f": "Honest, but you still rely on a factor you cannot verify."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "carbon",
+    "variants": [
+     {
+      "text": "Emissions rose from 400 to 440 t CO2e, but tonnes delivered rose from 50,000 to 60,000.",
+      "choices": [
+       {
+        "t": "Report the totals and the falling intensity",
+        "p": 2,
+        "f": "Intensity fell from 8.0 to about 7.3 kg per tonne. Show both figures."
+       },
+       {
+        "t": "Report only the intensity figure",
+        "p": 1,
+        "f": "Intensity helps, but hiding the absolute rise breaks balance."
+       },
+       {
+        "t": "Report only that emissions rose 10%",
+        "p": 0,
+        "f": "True, but it hides a real efficiency gain."
+       }
+      ]
+     },
+     {
+      "text": "The board wants a target. Baseline Scope 1 and 2 emissions are 500 t CO2e. They propose a 20% absolute cut by 2030.",
+      "choices": [
+       {
+        "t": "Set the target at 400 t CO2e by 2030",
+        "p": 2,
+        "f": "500 x (1 − 0.20) = 400 t CO2e."
+       },
+       {
+        "t": "Set the target at 480 t CO2e by 2030",
+        "p": 0,
+        "f": "That subtracts 20 tonnes, not 20%."
+       },
+       {
+        "t": "Set it at 20% without a baseline",
+        "p": 1,
+        "f": "A percentage with no baseline cannot be tracked."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "report",
+    "variants": [
+     {
+      "text": "A European customer and a development lender both ask for ESG data, in different formats.",
+      "choices": [
+       {
+        "t": "Build one data set and map it to each request",
+        "p": 2,
+        "f": "One reliable source feeds GRI, ISSB-style and questionnaire outputs."
+       },
+       {
+        "t": "Answer each with separate, new data",
+        "p": 0,
+        "f": "Separate data sets produce figures that contradict each other."
+       },
+       {
+        "t": "Send both the same PDF and let them search",
+        "p": 1,
+        "f": "Saves time, but neither gets what it asked for."
+       }
+      ]
+     },
+     {
+      "text": "Marketing wants to write \"fully in accordance with GRI\". You used six GRI disclosures.",
+      "choices": [
+       {
+        "t": "Approve it; GRI is well known",
+        "p": 0,
+        "f": "Claiming \"in accordance\" without meeting GRI 1 is misleading."
+       },
+       {
+        "t": "Write \"with reference to\" the GRI Standards",
+        "p": 2,
+        "f": "This matches what you actually did and stays credible."
+       },
+       {
+        "t": "Drop all mention of GRI",
+        "p": 1,
+        "f": "Safe, but you lose a useful and honest reference."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "report",
+    "variants": [
+     {
+      "text": "The LTIFR rose from 1.8 to 2.4. Operations wants it left out of the report.",
+      "choices": [
+       {
+        "t": "Keep it and explain causes and actions",
+        "p": 2,
+        "f": "Balance means reporting bad news with context."
+       },
+       {
+        "t": "Remove it and show safety walks only",
+        "p": 0,
+        "f": "Hiding a negative result misleads readers."
+       },
+       {
+        "t": "Show it on a 200,000-hour base",
+        "p": 1,
+        "f": "It looks smaller, but changing the base breaks comparability."
+       }
+      ]
+     },
+     {
+      "text": "A lender asks how climate risk could affect your assets and costs.",
+      "choices": [
+       {
+        "t": "Send your community sponsorship list",
+        "p": 0,
+        "f": "Sponsorships say nothing about climate risk to the business."
+       },
+       {
+        "t": "Answer using the four IFRS S2 content areas",
+        "p": 2,
+        "f": "Governance, strategy, risk management, and metrics and targets fit the lender's question."
+       },
+       {
+        "t": "Send your SDG logo page",
+        "p": 1,
+        "f": "SDGs show contribution, not financial climate risk."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "supply",
+    "variants": [
+     {
+      "text": "You have 120 suppliers and budget for six audits.",
+      "choices": [
+       {
+        "t": "Audit the six with the highest inherent risk",
+        "p": 2,
+        "f": "Due diligence follows risk, not spend."
+       },
+       {
+        "t": "Audit the six largest by spend",
+        "p": 1,
+        "f": "Big suppliers matter, but the highest risk may sit elsewhere."
+       },
+       {
+        "t": "Audit six chosen at random",
+        "p": 0,
+        "f": "Random choice ignores what you already know about risk."
+       }
+      ]
+     },
+     {
+      "text": "A haulier scores E 2, S 2, G 4 with weights E 30%, S 40%, G 30%. The minimum is 3.0.",
+      "choices": [
+       {
+        "t": "Approve: the average is 2.7",
+        "p": 0,
+        "f": "Wrong method and still below 3.0."
+       },
+       {
+        "t": "CAP needed: weighted score is 2.6",
+        "p": 2,
+        "f": "0.6 + 0.8 + 1.2 = 2.6, below 3.0, so agree a corrective action plan."
+       },
+       {
+        "t": "End the contract: below 3.0",
+        "p": 1,
+        "f": "The score is right to flag, but engage before exiting."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "supply",
+    "variants": [
+     {
+      "text": "At follow-up, the haulier fixed maintenance logs but drivers still work 15-hour shifts.",
+      "choices": [
+       {
+        "t": "Keep the plan open and fix the root cause",
+        "p": 2,
+        "f": "Fatigue risk remains. Engage, set a short deadline and verify."
+       },
+       {
+        "t": "Close the plan; most actions are done",
+        "p": 0,
+        "f": "The main risk is still there."
+       },
+       {
+        "t": "Exit the contract this week",
+        "p": 1,
+        "f": "Possible later, but engagement comes first."
+       }
+      ]
+     },
+     {
+      "text": "An audit finds a cleaning contractor owes workers three months of wages.",
+      "choices": [
+       {
+        "t": "Require back pay and verify it",
+        "p": 2,
+        "f": "Remediation puts right the harm, then you verify with evidence."
+       },
+       {
+        "t": "Note it and wait for the next audit",
+        "p": 0,
+        "f": "Workers stay unpaid and the risk grows."
+       },
+       {
+        "t": "Change contractor and move on",
+        "p": 1,
+        "f": "The new contract may be safer, but the workers are never paid."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "mat",
+    "variants": [
+     {
+      "text": "The CEO wants \"community sponsorships\" listed as material. It scored 6 and 4 against a threshold of 12.",
+      "choices": [
+       {
+        "t": "Add it to the list to please the CEO",
+        "p": 0,
+        "f": "Adding topics for image undermines the whole assessment."
+       },
+       {
+        "t": "Explain the scores and report it elsewhere",
+        "p": 2,
+        "f": "The method stays credible and the topic is still mentioned."
+       },
+       {
+        "t": "Lower the threshold to 6 so it fits",
+        "p": 1,
+        "f": "It solves the request but manipulates the result."
+       }
+      ]
+     },
+     {
+      "text": "A new site opens in Soyo and an acquisition closes in Benguela.",
+      "choices": [
+       {
+        "t": "Keep last year's material topics",
+        "p": 0,
+        "f": "Big changes can add new impacts and risks."
+       },
+       {
+        "t": "Ask each site manager for opinions",
+        "p": 1,
+        "f": "Useful input, but not a full assessment."
+       },
+       {
+        "t": "Refresh the materiality assessment",
+        "p": 2,
+        "f": "Review after major changes so the list stays accurate."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,777 @@
+=== 20
+SLIDE What you will learn | Explain the four roles in Ulrich's HR model; Describe the three-pillar HR operating model; Diagnose where your time goes today; Link HR work to business results | From HR officer to business partner
+SLIDE Ulrich's four roles | Strategic partner: align HR with strategy; Change agent: help the organisation change; Administrative expert: run efficient HR processes; Employee champion: listen to and support employees | A good HRBP balances all four
+SLIDE The three-pillar model | HR business partners work with leaders; Centres of expertise design policy and programmes; Shared services run transactions and queries | The HRBP is not the help desk
+SLIDE Understand the business | Learn how the business makes money; Read the key numbers monthly; Meet each leader about priorities; Translate priorities into people needs | Speak the language of the business first
+SLIDE Time audit | List one typical week of activities; Place each task in one of the four roles; Aim to move admin work to shared services or systems; Protect time for strategic work | You cannot partner if admin fills the week
+SLIDE The people plan | Start from a business goal; Name the people risk; Choose 2 or 3 HR actions; Agree a measure of success | Every HR action should answer a business question
+SLIDE Common mistakes | Waiting to be invited to meetings; Speaking only about policy; Doing managers' people work for them; Ignoring the employee voice | Partner, do not replace the manager
+BODY
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- explain the four roles of Ulrich's HR model and give a workplace example of each;
+- describe the three-pillar HR operating model and the place of the HR business partner in it;
+- carry out a time audit of your own week and identify work to move away from the business partner role;
+- build a simple people plan that links HR actions to a business goal.
+
+## Key terms
+
+::: terms
+HR business partner (HRBP): an HR professional who works closely with a business unit's leaders to align people decisions with business goals
+Ulrich model: Dave Ulrich's framework of four HR roles, first set out in his book Human Resource Champions (1997)
+Centre of expertise (CoE): a small team of specialists who design HR policy and programmes, for example reward or learning
+Shared services: a central team or system that handles HR transactions such as payroll changes, contracts and routine queries
+People plan: a short document that links a unit's business goals to the HR actions needed to achieve them
+:::
+
+## 1. Ulrich's four HR roles
+
+In 1997 Dave Ulrich argued that HR should be judged by what it delivers to the business, not by what it does. He described four roles on two axes. The vertical axis runs from day-to-day operational work to future-focused strategic work. The horizontal axis runs from processes to people.
+
+::: diagram matrix | Ulrich's four HR roles | Focus (processes → people) | Time horizon (day-to-day → strategic)
+Strategic partner: strategic and process focus – align HR practices with business strategy
+Change agent: strategic and people focus – help leaders and staff through transformation
+Administrative expert: operational and process focus – run accurate, efficient HR processes
+Employee champion: operational and people focus – listen to employees and build commitment
+:::
+
+The business partner role is not only the "strategic partner" box. A good HRBP moves across all four. When a distribution company opens a new branch in Huambo, the HRBP joins the planning meeting (strategic partner), helps managers explain new shift patterns (change agent), checks that contracts and payroll set-up are correct (administrative expert) and holds listening sessions with the new team (employee champion).
+
+::: quiz
+? A plant manager asks HR to help explain a new night shift to 80 operators who are worried about transport. Which Ulrich role is HR mainly playing?
+- Administrative expert || This role is about efficient processes such as payroll and records, not leading people through a change.
+* Change agent || Correct. HR is helping people understand and accept a transformation in how they work.
+- Strategic partner || The strategy decision has already been taken. The task now is helping people through it.
+:::
+
+## 2. The three-pillar operating model
+
+Many organisations organise HR in three pillars that grew out of Ulrich's work. Business partners work alongside leaders. Centres of expertise design policy and programmes. Shared services, often supported by an HR system, run transactions such as onboarding paperwork, payroll changes and leave records.
+
+In smaller Angolan companies one person may cover all three pillars. The model is still useful: it shows which tasks are partnering and which are transactions that should be simplified, standardised or moved to a system.
+
+## 3. Moving into the partner role
+
+The first step is to understand the business before talking about HR. Use these four steps in your first month.
+
+::: slides
+SLIDE Step 1: Learn the business model | Who are the customers; What do we sell and where; What drives cost and margin | You cannot advise a business you do not understand
+SLIDE Step 2: Read the numbers | Monthly sales and volume; Labour cost as a share of cost; Headcount, turnover and absence | Bring data to every meeting
+SLIDE Step 3: Meet each leader | Ask about goals for the year; Ask what keeps them awake; Ask which people issues block results | Listen more than you speak
+SLIDE Step 4: Write the people plan | One business goal per line; The people risk behind it; Two or three HR actions; One measure of success | Keep it to one page
+:::
+
+Next, audit your time. For one week, list every task and place it in one of the four roles. Many HR officers find that most of their week is administrative: filing, answering payroll queries, chasing signatures. These tasks matter, but they should move to systems, templates or a shared services team so that the HRBP has time for partnering.
+
+::: quiz
+? After a time audit, an HR officer finds that 70% of the week goes on leave queries and contract filing. What is the best next step?
+- Stop answering leave queries completely || The work still needs doing. Stopping it will create errors and complaints.
+- Ask for an assistant before changing anything || Adding people to a poor process makes the cost higher without fixing the cause.
+* Simplify and move the routine work to a template, system or shared team || Correct. Standardising transactions frees time for partnering without losing service.
+:::
+
+::: tip | Speak business first
+Open each meeting with the leader's business result, for example volume or delivery time, before you mention any HR topic.
+:::
+
+## Worked example: a food distributor in Luanda
+
+A food distributor in Luanda with 450 employees appointed Joana, an experienced HR officer, as HRBP for the sales and logistics division. In her first month she met the commercial director, who wanted to grow sales in Viana and Cacuaco by 15%. Joana read the numbers: sales-rep turnover was high and new reps took four months to reach target.
+
+Her people plan had one line for the growth goal: risk, not enough productive reps; actions, faster recruitment, a structured onboarding programme and a monthly coaching session for supervisors; measure, months to reach target. She moved contract filing to a shared folder with a checklist, which freed one day a week.
+
+::: case | First meeting with the logistics manager
+Edson, logistics manager at a beverage distributor in Benguela, tells the new HRBP: "My drivers keep leaving and deliveries are late. I just need HR to send me more drivers." Delivery delays rose from 4% to 11% in three months.
+? What should the HRBP do first?
+- Start recruiting five drivers immediately || Recruiting may be needed, but without knowing why drivers leave, the new ones may leave too.
+* Ask questions to understand why drivers leave and agree the business result to improve || Correct. Diagnosis first links the HR action to the delivery result and finds the real cause.
+- Send Edson the company recruitment policy || Policy does not solve the business problem and positions HR as an administrator.
+- Tell Edson that retention is his responsibility || Managers own their teams, but the HRBP should partner with him, not push back.
+:::
+
+## Tool: HRBP first-90-days checklist
+
+- I can explain how my business unit makes money in two minutes
+- I have met every senior leader in the unit and noted their goals
+- I receive monthly headcount, turnover, absence and labour cost data
+- I have completed a one-week time audit using the four Ulrich roles
+- I have moved at least one routine task to a template or system
+- I have a one-page people plan agreed with the unit head
+
+## Common mistakes
+
+- Waiting to be invited to business meetings instead of asking to join.
+- Talking about policy and procedure before understanding the business problem.
+- Doing managers' people tasks for them, which weakens their leadership.
+- Focusing only on strategy and forgetting the employee champion role.
+
+## Self-check
+
+- What are the four roles in Ulrich's model? (Answer: strategic partner, change agent, administrative expert and employee champion.)
+- What are the three pillars of the HR operating model? (Answer: business partners, centres of expertise and shared services.)
+- What four items should each line of a people plan contain? (Answer: a business goal, the people risk, two or three HR actions and a measure of success.)
+
+## Practical assignment
+
+This week, record every task you do for five working days. Place each task in one of the four Ulrich roles and calculate the share of time in each. Choose one routine task to simplify or move, and share your findings with your manager.
+
+## Summary
+
+- Ulrich's model describes four HR roles, and a business partner must balance all of them.
+- In the three-pillar model, business partners work with leaders while centres of expertise and shared services handle design and transactions.
+- Start every partnership by understanding the business, auditing your time and writing a one-page people plan.
+=== 20
+SLIDE What you will learn | Map stakeholders with the power-interest grid; Use a consulting cycle to handle requests; Contract clearly with managers; Coach managers with the GROW model | Influence without authority
+SLIDE Power-interest grid | Manage closely: high power, high interest; Keep satisfied: high power, low interest; Keep informed: low power, high interest; Monitor: low power, low interest | Plan your effort by quadrant
+SLIDE The consulting cycle | Contract: agree the problem and roles; Diagnose: gather facts; Recommend: options and a decision; Implement and review | Do not jump to solutions
+SLIDE Contracting questions | What result do you want; How will we know it worked; Who does what and by when; What support do you need from HR | A clear contract prevents blame later
+SLIDE GROW coaching model | Goal: what do you want to achieve; Reality: what is happening now; Options: what could you do; Will: what will you do and when | Ask, do not tell
+SLIDE Coaching a manager | Let the manager own the problem; Use open questions; Agree one action and a follow-up date | Build manager capability
+SLIDE Common mistakes | Treating all stakeholders the same; Accepting a request without diagnosis; Solving the problem for the manager | Coach managers to lead their people
+BODY
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- map the stakeholders of an HR initiative using the power-interest grid and choose an engagement approach for each;
+- apply a four-step consulting cycle to a manager's request;
+- contract with a manager on the result, roles and measures before starting work;
+- coach a line manager through a people problem using the GROW model.
+
+## Key terms
+
+::: terms
+Stakeholder: any person or group who can affect, or is affected by, a decision or project
+Power-interest grid: a tool that places stakeholders by their power over a decision and their interest in it, often credited to Mendelow
+Consulting cycle: a structured sequence for helping a client, from agreeing the problem to reviewing the result
+Contracting: agreeing with the client what the problem is, what result is wanted and who does what
+GROW model: a coaching framework of Goal, Reality, Options and Will, popularised by John Whitmore
+:::
+
+## 1. Stakeholder mapping
+
+An HRBP rarely has formal authority over the managers they support. Results come from influence, and influence starts with knowing who matters for each initiative. The power-interest grid is a simple way to plan this.
+
+::: diagram matrix | Power-interest grid | Interest (low → high) | Power (low → high)
+Keep satisfied: high power, low interest – brief them on key points and avoid surprises
+Manage closely: high power, high interest – involve them in decisions and meet often
+Monitor: low power, low interest – share general updates and watch for changes
+Keep informed: low power, high interest – communicate regularly and listen to concerns
+:::
+
+To build the map, follow four steps. List everyone affected by the initiative. Rate each one's power (can they approve, block or fund it?) and interest (how much does it affect them?). Place them on the grid. Then write one engagement action per person or group.
+
+Positions change. A finance director may have low interest in a new onboarding programme until it needs budget, then moves to "manage closely". Review the map at each project milestone.
+
+::: quiz
+? The union representatives at a factory in Viana care a lot about a new shift system but cannot approve or reject it. Where do they sit on the grid?
+- Manage closely || This quadrant is for people with high power as well as high interest.
+- Monitor || Their interest is high, so only monitoring them would ignore real concerns.
+* Keep informed || Correct. Low formal power and high interest means regular communication and listening.
+:::
+
+## 2. The consulting cycle and contracting
+
+Managers often bring HR a solution rather than a problem: "I need a training course" or "I need two more people". The consulting cycle stops the HRBP from jumping to a solution. Peter Block's book Flawless Consulting made contracting a central skill for internal consultants.
+
+The four steps are: contract, diagnose, recommend and decide, implement and review. Contracting comes first. Agree the business result the manager wants, how success will be measured, who does what and by when, and what support the manager needs from HR. Write the agreement in a short email so both sides remember it.
+
+Diagnosis means gathering facts before recommending: data on turnover or absence, short interviews, a look at process and workload. A request for "a communication course" may turn out to be a problem of unclear targets.
+
+::: tip | Turn requests into results
+When a manager asks for a solution, reply: "What result do you want to see in three months?" before you agree to anything.
+:::
+
+## 3. Coaching managers with GROW
+
+A key part of the HRBP role is building managers' ability to handle their own people issues. Coaching is more effective than taking the problem away. The GROW model gives a simple structure for a 20 to 30 minute conversation.
+
+::: slides
+SLIDE G: Goal | What do you want to achieve with this employee; What would success look like in 30 days | Start with the outcome
+SLIDE R: Reality | What is happening now; What have you tried; What facts do you have | Separate facts from opinions
+SLIDE O: Options | What could you do; What else; What would you advise another manager | Generate at least three options
+SLIDE W: Will | Which option will you choose; What is the first step and when; What support do you need | End with a commitment and a follow-up date
+:::
+
+Use open questions that start with "what", "how" or "when". Avoid giving the answer, even when you know it. If the manager lacks knowledge, for example of the disciplinary procedure, give the information briefly, then return to coaching.
+
+::: quiz
+? A supervisor says: "Carlos is always late and I am tired of it." Which question best fits the Reality stage of GROW?
+- What will you say to Carlos tomorrow? || This is a Will question about action, which comes later.
+* How often has Carlos been late this month, and what has he said about it? || Correct. Reality questions collect facts about the current situation.
+- What would good punctuality look like for your team? || This question explores the Goal, not the current reality.
+:::
+
+## Worked example: rolling out a new performance review
+
+A construction company in Benguela with 600 employees planned a new performance review. Paulo, the HRBP, mapped stakeholders. The managing director and site managers were "manage closely". The finance director was "keep satisfied" because the reviews would link to bonuses. Site workers and their representatives were "keep informed".
+
+Paulo contracted with the managing director: goal, 90% of reviews completed by March; measure, completion rate and manager feedback; roles, HR trains and supports, managers hold the reviews. He then coached two site managers who were nervous about giving feedback, using GROW. Completion reached 93%.
+
+::: case | The training request at a Lobito logistics company
+Teresa, warehouse manager at a logistics company at Lobito port, asks the HRBP for a customer-service course for her 25 dispatch clerks because two clients complained about wrong documents last month.
+? What should the HRBP do first?
+- Book a customer-service course for all 25 clerks || The course may not address the real cause, which could be a process or system issue.
+- Tell Teresa that training budgets are closed || This ends the conversation without solving the client problem.
+* Contract on the result and diagnose why the document errors happen || Correct. Agreeing the result and finding the cause leads to the right solution.
+- Ask the clients to send their complaints to HR || Complaints belong to the operation. HR should help the manager, not take over.
+:::
+
+## Tool: contracting and coaching template
+
+- Business result the manager wants:
+- How we will measure success, and by when:
+- What the manager will do:
+- What HR will do:
+- Stakeholders to involve, with grid quadrant:
+- GROW notes: Goal, Reality, Options, Will
+- Follow-up date agreed:
+
+## Common mistakes
+
+- Treating all stakeholders the same, which wastes time on some and surprises others.
+- Accepting a manager's solution without diagnosing the problem.
+- Solving people problems for managers instead of coaching them.
+- Leaving the contract unwritten, so expectations drift.
+
+## Self-check
+
+- What engagement approach suits a stakeholder with high power and low interest? (Answer: keep satisfied.)
+- What are the four steps of the consulting cycle in this lesson? (Answer: contract, diagnose, recommend and decide, implement and review.)
+- What does each letter of GROW stand for? (Answer: Goal, Reality, Options and Will.)
+
+## Practical assignment
+
+Choose one current HR initiative. List its stakeholders, place them on the power-interest grid and write one action for each. Then hold one GROW conversation with a manager about a real people issue and record the agreed action.
+
+## Summary
+
+- The power-interest grid helps you decide how much effort to give each stakeholder.
+- Contract on results and diagnose before recommending any HR solution.
+- Use GROW to coach managers so they own and solve their people issues.
+=== 20
+SLIDE What you will learn | Calculate turnover and retention rates; Calculate absence rate and the Bradford Factor; Choose the right metric for a business question; Present HR data clearly | Numbers make HR credible
+SLIDE Turnover rate | Leavers ÷ average headcount × 100; Average headcount = (start + end) ÷ 2; Split voluntary and involuntary; Track new-hire turnover | Know who leaves and why
+SLIDE Absence rate | Days lost ÷ available working days × 100; Available days = employees × working days; Compare by team and month | Spot patterns, not just totals
+SLIDE Bradford Factor | B = S × S × D; S = number of spells, D = total days; Many short absences score higher than one long one | A trigger for a conversation, not a sanction
+SLIDE Other key metrics | Time to fill a vacancy; Cost per hire; Retention rate; Labour cost as share of revenue | Pick metrics that answer business questions
+SLIDE Presenting data | One message per chart; Compare with last period and target; Explain the cause and the action | Data plus story plus action
+SLIDE Common mistakes | Wrong headcount base; Mixing voluntary and involuntary leavers; Reports with no action | Check the formula before the meeting
+BODY
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- calculate annual turnover, voluntary turnover and new-hire turnover from headcount data;
+- calculate an absence rate and a Bradford Factor score;
+- choose the HR metric that answers a manager's business question;
+- present an HR dashboard that shows a trend, a cause and an action.
+
+## Key terms
+
+::: terms
+Headcount: the number of people employed on a given date
+Turnover rate: the number of leavers in a period divided by average headcount, shown as a percentage
+Voluntary turnover: leavers who chose to leave, such as resignations, as opposed to dismissals or contract ends
+Absence rate: working days lost to absence divided by total available working days, shown as a percentage
+Bradford Factor: a score that gives extra weight to frequent short absences, calculated as spells squared times total days
+Time to fill: the number of days from approval of a vacancy to the acceptance of an offer
+:::
+
+## 1. Turnover and retention
+
+Turnover shows how many people leave. The standard formula is: turnover rate = number of leavers in the period ÷ average headcount × 100. Average headcount is usually (headcount at start + headcount at end) ÷ 2.
+
+Always split turnover. Voluntary turnover (resignations) tells you about engagement, pay and management. Involuntary turnover (dismissals, end of fixed-term contracts) tells you about hiring quality and planning. New-hire turnover, the share of people hired in a year who leave within that year, often shows problems with recruitment or onboarding.
+
+Example: a distributor starts the year with 400 employees and ends with 380. Average headcount = (400 + 380) ÷ 2 = 390. There were 58 leavers, so turnover = 58 ÷ 390 × 100 = 14.9%. Of these, 41 resigned, so voluntary turnover = 41 ÷ 390 × 100 = 10.5%.
+
+::: quiz
+? A team starts the year with 50 people and ends with 70. During the year 12 people leave. What is the turnover rate?
+- 24% || This divides by the starting headcount of 50 instead of the average.
+* 20% || Correct. Average headcount is (50 + 70) ÷ 2 = 60, and 12 ÷ 60 × 100 = 20%.
+- 17% || This divides by the end headcount of 70 instead of the average.
+:::
+
+## 2. Absence rate and the Bradford Factor
+
+Absence rate = working days lost to absence ÷ total available working days × 100. Available working days = number of employees × working days in the period.
+
+Example: a warehouse has 120 employees and 22 working days in March, so 2,640 available days. Absence records show 132 days lost. Absence rate = 132 ÷ 2,640 × 100 = 5.0%.
+
+The Bradford Factor highlights frequent short absences, which often disrupt operations more than one long illness. The formula is B = S × S × D, where S is the number of separate spells of absence and D is the total days absent, usually over 12 months.
+
+::: slides
+SLIDE Step 1: Count spells | A spell is one continuous absence; Three days in a row = one spell | Count separate absences
+SLIDE Step 2: Count total days | Add all days absent in the period; Use the same 12-month window for everyone | Same rules for all
+SLIDE Step 3: Calculate | Square the spells; Multiply by total days | B = S × S × D
+SLIDE Step 4: Compare and act | Employee A: 1 spell of 10 days = 10; Employee B: 5 spells of 2 days = 250; Use high scores to start a conversation | Look for the reason behind the pattern
+:::
+
+The Bradford Factor is a trigger for a supportive conversation, not an automatic sanction. A high score can hide a health problem, childcare issues or transport difficulties. Treat medical information as confidential.
+
+::: quiz
+? An employee had 4 separate absences totalling 6 days in the last 12 months. What is the Bradford score?
+- 24 || This multiplies spells by days once, without squaring the spells.
+- 36 || This squares the days instead of the spells.
+* 96 || Correct. 4 × 4 × 6 = 96.
+:::
+
+## 3. Choosing and presenting metrics
+
+Start with the business question, not the data. If the sales director asks "Why are we missing volume in Cacuaco?", useful metrics are vacancy rate, time to fill and new-hire turnover for sales reps. Other common metrics include cost per hire (total recruitment cost ÷ number of hires) and labour cost as a share of revenue.
+
+A good HR dashboard shows the trend over at least six months, compares it with the target or last year, and states the cause and the action in one sentence each. Keep personal data out of shared reports.
+
+::: diagram cycle | The HR analytics cycle
+Ask: start from a business question
+Collect: extract clean data from HR and payroll records
+Analyse: calculate metrics and compare by team and period
+Act: agree actions with managers
+Review: track the effect on the metric and the business result
+:::
+
+## Worked example: absence at a Luanda bottling plant
+
+At a bottling plant in Luanda with 200 production workers, the operations manager complained that lines often started late. The HRBP, Miguel, calculated the absence rate: 3.2% for the year, which looked acceptable. But by shift, the night shift had 6.8%, and absence was highest on Mondays. Bradford scores showed 14 workers above 200.
+
+Miguel held return-to-work conversations with these workers. Several mentioned late transport after the night shift. The company changed the bus timetable, and night-shift absence fell to 4.1% in three months.
+
+::: case | The monthly HR report
+Rosa, HR officer at a retail chain with 300 staff in Luanda, must present HR numbers to the general manager. Turnover rose from 12% to 18% in a year. Most leavers are cashiers with under six months' service.
+? What should Rosa put at the centre of her report?
+- A list of all 54 leavers by name || Names add no insight and raise confidentiality concerns.
+- The overall turnover rate only || The total hides the real issue, which is early leavers in one job.
+* New-hire turnover for cashiers, the likely causes and a proposed action || Correct. It focuses on the pattern behind the number and gives the manager a decision.
+- A comparison with turnover figures from other countries || External figures may not be comparable and do not explain the local cause.
+:::
+
+## Tool: monthly HR metrics template
+
+- Headcount at start and end of month, and average headcount
+- Leavers: total, voluntary, involuntary, and turnover rate
+- New-hire turnover: hires in the last 12 months who left
+- Absence: days lost, available days, absence rate by team
+- Employees with a Bradford score above the agreed trigger
+- Open vacancies and average time to fill
+- One cause and one action for each metric off target
+
+## Common mistakes
+
+- Dividing by start or end headcount instead of average headcount.
+- Mixing voluntary and involuntary leavers in one number.
+- Using the Bradford Factor as an automatic punishment.
+- Presenting numbers without a cause or an action.
+
+## Self-check
+
+- What is the formula for turnover rate? (Answer: leavers in the period divided by average headcount, times 100.)
+- A site has 50 employees, 20 working days and 40 days lost. What is the absence rate? (Answer: 40 ÷ 1,000 × 100 = 4%.)
+- Why does the Bradford Factor square the number of spells? (Answer: to give more weight to frequent short absences, which disrupt work more.)
+
+## Practical assignment
+
+Using last month's data for your unit, calculate turnover, voluntary turnover and absence rate. Identify one pattern by team, shift or length of service, and write one sentence on its likely cause and one proposed action for your manager.
+
+## Summary
+
+- Turnover = leavers ÷ average headcount × 100, always split into voluntary, involuntary and new-hire.
+- Absence rate shows the size of the problem, and the Bradford Factor shows the pattern of short absences.
+- Start from a business question and present every metric with a trend, a cause and an action.
+=== 20
+SLIDE What you will learn | Explain the steps of workforce planning; Forecast demand and supply of staff; Calculate the workforce gap; Choose build, buy or borrow actions | Right people, right place, right time
+SLIDE Workforce planning steps | Understand the business plan; Analyse the current workforce; Forecast demand; Forecast supply; Close the gap | Plan people from the business plan
+SLIDE Forecasting demand | Use workload drivers; Outlets, volume, trucks or shifts; Demand = workload ÷ output per person | Link headcount to a business driver
+SLIDE Forecasting supply | Start with current headcount; Subtract expected leavers; Adjust for promotions and transfers | Expected leavers = headcount × turnover rate
+SLIDE The gap | Gap = demand − supply; Positive gap means hire or develop; Negative gap means redeploy or reduce | Know the gap before you recruit
+SLIDE Build, buy, borrow | Build: train and promote internally; Buy: recruit externally; Borrow: contractors or temporary staff | Mix options by time and cost
+SLIDE Common mistakes | Planning headcount without a driver; Forgetting turnover; Recruiting only externally | Review the plan every quarter
+BODY
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- explain the five steps of strategic workforce planning;
+- forecast workforce demand from a business driver such as outlets, volume or shifts;
+- calculate projected supply and the workforce gap;
+- choose a mix of build, buy and borrow actions to close the gap.
+
+## Key terms
+
+::: terms
+Workforce planning: the process of making sure the organisation has the right number of people with the right skills in the right place at the right time
+Demand forecast: an estimate of how many people, and which skills, the business will need
+Supply forecast: an estimate of how many current employees will still be available at a future date
+Workforce gap: the difference between forecast demand and forecast supply
+Full-time equivalent (FTE): a unit that converts part-time and full-time work into full-time positions
+Critical role: a role where a vacancy would seriously harm business results
+:::
+
+## 1. The five steps of workforce planning
+
+Workforce planning turns the business plan into a people plan. It prevents two costly situations: having too few skilled people to deliver growth, and having too many people in roles the business no longer needs.
+
+::: diagram steps | Workforce planning process
+Understand the business plan: growth, new sites, new products, cost targets
+Analyse the current workforce: headcount, skills, age, turnover, critical roles
+Forecast demand: how many people and which skills the plan requires
+Forecast supply: who will still be here, after leavers and moves
+Close the gap: choose build, buy and borrow actions with owners and dates
+:::
+
+Start with critical roles, such as drivers, maintenance technicians, sales reps or mill operators, rather than planning every job at once.
+
+## 2. Forecasting demand and supply
+
+Demand should be linked to a workload driver, not to a manager's wish. Find the activity that drives the need for people, then divide by the output one person can deliver.
+
+Demand = total workload ÷ output per person. For example, if each sales rep can serve 50 outlets and the plan is to serve 2,600 outlets, demand = 2,600 ÷ 50 = 52 reps.
+
+Supply starts with today's headcount. Subtract expected leavers, using the turnover rate from Lesson 3, and adjust for internal moves. Projected supply = current headcount − expected leavers − promotions or transfers out + transfers in.
+
+::: slides
+SLIDE Step 1: Current headcount | Count people in the role today; Use FTE for part-time staff | Example: 40 sales reps
+SLIDE Step 2: Expected leavers | Headcount × annual turnover rate; 40 × 20% = 8 | Use the turnover of that role, not the company average
+SLIDE Step 3: Internal moves | Subtract promotions and transfers out; Add transfers in; 2 reps will become supervisors | 40 − 8 − 2 = 30
+SLIDE Step 4: Gap | Demand − supply; 52 − 30 = 22 | 22 reps to hire or develop in the year
+:::
+
+::: quiz
+? A depot has 30 forklift drivers and an annual turnover of 10% for this role. Two drivers will transfer in from another site. What is projected supply in 12 months?
+- 27 || This subtracts the 3 leavers but forgets the 2 transfers in.
+* 29 || Correct. 30 − 3 leavers + 2 transfers in = 29.
+- 32 || This adds the transfers but forgets the expected leavers.
+:::
+
+## 3. Closing the gap: build, buy, borrow
+
+Once you know the gap, choose how to close it. A common way to organise the options is build, buy and borrow.
+
+- Build: develop internal people through training, coaching and promotion. Slower, but builds loyalty and keeps knowledge.
+- Buy: recruit from outside. Faster for skills you do not have, but more expensive and riskier.
+- Borrow: use contractors, temporary staff or outsourcing. Flexible for peaks or short projects, but knowledge leaves with them.
+
+Most plans use a mix. Compare options by time to productivity, cost and risk. For a negative gap, consider stopping recruitment, redeploying people to growing areas and retraining before any reduction.
+
+::: quiz
+? A flour mill needs two qualified maintenance electricians in four weeks for a new line, and no internal staff are qualified. Which option fits best for now?
+- Build by training two operators || Training takes far longer than four weeks for a qualified electrician.
+* Buy or borrow qualified electricians, while starting to build internal skills || Correct. External skills meet the urgent need, and training reduces future dependency.
+- Wait until the line starts and see if problems happen || Running a new line without maintenance cover creates safety and downtime risk.
+:::
+
+::: tip | Check the law before reducing
+Any plan that involves contract ends, redeployment or reductions must be checked against the labour law and the company's internal rules with a legal adviser.
+:::
+
+## Worked example: sales expansion in Benguela
+
+A beverage distributor in Benguela planned to grow from 2,000 to 2,600 outlets. The HRBP, Domingos, worked with the sales director. Each rep served about 50 outlets, so demand was 52 reps. The team had 40 reps, turnover of 20% (8 leavers) and 2 planned promotions, so supply was 30. The gap was 22.
+
+The plan: build, promote 4 strong merchandisers into rep roles with a six-week programme; buy, recruit 16 reps in two waves; borrow, use 2 temporary reps for the peak season. Domingos also proposed a retention action for new reps, because high turnover was creating most of the gap.
+
+::: case | Headcount request at a construction site in Lubango
+Ana, project manager at a construction company in Lubango, asks HR for 60 more workers "to be safe" for a road project. The plan shows the project needs 3,000 worker-days per month, and each worker provides about 25 days a month. The site already has 100 workers, with 5% expected to leave.
+? What should the HRBP do?
+- Approve 60 workers as requested || The request is not linked to workload and adds cost without evidence.
+- Refuse the request because headcount is frozen || The project may genuinely need people. Refusing without analysis harms delivery.
+* Calculate demand of 120 workers and supply of 95, then propose about 25 hires || Correct. 3,000 ÷ 25 = 120 demand, 100 − 5 = 95 supply, so the gap is 25.
+- Ask Ana to use overtime instead of hiring || Overtime may help short peaks but is not a sustainable answer to a 25-person gap.
+:::
+
+## Tool: workforce gap worksheet
+
+- Role or job family:
+- Business driver and planned volume:
+- Output per person:
+- Demand (driver ÷ output per person):
+- Current headcount or FTE:
+- Expected leavers (headcount × turnover rate):
+- Internal moves in and out:
+- Projected supply:
+- Gap (demand − supply):
+- Actions: build, buy, borrow, with owner and date
+
+## Common mistakes
+
+- Setting headcount by habit or by a manager's wish instead of a workload driver.
+- Forgetting turnover, so the plan always comes up short.
+- Using only external recruitment when internal people could be developed.
+- Writing the plan once a year and never reviewing it.
+
+## Self-check
+
+- What is the formula for the workforce gap? (Answer: forecast demand minus forecast supply.)
+- A team of 60 has 15% turnover and no internal moves. What is projected supply? (Answer: 60 − 9 = 51.)
+- What does "borrow" mean in build, buy, borrow? (Answer: using contractors, temporary staff or outsourcing.)
+
+## Practical assignment
+
+Choose one critical role in your company. Identify its workload driver, calculate demand for next year, forecast supply using the role's turnover, and calculate the gap. Propose a build, buy and borrow mix and discuss it with the relevant manager.
+
+## Summary
+
+- Workforce planning links the business plan to the number and skills of people needed.
+- Demand comes from a workload driver, supply from headcount minus leavers plus internal moves, and the gap is the difference.
+- Close the gap with a mix of build, buy and borrow, reviewed every quarter.
+=== 20
+SLIDE What you will learn | Distinguish grievances from disciplinary cases; Apply fair procedure principles; Run an investigation and a hearing; Know the key Angolan legal reference | Fair process protects people and the company
+SLIDE Employee relations | Day-to-day relationship between employer and employees; Prevent issues with clear rules and listening; Handle grievances and discipline fairly | Prevention costs less than conflict
+SLIDE Fair procedure principles | Know the allegation; Right to be heard; Impartial decision-maker; Consistency and proportionality | Same rules for everyone
+SLIDE Disciplinary steps | Check facts; Investigate; Notify in writing; Hearing; Decision with reasons; Record | Never decide before the hearing
+SLIDE Angolan reference | Lei Geral do Trabalho: Lei n.º 12/23; Disciplinary dismissal needs a disciplinary procedure; Deadlines apply | Check every case with a labour lawyer
+SLIDE The HRBP's role | Coach the manager on the procedure; Keep records and deadlines; Check consistency with past cases | Advise, document, stay neutral
+SLIDE Common mistakes | Skipping the investigation; Missing legal deadlines; Inconsistent sanctions | A weak process can cancel a fair decision
+BODY
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- explain the difference between a grievance and a disciplinary matter;
+- apply the principles of fair procedure to a workplace case;
+- guide a manager through the steps of a disciplinary process, from investigation to decision;
+- identify where Angolan labour law must be checked, and when to call a legal adviser.
+
+## Key terms
+
+::: terms
+Employee relations: the management of the relationship between an employer and its employees, individually and collectively
+Grievance: a concern, problem or complaint that an employee raises with the employer
+Disciplinary process: the formal procedure an employer follows when an employee is suspected of misconduct
+Proportionality: matching the sanction to the seriousness of the misconduct and the circumstances
+Lei Geral do Trabalho (LGT): Angola's General Labour Law, currently Lei n.º 12/23, de 27 de Dezembro
+:::
+
+## 1. Employee relations and grievances
+
+Employee relations covers the daily relationship between the company and its people: communication, rules, consultation with worker representatives, and the handling of grievances and discipline. Good employee relations is mostly prevention: clear rules in the internal regulations, trained supervisors and regular listening.
+
+A grievance comes from the employee: a complaint about workload, treatment by a supervisor or pay. A disciplinary matter comes from the employer: a concern about the employee's conduct. Some cases involve both. For example, an employee accused of insubordination may complain of harassment by the supervisor. Handle both issues, and consider whether the same manager should decide.
+
+A simple grievance process has four steps: listen and record the complaint, investigate the facts, meet the employee to give an answer with reasons, and offer a route to raise it further.
+
+::: quiz
+? A warehouse worker complains in writing that her supervisor shouts at her in front of the team. What is this?
+- A disciplinary matter against the worker || The concern comes from the employee about how she is treated, not about her conduct.
+* A grievance that HR and management must investigate || Correct. It is a complaint raised by the employee and needs a fair investigation and response.
+- An informal issue that needs no record || A written complaint about treatment should be recorded and investigated.
+:::
+
+## 2. Principles of fair procedure
+
+Whatever the country, fair procedure rests on a few principles. The employee must know the allegation and the evidence. The employee must have a real chance to respond, with time to prepare. The decision-maker must be impartial and should not be the investigator where possible. Similar cases must receive similar treatment. The sanction must be proportionate to the misconduct, the employee's record and the circumstances.
+
+::: diagram steps | A fair disciplinary process
+Check facts: a short preliminary look to decide if a formal case is needed
+Investigate: collect documents, records and witness statements
+Notify: give the employee the allegations and evidence in writing
+Hear: hold a meeting where the employee can respond and present evidence
+Decide: choose a proportionate outcome and explain the reasons in writing
+Record: file all documents and track any right to challenge the decision
+:::
+
+## 3. Running the process with a manager
+
+The manager usually leads the case and the HRBP advises. The HRBP's job is to make sure the process is fair, documented and on time.
+
+::: slides
+SLIDE Step 1: Investigate | Stock records, CCTV, attendance logs; Signed witness statements; Facts, not opinions | Evidence before accusations
+SLIDE Step 2: Notify in writing | What happened, when and where; Which rule was broken; Date of the hearing | The employee must be able to prepare
+SLIDE Step 3: Hold the hearing | Explain the allegation; Let the employee respond fully; Take notes and have them signed | Listen before deciding
+SLIDE Step 4: Decide and record | Consider the response and the record; Check past cases for consistency; Write the decision with reasons | A fair decision is a documented decision
+:::
+
+Angolan law. Under the current LGT, Lei n.º 12/23, de 27 de Dezembro, which revoked the previous Lei n.º 7/15, a disciplinary dismissal is treated as null in several situations. These include cases where no disciplinary procedure was opened, where the procedure has lapsed because time limits were missed, and where the General Labour Inspectorate (Inspecção Geral do Trabalho) was not informed in the cases where the law requires it. The law sets deadlines for each stage and gives special protection to some groups of workers. Always check the current text, any collective agreement and the company's internal regulations, and involve a labour lawyer before deciding a dismissal. These points need expert review in each case.
+
+::: quiz
+? A supervisor wants to dismiss a driver today for a missing pallet, without a hearing, because "everyone knows he did it". What should the HRBP advise?
+- Dismiss today to set an example || Dismissal without a procedure risks being declared null and is unfair to the driver.
+- Give a written warning without speaking to the driver || Any sanction still requires the facts and the employee's response.
+* Open a procedure: investigate, notify in writing and hold a hearing first || Correct. Fair procedure and the law both require evidence and a chance to respond.
+:::
+
+## Worked example: stock loss at a Viana warehouse
+
+At a food distributor's warehouse in Viana, a stock count found 40 cartons of cooking oil missing. The warehouse manager suspected a picker. The HRBP, Rosa, advised a structured process. The investigation checked the scanner logs, the gate register and two witness statements. The logs showed the cartons were scanned to a truck that was never loaded.
+
+The picker received written allegations and attended a hearing with a colleague. They explained that a supervisor had told them to scan early to save time. The decision changed: the picker received a written warning for breaking the scanning rule, and the supervisor's instruction was investigated separately. The process also found a weakness in loading controls, which operations fixed.
+
+::: case | Lateness at a Luanda call centre
+Bruno, a team leader at a call centre in Luanda, wants to suspend agent Sónia after she arrived late eight times in a month. Sónia has a clean record for four years and recently told colleagues her child is ill.
+? What should the HRBP advise Bruno to do first?
+- Suspend Sónia immediately to show the rule matters || Acting before hearing her side ignores her record and possible causes.
+* Meet Sónia to understand the reason and agree a plan, using formal steps only if it continues || Correct. A proportionate first step respects her record and may solve the problem.
+- Ignore the lateness because of her good record || The rule still applies and other agents will notice inconsistency.
+- Ask colleagues about her private life || This invades privacy and is not a fair way to collect facts.
+:::
+
+## Tool: disciplinary case file checklist
+
+- Allegation written clearly: what, when, where, which rule
+- Evidence collected: documents, logs, signed statements
+- Written notification given to the employee, with date received
+- Hearing held, notes taken and signed
+- Employee's response and any evidence considered
+- Past similar cases checked for consistency
+- Decision written with reasons and the sanction chosen
+- LGT deadlines and any special protections checked with a lawyer
+
+## Common mistakes
+
+- Deciding the outcome before the investigation or the hearing.
+- Missing legal or internal deadlines, which can cancel the whole procedure.
+- Giving different sanctions for similar misconduct.
+- Letting the person who made the complaint also make the decision.
+
+## Self-check
+
+- What is the main difference between a grievance and a disciplinary matter? (Answer: a grievance is raised by the employee, while a disciplinary matter is raised by the employer about the employee's conduct.)
+- Name three principles of fair procedure. (Answer: for example, knowing the allegation, the right to be heard and an impartial, consistent and proportionate decision.)
+- Which law is the main reference for disciplinary matters in Angola? (Answer: the Lei Geral do Trabalho, Lei n.º 12/23, de 27 de Dezembro.)
+
+## Practical assignment
+
+Review your company's internal regulations and disciplinary procedure. Compare them with the six steps of a fair process in this lesson and list any gaps. Ask your legal adviser to confirm the current LGT deadlines and add them to your case file checklist.
+
+## Summary
+
+- Employee relations is mostly prevention, with fair handling of grievances and discipline when issues arise.
+- Fair procedure means knowing the allegation, the right to be heard, an impartial decision and proportionate, consistent sanctions.
+- In Angola, check every disciplinary case against the LGT, Lei n.º 12/23, and involve a labour lawyer before any dismissal.
+=== 20
+SLIDE What you will learn | Use the Star Model to design an organisation; Calculate spans of control and layers; Apply ADKAR to individual change; Plan change support for managers | Design the structure, then lead the people
+SLIDE Galbraith's Star Model | Strategy; Structure; Processes; Rewards; People | All five points must fit together
+SLIDE Spans and layers | Span of control = direct reports per manager; Average span = (staff − 1) ÷ managers; Layers = levels from top to front line | Too narrow spans add cost and slow decisions
+SLIDE The ADKAR model | Awareness of the need; Desire to take part; Knowledge of how; Ability to do it; Reinforcement to sustain | Change happens one person at a time
+SLIDE Diagnosing resistance | Find the first ADKAR element that is missing; Fix that element before moving on | Training does not fix missing desire
+SLIDE HRBP change plan | Map stakeholders; Explain the why; Equip managers; Measure adoption | Managers lead change, HR enables it
+SLIDE Common mistakes | Changing structure only; Ignoring rewards and processes; Training before awareness | Redesign the whole system
+BODY
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- apply Galbraith's Star Model to check whether an organisation design fits the strategy;
+- calculate average span of control and count management layers;
+- use the ADKAR model to diagnose where an employee is stuck in a change;
+- build a simple change support plan for managers.
+
+## Key terms
+
+::: terms
+Organisation design: the process of shaping structure, processes, rewards and people practices to deliver a strategy
+Star Model: Jay Galbraith's framework with five design points – strategy, structure, processes, rewards and people
+Span of control: the number of people who report directly to one manager
+Layers: the number of management levels between the top of the organisation and the front line
+ADKAR: Prosci's model of individual change – Awareness, Desire, Knowledge, Ability and Reinforcement, developed by Jeff Hiatt
+:::
+
+## 1. Organisation design with the Star Model
+
+When a business changes its strategy, leaders often redraw the organisation chart first. Jay Galbraith's Star Model reminds us that structure is only one of five points that must fit together.
+
+- Strategy: the direction and the way the company wins.
+- Structure: where power and decisions sit, and how units are grouped (by function, product, customer or region).
+- Processes: how information and decisions flow across units.
+- Rewards: what behaviour is measured and rewarded.
+- People: the skills, mindsets and HR practices needed.
+
+If a distributor moves from selling by product to managing key accounts, a new key-account team (structure) will fail if bonuses still reward product volume (rewards) or if account managers lack negotiation skills (people). Use the five points as a checklist for every redesign.
+
+::: quiz
+? A company creates a new customer-service department, but agents are still paid bonuses only for sales volume. Which Star Model point is out of line?
+- Structure || The new department is the structural change itself.
+* Rewards || Correct. The bonus still rewards sales, not service, so behaviour will not change.
+- Strategy || The strategy, better service, is clear. The problem is how people are rewarded.
+:::
+
+## 2. Spans of control and layers
+
+Spans and layers measure how efficient and fast a structure is. Very narrow spans create many managers, more cost and slow decisions. Very wide spans can leave employees without support. The right span depends on the work: routine, similar work allows wider spans than complex or varied work.
+
+A quick estimate: average span = (total employees − 1) ÷ number of managers, because everyone except the top person reports to a manager.
+
+::: slides
+SLIDE Step 1: Count | Total employees: 600; Employees with direct reports: 90 | Use the HR system or org chart
+SLIDE Step 2: Calculate span | (600 − 1) ÷ 90 = 6.7; About 7 direct reports per manager | A starting point, not a target
+SLIDE Step 3: Count layers | Count levels from the general manager to front-line staff; Example: 7 layers | Each layer slows decisions
+SLIDE Step 4: Look for patterns | Managers with 1 or 2 reports; Teams with over 20 reports; Layers with no clear role | Discuss each case with leaders
+:::
+
+::: quiz
+? A company has 241 employees and 30 managers. What is the average span of control?
+- 6 || This divides 180 by 30, but the formula uses total employees minus one.
+- 8.03 || This divides 241 by 30 without first subtracting the top person.
+* 8 || Correct. (241 − 1) ÷ 30 = 8.
+:::
+
+## 3. Leading individual change with ADKAR
+
+Change succeeds when individuals change how they work. The ADKAR model describes five elements a person needs, in order.
+
+::: diagram steps | The ADKAR model
+Awareness: understanding why the change is needed
+Desire: personal willingness to support and take part
+Knowledge: knowing how to change and what to do
+Ability: being able to apply the new skills and behaviours in practice
+Reinforcement: recognition and measures that keep the change in place
+:::
+
+To diagnose resistance, find the first element that is missing and work on it before moving on. If drivers do not use a new route app, training (knowledge) will not help if they do not understand why it was introduced (awareness) or fear it will be used to cut overtime (desire).
+
+The HRBP's role is to equip managers, because employees prefer to hear about change from their own manager. Give managers key messages, answers to likely questions and a simple way to report concerns.
+
+::: tip | Measure adoption
+Track whether people use the new way of working, such as system log-ins or new procedures followed, not only whether training took place.
+:::
+
+## Worked example: restructuring a logistics company in Lobito
+
+A logistics company at Lobito port with 600 employees wanted faster decisions. The HRBP, Teresa, found 90 managers, an average span of 6.7 and seven layers. Twelve supervisors had only one or two direct reports.
+
+Using the Star Model, the leadership team merged small teams, removing one layer, and gave team leaders authority to approve overtime (structure and processes). Bonuses moved from individual tasks to on-time vessel turnaround (rewards). Supervisors received coaching training (people). Teresa used ADKAR checks with each team. Adoption surveys showed most teams were stuck at desire, so she held sessions where leaders explained the reasons and answered concerns.
+
+::: case | New sales app at a distributor in Huambo
+A distributor in Huambo introduced a mobile ordering app for 30 sales reps. After two months, only 9 use it regularly. Training was completed by all reps. In conversations, several reps say they think the app is a way to monitor them and cut commissions.
+? Where should the HRBP focus first?
+- Run a second training session on the app || Reps already have the knowledge. Repeating training does not fix the missing element.
+* Address desire by explaining how the app affects commissions and answering fears openly || Correct. The first missing ADKAR element is desire, so the concerns must be addressed before anything else.
+- Discipline the 21 reps who do not use the app || Sanctions without addressing the cause will damage trust and may increase resistance.
+- Remove the app and return to paper orders || This abandons the change without trying to fix the real barrier.
+:::
+
+## Tool: organisation change checklist
+
+- Strategy: the business reason for the change in one sentence
+- Structure: new chart, spans and layers calculated
+- Processes: decision rights and key workflows updated
+- Rewards: targets and bonuses aligned with the new goals
+- People: skills gaps and training needs identified
+- ADKAR check for each affected group
+- Manager briefing pack prepared, and adoption measures agreed
+- Legal and contract implications reviewed with a labour adviser
+
+## Common mistakes
+
+- Changing the organisation chart without changing processes, rewards and skills.
+- Cutting layers or widening spans without checking the type of work.
+- Training people before they understand why the change is happening.
+- Leaving managers without information to answer their teams' questions.
+
+## Self-check
+
+- What are the five points of Galbraith's Star Model? (Answer: strategy, structure, processes, rewards and people.)
+- A unit has 101 employees and 10 managers. What is the average span of control? (Answer: (101 − 1) ÷ 10 = 10.)
+- What do the letters ADKAR stand for? (Answer: Awareness, Desire, Knowledge, Ability and Reinforcement.)
+
+## Practical assignment
+
+Take the organisation chart of your business unit. Calculate the average span of control and count the layers. Identify managers with very small or very large teams, then check one recent change against the five points of the Star Model and share your findings with the unit head.
+
+## Summary
+
+- The Star Model shows that strategy, structure, processes, rewards and people must fit together.
+- Spans and layers measure how lean and fast a structure is, starting from average span = (employees − 1) ÷ managers.
+- ADKAR helps the HRBP find the first missing element of individual change and equip managers to lead it.
