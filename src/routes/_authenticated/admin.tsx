@@ -15,6 +15,7 @@ import { Loader2, Plus, Pencil, Users, ChevronDown, ShieldAlert, ExternalLink } 
 import { toast } from "sonner";
 import { DiscountCodes } from "@/components/admin/DiscountCodes";
 import { PricingTools } from "@/components/admin/PricingTools";
+import { AdminOverview } from "@/components/admin/AdminOverview";
 import { MissionImport } from "@/components/admin/MissionImport";
 
 export const Route = createFileRoute("/_authenticated/admin")({
@@ -44,7 +45,7 @@ type Stats = {
   courses: number; learners: number; enrollments: number; attempts: number;
   certificates: number; revoked: number; verifications: number; active_codes: number; avg_price_cents: number;
 };
-type Tab = "courses" | "missions" | "pricing" | "codes" | "messages";
+type Tab = "overview" | "courses" | "missions" | "pricing" | "codes" | "messages";
 
 const blank = {
   slug: "", title: "", category: "", summary: "",
@@ -213,7 +214,7 @@ function AdminPanel() {
         )}
 
         <div className="mt-8 flex flex-wrap gap-2">
-          {([["courses", "Courses & results"], ["missions", "Missions"], ["pricing", "Pricing & credentials"], ["codes", "Discount codes"], ["messages", "Messages"]] as Array<[Tab, string]>).map(([id, label]) => (
+          {([["overview", "Overview"], ["courses", "Courses & results"], ["missions", "Missions"], ["pricing", "Pricing & credentials"], ["codes", "Discount codes"], ["messages", "Messages"]] as Array<[Tab, string]>).map(([id, label]) => (
             <button
               key={id}
               onClick={() => setTab(id)}
@@ -226,6 +227,7 @@ function AdminPanel() {
           ))}
         </div>
 
+        {tab === "overview" && <AdminOverview />}
         {tab === "pricing" && (
           <div className="mt-8">
             <PaymentSettings />
