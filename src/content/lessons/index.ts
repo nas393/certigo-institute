@@ -16,3 +16,6 @@ export async function loadLessonPack(slug: string, lang = "en"): Promise<LessonP
 }
 
 export const hasLessonPack = (slug: string, lang: string) => lang === "en" || !!packs[`./${lang}/${slug}.json`];
+
+/** True when the course has an English lesson pack, i.e. real lesson text. Courses without one are hidden from listings. */
+export const hasEnglishPack = (slug: string) => !!packs[`./${slug}.json`];

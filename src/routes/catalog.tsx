@@ -3,6 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Header } from "@/components/kredo/Header";
 import { Footer } from "@/components/saas/Footer";
 import { supabase } from "@/integrations/supabase/client";
+import { hasEnglishPack } from "@/content/lessons";
 import { ArrowRight, Clock, Search, ShieldCheck, X } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { formatPrice } from "@/lib/money";
@@ -42,7 +43,7 @@ function Catalog() {
     supabase.from("certifications")
       .select("slug, title, category, summary, skills, question_count, pass_score, modules, price_cents, published")
       .order("title")
-      .then(({ data }) => setRows((data ?? []) as Row[]));
+      .then(({ data }) => setRows(((data ?? []) as Row[]).filter((r) => hasEnglishPack(r.slug))));
   }, []);
 
   // Keep the search box and the URL in sync (debounced), so filtered views can be shared.

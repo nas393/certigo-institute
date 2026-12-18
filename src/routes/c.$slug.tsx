@@ -14,7 +14,7 @@ import { toast } from "sonner";
 import { useI18n } from "@/lib/i18n";
 import { useCourseTranslation } from "@/lib/use-course-translation";
 import { CheckoutPanel, useCheckoutInfo, money } from "@/components/checkout/Checkout";
-import { loadLessonPack, type LessonPack } from "@/content/lessons";
+import { loadLessonPack, hasEnglishPack, type LessonPack } from "@/content/lessons";
 
 export const Route = createFileRoute("/c/$slug")({
   head: ({ params }) => ({
@@ -43,12 +43,14 @@ function CertDetail() {
   useEffect(() => {
     if (!c?.category) return;
     supabase.from("certifications").select("slug, title, summary").eq("category", c.category).neq("slug", slug).order("title").limit(3)
-      .then(({ data }) => setRelated((data ?? []) as any));
+      .then(({ data }) => setRelated(((data ?? []) as any[]).filter((r) => hasEnglishPack(r.slug))));
   }, [c?.category, slug]);
+  // Courses without lesson text stay visible by link but cannot be studied or examined yet.
+  const ready = hasEnglishPack(slug);
   useEffect(() => { void loadLessonPack(slug, lang).then(setPack); }, [slug, lang]);
 
   useEffect(() => {
-    supabase.from("certifications").select("id, slug, title, issuer_name, category, summary, skills, question_count, pass_score, questions, created_at, created_by, modules, price_cents").eq("slug", slug).maybeSingle().then(({ data }) => setC(data));
+    supabase.from("certifications").select("id, slug, title, issuer_name, category, summary, skills, question_count, pass_score, created_at, created_by, modules, price_cents").eq("slug", slug).maybeSingle().then(({ data }) => setC(data));
   }, [slug]);
 
   useEffect(() => {
@@ -106,7 +108,7 @@ function CertDetail() {
         <li className="flex items-center gap-2.5"><QrCode className="h-4 w-4 text-emerald-700" /> <span className="inline-block first-letter:uppercase">{t("course.verifiable")}</span></li>
       </ul>
       <div className="mt-5 grid gap-2">
-        {modules.length > 0 && (
+        {ready && modules.length > 0 && (
           <Button size="lg" className="w-full bg-emerald-600 text-white hover:bg-emerald-700" onClick={() => nav({ to: "/c/$slug/lesson/$n", params: { slug, n: "1" } })}>
             {L.startLesson1} <ArrowRight className="ml-2 h-4 w-4" />
           </Button>
@@ -116,7 +118,7 @@ function CertDetail() {
             Play the mission · free <ArrowRight className="ml-2 h-4 w-4" />
           </Button>
         )}
-        {info?.access.access && (
+        {ready && info?.access.access && (
           <Button size="lg" variant="outline" className="w-full" onClick={() => nav({ to: "/exam/$slug", params: { slug } })}>
             {t("course.startExam")} <ArrowRight className="ml-2 h-4 w-4" />
           </Button>
@@ -171,7 +173,12 @@ function CertDetail() {
         {info?.access.access && info.access.via === "pass" && info.access.until && (
           <p className="mt-2 text-xs text-muted-foreground">Your monthly pass is active until {new Date(info.access.until).toLocaleDateString()}.</p>
         )}
-        {info && !info.access.access && (
+        {!ready && (
+          <div className="mt-8 rounded-lg border border-amber-300 bg-amber-50 p-4 text-sm text-amber-900">
+            The lessons for this course are being prepared. The exam and certificate open when they are ready.
+          </div>
+        )}
+        {ready && info && !info.access.access && (
           <div className="mt-8">
             <h2 className="font-display text-xl font-extrabold tracking-tight">Get certified</h2>
             <p className="mt-1 text-sm text-muted-foreground">Read the lessons for free. When you're ready, unlock the exam: pass it and your verified certificate is issued instantly.</p>
@@ -179,7 +186,7 @@ function CertDetail() {
           </div>
         )}
 
-        <LessonList slug={slug} certificationId={c.id} modules={modules} />
+        {ready && <LessonList slug={slug} certificationId={c.id} modules={modules} />}
         {related.length > 0 && (
           <section className="mt-12">
             <h2 className="font-display text-xl font-extrabold tracking-tight">More in {c.category}</h2>
