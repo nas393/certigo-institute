@@ -14,3 +14,18 @@ describe("learning paths", () => {
     }
   });
 });
+
+import { pathText } from "./paths-i18n";
+
+describe("path translations", () => {
+  it("cover every path in Portuguese and Arabic with the same number of competencies", () => {
+    for (const p of PATHS) {
+      for (const lang of ["pt", "ar"] as const) {
+        const tx = pathText(p.slug, p.level, lang);
+        expect(tx, `${p.slug} ${lang}`).not.toBeNull();
+        expect(tx!.competencies.length).toBe(p.competencies.length);
+        expect(tx!.level).not.toMatch(/Foundation|Intermediate|Advanced/);
+      }
+    }
+  });
+});

@@ -22,7 +22,7 @@ export const Route = createFileRoute("/p/$id")({
 });
 
 function Passport() {
-  const { t } = useI18n();
+  const { t, locale } = useI18n();
   const { id } = Route.useParams();
   const [p, setP] = useState<any>(null);
   const [state, setState] = useState<"loading" | "ok" | "miss">("loading");
@@ -120,7 +120,7 @@ function Passport() {
                 <div className="min-w-0">
                   <div className="font-display text-lg font-extrabold tracking-tight">{c.title}</div>
                   <div className="mt-0.5 text-sm text-muted-foreground">
-                    {c.issuer_name} · {t("pp.issued")} {formatLongDate(c.issued_at)} · {t("pp.score")} {c.score}%
+                    {c.issuer_name} · {t("pp.issued")} {formatLongDate(c.issued_at, locale)} · {t("pp.score")} {c.score}%
                   </div>
                   <div className="mt-2 font-mono text-[10px] uppercase tracking-[0.28em] text-muted-foreground">{formatReference(c.serial)}</div>
                 </div>

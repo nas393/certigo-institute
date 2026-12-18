@@ -27,7 +27,7 @@ export const Route = createFileRoute("/hr")({
 type RegistryStats = { credentials: number; holders: number; issuers: number; verifications: number; verifications_7d: number };
 
 function HrChecker() {
-  const { t } = useI18n();
+  const { t, locale } = useI18n();
   const [text, setText] = useState("");
   const [rows, setRows] = useState<SerialCheck[] | null>(null);
   const [busy, setBusy] = useState(false);
@@ -145,7 +145,7 @@ function HrChecker() {
                     </div>
                     <div className="mt-0.5 text-sm text-muted-foreground">
                       {r.found
-                        ? `${r.recipient_name} · ${r.issuer_name} · ${t("hr.issued")} ${formatLongDate(r.issued_at ?? "")}`
+                        ? `${r.recipient_name} · ${r.issuer_name} · ${t("hr.issued")} ${formatLongDate(r.issued_at ?? "", locale)}`
                         : t("hr.notExist")}
                     </div>
                   </div>

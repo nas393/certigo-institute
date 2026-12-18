@@ -40,7 +40,7 @@ function Row({ label, value, ok = true }: { label: string; value: React.ReactNod
 }
 
 function VerifyOne() {
-  const { t } = useI18n();
+  const { t, locale } = useI18n();
   const { id } = Route.useParams();
   const [state, setState] = useState<"loading" | "ok" | "miss" | "revoked">("loading");
   const [r, setR] = useState<VerificationRecord | null>(null);
@@ -79,7 +79,7 @@ function VerifyOne() {
     );
   }
 
-  const trust = computeTrust(r);
+  const trust = computeTrust(r, t);
   const revoked = state === "revoked";
   const modules: any[] = Array.isArray(r.modules) ? r.modules : [];
 
@@ -144,7 +144,7 @@ function VerifyOne() {
             <Row label={t("v.issuer")} value={r.issuer_name} />
             <Row label={t("v.recipient")} value={r.recipient_name} />
             <Row label={t("v.status")} value={revoked ? t("v.stRevoked") : t("v.stActive")} ok={!revoked} />
-            <Row label={t("v.date")} value={formatLongDate(r.issued_at)} />
+            <Row label={t("v.date")} value={formatLongDate(r.issued_at, locale)} />
             <Row label={t("v.validity")} value={t("v.validityVal")} />
             <Row
               label={t("hr.s3")}
