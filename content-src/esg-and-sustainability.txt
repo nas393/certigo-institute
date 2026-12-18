@@ -1,0 +1,815 @@
+=== 20
+SLIDE What you will learn | Explain what ESG means and why it is asked for; Classify issues into the E, S and G pillars; Trace how an ESG issue becomes a financial effect; Tell ESG apart from charity and PR | ESG is about how a company is run, not about donations
+SLIDE ESG in one sentence | How a company manages environmental, social and governance issues; These issues affect people, the planet and company value; Asked for by lenders, investors, customers and staff | ESG is a management lens
+SLIDE Environmental (E) | Greenhouse gases and climate; Energy and fuel use; Water, waste and pollution; Land and biodiversity | How the business affects and depends on nature
+SLIDE Social (S) | Health and safety; Working conditions and fair pay; Human rights in the supply chain; Communities, customers and product safety | How the business treats people
+SLIDE Governance (G) | Board oversight and accountability; Ethics and anti-corruption; Whistleblowing and conflicts of interest; Risk management and internal controls | How the business is directed and controlled
+SLIDE From issue to money | Issue → impact → stakeholder reaction → business consequence → financial effect; Example: fuel leak → clean-up, fine, lost contract | Every ESG issue has a route to the income statement
+SLIDE Common mistakes | Treating ESG as donations or marketing; Ignoring governance; Claiming results without evidence | Manage real issues and keep proof
+BODY
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- explain what ESG means and why lenders, investors and customers ask about it;
+- classify a business issue into the environmental, social or governance pillar;
+- trace how an ESG issue becomes a financial risk or opportunity;
+- distinguish ESG management from charity, sponsorship and public relations.
+
+## Key terms
+
+::: terms
+ESG: the environmental, social and governance issues that shape a company's impact on people and the planet, and its own long-term value
+Pillar: one of the three groups of ESG issues (E, S or G)
+ESG risk: an ESG issue that could harm the company's finances, operations or reputation
+ESG opportunity: an ESG issue that could cut costs, open markets or improve access to finance
+Stakeholder: any person or group that affects, or is affected by, the company
+CSR: an older term for a company's voluntary duties to society, often linked to community projects
+:::
+
+## 1. What ESG is, and what it is not
+
+ESG looks at a company through three groups of issues: environmental, social and governance. The term became widely used after a 2004 report led by the UN Global Compact, called "Who Cares Wins", which asked banks and investors to include these issues in their analysis. That is why ESG speaks the language of risk and value.
+
+ESG is not charity. Building a classroom can be a good act, but it does not cancel out a fuel leak, unsafe trucks or bribery. ESG asks a harder question: how well does the company manage the issues created by its daily operations?
+
+In Angola, ESG questions come from banks and development lenders before a loan, from oil operators and international retailers through supplier questionnaires, from investors during due diligence, and from employees and communities.
+
+## 2. The three pillars
+
+Environmental (E) covers how the business affects, and depends on, nature: greenhouse gas emissions, energy and fuel use, water, waste, pollution and land use. For a distributor in Luanda, the main E issues are usually diesel for trucks and generators, packaging waste and refrigerant leaks from cold rooms.
+
+Social (S) covers how the business treats people: health and safety, working conditions and fair pay, diversity and non-discrimination, human rights in the supply chain, community relations and product safety. For an oil and gas services company in Soyo, the safety of workers and contractors is usually the top S issue.
+
+Governance (G) covers how the company is directed and controlled: board oversight, ethics and anti-corruption, whistleblowing, conflicts of interest, risk management and internal controls. G is the foundation: without it, E and S commitments are not enforced.
+
+To classify an issue, use four simple steps.
+
+::: slides
+SLIDE Step 1: Describe the issue | Write what happens, where and who is affected | Use facts, not labels
+SLIDE Step 2: Ask what is affected | Nature points to E; People point to S; Decisions, controls and ethics point to G | Some issues touch two pillars
+SLIDE Step 3: Name the main pillar | Choose the pillar of the root cause | Note any secondary pillar
+SLIDE Step 4: Name the owner | Give the issue to the manager who controls it | No owner means no improvement
+:::
+
+::: quiz
+? A bank in Luanda finds that loan officers can approve loans to companies owned by their relatives without declaring it. Which pillar does this issue mainly belong to?
+- Environmental || The issue has nothing to do with nature, energy or pollution.
+- Social || Customers may be affected, but the root cause is a missing control over decisions.
+* Governance || Correct. An undeclared conflict of interest is a failure in how decisions are controlled.
+:::
+
+## 3. How an ESG issue becomes a financial effect
+
+To show managers that ESG is not "nice to have", trace the route from issue to money.
+
+::: diagram steps | From ESG issue to financial effect
+Issue: something in operations, such as a leaking fuel tank
+Impact: harm to people or nature, such as polluted soil and water
+Stakeholder reaction: community complaint, inspection or customer audit
+Business consequence: fine, clean-up, delay, lost contract or higher loan cost
+Financial effect: lower profit, higher cost or lower company value
+:::
+
+The route also works for opportunities: solar panels on a warehouse roof cut diesel cost and emissions.
+
+A small calculation shows why E issues are also cost issues. A distributor has 20 trucks that idle for 2 hours a day. The fleet team measured that an idling truck burns about 3 litres of diesel per hour. Waste per day = 20 x 2 x 3 = 120 litres, or 3,000 litres over 25 working days. At an assumed price of 400 Kz per litre, that is 1,200,000 Kz a month, plus emissions you will learn to calculate in lesson 3.
+
+::: quiz
+? Which action is the best example of ESG management rather than charity?
+- Sponsoring a local football team || Sponsorship can build goodwill, but it does not manage an issue created by operations.
+* Introducing a driver fatigue policy that limits driving hours || Correct. It manages a real safety risk created by the company's own operations.
+- Donating food baskets to families at Christmas || A kind act, but it does not change how the business affects people or nature.
+:::
+
+## Worked example: an FMCG distributor in Viana
+
+A distributor in Viana with 40 trucks and 350 employees receives a 30-question ESG questionnaire from an international retailer. The commercial manager, Luísa, has two weeks to answer.
+
+Luísa lists the company's issues by pillar. E: diesel for trucks and two generators, cardboard and plastic waste, refrigerant in cold rooms. S: road safety, warehouse injuries, drivers' working hours, payment of casual loaders. G: no written anti-corruption policy, no whistleblowing channel, gifts to customers' buyers not recorded.
+
+She has data for fuel and injuries, but nothing for governance. She answers honestly, attaches the records and presents a plan: a board-approved anti-corruption and gifts policy within 60 days, a confidential reporting line and a fuel-saving programme. The retailer accepts, with a review after six months.
+
+::: case | The supplier questionnaire in Viana
+Luísa's director wants to tick "Yes" to the question "Do you have a written anti-corruption policy?" because "everyone knows we do not pay bribes". The retailer may audit the answers, and the contract is worth about 2 million USD a year.
+? What should Luísa recommend?
+- Tick "Yes" because the company culture is honest || Without a written policy the answer is false, and an audit would damage trust and the contract.
+* Answer "No" and attach a dated plan for a policy and a reporting line || Correct. An honest answer with a credible plan builds trust and gives the retailer evidence.
+- Leave the question blank to avoid the issue || A blank answer looks like hiding something and usually scores zero.
+- Copy a policy from the internet and attach it || A policy that nobody approved or applies is not real governance and can be exposed in an audit.
+:::
+
+## Tool: ESG issue register (first version)
+
+- Issue: what happens, where and how often
+- Pillar: main pillar (E, S or G) and any secondary pillar
+- Who or what is affected: employees, community, customers, nature
+- Possible business consequence: fine, cost, lost contract, finance, reputation
+- Data available today: yes or no, and the source
+- Owner: the manager who controls the issue
+- Next action and due date
+
+## Common mistakes
+
+- Treating ESG as donations, sponsorship or marketing rather than daily operations.
+- Forgetting governance, even though it decides whether E and S commitments are kept.
+- Claiming policies or results that cannot be proven with documents.
+
+## Self-check
+
+- What do the letters E, S and G stand for? (Answer: environmental, social and governance.)
+- Into which pillar does a missing whistleblowing channel fall? (Answer: governance.)
+- Why is a donation to a school not enough to show good ESG performance? (Answer: because ESG looks at how the company manages issues created by its own operations, such as emissions, safety and ethics.)
+
+## Practical assignment
+
+List ten issues in your department or site. Classify each one into E, S or G, name an owner and write one possible business consequence. Share the register with your manager and agree which two issues to look at first.
+
+## Summary
+
+- ESG is a management lens for environmental, social and governance issues that affect people, the planet and company value.
+- Each issue belongs mainly to one pillar and needs an owner who controls it.
+- Every ESG issue has a route to money: through costs, fines, contracts, finance or reputation.
+=== 20
+SLIDE What you will learn | Map stakeholders on a power-interest grid; Explain financial, impact and double materiality; Score topics on both views; Run a five-step materiality assessment | Focus effort on the topics that matter most
+SLIDE Who are your stakeholders | Employees, communities, customers and suppliers; Lenders, investors, regulators and NGOs; They affect the company or are affected by it | Not every stakeholder needs the same attention
+SLIDE Power-interest grid | Manage closely: high power, high interest; Keep satisfied: high power, low interest; Keep informed: low power, high interest; Monitor: low power, low interest | Match the engagement method to the quadrant
+SLIDE Two views of materiality | Financial materiality: outside-in effect on the company; Impact materiality: inside-out effect on people and nature; Double materiality: both views together | GRI starts from impact, ISSB from financial effect
+SLIDE Scoring a topic | Severity = scale, scope and irremediable character; Likelihood for potential impacts; Financial score = magnitude x likelihood | Rank topics with evidence, not opinion
+SLIDE The assessment in five steps | Understand the context; List topics; Engage stakeholders; Score both views and set a threshold; Validate, approve and review | Repeat every year or after a big change
+SLIDE Common mistakes | Asking only internal managers; Scoring without evidence; Calling every topic material | A short list of material topics drives action
+BODY
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- identify stakeholders and place them on a power-interest grid;
+- explain the difference between financial materiality, impact materiality and double materiality;
+- score sustainability topics on both views using a simple method;
+- run a five-step materiality assessment and produce a list of material topics.
+
+## Key terms
+
+::: terms
+Stakeholder engagement: a structured, two-way dialogue with the people and groups who affect or are affected by the company
+Material topic: a sustainability topic important enough to manage, set targets for and report on
+Financial materiality: how a topic affects the company's cash flows, costs, access to finance or value (outside-in)
+Impact materiality: how the company's activities affect people, the economy and the environment (inside-out)
+Double materiality: assessing a topic from both the financial and the impact view
+Severity: how serious an impact is, judged by its scale, scope and irremediable character
+:::
+
+## 1. Identifying and mapping stakeholders
+
+A company cannot judge what matters without listening to the people who are affected. Start with a long list: employees and their representatives, contractors, customers, suppliers, lenders, insurers, investors, government bodies, local communities, traditional authorities, NGOs and the media.
+
+Then prioritise. A widely used tool is Mendelow's power-interest grid, which places each stakeholder by how much power they have over the company and how interested they are in its decisions.
+
+::: diagram matrix | Power-interest grid | Interest (low → high) | Power (low → high)
+Keep satisfied: high power, low interest – brief them on key decisions
+Manage closely: high power, high interest – involve them actively
+Monitor: low power, low interest – check from time to time
+Keep informed: low power, high interest – share regular updates
+:::
+
+Good engagement follows four principles set out in the AA1000 AccountAbility Principles: inclusivity (people affected have a voice), materiality (focus on what matters), responsiveness (act on what you hear) and impact (understand the effects of your actions). In practice, use interviews with lenders and key customers, short surveys or focus groups with employees, and community meetings in the local language with clear feedback afterwards.
+
+::: quiz
+? A cement plant near Benguela finds that nearby residents complain often about dust but have little formal influence. Where should they sit on the grid?
+- Manage closely || This quadrant is for stakeholders with both high power and high interest.
+* Keep informed || Correct. Their interest is high and their power is low, so regular, honest updates are needed.
+- Monitor || Their interest is clearly high, so simply watching them would ignore a real concern.
+:::
+
+## 2. Financial, impact and double materiality
+
+Materiality decides which topics a company manages and reports. There are two views.
+
+Financial materiality looks outside-in: how could this topic affect the company's revenue, costs, assets, access to finance or value? This is the view used by the ISSB standards (IFRS S1 and S2), because they serve investors.
+
+Impact materiality looks inside-out: how does the company affect people, the economy and the environment, positively or negatively? This is the view used by the GRI Standards.
+
+Double materiality combines both. A topic is material if it is material from either view. The European Union's sustainability reporting rules (the CSRD and its ESRS standards) use double materiality, so Angolan suppliers to European customers may receive questions framed this way.
+
+Most topics connect the two views. A truck accident harms people (impact) and can lead to claims, delays and lost contracts (financial).
+
+## 3. Running the assessment and scoring topics
+
+A practical assessment follows five steps.
+
+::: slides
+SLIDE Step 1: Understand the context | Activities, sites, products and value chain | Review sector risks and past incidents
+SLIDE Step 2: List topics | Long list of 20 to 30 topics | Use your issue register and sector standards
+SLIDE Step 3: Engage stakeholders | Interviews, surveys and meetings | Ask what worries them and why
+SLIDE Step 4: Score both views | Impact score and financial score from 1 to 25 | Set a threshold for "material"
+SLIDE Step 5: Validate and review | Senior management approves the list | Review every year or after a big change
+:::
+
+For impact materiality, judge severity using three factors: scale (how serious), scope (how widespread) and irremediable character (how hard to put right). Score each from 1 to 5 and take the average. For a potential impact, multiply severity by likelihood (1 to 5). For financial materiality, multiply magnitude (1 to 5) by likelihood (1 to 5).
+
+Example for road safety at a distributor: scale 5, scope 3, irremediable 4. Severity = (5 + 3 + 4) ÷ 3 = 4. Likelihood = 4. Impact score = 4 x 4 = 16 out of 25. Financial magnitude 3 x likelihood 4 = 12. If the company's threshold is 12, road safety is material on both views.
+
+::: quiz
+? A topic scores 9 on impact and 15 on financial materiality. The threshold is 12. Under double materiality, is it material?
+* Yes, because it passes the threshold on the financial view || Correct. Under double materiality, passing on one view is enough.
+- No, because it fails the impact view || Double materiality does not require a topic to pass on both views.
+- Only if the average of the two scores passes 12 || The two views are judged separately, not averaged.
+:::
+
+## Worked example: a commercial bank in Luanda
+
+A commercial bank in Luanda prepares its first sustainability report. The risk analyst, Joana, lists 24 topics and interviews eight stakeholders: two board members, a development finance lender, three corporate clients, the staff association and a consumer group.
+
+She scores each topic. Data privacy and cyber security scores high on both views. Anti-money laundering is high on the financial view (penalties, loss of correspondent banking relationships). Financial inclusion is high on impact. Environmental and social risk in the loan book is high on both, because some borrowers operate in oil services and construction. Paper use scores low on both.
+
+Joana proposes seven material topics. The executive committee approves them, and each topic gets an owner and a first KPI.
+
+::: case | The CEO's favourite topic
+During validation, the bank's CEO asks Joana to add "community sponsorships" to the material topics because it "looks good in the report". It scored 6 on impact and 4 on financial materiality, below the threshold of 12.
+? What should Joana do?
+- Add it to the list to keep the CEO happy || Adding a topic for image breaks the method and weakens trust in the whole assessment.
+- Delete it from all records || The topic can still be mentioned elsewhere, so deleting it is unnecessary.
+* Explain the scores and offer to describe sponsorships outside the material topics || Correct. The method stays credible and the CEO's interest is still covered in the right place.
+- Raise the threshold so fewer topics qualify || Changing the threshold to fit a wish manipulates the result.
+:::
+
+## Tool: materiality assessment template
+
+- Topic name and short description
+- Pillar: E, S or G
+- Stakeholders who raised it
+- Impact score: scale, scope, irremediable character, likelihood
+- Financial score: magnitude x likelihood
+- Material? Yes or no, against the agreed threshold
+- Evidence used: incidents, data, interviews
+- Owner and date of next review
+
+## Common mistakes
+
+- Asking only internal managers and calling it stakeholder engagement.
+- Scoring from opinion with no incident data or evidence.
+- Calling almost every topic material, so nothing gets real attention.
+- Never repeating the assessment after an acquisition, a new site or a major incident.
+
+## Self-check
+
+- What is the difference between financial and impact materiality? (Answer: financial materiality looks at effects on the company, outside-in; impact materiality looks at the company's effects on people and the environment, inside-out.)
+- Which three factors determine the severity of an impact? (Answer: scale, scope and irremediable character.)
+- In which quadrant of the power-interest grid do you place a stakeholder with high power and high interest? (Answer: manage closely.)
+
+## Practical assignment
+
+Choose your business unit. Map ten stakeholders on a power-interest grid, then score five topics from your issue register on both views. Share your top three material topics with your manager and ask whether they agree.
+
+## Summary
+
+- Map stakeholders by power and interest, and engage them in a structured, two-way way.
+- Double materiality looks at effects on the company and effects on people and the planet.
+- Score topics with evidence against a clear threshold, and review the list regularly.
+=== 20
+SLIDE What you will learn | Explain the GHG Protocol and scopes 1, 2 and 3; Set organisational and operational boundaries; Calculate emissions from activity data; Calculate an emissions intensity | You cannot manage what you do not measure
+SLIDE The GHG Protocol | Developed by WRI and WBCSD; The most widely used standard for company emissions; Results reported in tonnes of CO2e | One common language for carbon
+SLIDE Three scopes | Scope 1: direct emissions from sources you own or control; Scope 2: purchased electricity, heat, steam or cooling; Scope 3: all other value chain emissions | Scope 3 is often the largest
+SLIDE Boundaries | Organisational: equity share or control approach; Operational: which scopes and sources you include; Write them down and keep them stable | Same boundary every year
+SLIDE The formula | Emissions = activity data x emission factor; Activity data: litres, kWh, km, tonnes; Factor from an official, dated source | Never invent a factor
+SLIDE Intensity | Total emissions ÷ unit of output; Example: kg CO2e per tonne delivered; Shows efficiency even when the business grows | Report absolute and intensity
+SLIDE Common mistakes | Mixing scopes; Using undocumented factors; Forgetting generators and refrigerants | Document every number
+BODY
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- explain the GHG Protocol and classify emission sources into scopes 1, 2 and 3;
+- set organisational and operational boundaries for a greenhouse gas inventory;
+- calculate emissions using activity data and emission factors;
+- calculate and interpret an emissions intensity figure.
+
+## Key terms
+
+::: terms
+Greenhouse gas (GHG): a gas that traps heat in the atmosphere, such as carbon dioxide, methane and nitrous oxide
+CO2e (carbon dioxide equivalent): a common unit that converts each gas into the amount of CO2 with the same warming effect
+Global warming potential (GWP): the factor used to convert a gas into CO2e
+Activity data: a measure of an activity that causes emissions, such as litres of diesel or kWh of electricity
+Emission factor: the amount of GHG released per unit of activity, from a published source
+GHG inventory: a list of a company's emission sources and their calculated emissions for one year
+:::
+
+## 1. The GHG Protocol and the three scopes
+
+The GHG Protocol Corporate Standard, developed by the World Resources Institute (WRI) and the World Business Council for Sustainable Development (WBCSD), is the most widely used method for measuring company emissions. The ISSB climate standard, IFRS S2, requires companies to measure emissions in line with it, and most customer questionnaires use its language.
+
+It groups emissions into three scopes:
+
+- Scope 1: direct emissions from sources the company owns or controls, such as diesel in its own trucks and generators, fuel in boilers, gas flaring at its own facilities and refrigerant leaks from its cold rooms.
+- Scope 2: indirect emissions from purchased electricity, steam, heat or cooling, which are released at the power plant.
+- Scope 3: all other indirect emissions in the value chain. The Scope 3 Standard defines 15 categories, upstream (such as purchased goods, transport by third parties, business travel, employee commuting, waste) and downstream (such as distribution to customers, use of sold products, end-of-life treatment).
+
+::: quiz
+? A distributor in Luanda hires a third-party haulier to deliver goods to Huambo. In which scope are the haulier's fuel emissions for the distributor?
+- Scope 1 || Scope 1 covers only vehicles the distributor owns or controls.
+- Scope 2 || Scope 2 covers purchased electricity, heat, steam or cooling only.
+* Scope 3 || Correct. Transport by a third party is upstream transportation, a Scope 3 category. For the haulier itself it is Scope 1.
+:::
+
+## 2. Setting boundaries
+
+Before you calculate, decide what is included.
+
+The organisational boundary decides which entities and sites count. The GHG Protocol offers the equity share approach (count emissions in proportion to ownership) or a control approach, financial or operational (count 100% of what you control).
+
+The operational boundary decides which scopes and sources you include. Scopes 1 and 2 are required by the Corporate Standard. Scope 3 is required by IFRS S2, and customers increasingly ask for it, so start with the largest categories.
+
+Write the boundary down and keep it stable, so figures can be compared year to year.
+
+## 3. Calculating emissions
+
+The basic formula is simple: emissions = activity data x emission factor. The work is in collecting good activity data and choosing the right factor.
+
+::: diagram steps | Building a GHG inventory
+Set boundaries: choose entities, sites and scopes
+Identify sources: trucks, generators, boilers, refrigerants, electricity
+Collect activity data: fuel invoices, meter readings, fuel cards
+Apply emission factors: use official, dated sources and record them
+Calculate and check: convert to tonnes of CO2e, review and report
+:::
+
+Emission factors must come from a recognised, dated source, such as the IPCC guidelines, a national inventory or a government factor set such as the UK government's annual GHG conversion factors. Electricity factors depend on the country's grid, so use a factor published for your country where one exists. Never invent a factor. In this course, all factors are illustrative figures given in the exercise only.
+
+::: slides
+SLIDE Step 1: Gather activity data | Fuel invoices for trucks and generators | Electricity bills or meter readings
+SLIDE Step 2: Convert units | Make sure units match the factor | Litres with per-litre factors, kWh with per-kWh factors
+SLIDE Step 3: Multiply | Activity data x factor = kg CO2e | Divide by 1,000 for tonnes
+SLIDE Step 4: Add up and check | Total by scope | Compare with last year and explain changes
+:::
+
+Worked calculation (illustrative factors given in this exercise only): a distributor used 90,000 litres of diesel in its own trucks and 20,000 litres in its generators. It bought 600,000 kWh of grid electricity. Use an illustrative diesel factor of 2.7 kg CO2e per litre and an illustrative grid factor of 0.2 kg CO2e per kWh.
+
+- Scope 1 trucks: 90,000 x 2.7 = 243,000 kg = 243 t CO2e
+- Scope 1 generators: 20,000 x 2.7 = 54,000 kg = 54 t CO2e
+- Scope 2 electricity: 600,000 x 0.2 = 120,000 kg = 120 t CO2e
+- Total scopes 1 and 2 = 417 t CO2e
+
+The company delivered 52,000 tonnes of goods. Intensity = 417,000 kg ÷ 52,000 t = about 8 kg CO2e per tonne delivered. Intensity shows efficiency even when sales grow.
+
+::: quiz
+? Using the illustrative factor of 2.7 kg CO2e per litre, what are the emissions from 15,000 litres of diesel?
+- 4.05 t CO2e || This divides by 10,000 instead of 1,000. The correct conversion gives 40.5 t.
+* 40.5 t CO2e || Correct. 15,000 x 2.7 = 40,500 kg, which is 40.5 tonnes.
+- 405 t CO2e || This forgets to divide kilograms by 1,000 correctly.
+:::
+
+## Worked example: an oil and gas services base in Soyo
+
+An oil and gas services company runs a workshop and yard in Soyo. A major operator asks for its Scope 1 and 2 emissions for the past year. The HSE coordinator, Mário, uses operational control, so he includes the yard, the workshop and the company's 25 light vehicles, but not a joint-venture warehouse run by a partner.
+
+He collects fuel card data, generator logs and refrigerant top-up records, and finds that the generators run more hours than expected because of grid outages. He records each factor with its source and year and asks finance to check fuel quantities against invoices.
+
+::: case | Missing generator data in Soyo
+Mário has fuel invoices for vehicles, but generator diesel was bought in cash for three months and not recorded. The operator's deadline is in five days.
+? What should Mário do?
+- Leave the generators out because the data is incomplete || Omitting a known source understates emissions and breaks completeness.
+* Estimate the missing months from run-hour logs, state the method and fix the recording process || Correct. A documented estimate keeps the inventory complete and honest, and the process fix prevents repeats.
+- Use the vehicle total and add 10% as a guess || An undocumented guess has no basis and cannot be checked.
+- Ask the operator to cancel the request || The operator needs the data, and a refusal risks the contract.
+:::
+
+## Tool: GHG inventory data sheet
+
+- Reporting year and boundary approach (equity share, financial or operational control)
+- Sites and entities included and excluded, with reasons
+- Source, scope and Scope 3 category where relevant
+- Activity data, unit and evidence (invoice, meter, log)
+- Emission factor, unit, source and year
+- Calculated emissions in t CO2e
+- Estimation method where data is missing
+- Data owner and reviewer
+
+## Common mistakes
+
+- Putting third-party transport in Scope 1 or own trucks in Scope 3.
+- Using emission factors with no source, or mixing units such as litres and kWh.
+- Forgetting generators, refrigerant leaks or company cars paid in cash.
+- Changing the boundary every year so the figures cannot be compared.
+
+## Self-check
+
+- Which scope covers emissions from purchased grid electricity? (Answer: Scope 2.)
+- What is the basic formula for calculating emissions? (Answer: emissions = activity data x emission factor.)
+- With an illustrative factor of 0.2 kg CO2e per kWh, what are the emissions from 50,000 kWh? (Answer: 10,000 kg, which is 10 t CO2e.)
+
+## Practical assignment
+
+Collect last month's fuel and electricity data for your site. Classify each source by scope and calculate emissions using a factor from an official, dated source. Record every number, unit and source in the data sheet and share it with your manager.
+
+## Summary
+
+- The GHG Protocol groups emissions into Scope 1 (direct), Scope 2 (purchased energy) and Scope 3 (value chain).
+- Set the boundary first, then calculate emissions as activity data x emission factor.
+- Use official, dated factors, document every number and report both totals and intensity.
+=== 20
+SLIDE What you will learn | Describe the structure of the GRI Standards; Explain what IFRS S1 and S2 require; Map material topics to the UN SDGs; Choose a framework for each audience | Different audiences, one reliable data set
+SLIDE GRI Standards | Universal: GRI 1, GRI 2 and GRI 3; Sector Standards, such as GRI 11 for oil and gas; Topic Standards, such as GRI 305 Emissions | Impact view: effects on people and planet
+SLIDE ISSB: IFRS S1 and S2 | Issued by the ISSB of the IFRS Foundation in 2023; S1: general sustainability-related financial disclosures; S2: climate-related disclosures | Financial view: effects on the company
+SLIDE Four core content areas | Governance; Strategy; Risk management; Metrics and targets | Built on the TCFD recommendations
+SLIDE The UN SDGs | 17 goals and 169 targets; Adopted by UN member states in 2015 for 2030; Use them to show contribution, not as a reporting standard | Link to specific targets, not logos
+SLIDE Choosing a framework | Who will read it; What they ask for; Which topics are material; One data set, several outputs | Start with the audience
+SLIDE Common mistakes | Claiming GRI compliance without the requirements; Mixing up GRI and ISSB purposes; SDG logos with no evidence | Say exactly what you followed
+BODY
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- describe the structure of the GRI Standards and the two ways of using them;
+- explain, at a high level, what IFRS S1 and IFRS S2 require;
+- map material topics to relevant UN Sustainable Development Goals and targets;
+- choose the right framework for each audience that asks for ESG information.
+
+## Key terms
+
+::: terms
+GRI Standards: standards from the Global Reporting Initiative for reporting a company's impacts on the economy, the environment and people
+ISSB: the International Sustainability Standards Board, created by the IFRS Foundation to set investor-focused sustainability standards
+IFRS S1: the ISSB standard on general requirements for disclosing sustainability-related financial information
+IFRS S2: the ISSB standard on climate-related disclosures
+TCFD: the Task Force on Climate-related Financial Disclosures, whose recommendations shaped IFRS S2
+SDGs: the 17 Sustainable Development Goals adopted by the United Nations for 2030
+:::
+
+## 1. The GRI Standards: reporting impacts
+
+The GRI Standards are the most widely used standards for sustainability reporting. They take the impact view: how the company affects the economy, the environment and people. They are organised in three groups:
+
+- Universal Standards: GRI 1 (Foundation) sets the rules and reporting principles, GRI 2 (General Disclosures) covers the organisation, governance and policies, and GRI 3 (Material Topics) explains how to determine and report material topics.
+- Sector Standards: guidance on the likely material topics for a sector, such as GRI 11 for oil and gas.
+- Topic Standards: specific disclosures, such as GRI 302 Energy, GRI 305 Emissions, GRI 403 Occupational Health and Safety and GRI 205 Anti-corruption.
+
+A company can report "in accordance with" the GRI Standards, which means meeting all the requirements of GRI 1, or "with reference to" them, which means using selected disclosures and saying so. A first report often starts "with reference to" and moves to "in accordance with" later.
+
+::: quiz
+? A distributor wants to report its fuel use and emissions using GRI. Which Topic Standards fit best?
+- GRI 2 and GRI 3 || These are Universal Standards about the organisation and material topics, not specific disclosures.
+* GRI 302 Energy and GRI 305 Emissions || Correct. These Topic Standards cover energy consumption and greenhouse gas emissions.
+- GRI 403 and GRI 205 || These cover health and safety and anti-corruption, not fuel or emissions.
+:::
+
+## 2. ISSB: IFRS S1 and IFRS S2
+
+The ISSB was announced by the IFRS Foundation in 2021 and issued its first two standards in June 2023. They take the financial view: sustainability-related risks and opportunities that could reasonably be expected to affect the company's prospects. They are written for investors and lenders, and are designed to be published alongside the financial statements.
+
+Both standards are built on the four core content areas of the TCFD recommendations.
+
+::: diagram cycle | Four core content areas (IFRS S1 and S2)
+Governance: how the board and management oversee sustainability risks and opportunities
+Strategy: how risks and opportunities affect the business model, plans and finances
+Risk management: how risks are identified, assessed, prioritised and monitored
+Metrics and targets: how performance is measured, including targets and progress
+:::
+
+IFRS S2 adds climate-specific requirements: physical risks (such as floods or extreme heat damaging assets) and transition risks (such as carbon pricing or customers switching to low-carbon products), climate scenario analysis, and Scope 1, 2 and 3 emissions measured using the GHG Protocol. IFRS S1 also asks companies to consider the industry-based SASB Standards, now maintained by the ISSB, when identifying risks and opportunities.
+
+Each country decides whether and when to require ISSB standards. Check the current local position with your finance and legal teams before saying that any standard is required.
+
+## 3. The UN SDGs: showing contribution
+
+The 17 Sustainable Development Goals, with 169 targets, were adopted by UN member states in 2015 as part of the 2030 Agenda. They are not a reporting standard. Companies use them to show how their material topics contribute to shared global goals.
+
+::: slides
+SLIDE Step 1: Start from material topics | Do not start from the 17 logos | Use your materiality list
+SLIDE Step 2: Find the matching goal | Road safety → SDG 3; Decent jobs → SDG 8; Emissions → SDG 13 | Match by real effect
+SLIDE Step 3: Choose a target | Each goal has numbered targets | Pick the target your action really affects
+SLIDE Step 4: Show evidence | Link a KPI to each target | Report negative impacts too
+:::
+
+Relevant goals for many Angolan companies include SDG 3 (good health and well-being), SDG 5 (gender equality), SDG 7 (affordable and clean energy), SDG 8 (decent work and economic growth), SDG 12 (responsible consumption and production), SDG 13 (climate action) and SDG 16 (peace, justice and strong institutions, which covers anti-corruption).
+
+::: quiz
+? A bank wants to show its anti-corruption programme supports the SDGs. Which goal fits best?
+- SDG 8 Decent work and economic growth || SDG 8 is about jobs and growth, not specifically corruption.
+- SDG 12 Responsible consumption and production || SDG 12 covers resource use and waste, not bribery.
+* SDG 16 Peace, justice and strong institutions || Correct. SDG 16 includes a target to substantially reduce corruption and bribery.
+:::
+
+## Worked example: a packaging manufacturer in Benguela
+
+A packaging manufacturer in Benguela supplies a European food brand and is applying for a loan from a development lender. The sustainability officer, Paulo, receives three requests: the customer wants emissions and labour data, the lender wants environmental and social risk information, and the board wants a public report.
+
+Paulo builds one data set from the materiality assessment: energy, emissions, waste, health and safety, working conditions and anti-corruption. He prepares a report "with reference to" the GRI Standards, using GRI 302, 305, 306, 403 and 205. He adds a climate section structured on the four IFRS S2 content areas, because the lender asked about climate risk. He links each material topic to one SDG target with a KPI. Every figure has a data owner and evidence.
+
+::: case | Seventeen logos in Luanda
+An oil and gas services company in Luanda drafts its first sustainability report. The marketing team has placed all 17 SDG logos on the cover and wants to write "fully aligned with GRI and ISSB". The company has only collected safety and fuel data.
+? What should the reporting lead recommend?
+- Keep the logos and wording to impress clients || Claims without evidence are greenwashing and can be challenged by clients and lenders.
+- Remove all reference to frameworks || Frameworks are useful. The problem is over-claiming, not using them.
+* Link only the SDGs it can evidence and say "with reference to GRI" for the disclosures used || Correct. The claims match the data, which builds credibility.
+- Wait until all 17 goals have data before publishing || Waiting for perfect data delays useful reporting. Accurate, limited claims are better.
+:::
+
+## Tool: framework selection checklist
+
+- Who is the audience: customer, lender, investor, regulator, public?
+- What framework or questionnaire does each audience ask for?
+- Which material topics does each request cover?
+- Impact view needed (GRI) or financial view needed (ISSB)?
+- Is any standard required locally? Confirmed by legal or finance?
+- Which SDG targets link to our material topics, with a KPI?
+- Exact wording of any claim: "in accordance with" or "with reference to"
+
+## Common mistakes
+
+- Writing "in accordance with GRI" without meeting the requirements of GRI 1.
+- Confusing purposes: GRI reports impacts, ISSB reports financial effects on the company.
+- Decorating reports with SDG logos without targets, KPIs or evidence.
+- Building separate data sets for each request instead of one reliable source.
+
+## Self-check
+
+- What are the three groups of GRI Standards? (Answer: Universal, Sector and Topic Standards.)
+- What are the four core content areas used in IFRS S1 and S2? (Answer: governance, strategy, risk management, and metrics and targets.)
+- How many Sustainable Development Goals are there? (Answer: 17, with 169 targets.)
+
+## Practical assignment
+
+List every ESG request your company received in the past year, from customers, lenders or head office. For each, note the framework it uses and the topics it covers. Propose one shared data set to your manager.
+
+## Summary
+
+- GRI reports a company's impacts on people and the planet, using Universal, Sector and Topic Standards.
+- IFRS S1 and S2 report sustainability and climate risks that affect the company, for investors and lenders.
+- The SDGs show contribution: link material topics to specific targets with evidence.
+=== 20
+SLIDE What you will learn | Explain why supply chain ESG risk is your risk; Apply the six steps of OECD due diligence; Score and segment suppliers by ESG risk; Manage findings with corrective action plans | You can outsource work, not responsibility
+SLIDE Why the supply chain matters | Scope 3 emissions sit with suppliers; Labour and safety abuses damage your brand; Corruption risk in agents and transport; Customers audit their suppliers' suppliers | Your customer sees one chain
+SLIDE The reference frameworks | UN Guiding Principles on Business and Human Rights (2011); OECD Due Diligence Guidance for Responsible Business Conduct (2018); ILO fundamental principles at work | Risk-based and continuous
+SLIDE OECD six steps | Embed in policy; Identify and assess; Cease, prevent, mitigate; Track; Communicate; Remediate | Due diligence is a cycle, not a form
+SLIDE Risk-based segmentation | Screen by country, sector and product; Weight by spend and criticality; Questionnaire for medium risk, audit for high risk | Spend effort where risk is highest
+SLIDE Corrective action plans | Finding, root cause, action, owner, deadline; Verify with evidence or a re-audit; Exit only as a last resort | Engage first, disengage last
+SLIDE Common mistakes | Questionnaires nobody reads; Auditing only big suppliers; Dropping suppliers instead of fixing problems | Track every finding to closure
+BODY
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- explain why ESG risks at suppliers become risks for your company;
+- apply the six steps of the OECD due diligence framework;
+- score and segment suppliers by ESG risk using a weighted method;
+- manage audit findings with a corrective action plan.
+
+## Key terms
+
+::: terms
+Due diligence: an ongoing process to identify, prevent, mitigate and account for adverse impacts in your operations and business relationships
+Supplier code of conduct: a document setting the ESG standards a company expects from its suppliers
+Inherent risk: the risk linked to a supplier's country, sector and product before any controls are considered
+Self-assessment questionnaire (SAQ): a set of ESG questions the supplier answers about itself
+Corrective action plan (CAP): an agreed list of actions, owners and deadlines to fix audit findings
+Remediation: putting right a harm that has occurred, for example paying back unpaid wages
+:::
+
+## 1. Why supply chain risk is your risk
+
+Most of a company's ESG footprint sits outside its own walls. For a distributor, emissions from purchased goods and third-party transport are usually far larger than its own Scope 1 and 2. A transport subcontractor that overloads trucks, a packaging supplier that dumps waste or a customs agent who pays bribes can all damage your reputation, contracts and licences.
+
+Three international references set the expectation:
+
+- The UN Guiding Principles on Business and Human Rights (2011) say companies should respect human rights, including impacts linked to their business relationships.
+- The OECD Due Diligence Guidance for Responsible Business Conduct (2018) gives a practical six-step process.
+- The ILO's fundamental principles and rights at work cover freedom of association, forced labour, child labour, discrimination and a safe and healthy working environment.
+
+Large customers, such as oil operators, mining companies and international brands, build these expectations into contracts and pass them down to Angolan suppliers.
+
+## 2. The OECD six-step due diligence process
+
+::: diagram cycle | OECD due diligence for responsible business conduct
+Embed: put responsible business conduct into policies and management systems
+Identify and assess: find actual and potential adverse impacts
+Cease, prevent, mitigate: stop and reduce the impacts found
+Track: check whether actions are working
+Communicate: explain how impacts are addressed
+Remediate: provide for or cooperate in putting right harm
+:::
+
+The process is risk-based: you spend most effort where the risk of harm is highest, not where spend is highest. It is also continuous: risks change when you add suppliers, products or countries.
+
+::: quiz
+? A food distributor has done supplier audits for two years but never checks whether the agreed fixes were made. Which OECD step is weakest?
+- Embed || The company already has a process, so policy is not the main gap.
+* Track || Correct. Tracking checks whether actions are implemented and effective.
+- Communicate || Communication matters, but you cannot report results you have not tracked.
+:::
+
+## 3. Scoring and segmenting suppliers
+
+You cannot audit every supplier, so segment them.
+
+::: slides
+SLIDE Step 1: Map suppliers | List suppliers with spend, product and country | Include transport, labour hire and agents
+SLIDE Step 2: Screen inherent risk | Sector, country and product risk | High, medium or low
+SLIDE Step 3: Assess | Low: code of conduct signed | Medium: questionnaire and documents | High: on-site audit
+SLIDE Step 4: Score and act | Weighted E, S, G score | Corrective action plan for gaps
+SLIDE Step 5: Review | Re-screen every year | Re-audit high-risk suppliers
+:::
+
+A simple weighted score helps compare suppliers. Score each pillar from 1 (poor) to 5 (strong) and apply weights that reflect your risks. For a transport subcontractor, S may weigh most because of road safety and driver hours.
+
+Example with weights E 30%, S 40%, G 30%:
+
+- Supplier A: E 3, S 2, G 4. Score = (3 x 0.3) + (2 x 0.4) + (4 x 0.3) = 0.9 + 0.8 + 1.2 = 2.9
+- Supplier B: E 4, S 4, G 3. Score = 1.2 + 1.6 + 0.9 = 3.7
+
+If the minimum acceptable score is 3.0, Supplier A needs a corrective action plan, especially on social issues.
+
+::: quiz
+? With weights E 20%, S 50%, G 30%, a supplier scores E 5, S 2, G 3. What is its weighted score?
+- 3.3 || This is a simple average of the three scores, ignoring the weights.
+* 2.9 || Correct. (5 x 0.2) + (2 x 0.5) + (3 x 0.3) = 1.0 + 1.0 + 0.9 = 2.9.
+- 3.8 || This swaps the E and S weights: (5 x 0.5) + (2 x 0.2) + (3 x 0.3).
+:::
+
+## Worked example: a food importer and distributor in Luanda
+
+A food importer in Luanda buys rice and sugar from overseas, beans from local traders and uses 12 transport subcontractors for deliveries to the provinces. A key retail customer asks for evidence of supplier due diligence.
+
+The procurement manager, Teresa, maps 85 suppliers. Inherent risk is high for transport subcontractors (road safety, driver hours) and for bean traders (possible child labour at harvest, informal payments). She asks all suppliers to sign a code of conduct, sends questionnaires to 30 medium-risk suppliers and audits five high-risk ones.
+
+One haulier scores 2.4: drivers work very long shifts and trucks have no maintenance records. Teresa agrees a corrective action plan with deadlines: a driving-hours rota within 30 days, maintenance logs within 60 days and a re-check after 90 days.
+
+::: case | Long shifts at the haulier
+At the 90-day check, Teresa finds the haulier introduced the rota, but two drivers still worked 15-hour days last month. The haulier carries about 20% of the importer's provincial volume.
+? What should Teresa do?
+- End the contract immediately || Exiting first leaves drivers no better off and creates supply risk. Disengagement is a last resort.
+- Close the plan because most actions are done || The main risk, fatigue, is still present, so closing the plan would be premature.
+* Keep the plan open, find the root cause and set a short deadline with stronger checks || Correct. Engaging to fix the root cause is the OECD approach, with escalation if it fails.
+- Ask the drivers to sign that they rested || A signature does not prove rest and moves the burden onto workers.
+:::
+
+## Tool: supplier ESG due diligence checklist
+
+- Supplier, product or service, country, annual spend
+- Inherent risk: sector, country and product (high, medium or low)
+- Code of conduct signed? Date
+- Questionnaire returned? Score by pillar
+- Audit done? Date, auditor and key findings
+- Weighted ESG score against the minimum
+- Corrective action plan: finding, root cause, action, owner, deadline
+- Verification evidence and closure date
+
+## Common mistakes
+
+- Sending questionnaires that nobody reads or checks against evidence.
+- Auditing only the largest suppliers instead of the highest-risk ones.
+- Ending contracts at the first finding instead of working to fix the problem.
+- Ignoring service suppliers such as labour hire, security and transport.
+
+## Self-check
+
+- Name the six steps of the OECD due diligence process. (Answer: embed, identify and assess, cease, prevent or mitigate, track, communicate, and remediate.)
+- Should due diligence effort follow spend or risk? (Answer: risk, focusing on where harm is most likely and most severe.)
+- With weights E 30%, S 40%, G 30%, what is the score for E 2, S 3, G 4? (Answer: 0.6 + 1.2 + 1.2 = 3.0.)
+
+## Practical assignment
+
+Take your top 20 suppliers by spend and add five service suppliers. Screen each for inherent risk, choose three high-risk suppliers and draft the questions you would ask in an audit. Share the list with your procurement manager.
+
+## Summary
+
+- ESG risks at suppliers become your legal, contract and reputation risks.
+- The OECD six-step process makes due diligence risk-based and continuous.
+- Segment suppliers by risk, score them with weights, and fix findings through tracked corrective action plans.
+=== 20
+SLIDE What you will learn | Choose leading and lagging KPIs for material topics; Calculate LTIFR, intensity and waste diversion; Set baseline-based targets; Report with GRI principles and assurance | What gets measured and reported gets managed
+SLIDE From topic to KPI | Start from material topics; One or two KPIs per topic; Mix leading and lagging indicators | Fewer, better KPIs
+SLIDE Common ESG KPI formulas | LTIFR = lost-time injuries x 1,000,000 ÷ hours worked; Intensity = emissions ÷ output; Waste diversion = waste reused or recycled ÷ total waste x 100 | Always state the formula and base
+SLIDE Setting targets | Baseline year with reliable data; Absolute or intensity target; SMART and approved by management | Target = baseline x (1 − reduction)
+SLIDE KPI card | Definition, formula, unit, source; Owner, frequency, baseline, target; Evidence and reviewer | One card per KPI
+SLIDE Reporting principles | GRI 1: accuracy, balance, clarity, comparability; Completeness, sustainability context, timeliness, verifiability; Assurance: limited or reasonable | Report the bad news too
+SLIDE Common mistakes | Too many KPIs; No baseline; Only good news; Changing definitions every year | Consistency builds trust
+BODY
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- choose leading and lagging KPIs that track your material topics;
+- calculate common ESG KPIs such as LTIFR, emissions intensity and waste diversion rate;
+- set targets against a baseline;
+- prepare ESG data for reporting using the GRI reporting principles and explain what assurance adds.
+
+## Key terms
+
+::: terms
+KPI: a key performance indicator that measures progress on an important objective
+Lagging indicator: a measure of results that have already happened, such as injuries or emissions
+Leading indicator: a measure of actions that drive future results, such as safety inspections completed
+Baseline: the reference year and value against which progress is measured
+Absolute target: a target for the total amount, such as total tonnes of CO2e
+Assurance: an independent check of reported data, at a limited or reasonable level
+:::
+
+## 1. Choosing the right KPIs
+
+Good KPIs come from your material topics, not from a list copied from another company. For each material topic, choose one or two KPIs, and mix two types:
+
+- Lagging indicators show results: lost-time injuries, tonnes of CO2e, litres of water used, confirmed corruption cases.
+- Leading indicators show the actions that drive results: percentage of drivers trained in defensive driving, number of safety walks, percentage of high-risk suppliers audited, percentage of staff trained in anti-corruption.
+
+Lagging indicators tell you whether you succeeded. Leading indicators give you time to act before results go wrong. Make each KPI SMART: specific, measurable, achievable, relevant and time-bound.
+
+::: quiz
+? Which of these is a leading indicator for road safety?
+- Number of road accidents per million km || This measures results that already happened, so it is lagging.
+* Percentage of drivers who completed defensive driving training || Correct. Training is an action that should reduce future accidents.
+- Cost of vehicle repairs after accidents || This is a consequence of past accidents, so it is lagging.
+:::
+
+## 2. Calculating common ESG KPIs
+
+Always state the formula, the unit and the base, so that figures can be compared.
+
+Lost-time injury frequency rate (LTIFR) = number of lost-time injuries x 1,000,000 ÷ total hours worked. Some companies use 200,000 hours as the base instead, so always state which one you use.
+
+Example: a services company recorded 3 lost-time injuries in 1,200,000 hours worked. LTIFR = 3 x 1,000,000 ÷ 1,200,000 = 2.5.
+
+Emissions intensity = total emissions ÷ a unit of output, such as kg CO2e per tonne delivered (lesson 3).
+
+Waste diversion rate = waste reused or recycled ÷ total waste x 100. Example: a plant produced 240 tonnes of waste and recycled 180 tonnes. Rate = 180 ÷ 240 x 100 = 75%.
+
+Other useful KPIs: energy per unit produced, percentage of women in management, employee turnover, percentage of employees trained in anti-corruption, and percentage of spend with suppliers who signed the code of conduct.
+
+::: quiz
+? A warehouse team worked 400,000 hours and had 2 lost-time injuries. What is the LTIFR on a 1,000,000-hour base?
+- 1.0 || This uses a 200,000-hour base instead of 1,000,000.
+- 2.0 || This only counts injuries and ignores hours worked.
+* 5.0 || Correct. 2 x 1,000,000 ÷ 400,000 = 5.0.
+:::
+
+## 3. Setting targets and reporting
+
+A target needs a baseline year with reliable data, a target year and a clear type. An absolute target reduces the total. An intensity target reduces emissions per unit and allows growth. Many companies set both. Climate targets can also be checked against the method of the Science Based Targets initiative (SBTi), which many large customers use.
+
+Example: Scope 1 and 2 emissions in the 2025 baseline were 417 t CO2e. A 30% absolute reduction by 2030 gives a target of 417 x (1 − 0.30) = about 292 t CO2e.
+
+::: slides
+SLIDE Step 1: Define the KPI | Name, formula, unit | Write it so anyone calculates it the same way
+SLIDE Step 2: Assign ownership | Data owner and reviewer | Source system and frequency
+SLIDE Step 3: Fix baseline and target | Baseline year and value | Target year and value
+SLIDE Step 4: Collect and check | Compare with evidence and last period | Explain big changes
+SLIDE Step 5: Report and improve | Report against target, good or bad | Agree actions for the next period
+:::
+
+Report using the reporting principles in GRI 1: accuracy, balance, clarity, comparability, completeness, sustainability context, timeliness and verifiability. Balance means reporting negative results as well as positive ones. Assurance adds credibility: an independent provider checks the data, usually under the ISAE 3000 standard, at a limited level (a lower level of checking) or a reasonable level (similar to a financial audit).
+
+::: diagram cycle | ESG performance management cycle
+Plan: choose KPIs, set baselines and targets
+Do: run the actions and collect data
+Check: verify data and compare with targets
+Act: correct, improve and report results
+:::
+
+## Worked example: an oil and gas services company in Luanda
+
+An oil and gas services company in Luanda has four material topics: health and safety, emissions, local employment and anti-corruption. The ESG manager, Carlos, builds a KPI card for each. Safety: LTIFR (lagging) and safety walks completed (leading). Emissions: Scope 1 and 2 t CO2e and kg CO2e per operating hour. Local employment: percentage of Angolan nationals in supervisory roles. Anti-corruption: percentage of staff trained and number of concerns raised through the reporting line.
+
+He fixes 2025 as the baseline, agrees targets with the executive committee and asks internal audit to review the data before the annual report. The first report shows LTIFR rising from 1.8 to 2.4, and Carlos explains the cause and the action plan.
+
+::: case | The rising injury rate
+Before publication, the operations director asks Carlos to remove the LTIFR because it got worse, and to show only the number of safety walks, which doubled.
+? What should Carlos do?
+- Remove the LTIFR as the director asks || Hiding a negative result breaks the balance principle and misleads readers.
+- Report LTIFR on a 200,000-hour base so the number looks smaller || Changing the base to look better breaks comparability and is misleading.
+* Keep the LTIFR, explain the causes and actions, and show the safety walks alongside || Correct. Balanced reporting with context keeps credibility with clients and lenders.
+- Delay the whole report until results improve || Late reporting breaks timeliness and does not solve the safety problem.
+:::
+
+## Tool: ESG KPI card
+
+- KPI name and material topic it tracks
+- Type: leading or lagging
+- Formula, unit and base (for example per 1,000,000 hours)
+- Data source and evidence
+- Data owner, reviewer and reporting frequency
+- Baseline year and value
+- Target year and value, absolute or intensity
+- Latest result and comment on the trend
+
+## Common mistakes
+
+- Tracking 40 KPIs that nobody uses instead of a few that drive decisions.
+- Setting targets with no baseline or with unreliable baseline data.
+- Reporting only good news, which breaks the balance principle.
+- Changing definitions or bases every year so results cannot be compared.
+
+## Self-check
+
+- What is the formula for LTIFR on a 1,000,000-hour base? (Answer: lost-time injuries x 1,000,000 ÷ total hours worked.)
+- What is the difference between a leading and a lagging indicator? (Answer: a leading indicator measures actions that drive future results; a lagging indicator measures results that have already happened.)
+- A baseline of 500 t CO2e has a 20% absolute reduction target. What is the target? (Answer: 400 t CO2e.)
+
+## Practical assignment
+
+Choose two material topics for your area. Write one leading and one lagging KPI for each on a KPI card, find the baseline value from last year's data and propose a target. Review the cards with your manager.
+
+## Summary
+
+- Choose a few leading and lagging KPIs linked to material topics, each with a clear formula.
+- Set targets against a reliable baseline, as absolute or intensity targets.
+- Report with balance and evidence, and use assurance to build trust.

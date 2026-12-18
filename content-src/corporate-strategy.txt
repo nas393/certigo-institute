@@ -1,0 +1,822 @@
+=== 20
+SLIDE What you will learn | Separate corporate, business and functional strategy; Write a mission, vision and objectives that guide choices; Apply PESTEL to find the forces that matter; Build scenarios to test a plan | Strategy is about choices, not wishes
+SLIDE Three levels of strategy | Corporate: which businesses and markets the group is in; Business: how each unit competes and wins; Functional: how sales, operations, finance and HR support it | The three levels must fit together
+SLIDE Mission, vision and objectives | Mission: why we exist and whom we serve; Vision: where we want to be in 5 to 10 years; Objectives: 3 to 5 measurable goals with a date | If it does not help you say no, it is not strategy
+SLIDE PESTEL | Political, Economic, Social, Technological, Environmental, Legal; Look 3 to 5 years ahead; Use evidence, not opinions | PESTEL finds trends outside your control
+SLIDE Rating the factors | Score impact 1 to 5 and likelihood 1 to 5; Multiply to rank the factors; The top 3 to 5 are your driving forces | Rank, then focus
+SLIDE Scenario planning | Separate certain trends from critical uncertainties; Use two uncertainties as the axes of a 2x2; Write four short futures and test your plan | A robust strategy works in most futures
+SLIDE Common mistakes | Long PESTEL lists with no ranking; Mixing internal weaknesses into PESTEL; Treating one scenario as the forecast; Doing the analysis once and filing it | Scan the environment every year
+BODY
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- explain the difference between corporate, business and functional strategy;
+- write a mission, vision and strategic objectives that guide real decisions;
+- apply PESTEL analysis and rank external factors by impact and likelihood;
+- build a simple four-scenario matrix to test a strategy against an uncertain future.
+
+## Key terms
+
+::: terms
+Strategy: the long-term direction of an organisation, set by choices about where to compete and how to win
+Corporate strategy: decisions about which businesses and markets the group is in, and how resources are shared between them
+Business strategy: how one business unit competes and wins in its chosen market
+PESTEL: a checklist of Political, Economic, Social, Technological, Environmental and Legal factors outside the company
+Driving force: an external trend with a large effect on the company's future
+Scenario: a plausible and internally consistent story of how the future could unfold, used to test plans
+:::
+
+## 1. Three levels of strategy
+
+Strategy is a set of choices, not a list of wishes. A real strategy says where the company will compete, how it will win there, and what it will not do.
+
+Strategy exists at three levels:
+
+- Corporate level: which businesses and markets the group should be in. Example: should a Luanda food distributor also open a flour mill?
+- Business level: how each unit competes, for example on lowest price or best service.
+- Functional level: how sales, operations, finance and HR support the business strategy.
+
+The three levels must fit together.
+
+The mission says why the organisation exists and whom it serves. The vision describes where it wants to be in five to ten years. Strategic objectives turn the vision into three to five measurable goals with dates, for example "40% of revenue from locally produced goods by 2030". If a statement does not help managers say no to a wrong opportunity, it is too vague.
+
+::: quiz
+? The board must decide whether to sell the transport division and invest in a new cold-storage business. Which level of strategy is this?
+- Functional strategy || Functional strategy is about how one function, such as logistics, supports the business. Selling a whole division is bigger than that.
+* Corporate strategy || Correct. Choosing which businesses the group owns, and where to invest, is a corporate decision.
+- Business strategy || Business strategy is how one unit competes in its market, not which units the group should own.
+:::
+
+## 2. PESTEL: scanning the external environment
+
+PESTEL is a checklist for scanning the world outside the company, so you spot trends before they become a crisis.
+
+::: diagram steps | The six PESTEL factors
+Political: government priorities, stability, trade policy, support for local production
+Economic: exchange rate, inflation, interest rates, consumer income
+Social: population growth, urbanisation, shopping habits, education
+Technological: mobile payments, e-commerce, automation, data systems
+Environmental: rainfall, floods, waste rules, energy supply
+Legal: labour law, import rules, product standards, tax changes
+:::
+
+A PESTEL list is only useful if you rank it. Use these steps:
+
+::: slides
+SLIDE Step 1: Gather | List trends under each letter; Use reliable sources and your own sales data | Evidence, not opinion
+SLIDE Step 2: Filter | Keep only factors that affect you in the next 3 to 5 years | Fewer, but relevant
+SLIDE Step 3: Score | Rate impact 1 to 5 and likelihood 1 to 5; Multiply the two scores | A score out of 25
+SLIDE Step 4: Act | Take the top 3 to 5 as driving forces; Link each to an opportunity or threat and an owner | Analysis must lead to action
+:::
+
+Example: a weaker kwanza that raises import costs might score impact 5 x likelihood 4 = 20. Growth of mobile payments might score 3 x 4 = 12. The currency is the first driving force to plan for.
+
+::: quiz
+? Factor A has impact 4 and likelihood 5. Factor B has impact 5 and likelihood 2. Which should the team treat as the stronger driving force?
+* Factor A, with a score of 20 || Correct. 4 x 5 = 20 is higher than 5 x 2 = 10, so Factor A deserves more attention.
+- Factor B, because its impact is higher || Impact alone ignores how likely the factor is. Multiply both scores.
+- Both equally, because each has one score of 5 || The combined score matters, and A scores twice as high as B.
+:::
+
+## 3. Scenario planning
+
+Some driving forces are fairly certain, such as a growing urban population. Others, such as future exchange rates, are highly uncertain, and a single forecast is dangerous. Scenario planning builds several possible futures and tests your strategy in each.
+
+Steps: define the focal question and horizon, for example "Should we build a second warehouse in Benguela by 2030?". Separate predetermined elements from critical uncertainties (high impact, highly uncertain). Use the two most important uncertainties as the axes of a 2x2 matrix and write a short story for each future. Then look for robust moves that work in most scenarios, and agree signposts: early indicators of which future is arriving.
+
+::: diagram matrix | Four futures for a Luanda distributor | Currency stability (low → high) | Consumer demand growth (low → high)
+Squeezed growth: demand rises but imports are expensive – grow local sourcing
+Boom: stable currency and strong demand – expand capacity fast
+Survival: weak currency and weak demand – protect cash and cut costs
+Price war: stable costs but flat demand – compete on efficiency
+:::
+
+## Worked example: a food distributor in Luanda
+
+A distributor importing rice, sugar and cooking oil scored 18 PESTEL factors. The top three driving forces were the exchange rate (20), government support for local production (16) and the growth of modern supermarkets (15).
+
+Using the matrix above, a large new import warehouse only made sense in the Boom scenario. Developing local suppliers for 30% of volume worked in three of the four futures, so it became the robust core of the plan. Signposts were the monthly exchange-rate trend, policy announcements and supermarket order growth. The warehouse became a contingent option.
+
+::: case | The single-number forecast
+Ana, strategy manager at a building materials trader in Lobito, must present a five-year plan next month. Her team built the whole plan on one forecast: the kwanza stays stable and demand grows 8% a year. Imported cement is 60% of sales.
+? What should Ana do before the presentation?
+- Present the plan as it is, because finance made the forecast || A single forecast hides the biggest risk. With 60% imported product, a currency fall could destroy the plan.
+* Build scenarios around currency and demand, and test which actions work in most of them || Correct. Scenarios show which moves are robust and which depend on one lucky future.
+- Lower the growth forecast to 4% to be safe || A lower number is still a single forecast and does not test a currency fall.
+:::
+
+## Tool: PESTEL and scenario worksheet
+
+- Focal question and time horizon in one sentence
+- Trends under each PESTEL letter, with a source
+- Each factor scored for impact (1 to 5) and likelihood (1 to 5)
+- Top three to five driving forces named, each with an owner
+- Two critical uncertainties chosen as matrix axes
+- Four scenarios named and described in three or four lines each
+- Robust moves that work in at least three scenarios
+- Signposts and next review date
+
+## Common mistakes
+
+- Listing 40 PESTEL factors without ranking them, so nothing changes.
+- Putting internal weaknesses, such as "old trucks", into PESTEL.
+- Treating the favourite scenario as the forecast and ignoring the others.
+- Doing the analysis once and never updating it.
+
+## Self-check
+
+- What is the difference between corporate and business strategy? (Answer: corporate strategy decides which businesses and markets the group is in; business strategy decides how one unit competes in its market.)
+- A factor has impact 3 and likelihood 5. What is its PESTEL score? (Answer: 15.)
+- What is a signpost in scenario planning? (Answer: an early indicator that shows which scenario is starting to happen.)
+
+## Practical assignment
+
+With two colleagues, run a 60-minute PESTEL session for your unit. Score each factor, name your top three driving forces and choose two critical uncertainties for a scenario matrix. Share the result with your manager this week.
+
+## Summary
+
+- Strategy works at corporate, business and functional levels, and the levels must fit together.
+- PESTEL is only useful when factors are scored and ranked into a few driving forces.
+- Scenario planning tests a strategy against several futures and finds robust moves and signposts.
+=== 20
+SLIDE What you will learn | Apply Porter's Five Forces to your industry; Judge how attractive a market is; Choose a generic competitive strategy; Avoid being stuck in the middle | Know the game before you choose how to play
+SLIDE Porter's Five Forces | Rivalry among existing competitors; Threat of new entrants; Bargaining power of buyers; Bargaining power of suppliers; Threat of substitutes | Strong forces push profits down
+SLIDE Applying the model | Define the industry precisely; Rate each force low, medium or high with evidence; Find the strongest forces; Plan actions to weaken them | Evidence for every rating
+SLIDE Buyer and supplier power | Buyers are strong when few and large or switching is easy; Suppliers are strong when few or unique; Both take margin from you | Power follows concentration and switching cost
+SLIDE Generic strategies | Cost leadership: lowest cost in a broad market; Differentiation: unique value customers pay more for; Focus: cost or differentiation in a narrow segment | Choose one clear basis of advantage
+SLIDE Stuck in the middle | Neither the lowest cost nor clearly different; Loses price buyers and quality buyers; Every function must support the choice | A clear choice beats a compromise
+SLIDE Common mistakes | Defining the industry too broadly; Rating forces without evidence; Claiming differentiation customers do not value; Cutting price without a cost advantage | Analysis must lead to a choice
+BODY
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- apply Porter's Five Forces to rate the attractiveness of an industry;
+- explain what makes buyers, suppliers, entrants and substitutes powerful;
+- choose between cost leadership, differentiation and focus strategies;
+- calculate how a cost advantage protects margin in a price war.
+
+## Key terms
+
+::: terms
+Industry: a group of companies selling products that are close substitutes to the same customers
+Five Forces: a model of the five competitive pressures that decide how profitable an industry is
+Barrier to entry: anything that makes it hard for a new competitor to enter, such as capital, licences or brand loyalty
+Switching cost: the cost or effort a customer faces when changing to another supplier
+Generic strategy: one of three basic ways to gain competitive advantage: cost leadership, differentiation or focus
+Stuck in the middle: a position with no clear cost or differentiation advantage
+:::
+
+## 1. Porter's Five Forces
+
+Michael Porter (1979) showed that industry profitability depends on five competitive forces, not only on the rivals you see every day. Strong forces mean low profits for everyone.
+
+::: diagram steps | Porter's Five Forces
+Rivalry among existing competitors: high when there are many similar rivals, slow growth and products that look the same
+Threat of new entrants: high when entry needs little capital, no licences and no special know-how
+Bargaining power of buyers: high when buyers are few and large, or can switch easily
+Bargaining power of suppliers: high when suppliers are few, unique or hard to replace
+Threat of substitutes: high when another product meets the same need at a similar price
+:::
+
+To apply the model, follow these steps:
+
+::: slides
+SLIDE Step 1: Define the industry | Name product, customer and geography; Example: packaged rice sold to retailers in Luanda | Too broad and the analysis is useless
+SLIDE Step 2: Rate each force | Low, medium or high; Write the evidence for each rating | No rating without a fact
+SLIDE Step 3: Find the key forces | Which one or two take most of the profit? | Focus on the strongest
+SLIDE Step 4: Plan actions | Reduce buyer power, lock in supply, raise barriers | Shape the industry, do not just describe it
+:::
+
+Example: packaged rice sold to retailers in Luanda. Rivalry is high: many importers, a product that looks the same, frequent price cuts. Buyer power is high for supermarket chains, which buy big volumes and switch easily, but low for small shops. Supplier power is medium: several international traders exist. Entry threat is medium, because import capital and warehouses are needed. Substitutes such as maize flour and bread are medium. Rivalry and buyer power take most of the margin, so the company should weaken them, for example with a trusted own brand and service to small retailers.
+
+::: quiz
+? A cement distributor buys from only two factories in the country, and switching to imports takes months. Which force is strong?
+- Threat of substitutes || Substitutes are other products that meet the same need. The issue here is the source of supply.
+- Bargaining power of buyers || Buyers are the distributor's customers. The problem described is upstream.
+* Bargaining power of suppliers || Correct. Few suppliers and high switching costs give the factories strong power over price and terms.
+:::
+
+## 2. Generic competitive strategies
+
+Once you understand the industry, you must choose how to win. Porter (1980) described three generic strategies.
+
+- Cost leadership: be the lowest-cost producer in a broad market. It needs scale, efficient operations and tight cost control.
+- Differentiation: offer something customers value and will pay more for, such as reliability, brand, quality, speed or service. It works only if the extra price is higher than the extra cost.
+- Focus: serve a narrow segment better than broad competitors, with lower cost (cost focus) or special value (differentiation focus), for example serving only hotels and restaurants.
+
+::: diagram matrix | Generic strategies | Source of advantage (low cost → uniqueness) | Market scope (narrow → broad)
+Cost leadership: lowest cost across the broad market
+Differentiation: unique value across the broad market
+Cost focus: lowest cost in one segment
+Differentiation focus: special value for one segment
+:::
+
+A cost advantage is powerful in a price war. Example: two distributors sell a 25 kg bag of rice at 20,000 Kz. Company A's total cost is 18,400 Kz, so its margin is 1,600 Kz. Company B's cost is 19,200 Kz, so its margin is 800 Kz. If B cuts its price by 5% to 19,000 Kz, B loses 200 Kz per bag. A can match the price and still earn 600 Kz per bag. A cost leader can survive a price war that destroys a weaker rival.
+
+A company that is neither the cheapest nor clearly different is "stuck in the middle". It loses price-sensitive customers to the cost leader and quality-sensitive customers to the differentiator.
+
+::: quiz
+? A water bottler charges 10% more than rivals and says it is "different", but blind tests and customer surveys show no preference. What is the risk?
+- Cost leadership will fail || The company is not pursuing low cost, so this is not the main risk.
+* It is stuck in the middle and will lose volume || Correct. Differentiation must be valued by customers. Without it, the higher price drives buyers away.
+- Supplier power will rise || Supplier power is not linked to the company's pricing choice here.
+:::
+
+## Worked example: a water bottler in Huambo
+
+A water bottler in Huambo saw its margin fall for three years. A Five Forces review showed high rivalry from new local bottlers and strong buyer power from two large wholesalers.
+
+A national competitor had larger lines and lower unit costs, so cost leadership was not possible. The team chose differentiation focus: 19-litre dispensers with home and office delivery in Huambo, reliable twice-weekly service and quality certificates for offices. Switching costs rose because customers kept the company's dispensers. Within a year, half of the revenue came from delivery contracts with a higher margin, and dependence on the two wholesalers fell.
+
+::: case | Price cuts at a Viana distributor
+Joaquim runs sales at a beverage distributor in Viana. A new rival is selling the same soft drinks 6% cheaper. Joaquim's costs are higher than the rival's, and his strength is next-day delivery to 1,200 small shops that value reliability.
+? What should Joaquim propose?
+- Cut prices by 6% to match the rival || Without a cost advantage, a price cut destroys his margin first. The rival can keep cutting.
+- Cut prices by 10% to win the price war || This makes the problem worse. A company with higher costs should avoid a price war.
+* Defend the shops that value reliable delivery and build a service offer around it || Correct. His advantage is service. A differentiation focus on small shops avoids a price war he cannot win.
+:::
+
+## Tool: Five Forces and positioning template
+
+- Industry defined by product, customer and geography
+- Each force rated low, medium or high with two facts as evidence
+- The one or two strongest forces named
+- Actions to weaken each strong force
+- Our unit cost compared with the main rival
+- What customers value and will pay more for, from data, not opinion
+- Chosen generic strategy in one sentence
+- What we will stop doing because of this choice
+
+## Common mistakes
+
+- Defining the industry as "food" or "construction", which is too broad to analyse.
+- Rating forces from opinion, without evidence.
+- Claiming differentiation that customers do not notice or will not pay for.
+- Starting a price war without a real cost advantage.
+
+## Self-check
+
+- Name the five forces in Porter's model. (Answer: rivalry among competitors, threat of new entrants, buyer power, supplier power and threat of substitutes.)
+- When is buyer power high? (Answer: when buyers are few and large, buy big volumes, or can switch suppliers easily.)
+- What does "stuck in the middle" mean? (Answer: having neither the lowest cost nor a clear difference that customers value.)
+
+## Practical assignment
+
+Choose your main product line. Define the industry precisely and rate the five forces with evidence. Then compare your unit cost and service with your strongest rival and write one sentence on which generic strategy fits. Discuss it with your manager this week.
+
+## Summary
+
+- Porter's Five Forces explain why some industries are more profitable than others.
+- Strong buyers, suppliers, rivals, entrants or substitutes take margin. Strategy should weaken them.
+- Choose one clear basis of advantage: cost leadership, differentiation or focus.
+=== 20
+SLIDE What you will learn | Separate resources from capabilities; Apply the VRIO test; Map your value chain; Build a SWOT and turn it into strategies with TOWS | Advantage starts inside the company
+SLIDE Resources and capabilities | Tangible: warehouses, trucks, cash; Intangible: brand, licences, relationships; Capabilities: what you do well with them | Capabilities create advantage, not assets alone
+SLIDE The VRIO test | Valuable: helps exploit an opportunity or reduce a threat; Rare: few competitors have it; Costly to imitate: hard to copy; Organised: systems exist to use it | All four = sustained advantage
+SLIDE The value chain | Primary: inbound logistics, operations, outbound logistics, marketing and sales, service; Support: infrastructure, HR, technology, procurement | Find where you add value and cost
+SLIDE SWOT done properly | Strengths and weaknesses are internal and relative to rivals; Opportunities and threats are external; Use evidence and rank each list | No evidence, no SWOT entry
+SLIDE From SWOT to TOWS | SO: use strengths to seize opportunities; WO: fix weaknesses to seize opportunities; ST: use strengths to reduce threats; WT: defend and limit damage | SWOT is diagnosis, TOWS gives options
+SLIDE Common mistakes | Calling every asset a strength; Putting external trends in strengths; Long unranked lists; Stopping at the SWOT with no options | End with clear strategic options
+BODY
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- explain the resource-based view and the difference between resources and capabilities;
+- apply the VRIO test to judge whether a capability gives sustained advantage;
+- build a SWOT analysis with evidence and ranked items;
+- use the TOWS matrix to turn a SWOT into strategic options.
+
+## Key terms
+
+::: terms
+Resource: an asset the company owns or controls, such as cash, warehouses, brands, licences or skilled people
+Capability: what the company can do well by combining resources and processes, such as fast delivery or reliable quality
+Resource-based view: the idea that lasting advantage comes from resources and capabilities that are valuable, rare and hard to copy
+VRIO: a test that asks whether a capability is Valuable, Rare, costly to Imitate and supported by the Organisation
+Value chain: the set of activities a company performs to create and deliver value to customers
+TOWS matrix: a tool that matches SWOT items to create four types of strategic options
+:::
+
+## 1. Resources, capabilities and the VRIO test
+
+The resource-based view looks inside the company. Jay Barney (1991) argued that companies in the same industry perform differently because they control different resources, and that lasting advantage comes from resources that are valuable, rare and hard to copy.
+
+Resources can be tangible (warehouses, trucks, cash, production lines) or intangible (brand, licences, customer relationships, know-how). Capabilities are what the company does well with those resources, such as delivering to 3,000 outlets in 24 hours. Two companies can own the same trucks, but only one may have the planning capability to use them well.
+
+The VRIO test, associated with Barney, asks four questions in order.
+
+::: slides
+SLIDE Question 1: Valuable? | Does it help us exploit an opportunity or reduce a threat? | No = competitive disadvantage
+SLIDE Question 2: Rare? | Do only a few competitors have it? | No = competitive parity
+SLIDE Question 3: Costly to imitate? | Would copying it take years or large investment? | No = temporary advantage
+SLIDE Question 4: Organised? | Do our systems, structure and incentives let us use it? | Yes to all four = sustained advantage
+:::
+
+::: diagram steps | The VRIO decision path
+Not valuable: competitive disadvantage – fix it or stop investing
+Valuable but common: competitive parity – needed just to compete
+Valuable and rare but easy to copy: temporary advantage – use it fast
+Valuable, rare and hard to copy, but not organised: unused advantage – fix systems
+Valuable, rare, hard to copy and organised: sustained advantage – protect and build on it
+:::
+
+Example: a distributor's fleet of 40 trucks is valuable but not rare, since rivals can buy trucks. Its 15-year exclusive relationships with 800 rural retailers in three provinces are valuable, rare and slow to copy. If its sales system records every outlet and its reps are paid on coverage, the capability is organised, and it is a sustained advantage.
+
+::: quiz
+? A company has a new ERP system. Two main rivals installed the same system last year. What does VRIO say?
+- Sustained advantage, because the system is valuable || Valuable is only the first question. The system is not rare.
+* Competitive parity, because rivals have the same system || Correct. A valuable resource that competitors also have only keeps you level.
+- Temporary advantage, because it is new || Temporary advantage needs a resource that is rare at first. Rivals already have it.
+:::
+
+## 2. The value chain
+
+Porter (1985) described the value chain: the activities that create value for customers. Primary activities are inbound logistics, operations, outbound logistics, marketing and sales, and service. Support activities are firm infrastructure, human resource management, technology development and procurement.
+
+List your activities, estimate the cost of each, and ask where you are better or worse than rivals. A flour importer might find high inbound logistics costs because of port delays: a weakness with evidence, and a place to act.
+
+## 3. SWOT done properly, then TOWS
+
+SWOT is the most used and most misused tool in strategy. Five rules make it useful:
+
+- Strengths and weaknesses are internal and relative to competitors. "We have trucks" is not a strength if every rival has trucks.
+- Opportunities and threats are external. Take them from your PESTEL and Five Forces work.
+- Every item needs evidence, such as data, customer feedback or a benchmark.
+- Rank each list and keep the top three to five items.
+- Do not stop at the SWOT. It is a diagnosis, not a strategy.
+
+The TOWS matrix turns the diagnosis into options by matching the lists.
+
+::: diagram matrix | TOWS matrix | Internal factor (strength → weakness) | External factor (threat → opportunity)
+SO options: use strengths to seize opportunities
+WO options: fix weaknesses to seize opportunities
+ST options: use strengths to reduce threats
+WT options: reduce weaknesses and avoid threats
+:::
+
+::: quiz
+? A team writes "Kwanza depreciation" under Weaknesses in its SWOT. What is wrong?
+- Nothing, because it hurts the company || It may hurt, but that does not make it internal.
+- It should be listed as a Strength for exporters only || Only true for some firms, and it is still an external factor.
+* It is an external factor and belongs under Threats || Correct. The exchange rate is outside the company's control, so it is a threat, not a weakness.
+:::
+
+## Worked example: a pharmaceutical distributor in Luanda
+
+A pharmaceutical distributor ran a SWOT with evidence. Top strength: a temperature-controlled warehouse and cold-chain delivery, which only one rival matched. Top weakness: slow order processing, with orders taking 48 hours against 24 hours at the best rival. Top opportunity: new private clinics opening in Luanda and Benguela. Top threat: hospitals importing directly.
+
+The TOWS options were: SO, offer cold-chain delivery packages to new clinics; WO, automate order entry so clinics get 24-hour service; ST, sign service contracts with hospitals that include cold-chain storage, making direct imports less attractive; WT, stop low-margin lines that tie up warehouse space. The VRIO test showed the cold chain was valuable, rare and costly to copy, so the company made it the centre of its strategy and invested to organise it better.
+
+::: case | The workshop SWOT
+Teresa leads the planning workshop at a construction supplier in Benguela. The SWOT on the wall has 52 items. Strengths include "good people" and "we have a warehouse". Opportunities include "improve our IT".
+? What should Teresa do next?
+- Approve the SWOT, because everyone contributed || A long list with vague and misplaced items will not lead to good choices.
+- Add more items so nothing is missed || More items make the problem worse. The issue is quality, not quantity.
+* Ask for evidence, move items to the right box, and keep the top five in each list || Correct. "Improve our IT" is internal, and "good people" needs proof against rivals. Ranking makes the SWOT usable.
+:::
+
+## Tool: capability and SWOT checklist
+
+- Five most important resources and capabilities listed
+- VRIO result written for each one
+- Value chain activities with rough cost and comparison to rivals
+- Strengths and weaknesses stated relative to named competitors
+- Opportunities and threats taken from PESTEL and Five Forces
+- Evidence written next to every SWOT item
+- Each list ranked and cut to the top three to five
+- At least one option in each TOWS box
+
+## Common mistakes
+
+- Calling every asset a strength, even when rivals have the same.
+- Writing external trends under strengths or weaknesses.
+- Producing long, unranked lists with no evidence.
+- Stopping at the SWOT without creating strategic options.
+
+## Self-check
+
+- What does each letter of VRIO stand for? (Answer: valuable, rare, costly to imitate, and organised to exploit.)
+- Is "a new competitor entering our market" a weakness or a threat? (Answer: a threat, because it is external.)
+- What is a WO option in the TOWS matrix? (Answer: an option that fixes a weakness in order to seize an opportunity.)
+
+## Practical assignment
+
+List your unit's five most important resources and capabilities and apply the VRIO test to each. Then build a one-page SWOT with evidence for every item, and write at least one TOWS option in each box. Share it with your team this week.
+
+## Summary
+
+- Lasting advantage comes from capabilities that are valuable, rare, hard to copy and well organised.
+- A proper SWOT is evidence-based, ranked, and separates internal from external factors.
+- TOWS turns the SWOT diagnosis into concrete strategic options.
+=== 20
+SLIDE What you will learn | Use the Ansoff matrix to compare growth options; Choose organic growth, acquisition or alliance; Calculate relative market share; Place business units on the BCG matrix | Growth and portfolio choices are corporate decisions
+SLIDE The Ansoff matrix | Market penetration: existing products, existing markets; Market development: existing products, new markets; Product development: new products, existing markets; Diversification: new products, new markets | Risk rises as you move away from what you know
+SLIDE Types of diversification | Related: shares skills, customers or channels; Unrelated: no operating link; Vertical integration: backward to suppliers, forward to customers | Related diversification is usually safer
+SLIDE Methods of growth | Organic: build it yourself; Acquisition: buy a company; Alliance or joint venture: share risk and skills with a partner | Match the method to speed, cost and control
+SLIDE The BCG matrix | Market growth rate on one axis; Relative market share on the other; Stars, cash cows, question marks, dogs | Balance cash users and cash generators
+SLIDE Relative market share | Your share divided by the largest rival's share; If you lead, divide by the second largest; Above 1.0 means you are the leader | 18% vs 30% = 0.6
+SLIDE Common mistakes | Jumping to diversification first; Ignoring the cost of acquisitions; Using absolute share instead of relative share; Killing dogs that support other units | Use the tools to ask good questions
+BODY
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- apply the Ansoff matrix to compare growth options and their risk;
+- choose between organic growth, acquisition and alliances;
+- calculate relative market share and place business units on the BCG matrix;
+- explain the typical strategy and cash role of each BCG quadrant.
+
+## Key terms
+
+::: terms
+Ansoff matrix: a 2x2 tool that compares growth options by product (existing or new) and market (existing or new)
+Diversification: growth into new products and new markets at the same time
+Vertical integration: moving into a supplier's activity (backward) or a customer's activity (forward)
+Portfolio: the set of business units or product lines a company owns
+Relative market share: a unit's market share divided by the share of its largest competitor
+BCG matrix: a portfolio tool that places units by market growth and relative market share
+:::
+
+## 1. Growth options with the Ansoff matrix
+
+Igor Ansoff (1957) proposed comparing growth options with two questions: existing or new products, and existing or new markets?
+
+::: diagram matrix | Ansoff matrix | Products (existing → new) | Markets (existing → new)
+Market development: existing products in new markets, such as new provinces or export
+Diversification: new products in new markets – highest risk
+Market penetration: sell more of existing products to existing markets – lowest risk
+Product development: new products for existing customers
+:::
+
+Risk rises as you move away from what you know: diversification needs new knowledge of both products and customers.
+
+Diversification can be related, sharing skills, customers or channels (a rice distributor adding beans and pasta through the same network), or unrelated, with no operating link (a food distributor buying a hotel). Vertical integration is a special case. Backward integration moves towards suppliers, such as a flour importer building its own mill. Forward integration moves towards customers, such as a wholesaler opening its own shops.
+
+How to use the Ansoff matrix:
+
+::: slides
+SLIDE Step 1: List options | Write every growth idea on a card | Include the simple ones
+SLIDE Step 2: Place them | Put each idea in one of the four boxes | Be honest about what is new
+SLIDE Step 3: Assess | Size of prize, investment, risk and fit with capabilities | Use VRIO from lesson 3
+SLIDE Step 4: Choose a method | Organic, acquisition or alliance | Speed, cost and control decide
+:::
+
+There are three growth methods. Organic growth is slower but gives full control. Acquisition is fast but expensive, and many struggle because cultures and systems do not fit. Alliances and joint ventures share cost, risk and know-how with a partner, but need clear agreements on control and exit.
+
+::: quiz
+? A Luanda wholesaler of building materials plans to start selling its existing products to contractors in Huíla and Namibe. Which Ansoff option is this?
+- Diversification || The products are not new, so this is not diversification.
+* Market development || Correct. Existing products are sold to new geographic markets.
+- Product development || Product development means new products for existing customers.
+:::
+
+## 2. Portfolio strategy with the BCG matrix
+
+Corporate strategy also decides how to share cash between the units a group already owns. The growth-share matrix, created by the Boston Consulting Group around 1970, places each unit on two measures.
+
+- Market growth rate: how fast the market is growing each year. A common cut-off is 10%, but choose one that fits your economy and inflation.
+- Relative market share: your share divided by the share of your largest competitor. If you are the leader, divide by the second largest. A result above 1.0 means you lead the market.
+
+Calculation examples:
+
+- Unit A has 18% share; the leader has 30%. Relative share = 18 / 30 = 0.6 (a follower).
+- Unit B has 25% share and is the leader; the next rival has 10%. Relative share = 25 / 10 = 2.5 (a strong leader).
+
+::: diagram matrix | BCG growth-share matrix | Relative market share (low → high) | Market growth (low → high)
+Question marks: low share, high growth – invest selectively or exit
+Stars: high share, high growth – invest to keep leadership
+Dogs: low share, low growth – fix, harvest or divest
+Cash cows: high share, low growth – defend and use cash to fund others
+:::
+
+Note: the original BCG chart draws high share on the left. The logic is the same.
+
+The cash logic: cash cows generate more cash than they need. Stars need heavy investment but become cash cows when growth slows. Question marks consume cash and must be backed or dropped. Dogs often tie up capital with little return.
+
+The matrix has limits: market definition changes the result, share is not the same as profit, and a dog may support other units, for example a low-share product that customers expect in a full range. Use it to ask good questions, not to decide automatically.
+
+::: quiz
+? A unit has 12% market share, the leader has 40%, and the market grows 2% a year. Where does it sit?
+- Star || A star has high share and high growth. This unit has neither.
+- Cash cow || A cash cow leads its market. Relative share here is only 0.3.
+* Dog || Correct. Relative share is 12 / 40 = 0.3 and growth is low, so it is a dog.
+:::
+
+## Worked example: a diversified group in Luanda
+
+A Luanda group has four units. Rice import: 35% share, next rival 20%, market growth 3%. Relative share 1.75, low growth: a cash cow. Packaged water: 30% share, next rival 15%, market growth 14%. Relative share 2.0, high growth: a star. Dairy desserts: 8% share, leader 32%, growth 15%. Relative share 0.25: a question mark. Office stationery: 5% share, leader 25%, growth 1%. Relative share 0.2: a dog.
+
+The board decided to use rice cash to fund water capacity, to give desserts 18 months to reach 15% share or exit, and to sell stationery to free warehouse space. Using Ansoff, it rejected an unrelated move into real estate and chose market development for water into Benguela, through a joint venture with a regional distributor.
+
+::: case | The acquisition offer
+Paulo is finance director of a rice and sugar distributor in Lobito. A bank offers to finance the purchase of a struggling hotel in Benguela at a "bargain price". The company has no hospitality experience. Its rice business is a cash cow, and its own-brand beans are a question mark in a growing market.
+? What should Paulo recommend?
+- Buy the hotel, because the price is low || Unrelated diversification with no skills or synergies is the highest-risk option. A low price does not remove that risk.
+* Decline and use rice cash to build the own-brand beans, a related move in a growing market || Correct. The beans use existing channels and skills, and the cash cow should fund promising units.
+- Sell the rice business to fund the hotel || This sells the main cash generator to fund an unrelated, risky business.
+:::
+
+## Tool: growth and portfolio worksheet
+
+- Every growth idea placed in an Ansoff box
+- For each idea: size of prize, investment, risk and fit with capabilities
+- Preferred method: organic, acquisition or alliance, with the reason
+- Market share and largest rival's share for each unit
+- Relative market share calculated for each unit
+- Market growth rate and the cut-off used
+- BCG position and cash role of each unit
+- Decision for each unit: invest, hold, harvest or exit
+
+## Common mistakes
+
+- Jumping to diversification before market penetration is exhausted.
+- Underestimating the cost and integration risk of acquisitions.
+- Using absolute market share instead of relative market share.
+- Selling a dog that supports the sales of other units.
+
+## Self-check
+
+- Which Ansoff option carries the highest risk? (Answer: diversification, because both products and markets are new.)
+- A unit has 20% share and the leader has 40%. What is its relative market share? (Answer: 0.5.)
+- What is the usual cash role of a cash cow? (Answer: it generates surplus cash that funds stars and selected question marks.)
+
+## Practical assignment
+
+List your company's main product lines or units. For each, estimate market share, the largest rival's share and market growth, then place it on the BCG matrix. Add your growth ideas to an Ansoff matrix and share both with your manager this week.
+
+## Summary
+
+- The Ansoff matrix compares growth options, and risk rises from penetration to diversification.
+- Relative market share and market growth place units on the BCG matrix.
+- Cash cows should fund stars and promising question marks, while dogs are fixed or exited.
+=== 20
+SLIDE What you will learn | Screen options for suitability, acceptability and feasibility; Calculate payback period; Calculate net present value; Test options with sensitivity and scenarios | Choose with numbers, not opinions
+SLIDE The SAF test | Suitable: fits the analysis and the strategy; Acceptable: return, risk and stakeholders are acceptable; Feasible: money, people and skills exist | An option must pass all three
+SLIDE Payback period | Time to recover the investment from cash inflows; Simple and easy to explain; Ignores the time value of money and later cash | Fast payback is not the same as value
+SLIDE Discounting | Money today is worth more than money later; Discount factor = 1 divided by (1 + r) to the power of n; r is the required return | Bring future cash back to today
+SLIDE Net present value | Present value of inflows minus the investment; NPV above zero creates value; Compare options at the same discount rate | Positive NPV = accept, negative = reject
+SLIDE Sensitivity and scenarios | Change one input to see the effect on NPV; Test the option in each scenario from lesson 1; Find the break-even point | Know what must be true
+SLIDE Common mistakes | Choosing on payback alone; Using optimistic cash flows; Forgetting extra working capital; Ignoring stakeholders | Challenge the assumptions
+BODY
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- screen strategic options using the suitability, acceptability and feasibility test;
+- calculate the payback period of an investment;
+- calculate net present value using discount factors;
+- use sensitivity analysis and scenarios to test the risk of an option.
+
+## Key terms
+
+::: terms
+Strategic option: a possible course of action, such as a new warehouse, an acquisition or a new product line
+Payback period: the time needed for cash inflows to repay the initial investment
+Time value of money: the idea that money received today is worth more than the same amount received later
+Discount rate: the minimum annual return the company requires, used to convert future cash into today's value
+Net present value (NPV): the present value of future cash flows minus the initial investment
+Sensitivity analysis: changing one assumption at a time to see how much the result changes
+:::
+
+## 1. Screening options: the SAF test
+
+Lessons 1 to 4 usually produce more options than the company can fund. A widely used screen tests each one against three criteria.
+
+::: diagram steps | From options to decision
+Generate options: from TOWS, Ansoff and portfolio analysis
+Screen with SAF: drop options that fail suitability, acceptability or feasibility
+Appraise financially: payback and NPV for the shortlist
+Test risk: sensitivity analysis and scenarios
+Decide and commit: choose, set targets and assign owners
+:::
+
+- Suitability: does the option fit the analysis? Does it use our strengths, address the key forces and work in most scenarios?
+- Acceptability: are the expected return and risk acceptable, and how will key stakeholders, such as shareholders, banks, staff and government, react?
+- Feasibility: do we have the money, people, skills, supply and time to do it?
+
+An option that fails any one test should be dropped or redesigned before detailed financial work.
+
+::: quiz
+? An option has a strong expected return and fits the strategy, but the company has no engineers who can run the new plant and none can be hired within two years. Which test does it fail?
+- Suitability || The option fits the strategy, so it passes suitability.
+- Acceptability || The return is acceptable. The issue is the lack of resources.
+* Feasibility || Correct. Without the skills to run the plant, the option cannot be carried out.
+:::
+
+## 2. Payback and net present value
+
+Payback period is the time needed to recover the investment from cash inflows. Example: invest 100 million Kz and receive 40 million Kz a year. After two years, 80 million is recovered. The remaining 20 million comes in the third year, so payback = 2 + 20 / 40 = 2.5 years.
+
+Payback is easy to explain and favours fast cash, but it ignores cash after payback and treats money in year 3 as equal to money today.
+
+Net present value fixes this. It converts every future cash flow into today's money using the company's required return, the discount rate.
+
+::: slides
+SLIDE Step 1: Forecast cash flows | Investment today in year 0; Net cash inflow for each year | Use cash, not profit
+SLIDE Step 2: Find discount factors | Factor = 1 / (1 + r) to the power of n; At 20%: 0.833, 0.694, 0.579, 0.482 | One factor per year
+SLIDE Step 3: Discount | Multiply each year's cash flow by its factor | This gives present values
+SLIDE Step 4: Calculate NPV | Add the present values and subtract the investment | Above zero creates value
+:::
+
+Using the same example at a 20% discount rate for three years: 40 x 0.833 = 33.3, 40 x 0.694 = 27.8, 40 x 0.579 = 23.2. The total present value is 84.3 million Kz. NPV = 84.3 - 100 = -15.7 million Kz. The project pays back in 2.5 years, but it does not earn the required 20% return, so it destroys value.
+
+Choose the discount rate with your finance team. It should reflect the cost of funding and the risk of the project. In a high-inflation economy, make sure cash flows and the rate are on the same basis: both in kwanzas including inflation, or both in USD.
+
+::: quiz
+? Project X has a payback of 2 years and an NPV of -5 million Kz. Project Y has a payback of 3 years and an NPV of +30 million Kz. Both use the same discount rate. Which creates more value?
+- Project X, because it pays back faster || Faster payback does not mean more value. X has a negative NPV.
+* Project Y, because its NPV is positive and higher || Correct. NPV measures value created after the required return. Y adds 30 million Kz.
+- Neither, because both take longer than one year || There is no rule that payback must be under one year. Y creates value.
+:::
+
+## 3. Testing risk: sensitivity and scenarios
+
+Cash flow forecasts are uncertain. Sensitivity analysis changes one input at a time, such as volume, price or cost, and shows the effect on NPV. Ask: how far can volume fall before NPV becomes zero? If a 10% drop makes NPV negative, the option is fragile.
+
+Then test the option in each scenario from lesson 1. A robust option keeps a positive NPV in most scenarios.
+
+## Worked example: a logistics company in Luanda
+
+A logistics company compared two options at a 20% discount rate over four years, with no residual value, to stay prudent.
+
+Option A, a new warehouse in Benguela: investment 800 million Kz, inflows 200, 280, 320 and 360 million Kz. Cumulative cash reaches 800 at the end of year 3, so payback is 3.0 years. Present values: 166.6 + 194.3 + 185.3 + 173.5 = 719.7. NPV = 719.7 - 800 = -80.3 million Kz.
+
+Option B, upgrading the fleet with route planning software: investment 300 million Kz, inflows 120, 130, 130 and 120 million Kz. Payback = 2 + 50 / 130 = 2.4 years. Present values: 100.0 + 90.2 + 75.3 + 57.8 = 323.3. NPV = +23.3 million Kz.
+
+Both options passed the SAF screen. Option B created value and was less sensitive to currency, so the board approved it. The warehouse was kept for review if Benguela volumes grew faster than forecast.
+
+::: case | The managing director's favourite
+Helena, planning manager at a food producer in Cuanza Sul, presents a new packaging line. Payback is 2.8 years and the managing director likes it. Her NPV at the company's 18% rate is +12 million Kz. Sensitivity shows that NPV becomes negative if volume falls just 6% below forecast.
+? What should Helena recommend?
+- Approve it, because NPV is positive || A positive NPV built on a forecast that only needs a 6% drop to fail is very fragile.
+- Reject it, because payback is over two years || There is no fixed two-year rule. The real issue is risk.
+* Show the sensitivity result and propose ways to reduce volume risk before approval || Correct. Decision makers must see that the option is fragile. Supply contracts or a smaller first phase could reduce the risk.
+:::
+
+## Tool: option appraisal template
+
+- Option described in one sentence, with owner
+- Suitability: fit with analysis, strengths and scenarios
+- Acceptability: expected return, risk and stakeholder reactions
+- Feasibility: money, people, skills and time available
+- Cash flows by year, including extra working capital
+- Payback period
+- NPV at the agreed discount rate
+- Break-even volume or price, and the result in each scenario
+
+## Common mistakes
+
+- Choosing on payback alone and ignoring value created after payback.
+- Using optimistic cash flows that nobody has challenged.
+- Forgetting the extra stock and receivables that growth needs.
+- Mixing inflation-adjusted cash flows with a rate that excludes inflation.
+
+## Self-check
+
+- What are the three criteria in the SAF test? (Answer: suitability, acceptability and feasibility.)
+- An investment of 60 million Kz returns 25 million Kz a year. What is the payback period? (Answer: 2.4 years.)
+- What does a negative NPV mean? (Answer: the project earns less than the required return and destroys value.)
+
+## Practical assignment
+
+Take one investment or project proposed in your area. Apply the SAF test, then calculate payback and NPV using your finance team's discount rate. Change volume by 10% to test sensitivity, and present the results to your manager this week.
+
+## Summary
+
+- Screen options with suitability, acceptability and feasibility before detailed analysis.
+- Payback is simple, but NPV shows whether an option creates value after the required return.
+- Sensitivity analysis and scenarios reveal how fragile an option is.
+=== 20
+SLIDE What you will learn | Build a balanced scorecard; Draw a strategy map; Write OKRs with measurable key results; Run a review rhythm that keeps strategy alive | Most strategies fail in execution
+SLIDE The balanced scorecard | Financial: how do we create value for owners?; Customer: how do customers see us?; Internal processes: what must we excel at?; Learning and growth: what people, systems and culture do we need? | Four perspectives, one strategy
+SLIDE Strategy maps | Show cause and effect from bottom to top; Learning drives processes, processes drive customers, customers drive finance; Each objective has a measure, target and initiative | One page that tells the strategy story
+SLIDE Lead and lag indicators | Lag: results, such as revenue or market share; Lead: drivers, such as visits or on-time delivery; Manage the leads to move the lags | Act early, not after the results
+SLIDE OKRs | Objective: qualitative and inspiring; Key results: 3 to 5 measurable outcomes; Usually set quarterly | Outcomes, not tasks
+SLIDE Scoring OKRs | Progress = achieved change divided by target change; 0 to 1 scale; Stretch targets mean 1.0 is rare | 40% to 50% vs target 55% = 0.67
+SLIDE Common mistakes | Too many measures; Key results that are tasks; No owner or review; Scorecard disconnected from budgets | Review monthly and quarterly
+BODY
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- build a balanced scorecard with objectives, measures, targets and initiatives in four perspectives;
+- draw a strategy map that links objectives through cause and effect;
+- write OKRs with measurable key results and score their progress;
+- set a review rhythm that keeps the strategy on track.
+
+## Key terms
+
+::: terms
+Balanced scorecard: a performance system that translates strategy into objectives and measures in four perspectives
+Strategy map: a one-page diagram showing how objectives in the four perspectives cause each other
+Lag indicator: a measure of results that have already happened, such as revenue or profit
+Lead indicator: a measure of activities that drive future results, such as customer visits or on-time delivery
+OKR: Objectives and Key Results, a goal-setting method that pairs a clear objective with measurable key results
+Initiative: a project or action programme that closes the gap between current performance and the target
+:::
+
+## 1. The balanced scorecard and strategy maps
+
+Many good strategies fail because they never reach daily work. Robert Kaplan and David Norton (1992) introduced the balanced scorecard to fix this. It balances financial results with the drivers of future performance, in four perspectives.
+
+::: diagram pyramid | Strategy map: four perspectives
+Financial: grow revenue and margin, use capital well
+Customer: win and keep target customers with a clear value proposition
+Internal processes: excel at the few processes that deliver the value proposition
+Learning and growth: build the people, systems and culture the processes need
+:::
+
+Kaplan and Norton later developed strategy maps. Read the map from the bottom up: trained people and good systems improve processes, better processes win customers, and loyal customers produce financial results. Each arrow is a hypothesis you can test.
+
+To build a scorecard:
+
+::: slides
+SLIDE Step 1: Objectives | Write 2 to 4 objectives per perspective; Link them with cause-and-effect arrows | Start from the strategy, not from available data
+SLIDE Step 2: Measures | One or two measures per objective; Mix lead and lag indicators | Measure what matters
+SLIDE Step 3: Targets | Set a baseline and a dated target for each measure | Ambitious but realistic
+SLIDE Step 4: Initiatives and owners | Fund the projects that close the gaps; Give each objective one owner | No owner, no progress
+:::
+
+Example for a differentiation strategy based on reliable delivery: learning and growth, "train drivers and planners" (measure: % trained). Internal process, "deliver on time and in full" (measure: OTIF %, a lead indicator). Customer, "become the preferred supplier of small retailers" (measure: active outlets and retention). Financial, "grow profitable revenue" (measure: gross margin, a lag indicator).
+
+::: quiz
+? A sales director's scorecard has only revenue, profit and market share. What is the main weakness?
+- It has too many measures || Three measures is not too many. The problem is the type of measures.
+* It has only lag indicators, so problems appear too late to act || Correct. Without lead indicators such as visits or delivery performance, the team sees problems only after results fall.
+- Market share is not a financial measure || True, but that is not the main weakness. All three are results measures.
+:::
+
+## 2. OKRs: focus for the next quarter
+
+OKRs were developed by Andy Grove and popularised by John Doerr. An objective is qualitative and inspiring: what do we want to achieve? Key results are three to five measurable outcomes that show whether we achieved it. OKRs are usually set every quarter, so they translate the long-term scorecard into short-term focus.
+
+A good key result measures an outcome, not a task. "Visit 200 shops" is a task. "Increase active outlets in Cazenga from 300 to 380" is an outcome.
+
+Example objective: "Become the first-choice supplier for small shops in Cazenga." Key results: increase active outlets from 300 to 380; raise on-time-in-full delivery from 85% to 95%; reach a repeat-order rate of 70%.
+
+Many companies score key results from 0 to 1. Progress = (actual - baseline) / (target - baseline). If numeric distribution was 40% of target outlets, the target was 55%, and the team reached 50%, the score is (50 - 40) / (55 - 40) = 0.67. When targets are set as stretch goals, a score of 1.0 every quarter suggests targets are too easy.
+
+The scorecard and OKRs work together. The scorecard is the stable picture of strategy over several years. OKRs pick the few objectives that need extra push this quarter.
+
+::: quiz
+? Which of these is a well-written key result?
+- Hold weekly meetings with the sales team || This is an activity. It does not measure an outcome.
+- Improve customer satisfaction || This has no baseline, target or date, so it cannot be measured.
+* Raise the on-time delivery rate from 82% to 92% by the end of the quarter || Correct. It is measurable, has a baseline and a target, and describes an outcome.
+:::
+
+## 3. The review rhythm
+
+Execution needs a rhythm. A practical model is a monthly scorecard review of lead and lag indicators, a quarterly OKR review where scores are agreed and new OKRs are set, and an annual strategy review that repeats the PESTEL, Five Forces and portfolio analysis. Link initiatives to the budget, so the money follows the strategy.
+
+## Worked example: a wheat flour distributor in Luanda
+
+A flour distributor chose a strategy of differentiation through reliable service to bakeries. The strategy map linked four objectives: train route planners (learning), achieve 95% OTIF delivery (process), retain 90% of bakery customers (customer), and grow gross margin by two points (financial).
+
+For the first quarter, the team set one OKR: "Make our delivery the most reliable in Luanda", with key results of OTIF from 84% to 95%, complaints from 40 to 15 a month, and 100% of routes planned in the new system. At quarter end, OTIF reached 92%, a score of 0.73. The monthly review showed that late trucks came mostly from one depot, so an initiative fixed loading times there. Bakery retention rose and margin followed two quarters later.
+
+::: case | The 35-measure scorecard
+Carlos, operations director at a bottling plant in Bengo, receives the new scorecard. It has 35 measures, no owners, and no link to the strategy of becoming the low-cost producer. Managers say they do not know which numbers matter.
+? What should Carlos do first?
+- Add more measures so every department is covered || More measures make the focus problem worse.
+- Keep the scorecard and send it out monthly || Without owners or a link to strategy, nobody will act on it.
+* Build a strategy map for low cost and keep only the measures that link to it, each with an owner || Correct. The map shows what drives low cost. Fewer measures with owners make the scorecard usable.
+:::
+
+## Tool: scorecard and OKR template
+
+- Strategy stated in one sentence
+- Two to four objectives in each of the four perspectives
+- Cause-and-effect arrows drawn on a one-page strategy map
+- One or two measures per objective, with lead and lag indicators
+- Baseline, target and date for each measure
+- One owner for each objective
+- Initiatives funded in the budget
+- One to three quarterly OKRs with three to five key results each
+- Review dates: monthly scorecard, quarterly OKRs, annual strategy
+
+## Common mistakes
+
+- Tracking too many measures, so nothing gets attention.
+- Writing key results as tasks instead of outcomes.
+- Setting objectives with no owner and no review meeting.
+- Keeping the scorecard separate from the budget.
+
+## Self-check
+
+- What are the four perspectives of the balanced scorecard? (Answer: financial, customer, internal processes, and learning and growth.)
+- Is "customer visits per week" a lead or a lag indicator? (Answer: a lead indicator, because it drives future sales.)
+- Baseline 20, target 30, actual 26. What is the key result score? (Answer: 0.6.)
+
+## Practical assignment
+
+Draw a one-page strategy map for your unit with two objectives in each perspective. Add one measure, target and owner to each objective. Then write one OKR for next quarter with three key results and agree it with your manager this week.
+
+## Summary
+
+- The balanced scorecard turns strategy into objectives and measures in four linked perspectives.
+- Strategy maps show cause and effect, and lead indicators give early warning.
+- Quarterly OKRs and a fixed review rhythm turn strategy into action.

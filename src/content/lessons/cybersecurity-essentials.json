@@ -1,0 +1,419 @@
+{
+ "slug": "cybersecurity-essentials",
+ "minutes": [
+  20,
+  20,
+  20,
+  20,
+  20,
+  20
+ ],
+ "bodies": [
+  "## Learning objectives\n\nBy the end of this lesson you will be able to:\n\n- explain the three goals of the CIA triad and give an office example of each;\n- distinguish a threat, a vulnerability and a risk;\n- calculate a simple risk score using likelihood and impact;\n- choose a suitable treatment for a high cyber risk.\n\n## Key terms\n\n::: terms\nCybersecurity: protecting systems, networks and data from digital attack, damage and unauthorised access\nCIA triad: the three goals of information security – confidentiality, integrity and availability\nThreat: anything that can exploit a weakness and cause harm, such as a criminal, malware or a careless user\nVulnerability: a weakness in a system, process or person that a threat can use\nRisk: the chance that a threat uses a vulnerability, combined with the size of the harm\nControl: a measure that reduces risk, such as a password rule, a backup or staff training\n:::\n\n## 1. The CIA triad\n\nInformation security has three goals, known together as the CIA triad. They let you describe any incident in clear business terms.\n\n::: diagram cycle | The CIA triad\nConfidentiality: only authorised people can see the information\nIntegrity: the information is accurate, complete and not changed without permission\nAvailability: systems and data work when people need them\n:::\n\nConfidentiality is broken when salary files are emailed to the wrong person. Integrity is broken when a criminal changes the bank account number on a supplier invoice. Availability is broken when ransomware locks the billing system and invoices cannot be printed.\n\nFor any system, ask three questions: Who should see this? How do we know it is correct? What happens if it stops for a day? A good security decision considers all three.\n\n::: quiz\n? A criminal sends a fake email from a supplier asking accounts to update the bank details for future payments. If accounts makes the change, which goal of the triad is mainly broken?\n- Availability || The payment system still works. Nothing has stopped.\n* Integrity || Correct. The supplier record is no longer accurate, so payments go to the wrong account.\n- Confidentiality || No information was disclosed. The data was changed, not seen.\n:::\n\n## 2. Threats, vulnerabilities and risk\n\nA threat is the source of harm: a criminal group, a virus, an angry former employee, or simply a tired colleague. A vulnerability is the weakness: an unpatched laptop, a shared password, a door that is never locked, or staff who have never seen a phishing email. Risk exists only when a threat can use a vulnerability to cause harm.\n\nCommon threats in Angolan offices include phishing emails and WhatsApp messages, malware in attachments or pirated software, ransomware, lost or stolen devices, and insider mistakes such as sending a file to the wrong person.\n\nA simple way to compare risks is a 5 x 5 risk matrix. Rate likelihood from 1 (rare) to 5 (almost certain) and impact from 1 (minor) to 5 (severe), then multiply.\n\n::: slides\nSLIDE Step 1: Name the risk | Threat + vulnerability + harm; Example: ransomware via unpatched PCs stops invoicing | Write it as one sentence\nSLIDE Step 2: Rate likelihood | 1 rare to 5 almost certain; Use incident history and IT advice | How often could this happen?\nSLIDE Step 3: Rate impact | 1 minor to 5 severe; Think money, customers, law and reputation | How bad would it be?\nSLIDE Step 4: Score and rank | Multiply likelihood by impact; Example bands: 15 to 25 high, 8 to 12 medium, 1 to 6 low | Treat the highest scores first\n:::\n\nUse the bands your organisation has agreed. For example, ransomware stopping invoicing might be rated likelihood 3 and impact 5, giving 15 (high). A lost USB stick with price lists might be likelihood 4 and impact 2, giving 8 (medium).\n\n::: diagram matrix | Risk matrix | Impact (low → high) | Likelihood (low → high)\nManage: frequent but small – fix with simple routines\nAct now: frequent and serious – treat immediately with strong controls\nAccept: rare and small – monitor and review each year\nPrepare: rare but serious – plan backups, insurance and response\n:::\n\n## 3. Treating risk\n\nFor each risk, management chooses one of four treatments. Reduce it by adding controls such as multi-factor authentication, patching or training. Avoid it by stopping the risky activity, for example banning personal USB sticks. Transfer part of it, for example through cyber insurance or a contract with an IT provider. Accept it when the risk is low, and monitor it.\n\nControls can be technical (antivirus), administrative (policies, training) or physical (locked rooms). Combining them in layers is called defence in depth: if one layer fails, another still protects you.\n\n::: quiz\n? A risk is rated likelihood 2 and impact 4. Using the example bands in this lesson, how is it classified?\n- Low, because the likelihood is only 2 || The score uses both factors, not likelihood alone.\n* Medium, with a score of 8 || Correct. 2 x 4 = 8, which falls in the 8 to 12 medium band.\n- High, because the impact is 4 || Impact alone does not decide the band. A score of 8 is medium.\n:::\n\n## Worked example: a food distributor in Luanda\n\nA food distributor in Luanda asked its administration supervisor, Helena, to list the top cyber risks before the budget meeting. With finance, sales and IT she scored five risks.\n\nFake supplier bank-change emails scored 4 x 4 = 16. Ransomware through unpatched PCs stopping invoicing scored 3 x 5 = 15. Staff seeing salary files on a shared drive scored 3 x 3 = 9. Lost phones with customer WhatsApp groups scored 4 x 2 = 8. A server-room power failure scored 2 x 4 = 8.\n\nFor the two high risks Helena proposed three controls: every bank-detail change confirmed by phone with a known contact, monthly patching with a report to management, and offline backups. Medium risks went on a watch list with owners.\n\n::: case | Shared drive at the Talatona office\nAt a logistics company in Talatona, a new HR assistant, Joana, finds that the folder with all 150 employees' contracts and salaries is open to every staff member on the shared drive. Nobody has complained, and the IT technician is on leave for a week.\n? What should Joana do first?\n- Leave it, since nobody has misused the files || The risk exists now. Waiting a week leaves confidential data open to 150 people.\n* Report it to her manager today and ask for access to be limited to HR || Correct. It is a confidentiality risk. Reporting quickly lets an authorised person fix access.\n- Copy the folder to her own laptop to keep it safe || This creates a new risk: an unprotected copy outside the controlled system.\n- Delete the folder so nobody can read it || Deleting breaks availability and destroys records the company needs.\n:::\n\n## Tool: cyber risk register template\n\n- Risk statement: threat + vulnerability + business harm\n- Goal affected: confidentiality, integrity or availability\n- Likelihood (1–5) and the reason for the rating\n- Impact (1–5) and the reason for the rating\n- Score (likelihood x impact) and band\n- Treatment: reduce, avoid, transfer or accept\n- Controls to add, owner and due date\n- Next review date\n\n## Common mistakes\n\n- Thinking cybersecurity is only the IT department's job, when most incidents begin with a person.\n- Focusing only on confidentiality and forgetting that downtime (availability) can cost more.\n- Scoring risks by feeling, without incident history or a common scale.\n\n## Self-check\n\n- What do the three letters of the CIA triad stand for? (Answer: confidentiality, integrity and availability.)\n- Is an unpatched laptop a threat, a vulnerability or a risk? (Answer: a vulnerability.)\n- A risk has likelihood 4 and impact 4. What is its score and band? (Answer: 16, high.)\n\n## Practical assignment\n\nList three information systems your team depends on, for example billing, email and the customer list. For each, write one realistic risk statement, score it with the 5 x 5 method and name the goal of the CIA triad it affects. Share the highest-scoring risk with your manager this week.\n\n## Summary\n\n- The CIA triad gives three goals for security: confidentiality, integrity and availability.\n- Risk exists when a threat can use a vulnerability. Score it as likelihood x impact.\n- Every high risk needs a treatment, controls, an owner and a date.",
+  "## Learning objectives\n\nBy the end of this lesson you will be able to:\n\n- identify the main types of social engineering, including phishing and business email compromise;\n- recognise the pressure triggers attackers use to rush people;\n- apply the SLAM method to check a suspicious email or message;\n- calculate click and report rates from a phishing simulation.\n\n## Key terms\n\n::: terms\nSocial engineering: manipulating people into giving information, money or access\nPhishing: a fake message, usually by email, that tries to make you click a link, open a file or share details\nSpear phishing: phishing aimed at a specific person, using details about their job or company\nBusiness email compromise (BEC): fraud where criminals pose as a director or supplier to get a payment or a bank-detail change\nSmishing and vishing: phishing by SMS (smishing) or by voice call (vishing)\nPretexting: inventing a believable story, such as an IT support call, to get information\n:::\n\n## 1. How social engineering works\n\nTechnical defences are getting stronger, so criminals often target the easiest entry point: people. Social engineering comes through many channels. Phishing is mass email. Spear phishing targets one person, for example the finance clerk named on the company website. Whaling targets senior managers. Smishing uses SMS, vishing uses phone calls, and many scams in Angola now arrive by WhatsApp from an unknown number with a familiar profile photo. Baiting leaves an infected USB stick for someone to find, and tailgating means following an employee through a secure door.\n\nMost attacks follow the same path.\n\n::: diagram steps | How a social engineering attack unfolds\nResearch: the attacker studies the company website, social media and email formats\nContact: a message or call arrives with a believable story\nPressure: urgency, authority or fear stops the victim from thinking\nAction: the victim clicks, pays, shares a password or opens a file\nExit: the attacker disappears, often before anyone notices\n:::\n\n## 2. Pressure triggers\n\nAttackers do not need advanced skills if they can make you act fast. Watch for four triggers. Authority: the message claims to come from the director, a bank or a government office. Urgency and fear: \"your account will be blocked today\", \"the director needs this before the meeting\". Reward and curiosity: a prize, a refund, or a file called \"salary review 2026\". Helpfulness: a polite colleague or supplier who needs a small favour quickly.\n\nWhen you feel a strong emotion from a message, slow down. That feeling is exactly what the attacker designed.\n\n::: quiz\n? An email says: \"This is the Finance Director. I am in a meeting and cannot talk. Process this USD 25,000 payment to a new supplier before 12:00.\" Which triggers does it use?\n- Reward and curiosity || The email offers no prize or secret. It gives an order.\n* Authority and urgency || Correct. It uses a senior title and a short deadline, and blocks verification by saying the director cannot talk.\n- Helpfulness only || The tone is a command from a boss, not a request for a favour.\n:::\n\n## 3. The SLAM check\n\nSLAM is a simple memory aid used in security awareness training to check any message in a few seconds.\n\n::: slides\nSLIDE S – Sender | Read the full address, not just the display name; Look for small changes like rn in place of m; Free email accounts for a company director are a warning | Who really sent this?\nSLIDE L – Links | Hover or long-press to see the real address; The domain must match the real organisation; Short links hide the destination | Where does it really go?\nSLIDE A – Attachments | Unexpected invoices, ZIP files and macros are high risk; Never enable macros on a document from email; Ask the sender by phone if unsure | Did I expect this file?\nSLIDE M – Message | Urgency, secrecy or threats; Requests for passwords, codes or payments; Poor fit with how this person normally writes | Does this make sense?\n:::\n\nIf any SLAM point fails, do not click, reply or forward. Verify through a known channel: call the person on a number from your own records or the company directory, never a number in the suspicious message. Every change of supplier bank details and every unusual payment request should be confirmed this way.\n\nThen report it. Use the \"report phishing\" button if your email has one, or send it to IT as instructed. If you already clicked or typed a password, report immediately and change the password. Fast reporting lets IT block the message for everyone.\n\nMany companies run phishing simulations: safe test emails that show who clicks. Two measures matter. Click rate = clicks ÷ emails sent x 100. Report rate = reports ÷ emails sent x 100. If 120 staff receive a test, 18 click and 30 report, the click rate is 15% and the report rate is 25%. The goal is fewer clicks and more reports over time.\n\n::: quiz\n? A test email goes to 200 staff. 24 click the link and 50 report it. What is the click rate?\n- 25% || 25% is the report rate (50 ÷ 200), not the click rate.\n- 24% || The number of clicks is 24, but the rate must be divided by 200 staff.\n* 12% || Correct. 24 ÷ 200 x 100 = 12%.\n:::\n\n## Worked example: a construction company in Benguela\n\nAt a construction company in Benguela, accounts clerk Pedro received an email that appeared to come from a cement supplier: \"Our bank has changed. Please pay invoice 4471 for USD 48,000 to the new account below.\" The logo and signature looked correct.\n\nPedro applied SLAM. The sender's address used a domain with one extra letter. The message pushed urgency (\"pay today to avoid suspension\"). He called the supplier on the number in the vendor master file. The supplier confirmed that its bank had not changed. Pedro reported the email to IT, which blocked the domain and warned the finance team. One phone call protected USD 48,000.\n\n::: case | WhatsApp message to the Viana sales office\nSales supervisor Marta receives a WhatsApp message from an unknown number with the general manager's photo: \"New number. I am at the airport. Send 300,000 Kz by mobile payment to this account for an urgent client gift. I will repay you tonight.\"\n? What should Marta do?\n- Send the money, because the photo is real || Photos are easy to copy from social media. The photo proves nothing.\n- Reply and ask a personal question to test the sender || Engaging with the attacker wastes time and may reveal more information.\n* Call the general manager on the number she already has and report the message to IT || Correct. She verifies by a known channel and reporting protects colleagues who may get the same message.\n- Block the number and tell nobody || Blocking protects Marta, but colleagues may receive the same scam.\n:::\n\n## Tool: suspicious message checklist\n\n- Sender address checked letter by letter\n- Links hovered or long-pressed, domain confirmed\n- Attachment expected and from a known sender\n- No request for passwords, codes or secrecy\n- Payment or bank change verified by phone on a known number\n- Suspicious message reported, not just deleted\n- If clicked: reported at once and password changed\n\n## Common mistakes\n\n- Trusting the display name or a profile photo instead of checking the real address or number.\n- Calling the phone number written in the suspicious email to \"verify\" it.\n- Deleting phishing quietly, so IT cannot warn others.\n- Feeling too embarrassed to report a click, which gives attackers more time.\n\n## Self-check\n\n- What do the letters SLAM stand for? (Answer: sender, links, attachments, message.)\n- What is business email compromise? (Answer: fraud where criminals pose as a director or supplier to obtain a payment or a bank-detail change.)\n- 300 staff receive a test email and 45 click. What is the click rate? (Answer: 15%.)\n\n## Practical assignment\n\nLook at the last 20 emails in your inbox. Apply the SLAM check to each and note any that fail one point. Then agree with your manager the known phone numbers your team should use to verify payment and bank-change requests, and write them down this week.\n\n## Summary\n\n- Social engineering targets people through email, SMS, calls, WhatsApp and in person.\n- Authority, urgency, reward and helpfulness are the main pressure triggers.\n- Check with SLAM, verify by a known channel, and always report.",
+  "## Learning objectives\n\nBy the end of this lesson you will be able to:\n\n- create a strong passphrase and explain why length matters more than complexity;\n- explain the three authentication factors and how multi-factor authentication works;\n- rank common MFA methods from strongest to weakest;\n- apply least privilege and the joiner-mover-leaver process to user accounts.\n\n## Key terms\n\n::: terms\nAuthentication: proving that a user is who they claim to be\nAuthentication factor: a type of proof – something you know, something you have or something you are\nMulti-factor authentication (MFA): login that requires two or more different factors\nPassphrase: a long password made of several words, easy to remember and hard to guess\nPassword manager: software that creates, stores and fills unique passwords in an encrypted vault\nLeast privilege: giving each user only the access needed to do their job\n:::\n\n## 1. Strong passwords and passphrases\n\nStolen or weak passwords are one of the most common ways attackers get in. Guidance from the US National Institute of Standards and Technology, NIST Special Publication 800-63B, favours long passwords over complex composition rules, encourages checking new passwords against lists of known breached passwords, and advises against forcing regular changes unless there is evidence of compromise.\n\nA small calculation shows why length matters. A password of 8 random lowercase letters has 26 x 26 x 26 x 26 x 26 x 26 x 26 x 26 = about 209 billion combinations. A passphrase of 4 words chosen at random from a list of 7,776 words has 7,776 x 7,776 x 7,776 x 7,776 = about 3,656 trillion combinations, roughly 17,000 times more. Yet \"lamp river mango seven\" is far easier to remember than \"qkzvtrwe\".\n\n::: slides\nSLIDE Step 1: Pick random words | Choose 4 or more unrelated words; Avoid names, birthdays and team names | Random beats clever\nSLIDE Step 2: Make it long | Aim for 15 characters or more; Spaces or hyphens between words are fine | Length is strength\nSLIDE Step 3: Keep it unique | One password per account; Never reuse your work password at home | A leak stays in one place\nSLIDE Step 4: Store it safely | Use the password manager your company approves; Never write passwords on sticky notes or share them | Nobody needs your password, not even IT\n:::\n\nReuse is the hidden danger. Criminals take passwords leaked from one website and try them on email and business systems, an attack called credential stuffing. A password manager solves this by remembering a different strong password for every account.\n\n::: quiz\n? A colleague's work password is \"Luanda@2026\". It meets the company rule of 8 characters with a symbol and a number. What is the main weakness?\n- It is too long to remember || It is short, not long. Length is what makes passwords strong.\n* It is built from a common word and a year that attackers guess first || Correct. City names plus a year are among the first patterns tried in guessing attacks.\n- It contains a symbol, which systems reject || The symbol is allowed. The problem is that the pattern is predictable.\n:::\n\n## 2. Multi-factor authentication\n\nA password alone is one factor: something you know. MFA adds a second, different factor: something you have (a phone app, a token or a security key) or something you are (a fingerprint or face). Two passwords are still one factor. With MFA, a stolen password is not enough to log in.\n\nMFA methods are not equal.\n\n::: diagram pyramid | Strength of login methods\nSecurity keys and passkeys: resist phishing because they only work on the real website\nAuthenticator app with number matching: strong protection for most users\nSMS or voice codes: better than nothing, but can be intercepted or moved by SIM swap\nPassword only: weakest – one stolen password opens the account\n:::\n\nAttackers also use MFA fatigue: they send many login prompts hoping the user taps Approve to stop them. The rule is simple: never approve a prompt you did not start, and report unexpected prompts at once, because they mean someone already has your password.\n\n## 3. Access control\n\nEven strong logins fail if everyone can reach everything. Least privilege means each user gets only the access the job needs. Separation of duties means one person cannot both create and approve a payment. Access should follow the joiner-mover-leaver process.\n\n::: diagram steps | Joiner-mover-leaver process\nJoiner: manager requests access by role and the owner approves it\nMover: new access is added and old access is removed on the same day\nLeaver: accounts are disabled on the last working day and devices returned\nReview: system owners check every account each quarter\n:::\n\nAn access review is a simple calculation. If a finance system has 40 accounts and 6 belong to people who left, 6 ÷ 40 = 15% of accounts are open doors that should not exist.\n\n::: quiz\n? A sales rep moves to the warehouse team. What should happen to her access to the customer pricing system?\n- Keep it in case she returns to sales || Keeping old access breaks least privilege and builds up risk over time.\n- Disable all her accounts until she settles in || She still needs warehouse access to do her new job.\n* Remove pricing access and add the warehouse access she needs || Correct. The mover step changes access to match the new role on the same day.\n:::\n\n## Worked example: a telecom retailer in Lubango\n\nA telecom retailer in Lubango had 12 shops and one shared email account per shop, all with the same password. A former shop manager, who had left three months earlier, still knew it. Customers began receiving fake \"promotion\" emails from a real shop address asking for their ID numbers.\n\nThe operations supervisor, Carlos, acted with IT. They gave every employee a personal account, turned on MFA with an authenticator app, disabled the shared logins and created a leaver checklist signed by HR and IT on each employee's last day. A first quarterly review found 9 of 60 accounts (15%) belonged to former staff and were closed.\n\n::: case | Password request at the Cazenga branch\nBranch supervisor Isabel is on leave. Her colleague Nuno phones her: \"The system needs your approval for a credit note. Just tell me your password and the code on your phone, and I will do it for you.\"\n? What should Isabel do?\n- Give the password but not the MFA code || The password alone is still a secret and should never be shared.\n- Give both, since Nuno is a trusted colleague || Sharing credentials removes accountability, and every action will appear to be hers.\n* Refuse and ask the manager to assign approval rights to a deputy || Correct. Access should be delegated through the system, not by sharing credentials.\n- Tell Nuno to create a new account for himself || Users must not create their own access. Requests go through the owner.\n:::\n\n## Tool: account security checklist\n\n- Passphrase of 15 or more characters, unique to this account\n- Password stored in the approved password manager\n- MFA turned on, preferably an app, passkey or security key\n- No shared accounts, every action traceable to one person\n- Access matches the current job (least privilege)\n- Movers and leavers processed on the day of change\n- Quarterly access review completed and signed\n\n## Common mistakes\n\n- Reusing one password for work email, personal email and social media.\n- Approving an MFA prompt \"just to make it stop\".\n- Keeping access after a role change because removing it feels unnecessary.\n- Using shared accounts, so nobody knows who did what.\n\n## Self-check\n\n- Name the three types of authentication factor. (Answer: something you know, something you have and something you are.)\n- Why is SMS weaker than a security key? (Answer: SMS codes can be intercepted or redirected by SIM swap and can be typed into a fake site, while security keys only work on the real website.)\n- A system has 50 accounts and 5 belong to leavers. What percentage should be closed? (Answer: 10%.)\n\n## Practical assignment\n\nCheck the three accounts you use most at work. Confirm each has a unique passphrase and MFA turned on. Then ask the owner of one shared system in your area for its user list, count accounts belonging to people who left or changed roles, and report the percentage to your manager.\n\n## Summary\n\n- Long, unique passphrases stored in a password manager beat short complex passwords.\n- MFA needs two different factors. Security keys and app-based methods are strongest.\n- Least privilege and the joiner-mover-leaver process close the doors left by old access.",
+  "## Learning objectives\n\nBy the end of this lesson you will be able to:\n\n- name the six functions of the NIST Cybersecurity Framework 2.0 and explain each one;\n- link everyday office activities to the right function;\n- compare a current profile with a target profile and calculate the gaps;\n- choose which gaps to close first.\n\n## Key terms\n\n::: terms\nNIST CSF: the Cybersecurity Framework from the US National Institute of Standards and Technology, a voluntary guide to managing cyber risk\nFunction: one of the six top-level groups of outcomes in CSF 2.0 – Govern, Identify, Protect, Detect, Respond, Recover\nAsset inventory: a list of the hardware, software, data and services an organisation depends on\nCurrent profile: a description of the security outcomes an organisation achieves today\nTarget profile: the outcomes it aims to achieve, based on its risks and goals\nTier: a CSF measure of how rigorous cyber risk management is, from Tier 1 Partial to Tier 4 Adaptive\n:::\n\n## 1. What the CSF is and why it helps\n\nThe NIST Cybersecurity Framework was first published in 2014. Version 2.0, released in February 2024, widened its scope from critical infrastructure to organisations of any size and sector. It is not a law and it does not certify anyone. It is a structured list of outcomes that helps managers and IT discuss cyber risk in the same language, whether the company is a bank in Luanda or a distributor in Huambo.\n\nThe core of CSF 2.0 is six functions. Govern sits at the centre because it guides the other five.\n\n::: diagram cycle | NIST CSF 2.0 functions\nGovern: set strategy, roles, policies and oversight of cyber risk, including suppliers\nIdentify: understand assets, data, risks and improvement needs\nProtect: use safeguards such as access control, training, patching and backups\nDetect: find and analyse possible attacks and unusual activity\nRespond: act on a detected incident – contain, analyse, report and communicate\nRecover: restore systems and operations and learn from the incident\n:::\n\n## 2. The functions in office practice\n\nEach function is made of categories and more detailed outcomes, but managers can start with plain questions.\n\n::: slides\nSLIDE Govern | Who owns cyber risk at board level?; Is there an approved security policy?; Are suppliers with system access assessed? | Leadership sets direction\nSLIDE Identify | Do we have a list of laptops, servers, software and key data?; Have we scored our top risks? | Know what matters most\nSLIDE Protect | Is MFA on for email and remote access?; Are staff trained?; Are patches and backups done? | Reduce the chance of harm\nSLIDE Detect | Who reviews antivirus and login alerts?; Do staff know how to report something odd? | Notice early, lose less\nSLIDE Respond and Recover | Is there a written incident plan with contacts?; Have we tested a restore from backup? | Limit damage and get back to work\n:::\n\nMany functions depend on people outside IT. HR supports Protect through training and leaver processes. Procurement supports Govern by checking suppliers. Every employee supports Detect by reporting phishing.\n\n::: quiz\n? A company decides to check the security of its payroll software supplier before renewing the contract. Which CSF 2.0 function does this mainly support?\n- Detect || Detect is about noticing attacks, not assessing suppliers.\n- Recover || Recover is about restoring operations after an incident.\n* Govern || Correct. Supply chain risk management is part of Govern in CSF 2.0.\n:::\n\n## 3. Using profiles to find and rank gaps\n\nThe CSF suggests comparing a current profile with a target profile. A simple way for a small or medium company is to score each function from 0 (nothing in place) to 4 (fully managed and improving), for today and for the target agreed by management.\n\nExample: Govern current 1, target 3, gap 2. Identify current 1, target 3, gap 2. Protect current 2, target 3, gap 1. Detect current 1, target 2, gap 1. Respond current 0, target 3, gap 3. Recover current 1, target 3, gap 2. The average current score is (1 + 1 + 2 + 1 + 0 + 1) ÷ 6 = 1.0. The biggest gap is Respond, so a written incident response plan would be an early priority.\n\nThis 0 to 4 scale is a practical tool for internal use, not an official NIST rating. The CSF tiers (Partial, Risk Informed, Repeatable, Adaptive) describe the overall rigour of the programme and are a separate idea.\n\n::: diagram steps | Applying the CSF in five steps\nScope: choose the business unit, site or systems to assess\nCurrent profile: score each function today with evidence\nTarget profile: agree the required level with management\nGap analysis: calculate target minus current for each function\nAction plan: close the largest gaps on the highest risks first, then repeat yearly\n:::\n\n::: quiz\n? Detect scores current 2 and target 4. Respond scores current 1 and target 2. Based on gap size alone, which should come first?\n* Detect, with a gap of 2 || Correct. Detect's gap is 4 − 2 = 2, while Respond's is 2 − 1 = 1.\n- Respond, because its current score is lower || A lower score does not mean a larger gap. Compare target minus current.\n- Both equally, since they are both below target || The gaps differ, 2 versus 1, so they are not equal.\n:::\n\n## Worked example: an importer in Viana\n\nAn importer of household goods in Viana, with 60 computers and two warehouses, wanted to improve security after a competitor suffered ransomware. The finance and administration manager, Sónia, used CSF 2.0 for a one-day self-assessment with IT and the warehouse supervisor.\n\nThey found no asset list, no written incident plan and backups that had never been tested. Scores showed Identify current 1 (target 3), Respond current 0 (target 3) and Recover current 1 (target 3). Sónia's 90-day plan was: build an asset inventory in a spreadsheet (Identify), write a two-page incident plan with phone contacts (Respond), and run one test restore each month (Recover). Management approved the plan because it was linked to clear, scored gaps.\n\n::: case | Limited budget at a Benguela distributor\nThe IT coordinator at a Benguela distributor, Rui, has budget for one project this quarter. The self-assessment shows Identify current 0 (target 3), Protect current 2 (target 3) and Detect current 1 (target 2). A vendor is pushing an expensive monitoring tool.\n? What should Rui propose first?\n- Buy the monitoring tool to improve Detect || Without an asset list, he cannot know what the tool should monitor, and Detect's gap is only 1.\n* Build an asset inventory and risk list to close the Identify gap || Correct. Identify has the largest gap, 3, and every other function depends on knowing your assets.\n- Spread the budget evenly across all functions || Spreading thinly closes no gap properly. Prioritise the biggest one.\n- Wait until next year when the budget is bigger || Delay leaves the largest gap open with no action.\n:::\n\n## Tool: CSF quick self-assessment template\n\n- Scope: business unit, site or systems assessed\n- For each of the six functions: current score (0–4) with evidence\n- Target score agreed with management\n- Gap (target − current)\n- Top three gaps linked to the highest risks\n- Actions, owners and due dates for each gap\n- Next assessment date (at least yearly)\n\n## Common mistakes\n\n- Treating the CSF as a one-off checklist instead of a repeating cycle.\n- Jumping to Protect tools before Govern and Identify are in place.\n- Scoring from opinion without evidence such as policies, logs or test results.\n- Claiming the company is \"NIST certified\" – the CSF is voluntary guidance, not a certification.\n\n## Self-check\n\n- List the six functions of NIST CSF 2.0. (Answer: Govern, Identify, Protect, Detect, Respond, Recover.)\n- Which function was added in version 2.0? (Answer: Govern.)\n- Protect scores current 1 and target 4. What is the gap? (Answer: 3.)\n\n## Practical assignment\n\nWith one colleague, score your department on the six CSF functions from 0 to 4, writing one piece of evidence for each score. Agree a target, calculate the gaps and propose one action for the largest gap to your manager this week.\n\n## Summary\n\n- NIST CSF 2.0 organises cyber risk into six functions, with Govern at the centre.\n- Every department, not only IT, contributes to the functions.\n- Compare current and target profiles, then close the largest gaps on the highest risks first.",
+  "## Learning objectives\n\nBy the end of this lesson you will be able to:\n\n- explain how missing patches create risk and what staff must do about updates;\n- prioritise patches using CVSS severity and exposure;\n- apply the 3-2-1 backup rule to your team's important data;\n- calculate potential data loss using RPO and RTO.\n\n## Key terms\n\n::: terms\nPatch: a software update from the vendor that fixes bugs or security weaknesses\nCVE: Common Vulnerabilities and Exposures, a public catalogue that gives each known vulnerability an ID such as CVE-2024-12345\nCVSS: Common Vulnerability Scoring System, a 0 to 10 score of how severe a vulnerability is\nZero-day: a vulnerability that attackers exploit before a patch is available\n3-2-1 rule: keep 3 copies of data, on 2 different types of storage, with 1 copy offsite\nRPO and RTO: recovery point objective (maximum data loss, measured in time) and recovery time objective (maximum downtime)\n:::\n\n## 1. Patching: closing known doors\n\nSoftware always contains mistakes, and some of them let attackers in. When a vendor finds one, it releases a patch. From that moment, criminals know the weakness exists and look for computers that have not been updated.\n\nSoftware that has reached end of support, such as an old operating system the vendor no longer updates, gets no more fixes and should be replaced or isolated.\n\n::: diagram steps | The patch management cycle\nInventory: list every device and application, using the CSF asset list\nMonitor: follow vendor alerts for new patches and vulnerabilities\nPrioritise: rank by severity, exposure and business importance\nTest: try important patches on a few machines first\nDeploy: roll out within the agreed time, starting with the most critical\nVerify: confirm every device updated and report the patch rate\n:::\n\nOffice staff have a clear role: restart when updates ask you to, do not postpone them for weeks, never install pirated or unapproved software, and report devices that show update errors.\n\n## 2. Prioritising patches\n\nNot every patch can go out on day one, so IT needs an order. The CVSS score gives severity bands: Low 0.1 to 3.9, Medium 4.0 to 6.9, High 7.0 to 8.9 and Critical 9.0 to 10.0. Severity alone is not enough. Raise the priority when the system is reachable from the internet (email servers, firewalls, VPNs, websites), when the vulnerability is known to be actively exploited, or when the system is critical to the business, such as billing.\n\nA useful measure is the patch compliance rate: devices fully patched ÷ total devices x 100. If 102 of 120 laptops are up to date, the rate is 85%, and 18 laptops still need attention.\n\n::: quiz\n? IT has two patches. Patch A fixes a CVSS 9.8 flaw on the internet-facing VPN. Patch B fixes a CVSS 6.5 flaw in a desktop app used offline by two people. Which goes first?\n- Patch B, because it affects users directly || Patch B is medium severity with low exposure. It can wait.\n* Patch A, because it is critical and exposed to the internet || Correct. Critical severity plus internet exposure makes it the top priority.\n- Both at the end of the month together || A critical, exposed flaw should not wait for a monthly cycle.\n:::\n\n## 3. Backups and the 3-2-1 rule\n\nPatching reduces the chance of an incident. Backups decide whether you can recover from one. The 3-2-1 rule is the standard starting point.\n\n::: slides\nSLIDE 3 copies | The original data plus two backups; One failure never leaves you with nothing | Redundancy first\nSLIDE 2 types of storage | For example a server disk and a cloud service or tape; Different media fail in different ways | Do not put all copies in one place\nSLIDE 1 copy offsite | Another building, another city or the cloud; Protects against fire, flood and theft | Distance protects\nSLIDE Offline or immutable | Ransomware tries to encrypt backups too; A disconnected or unchangeable copy survives | Some extend the rule to 3-2-1-1-0\nSLIDE Test the restore | Restore a real file every month; 0 errors is the target | An untested backup is only a hope\n:::\n\nRemember that file sync services are not backups: if a file is deleted or encrypted on your laptop, sync copies the damage. A backup keeps older versions you can go back to.\n\nTwo targets connect backups to the business. RPO is the maximum data loss the business accepts, measured in time. RTO is the maximum time a system can be down. Example: backups run every night at 22:00, and the server fails at 15:00 the next day. Everything since 22:00 is lost, which is 17 hours of data. If sales say they can lose only 4 hours of orders, the RPO is 4 hours, so backups must run at least every 4 hours.\n\n::: quiz\n? A system is backed up at 06:00, 12:00 and 18:00. It fails at 16:30. How much data is lost?\n- 10 hours and 30 minutes || That counts from 06:00, but a newer backup exists at 12:00.\n- 1 hour and 30 minutes || That counts to the 18:00 backup, which had not happened yet.\n* 4 hours and 30 minutes || Correct. The last backup was at 12:00, and 12:00 to 16:30 is 4 hours 30 minutes.\n:::\n\n## Worked example: a logistics company at Lobito port\n\nA logistics company at Lobito port found a ransom note on its file server one Monday morning. Shipment files and customer invoices were encrypted. The attackers had entered through a remote access system that had missed a critical patch for three months.\n\nIt had nightly backups to a second server, plus a weekly copy on a disk stored offline in the Benguela office. The second server was also encrypted, but the offline disk was safe. IT restored the data in 9 hours, within the 12-hour RTO. Because the offline copy was from Friday, staff re-entered two days of shipments. Afterwards, management moved the remote access system into a 7-day critical patch window and added daily offline copies, cutting the possible loss from up to 7 days to 1 day.\n\n::: case | Update reminder at the Kilamba office\nPayroll officer Ana has postponed a security update on her laptop for three weeks because payroll is due. Today the screen says the update will install automatically at 18:00. She plans to work until 19:00.\n? What should Ana do?\n- Disconnect from the network so the update cannot run || This blocks a security fix and leaves the laptop vulnerable for longer.\n* Save her work and let the update install, or agree a time with IT today || Correct. Security updates should not be delayed for weeks. She protects her work and the laptop.\n- Ask a colleague to switch off updates on her laptop || Changing settings without IT approval weakens security and breaks policy.\n- Ignore it and keep working through the restart || Unsaved payroll work could be lost when the laptop restarts.\n:::\n\n## Tool: patch and backup checklist\n\n- Asset list up to date, with software versions\n- Critical internet-facing patches within the agreed window\n- Patch compliance rate reported monthly\n- No end-of-support or pirated software in use\n- 3 copies, 2 media types, 1 offsite, 1 offline or immutable\n- RPO and RTO agreed with the business for each key system\n- Monthly test restore recorded with result\n\n## Common mistakes\n\n- Postponing updates for weeks because \"now is not a good time\".\n- Treating cloud sync as a backup.\n- Keeping every backup connected to the network, where ransomware can reach it.\n- Never testing a restore until the day it is needed.\n\n## Self-check\n\n- What does the 3-2-1 rule mean? (Answer: 3 copies of data, on 2 different types of storage, with 1 copy offsite.)\n- Which CVSS band covers scores from 9.0 to 10.0? (Answer: Critical.)\n- Backups run every 6 hours. What is the maximum data loss? (Answer: up to 6 hours.)\n\n## Practical assignment\n\nChoose your team's most important data, such as the customer list or payroll files. Find out where it is backed up, how often, whether one copy is offsite and offline, and when a restore was last tested. Write down the RPO this implies and discuss any gap with IT and your manager this week.\n\n## Summary\n\n- Patches close known weaknesses. Prioritise by CVSS severity, internet exposure and business importance.\n- Follow 3-2-1 and keep one copy offline or immutable, because ransomware targets backups.\n- Agree RPO and RTO with the business and test restores regularly.",
+  "## Learning objectives\n\nBy the end of this lesson you will be able to:\n\n- describe the four phases of the incident response lifecycle;\n- apply the first-hour actions when you suspect an incident;\n- classify information and apply basic data protection principles;\n- explain the main points of Angola's personal data protection law and when to involve legal experts.\n\n## Key terms\n\n::: terms\nSecurity incident: an event that threatens the confidentiality, integrity or availability of systems or data\nPersonal data breach: an incident in which personal data is lost, stolen, disclosed or changed without authorisation\nIncident response plan: a written guide that says who does what, and who to call, when an incident happens\nContainment: actions that stop an incident from spreading, such as isolating an infected laptop\nPersonal data: any information about an identified or identifiable person\nData classification: sorting information into levels, such as Public to Restricted, so each gets the right protection\n:::\n\n## 1. The incident response lifecycle\n\nEven with good controls, incidents happen. What matters is how quickly and calmly the organisation reacts. NIST Special Publication 800-61 (Revision 2) describes a four-phase lifecycle. Another widely taught model from SANS uses six steps (preparation, identification, containment, eradication, recovery, lessons learned), but the logic is the same.\n\n::: diagram cycle | Incident response lifecycle (NIST SP 800-61 Rev. 2)\nPreparation: plan, contacts, roles, tools, backups and training ready before anything happens\nDetection and analysis: notice signs, confirm the incident and judge its scope and severity\nContainment, eradication and recovery: stop the spread, remove the cause and restore systems\nPost-incident activity: review lessons learned and improve controls and the plan\n:::\n\nPreparation is where most of the value lies. A two-page plan with names, phone numbers (including the IT provider and management), decision rights and a list of critical systems lets people act in minutes instead of hours.\n\n## 2. What staff do in the first hour\n\nMost incidents are first noticed by ordinary staff: a ransom note, a strange login prompt, files with odd names, or an email sent from your account that you did not write.\n\n::: slides\nSLIDE Step 1: Recognise | Ransom notes, unknown pop-ups, files renamed; Logins or emails you did not make | If it feels wrong, treat it as real\nSLIDE Step 2: Report at once | Call IT or the incident contact, do not just email; Give your name, device and location | Minutes matter\nSLIDE Step 3: Contain | Disconnect from network and Wi-Fi; Do not switch off unless IT says so | Keep evidence, stop the spread\nSLIDE Step 4: Record | Time, what you saw, what you clicked; Take a photo of the screen | Facts help the investigation\nSLIDE Step 5: Do not | Do not pay, delete files or try to fix it yourself; Do not discuss it on social media | Let the response team lead\n:::\n\nDisconnecting stops ransomware from reaching shared drives, while leaving the machine on keeps information in memory that investigators may need. Follow your own company's plan if it says otherwise.\n\n::: quiz\n? A sales assistant sees a ransom message on her screen and her files have new extensions. What should she do first?\n- Switch the laptop off and go home || Powering off can destroy evidence, and leaving delays the report.\n* Disconnect from the network and call the IT contact immediately || Correct. Containment and fast reporting limit the spread to other systems.\n- Search the internet for a free decryption tool || This wastes time and may download more malware.\n:::\n\n## 3. Data protection basics\n\nMany incidents involve personal data: customer lists, employee files, ID copies, CCTV images. Good data protection follows principles found in most modern privacy laws: collect data for a clear purpose, collect only the minimum needed, keep it accurate, keep it no longer than necessary, and protect it with suitable security.\n\nA data classification scheme tells staff how to handle each type of information.\n\n::: diagram pyramid | Data classification levels\nRestricted: highest harm if exposed, such as salaries, health data and ID documents – named access only, encrypted\nConfidential: customer lists, contracts and prices – need-to-know access, no personal email\nInternal: procedures and internal memos – staff only\nPublic: website content and published brochures – no restriction\n:::\n\nIn Angola, the main law is Lei n.º 22/11 de 17 de Junho, the Lei da Protecção de Dados Pessoais. It applies to processing of personal data by public, private and cooperative entities. It defines personal data as any information, in any form including image and sound, about an identified or identifiable person, and lists sensitive data such as health, religious belief, political opinion, racial or ethnic origin and sex life. It gives people rights including access, information, rectification, cancellation and opposition. It created the Agência de Protecção de Dados (APD) as the supervisory authority, and many types of processing must be notified to, or authorised by, the APD. Detailed obligations, such as notification procedures and penalties, should always be confirmed with your legal or compliance team.\n\n::: quiz\n? Which item belongs in the Restricted level of a typical classification scheme?\n- The company's published product brochure || Brochures are public information.\n- An internal memo about the canteen schedule || This is internal, low-harm information.\n* Scanned copies of employees' identity cards || Correct. ID documents are personal data with high harm if exposed, so they need the strongest protection.\n:::\n\n## Worked example: a stolen laptop at a Luanda distributor\n\nA sales representative at a beverage distributor in Luanda had a laptop stolen from a car. It held an export of 3,000 customer records with names, phone numbers and addresses, and it was not encrypted.\n\nThe representative called the IT helpdesk within an hour. IT followed the plan: the device's accounts were disabled and passwords reset (containment), the theft was reported to the police, and the incident team, including the legal adviser, assessed what personal data was exposed and whether the APD or the customers needed to be informed. In the post-incident review, the company turned on full-disk encryption for all laptops, banned local exports of customer data and added the case to staff training.\n\n::: case | Ransom note at the Huambo office\nOn a Saturday, warehouse supervisor Domingos comes in and sees a ransom note on two office PCs demanding payment in cryptocurrency within 48 hours. The shared drive is not opening.\n? What should Domingos do first?\n- Pay the ransom quickly to protect the business || Payment is a management decision with legal and ethical issues and does not guarantee recovery.\n- Restart both PCs to see if the problem goes away || Restarting can spread damage and destroy evidence.\n- Wait until Monday to tell IT || Two days of delay gives the ransomware time to spread and reach backups.\n* Disconnect the PCs from the network and call the incident contact number from the plan || Correct. He contains the spread and starts the response at once.\n:::\n\n## Tool: incident first-response card\n\n- Incident contact name and phone number (24/7)\n- Disconnect from network and Wi-Fi, do not switch off\n- Record time, device, location and what you saw\n- Photo of the screen or message\n- Do not pay, delete, fix or post on social media\n- If personal data may be involved: inform the legal or compliance contact\n- After closure: lessons-learned meeting within two weeks\n\n## Common mistakes\n\n- Waiting to \"be sure\" before reporting, which gives attackers more time.\n- Switching off or wiping a device before IT has looked at it.\n- Keeping personal data longer, or in more places, than needed.\n- Assuming data protection is only a legal issue, not a daily handling issue for every employee.\n\n## Self-check\n\n- Name the four phases of the NIST SP 800-61 Rev. 2 lifecycle. (Answer: preparation, detection and analysis, containment eradication and recovery, and post-incident activity.)\n- Why disconnect an infected PC from the network instead of switching it off? (Answer: disconnecting stops the spread, while keeping the machine on preserves evidence.)\n- Which Angolan authority supervises personal data protection? (Answer: the Agência de Protecção de Dados, APD.)\n\n## Practical assignment\n\nFind your company's incident contact and write it on a card near your desk. Then list the personal data your team holds, give each type a classification level and check where it is stored. Share one improvement, such as deleting old copies, with your manager this week.\n\n## Summary\n\n- Incident response runs from preparation to lessons learned. Preparation makes the rest fast.\n- In the first hour: recognise, report, contain, record, and do not act alone.\n- Classify data, apply data protection principles and confirm legal duties under Lei n.º 22/11 with experts."
+ ],
+ "slides": [
+  [
+   {
+    "title": "What you will learn",
+    "points": [
+     "Explain the CIA triad",
+     "Tell threats, vulnerabilities and risks apart",
+     "Score a cyber risk with likelihood and impact",
+     "Choose a treatment for a high risk"
+    ],
+    "takeaway": "Security protects information, not just computers"
+   },
+   {
+    "title": "The CIA triad",
+    "points": [
+     "Confidentiality: only authorised people see the data",
+     "Integrity: data stays accurate and complete",
+     "Availability: systems work when needed"
+    ],
+    "takeaway": "Every incident harms at least one of the three"
+   },
+   {
+    "title": "Threat, vulnerability, risk",
+    "points": [
+     "Threat: who or what can cause harm",
+     "Vulnerability: the weakness a threat uses",
+     "Risk: likelihood combined with impact"
+    ],
+    "takeaway": "No vulnerability, no risk from that threat"
+   },
+   {
+    "title": "Scoring a risk",
+    "points": [
+     "Rate likelihood 1 to 5",
+     "Rate impact 1 to 5",
+     "Multiply for a score out of 25"
+    ],
+    "takeaway": "Treat the highest scores first"
+   },
+   {
+    "title": "Common threats",
+    "points": [
+     "Phishing and social engineering",
+     "Malware and ransomware",
+     "Lost or stolen devices",
+     "Insider mistakes and misuse"
+    ],
+    "takeaway": "Most attacks start with a person, not a machine"
+   },
+   {
+    "title": "Four risk treatments",
+    "points": [
+     "Reduce with controls",
+     "Avoid the risky activity",
+     "Transfer, for example insurance",
+     "Accept and monitor"
+    ],
+    "takeaway": "Defence in depth: several layers of control"
+   },
+   {
+    "title": "Common mistakes",
+    "points": [
+     "Thinking security is only IT's job",
+     "Ignoring availability",
+     "Scoring risks by feeling only"
+    ],
+    "takeaway": "Everyone in the office is part of security"
+   }
+  ],
+  [
+   {
+    "title": "What you will learn",
+    "points": [
+     "Name the main types of social engineering",
+     "Spot the pressure triggers attackers use",
+     "Check a message with the SLAM method",
+     "Report and verify correctly"
+    ],
+    "takeaway": "Attackers hack people before they hack systems"
+   },
+   {
+    "title": "Types of social engineering",
+    "points": [
+     "Phishing and spear phishing",
+     "Business email compromise (BEC)",
+     "Smishing, vishing and WhatsApp scams",
+     "Pretexting, baiting and tailgating"
+    ],
+    "takeaway": "Same trick, different channel"
+   },
+   {
+    "title": "Pressure triggers",
+    "points": [
+     "Authority: the boss or a bank says so",
+     "Urgency and fear: act now or lose out",
+     "Reward and curiosity: a prize or a secret file",
+     "Helpfulness: please help me quickly"
+    ],
+    "takeaway": "Strong emotion is a warning sign"
+   },
+   {
+    "title": "The SLAM check",
+    "points": [
+     "Sender: is the address exactly right?",
+     "Links: hover and read the real destination",
+     "Attachments: unexpected files are dangerous",
+     "Message: tone, urgency and requests"
+    ],
+    "takeaway": "Ten seconds of checking can save millions"
+   },
+   {
+    "title": "Verify by a known channel",
+    "points": [
+     "Call back on a number from your own records",
+     "Never use contact details in the suspicious message",
+     "Confirm every bank-detail change and payment request"
+    ],
+    "takeaway": "Trust, but verify independently"
+   },
+   {
+    "title": "Report, do not just delete",
+    "points": [
+     "Use the report button or tell IT",
+     "If you clicked, report at once and change your password",
+     "Fast reports protect colleagues"
+    ],
+    "takeaway": "Reporting is never a mistake"
+   },
+   {
+    "title": "Measuring awareness",
+    "points": [
+     "Click rate = clicks ÷ emails sent x 100",
+     "Report rate = reports ÷ emails sent x 100",
+     "Aim for clicks down and reports up"
+    ],
+    "takeaway": "What gets measured improves"
+   }
+  ],
+  [
+   {
+    "title": "What you will learn",
+    "points": [
+     "Create strong passphrases",
+     "Explain the three authentication factors",
+     "Rank MFA methods by strength",
+     "Apply least privilege and the joiner-mover-leaver process"
+    ],
+    "takeaway": "Identity is the new front door"
+   },
+   {
+    "title": "Length beats complexity",
+    "points": [
+     "Long passphrases are harder to crack than short complex passwords",
+     "NIST SP 800-63B favours length over composition rules",
+     "Change passwords when compromised, not on a fixed calendar"
+    ],
+    "takeaway": "Four random words beat eight random letters"
+   },
+   {
+    "title": "Never reuse passwords",
+    "points": [
+     "Credential stuffing tries leaked passwords on other sites",
+     "One leak can open email, banking and work systems",
+     "A password manager remembers unique passwords for you"
+    ],
+    "takeaway": "One account, one password"
+   },
+   {
+    "title": "Three authentication factors",
+    "points": [
+     "Something you know: password or PIN",
+     "Something you have: phone, token or security key",
+     "Something you are: fingerprint or face"
+    ],
+    "takeaway": "MFA = two or more different factors"
+   },
+   {
+    "title": "MFA strength",
+    "points": [
+     "Security keys and passkeys resist phishing",
+     "Authenticator apps are strong for most users",
+     "SMS codes are better than nothing"
+    ],
+    "takeaway": "Never approve a login prompt you did not start"
+   },
+   {
+    "title": "Least privilege",
+    "points": [
+     "Give only the access needed for the job",
+     "Separate duties for payments and approvals",
+     "Review access every quarter"
+    ],
+    "takeaway": "Less access, less damage"
+   },
+   {
+    "title": "Joiner, mover, leaver",
+    "points": [
+     "Joiner: approved access on day one",
+     "Mover: remove old access when roles change",
+     "Leaver: disable accounts on the last day"
+    ],
+    "takeaway": "Old accounts are open doors"
+   }
+  ],
+  [
+   {
+    "title": "What you will learn",
+    "points": [
+     "Name the six functions of NIST CSF 2.0",
+     "Link each function to office practice",
+     "Build a current and target profile",
+     "Prioritise gaps with a simple score"
+    ],
+    "takeaway": "A shared map for managing cyber risk"
+   },
+   {
+    "title": "What the CSF is",
+    "points": [
+     "Voluntary framework from the US National Institute of Standards and Technology",
+     "Version 2.0 published in 2024",
+     "Usable by organisations of any size or sector"
+    ],
+    "takeaway": "A common language for managers and IT"
+   },
+   {
+    "title": "Govern and Identify",
+    "points": [
+     "Govern: strategy, roles, policy and supplier risk",
+     "Identify: know your assets, data and risks"
+    ],
+    "takeaway": "You cannot protect what you do not know"
+   },
+   {
+    "title": "Protect and Detect",
+    "points": [
+     "Protect: access control, training, patching, backups",
+     "Detect: monitor and notice attacks early"
+    ],
+    "takeaway": "Prevent what you can, spot what you cannot"
+   },
+   {
+    "title": "Respond and Recover",
+    "points": [
+     "Respond: contain, analyse, communicate",
+     "Recover: restore systems and learn"
+    ],
+    "takeaway": "Plan before the crisis, not during it"
+   },
+   {
+    "title": "Profiles and gaps",
+    "points": [
+     "Current profile: where we are today",
+     "Target profile: where we need to be",
+     "Gap = target minus current"
+    ],
+    "takeaway": "Close the biggest gaps on the highest risks first"
+   },
+   {
+    "title": "Common mistakes",
+    "points": [
+     "Treating the CSF as a one-off checklist",
+     "Skipping Govern and Identify",
+     "Buying tools before knowing assets"
+    ],
+    "takeaway": "The CSF is a cycle, not a project"
+   }
+  ],
+  [
+   {
+    "title": "What you will learn",
+    "points": [
+     "Explain why patching matters",
+     "Prioritise updates with CVSS and exposure",
+     "Apply the 3-2-1 backup rule",
+     "Calculate data loss with RPO and RTO"
+    ],
+    "takeaway": "Patch to prevent, back up to recover"
+   },
+   {
+    "title": "Why patch",
+    "points": [
+     "Attackers use known weaknesses in old software",
+     "A patch fixes a vulnerability",
+     "Unsupported software gets no more fixes"
+    ],
+    "takeaway": "A known flaw without a patch is an open door"
+   },
+   {
+    "title": "The patch cycle",
+    "points": [
+     "Inventory, monitor, prioritise, test, deploy, verify",
+     "Update laptops, servers, phones, routers and apps"
+    ],
+    "takeaway": "Patching is a routine, not an event"
+   },
+   {
+    "title": "Prioritising with CVSS",
+    "points": [
+     "Scores from 0 to 10",
+     "Critical 9.0 to 10.0, High 7.0 to 8.9",
+     "Raise priority if exposed to the internet or actively exploited"
+    ],
+    "takeaway": "Severity plus exposure sets the order"
+   },
+   {
+    "title": "The 3-2-1 rule",
+    "points": [
+     "3 copies of important data",
+     "2 different types of storage",
+     "1 copy offsite"
+    ],
+    "takeaway": "Keep at least one copy offline or immutable"
+   },
+   {
+    "title": "Sync is not backup",
+    "points": [
+     "Cloud sync copies deletions and encrypted files too",
+     "Backups keep older versions you can restore"
+    ],
+    "takeaway": "Test restores regularly"
+   },
+   {
+    "title": "RPO and RTO",
+    "points": [
+     "RPO: how much data you can afford to lose",
+     "RTO: how long you can be down",
+     "Backup frequency must match the RPO"
+    ],
+    "takeaway": "Agree both with the business, not only IT"
+   }
+  ],
+  [
+   {
+    "title": "What you will learn",
+    "points": [
+     "Describe the incident response lifecycle",
+     "Act correctly in the first hour",
+     "Classify data and apply data protection principles",
+     "Know the basics of Angola's data protection law"
+    ],
+    "takeaway": "Fast, calm, recorded action limits damage"
+   },
+   {
+    "title": "The incident response lifecycle",
+    "points": [
+     "Preparation",
+     "Detection and analysis",
+     "Containment, eradication and recovery",
+     "Post-incident activity"
+    ],
+    "takeaway": "From NIST SP 800-61"
+   },
+   {
+    "title": "The first hour for staff",
+    "points": [
+     "Recognise and report at once",
+     "Disconnect from the network, do not switch off",
+     "Write down what you saw and when"
+    ],
+    "takeaway": "Do not investigate alone or pay a ransom"
+   },
+   {
+    "title": "Personal data",
+    "points": [
+     "Any information about an identifiable person",
+     "Includes image and sound",
+     "Sensitive data needs extra care"
+    ],
+    "takeaway": "Collect only what you need"
+   },
+   {
+    "title": "Data protection principles",
+    "points": [
+     "Clear purpose",
+     "Minimum data",
+     "Accuracy",
+     "Limited retention",
+     "Security"
+    ],
+    "takeaway": "Treat other people's data as you want yours treated"
+   },
+   {
+    "title": "Data classification",
+    "points": [
+     "Restricted, Confidential, Internal, Public",
+     "Label and handle by level"
+    ],
+    "takeaway": "The higher the level, the stronger the control"
+   },
+   {
+    "title": "Angola: Lei n.º 22/11",
+    "points": [
+     "Lei da Protecção de Dados Pessoais of 17 June 2011",
+     "Supervised by the Agência de Protecção de Dados (APD)",
+     "Gives people rights over their data"
+    ],
+    "takeaway": "Check obligations with your legal team"
+   }
+  ]
+ ]
+}

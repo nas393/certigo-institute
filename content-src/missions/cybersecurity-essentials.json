@@ -1,0 +1,475 @@
+{
+ "slug": "cybersecurity-essentials",
+ "title": "The ransomware week",
+ "review": {
+  "learner": 9,
+  "manager": 8,
+  "director": 8,
+  "score_pct": 85,
+  "checked": "2026-12-18",
+  "notes": "Built on the course: CIA triad, 5 x 5 risk scoring, risk treatments, SLAM, BEC, click and report rates, MFA fatigue, least privilege, joiner-mover-leaver, CVSS bands, patch compliance, 3-2-1, RPO, incident first hour, Lei n.º 22/11 (needs expert review). Calculations checked. Fictional company. Some steps are simpler than the procurement sample."
+ },
+ "content": {
+  "role": "Office Security Champion",
+  "company": "Kwanza Express Distribution (fictional), a consumer goods distributor in Luanda with 120 office staff and three warehouses",
+  "briefing": "After a competitor was hit by ransomware, the general manager names you security champion. In one week you must rank the top risks, stop fraud emails, clean up logins, check patches and backups, and handle a live incident. Management wants real action, not posters.",
+  "skills": {
+   "risk": "Risk and CIA triad",
+   "phish": "Phishing and fraud",
+   "access": "Logins and access",
+   "resil": "Patching, backups and response"
+  },
+  "steps": [
+   {
+    "skill": "risk",
+    "variants": [
+     {
+      "text": "Your manager asks which of two risks to fund first: fake bank-change emails (likelihood 4, impact 4) or a server power failure (likelihood 2, impact 4).",
+      "choices": [
+       {
+        "t": "Fund the bank-change email controls first",
+        "p": 2,
+        "f": "16 beats 8. The higher score gets treatment first."
+       },
+       {
+        "t": "Fund the power failure, as impact is equal",
+        "p": 1,
+        "f": "Impact is equal, but likelihood doubles the email risk."
+       },
+       {
+        "t": "Split the money equally between both risks",
+        "p": 0,
+        "f": "Equal funding ignores the scores you calculated."
+       }
+      ]
+     },
+     {
+      "text": "A risk scores likelihood 1 and impact 2 on your 5 x 5 matrix. A colleague wants an expensive new tool for it.",
+      "choices": [
+       {
+        "t": "Accept it and review it next year",
+        "p": 2,
+        "f": "A score of 2 is low. Accept and monitor is reasonable."
+       },
+       {
+        "t": "Buy the tool to be completely safe",
+        "p": 0,
+        "f": "Spending on a low risk takes money from high ones."
+       },
+       {
+        "t": "Transfer it with an insurance policy",
+        "p": 1,
+        "f": "Possible, but the cost is hard to justify for a score of 2."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "risk",
+    "variants": [
+     {
+      "text": "A criminal changes the account number on a supplier record in your finance system. Which goal of the CIA triad is hit?",
+      "choices": [
+       {
+        "t": "Integrity",
+        "p": 2,
+        "f": "The data is no longer accurate. That is integrity."
+       },
+       {
+        "t": "Confidentiality",
+        "p": 0,
+        "f": "Nothing was disclosed. The data was changed."
+       },
+       {
+        "t": "Availability",
+        "p": 1,
+        "f": "The system still works. Availability is not the main issue."
+       }
+      ]
+     },
+     {
+      "text": "The billing server stops for a day after a power cut, but no data is lost or seen. Which goal is hit?",
+      "choices": [
+       {
+        "t": "Availability",
+        "p": 2,
+        "f": "The system was not usable when needed."
+       },
+       {
+        "t": "Integrity",
+        "p": 1,
+        "f": "The data stayed correct, so integrity held."
+       },
+       {
+        "t": "Confidentiality",
+        "p": 0,
+        "f": "No one saw data they should not."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "phish",
+    "variants": [
+     {
+      "text": "An email from the 'Finance Director' asks you to pay USD 30,000 to a new supplier before noon and says not to call because he is in a meeting.",
+      "choices": [
+       {
+        "t": "Call the director on the known number first",
+        "p": 2,
+        "f": "Verification by a known channel defeats authority and urgency."
+       },
+       {
+        "t": "Pay it, since the director is senior to you",
+        "p": 0,
+        "f": "This is classic business email compromise."
+       },
+       {
+        "t": "Reply to the email asking for confirmation",
+        "p": 1,
+        "f": "Replying may reach the attacker, who will confirm."
+       }
+      ]
+     },
+     {
+      "text": "A cement supplier emails new bank details with a correct logo. The sender domain has one extra letter.",
+      "choices": [
+       {
+        "t": "Hold the change and call the supplier",
+        "p": 2,
+        "f": "The SLAM sender check failed. Verify on the number in your records."
+       },
+       {
+        "t": "Update the details, the logo is genuine",
+        "p": 0,
+        "f": "Logos are easy to copy. The domain is the real clue."
+       },
+       {
+        "t": "Ask the sender to send a bank letter",
+        "p": 1,
+        "f": "A fake sender can also fake a letter."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "phish",
+    "variants": [
+     {
+      "text": "A colleague clicked a link in a fake delivery email and typed his password, but feels embarrassed to tell IT.",
+      "choices": [
+       {
+        "t": "Report it now and change the password",
+        "p": 2,
+        "f": "Fast reporting lets IT block the attacker in time."
+       },
+       {
+        "t": "Wait a day to see if anything happens",
+        "p": 0,
+        "f": "Delay gives the attacker time to use the account."
+       },
+       {
+        "t": "Delete the email and clear the browser",
+        "p": 1,
+        "f": "Cleaning up hides the problem but the password is still stolen."
+       }
+      ]
+     },
+     {
+      "text": "Your phishing test sent 200 emails. 30 staff clicked and 60 reported. The director asks for the click rate.",
+      "choices": [
+       {
+        "t": "15%",
+        "p": 2,
+        "f": "30 divided by 200 is 15%."
+       },
+       {
+        "t": "30%",
+        "p": 1,
+        "f": "30% is the report rate, 60 divided by 200."
+       },
+       {
+        "t": "45%",
+        "p": 0,
+        "f": "Clicks and reports should not be added together."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "phish",
+    "variants": [
+     {
+      "text": "A WhatsApp message from an unknown number with the general manager's photo asks you to send 250,000 Kz by mobile payment urgently.",
+      "choices": [
+       {
+        "t": "Call the manager's known number and report it",
+        "p": 2,
+        "f": "You verify and warn others who may get the same scam."
+       },
+       {
+        "t": "Send the money, the photo is clearly real",
+        "p": 0,
+        "f": "Profile photos are easy to copy."
+       },
+       {
+        "t": "Block the number and say nothing to anyone",
+        "p": 1,
+        "f": "You are safe, but colleagues may still fall for it."
+       }
+      ]
+     },
+     {
+      "text": "You find a USB stick labelled 'Salaries 2026' in the office car park.",
+      "choices": [
+       {
+        "t": "Hand it to IT without plugging it in",
+        "p": 2,
+        "f": "This could be baiting. IT can check it safely."
+       },
+       {
+        "t": "Plug it in to find the owner",
+        "p": 0,
+        "f": "Infected USB sticks run malware when connected."
+       },
+       {
+        "t": "Throw it in the bin straight away",
+        "p": 1,
+        "f": "Safe for you, but IT should know about possible baiting."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "access",
+    "variants": [
+     {
+      "text": "A team leader wants one shared login for the five people who use the stock system, to save licence costs.",
+      "choices": [
+       {
+        "t": "Insist on personal accounts with MFA",
+        "p": 2,
+        "f": "Every action must trace to one person."
+       },
+       {
+        "t": "Allow it if the password is very long",
+        "p": 1,
+        "f": "Length helps, but nobody knows who did what."
+       },
+       {
+        "t": "Allow it and write the password on the wall",
+        "p": 0,
+        "f": "This removes all accountability and security."
+       }
+      ]
+     },
+     {
+      "text": "You receive three MFA approval prompts at 2 a.m. that you did not start.",
+      "choices": [
+       {
+        "t": "Deny them and report to IT at once",
+        "p": 2,
+        "f": "Someone has your password. IT must reset it."
+       },
+       {
+        "t": "Approve one so the prompts stop",
+        "p": 0,
+        "f": "This is MFA fatigue. Approving lets the attacker in."
+       },
+       {
+        "t": "Ignore them and check in the morning",
+        "p": 1,
+        "f": "Denying is right, but waiting to report gives the attacker time."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "access",
+    "variants": [
+     {
+      "text": "A sales rep moves to the warehouse team today. She still has access to customer pricing.",
+      "choices": [
+       {
+        "t": "Remove pricing access, add warehouse access",
+        "p": 2,
+        "f": "The mover step matches access to the new role."
+       },
+       {
+        "t": "Keep pricing access in case she returns",
+        "p": 0,
+        "f": "Old access builds up risk over time."
+       },
+       {
+        "t": "Disable all her access for a few weeks",
+        "p": 1,
+        "f": "Safe, but she cannot do her new job."
+       }
+      ]
+     },
+     {
+      "text": "An access review finds 9 of 60 finance accounts belong to people who left. What share must be closed?",
+      "choices": [
+       {
+        "t": "15%",
+        "p": 2,
+        "f": "9 divided by 60 is 15%."
+       },
+       {
+        "t": "9%",
+        "p": 0,
+        "f": "9 is the count, not the percentage."
+       },
+       {
+        "t": "6%",
+        "p": 1,
+        "f": "The base is 60 accounts, so the share is 15%."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "resil",
+    "variants": [
+     {
+      "text": "IT has two patches: CVSS 9.8 on the internet-facing VPN and CVSS 6.0 in an offline drawing app.",
+      "choices": [
+       {
+        "t": "Patch the VPN first, within days",
+        "p": 2,
+        "f": "Critical severity plus internet exposure sets top priority."
+       },
+       {
+        "t": "Patch the drawing app first, it is easier",
+        "p": 0,
+        "f": "Ease does not decide priority. Risk does."
+       },
+       {
+        "t": "Do both at the end of the month",
+        "p": 1,
+        "f": "A critical exposed flaw should not wait for the monthly cycle."
+       }
+      ]
+     },
+     {
+      "text": "Only 96 of 120 laptops are fully patched. The director asks for the patch compliance rate.",
+      "choices": [
+       {
+        "t": "80%",
+        "p": 2,
+        "f": "96 divided by 120 is 80%."
+       },
+       {
+        "t": "96%",
+        "p": 0,
+        "f": "96 is the count of laptops, not the rate."
+       },
+       {
+        "t": "24%",
+        "p": 1,
+        "f": "24 laptops are unpatched. The compliance rate is 80%."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "resil",
+    "variants": [
+     {
+      "text": "Your files live only in a cloud folder that syncs to all laptops. Management thinks this is a backup.",
+      "choices": [
+       {
+        "t": "Add versioned backups with an offline copy",
+        "p": 2,
+        "f": "Sync copies deletions and encryption. Backups keep old versions."
+       },
+       {
+        "t": "Keep the sync, cloud is always safe",
+        "p": 0,
+        "f": "Ransomware encryption would sync everywhere."
+       },
+       {
+        "t": "Copy files to a USB stick once a year",
+        "p": 1,
+        "f": "Better than nothing, but far too rare and untested."
+       }
+      ]
+     },
+     {
+      "text": "Backups run at 22:00 each night. Sales say they can lose at most 4 hours of orders.",
+      "choices": [
+       {
+        "t": "Back up at least every 4 hours",
+        "p": 2,
+        "f": "Backup frequency must match the 4-hour RPO."
+       },
+       {
+        "t": "Keep nightly backups, they are enough",
+        "p": 0,
+        "f": "A failure late in the day could lose almost 24 hours."
+       },
+       {
+        "t": "Back up twice a day at 08:00 and 20:00",
+        "p": 1,
+        "f": "Better, but gaps of 12 hours still exceed the RPO."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "resil",
+    "variants": [
+     {
+      "text": "On Saturday you find ransom notes on two PCs and the shared drive will not open.",
+      "choices": [
+       {
+        "t": "Disconnect the PCs and call the incident contact",
+        "p": 2,
+        "f": "Containment and fast reporting limit the spread."
+       },
+       {
+        "t": "Pay the ransom to restore work on Monday",
+        "p": 0,
+        "f": "Paying is a management decision and guarantees nothing."
+       },
+       {
+        "t": "Restart the PCs and see if it clears",
+        "p": 1,
+        "f": "Restarting can spread damage and lose evidence."
+       }
+      ]
+     },
+     {
+      "text": "A laptop with 3,000 unencrypted customer records is stolen from a car.",
+      "choices": [
+       {
+        "t": "Report to IT and the legal contact at once",
+        "p": 2,
+        "f": "IT contains access and legal assesses duties under Lei n.º 22/11."
+       },
+       {
+        "t": "Wait to see if the laptop is returned",
+        "p": 0,
+        "f": "Delay increases harm to customers and the company."
+       },
+       {
+        "t": "Change your own email password only",
+        "p": 1,
+        "f": "Useful, but the personal data breach still needs a response."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,475 @@
+{
+ "slug": "hr-business-partner",
+ "title": "The partnering year",
+ "review": {
+  "learner": 9,
+  "manager": 8,
+  "director": 8,
+  "score_pct": 85,
+  "checked": "2026-12-18",
+  "notes": "Built on the course: Ulrich roles, three-pillar model, power-interest grid, contracting, GROW, turnover, absence rate, Bradford Factor, workforce gap, build-buy-borrow, fair procedure and LGT Lei 12/23 (needs expert review), spans and layers, ADKAR. Calculations checked. Fictional company."
+ },
+ "content": {
+  "role": "HR Business Partner",
+  "company": "Kwanza Fresh Distribution (fictional), a food and beverage distributor with 450 staff in Luanda and Benguela",
+  "briefing": "You have just moved from HR officer to HR business partner for sales and logistics. The commercial director wants 15% growth this year, deliveries are late and turnover is rising. Show the business what a real partner does.",
+  "skills": {
+   "partner": "Business partnering",
+   "metrics": "HR metrics",
+   "plan": "Workforce and organisation",
+   "er": "Employee relations"
+  },
+  "steps": [
+   {
+    "skill": "partner",
+    "variants": [
+     {
+      "text": "The commercial director says: 'I need HR to send me ten more sales reps by next month.' Sales in two territories are 12% below target.",
+      "choices": [
+       {
+        "t": "Ask what result is needed and why targets are missed",
+        "p": 2,
+        "f": "You contract on the result first. Diagnosis shows reps leave in month two, so hiring alone would not fix it."
+       },
+       {
+        "t": "Start recruiting ten reps straight away",
+        "p": 0,
+        "f": "You hire into the same problem. Half of the new reps leave within three months."
+       },
+       {
+        "t": "Send the director the recruitment policy",
+        "p": 1,
+        "f": "Correct process, but it positions you as an administrator, not a partner."
+       }
+      ]
+     },
+     {
+      "text": "Your time audit shows 65% of your week goes on leave queries, contract filing and payroll changes.",
+      "choices": [
+       {
+        "t": "Move routine work to templates and the shared team",
+        "p": 2,
+        "f": "Transactions stay accurate and you win back a day and a half for partnering each week."
+       },
+       {
+        "t": "Stop answering leave queries for a month",
+        "p": 0,
+        "f": "Errors and complaints rise, and managers lose trust in HR."
+       },
+       {
+        "t": "Work longer hours to fit partnering in",
+        "p": 1,
+        "f": "It works for a while, but it is not sustainable and fixes nothing."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "partner",
+    "variants": [
+     {
+      "text": "You plan a new shift system. The general manager decides, union representatives care a lot but cannot block it, and finance only checks cost.",
+      "choices": [
+       {
+        "t": "General manager closely, union informed, finance satisfied",
+        "p": 2,
+        "f": "Power-interest grid applied well. No surprises and no blocked approvals."
+       },
+       {
+        "t": "Treat all three groups the same with one email",
+        "p": 0,
+        "f": "Finance is surprised by the overtime cost and delays approval."
+       },
+       {
+        "t": "Involve the union in every design decision",
+        "p": 1,
+        "f": "Good for trust, but slows decisions the general manager owns."
+       }
+      ]
+     },
+     {
+      "text": "A warehouse supervisor asks you to 'talk to' a picker who keeps making errors.",
+      "choices": [
+       {
+        "t": "Coach the supervisor with GROW to hold the talk",
+        "p": 2,
+        "f": "The supervisor sets a goal, checks facts and agrees an action. Errors fall and the supervisor gains skill."
+       },
+       {
+        "t": "Hold the conversation yourself this afternoon",
+        "p": 0,
+        "f": "The picker improves for a week, and the supervisor still cannot manage performance."
+       },
+       {
+        "t": "Tell the supervisor it is not an HR matter",
+        "p": 1,
+        "f": "True in principle, but you miss the chance to build the supervisor's ability."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "metrics",
+    "variants": [
+     {
+      "text": "Headcount was 400 at the start of the year and 380 at the end. There were 58 leavers. What is turnover?",
+      "choices": [
+       {
+        "t": "14.9%, using average headcount of 390",
+        "p": 2,
+        "f": "Correct: 58 ÷ 390 × 100 = 14.9%."
+       },
+       {
+        "t": "14.5%, using starting headcount of 400",
+        "p": 0,
+        "f": "Turnover uses average headcount, not the start figure."
+       },
+       {
+        "t": "15.3%, using ending headcount of 380",
+        "p": 1,
+        "f": "Close, but the base should be the average of start and end."
+       }
+      ]
+     },
+     {
+      "text": "Twelve reps were hired last year and four of them left within the year. What does this tell you?",
+      "choices": [
+       {
+        "t": "New-hire turnover is 33%, check hiring and onboarding",
+        "p": 2,
+        "f": "4 ÷ 12 = 33%. Early leavers point to recruitment or onboarding problems."
+       },
+       {
+        "t": "Turnover is fine because only four people left",
+        "p": 0,
+        "f": "A third of new hires leaving is a strong warning sign."
+       },
+       {
+        "t": "Pay is the cause, so raise salaries for all reps",
+        "p": 1,
+        "f": "Pay may matter, but you have not diagnosed the cause yet."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "metrics",
+    "variants": [
+     {
+      "text": "The warehouse has 120 staff, 22 working days and 132 days lost to absence in March. What is the absence rate?",
+      "choices": [
+       {
+        "t": "5.0% of 2,640 available days",
+        "p": 2,
+        "f": "Correct: 132 ÷ (120 × 22) × 100 = 5.0%."
+       },
+       {
+        "t": "1.1% of 120 employees",
+        "p": 0,
+        "f": "You divided days by people. The base is available working days."
+       },
+       {
+        "t": "6.0% of 2,200 days",
+        "p": 1,
+        "f": "The available days figure is wrong. It is 120 × 22 = 2,640."
+       }
+      ]
+     },
+     {
+      "text": "One worker had 1 absence of 10 days. Another had 5 absences of 2 days each. Which pattern needs a conversation first?",
+      "choices": [
+       {
+        "t": "The second worker, Bradford score 250",
+        "p": 2,
+        "f": "S × S × D gives 250 against 10. Frequent short absences disrupt shifts more."
+       },
+       {
+        "t": "The first worker, more days in one spell",
+        "p": 0,
+        "f": "Both lost 10 days, but the Bradford Factor weights frequent spells."
+       },
+       {
+        "t": "Neither, both lost exactly 10 days",
+        "p": 1,
+        "f": "Total days are equal, but the pattern is very different."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "metrics",
+    "variants": [
+     {
+      "text": "Turnover rose from 12% to 18%. Most leavers are cashiers with under six months' service. What do you present to the general manager?",
+      "choices": [
+       {
+        "t": "New-hire turnover for cashiers, cause and action",
+        "p": 2,
+        "f": "The manager sees the real pattern and approves a new onboarding plan."
+       },
+       {
+        "t": "The overall turnover rate with a red arrow",
+        "p": 0,
+        "f": "The total hides the cause and gives the manager nothing to decide."
+       },
+       {
+        "t": "A full list of leavers with their names",
+        "p": 1,
+        "f": "Detailed but not insightful, and it raises confidentiality concerns."
+       }
+      ]
+     },
+     {
+      "text": "The operations manager says lines start late. Overall absence is 3.2%, which looks fine.",
+      "choices": [
+       {
+        "t": "Break absence down by shift and weekday",
+        "p": 2,
+        "f": "The night shift shows 6.8%, mostly on Mondays. You find a transport problem."
+       },
+       {
+        "t": "Report that absence is within normal range",
+        "p": 0,
+        "f": "The averages hide the problem and the lines keep starting late."
+       },
+       {
+        "t": "Ask supervisors to warn all absent workers",
+        "p": 1,
+        "f": "It may cut some absence, but you never find the cause."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "plan",
+    "variants": [
+     {
+      "text": "Sales plans to serve 2,600 outlets. Each rep covers about 50. You have 40 reps, 20% turnover and 2 promotions out. What is the gap?",
+      "choices": [
+       {
+        "t": "22 reps: demand 52, supply 30",
+        "p": 2,
+        "f": "Correct: 2,600 ÷ 50 = 52, and 40 − 8 − 2 = 30."
+       },
+       {
+        "t": "12 reps: demand 52, supply 40",
+        "p": 0,
+        "f": "You forgot expected leavers and promotions out."
+       },
+       {
+        "t": "20 reps: demand 52, supply 32",
+        "p": 1,
+        "f": "You counted leavers but forgot the 2 promotions."
+       }
+      ]
+     },
+     {
+      "text": "A project manager in Lubango asks for 60 extra workers 'to be safe'. The plan needs 3,000 worker-days a month, at 25 days per worker. The site has 100 workers, with 5 expected to leave.",
+      "choices": [
+       {
+        "t": "Propose about 25 hires based on the gap",
+        "p": 2,
+        "f": "Demand 120, supply 95. The project is staffed without 35 extra salaries."
+       },
+       {
+        "t": "Approve 60 workers as requested",
+        "p": 0,
+        "f": "Labour cost rises far above the plan with no extra output."
+       },
+       {
+        "t": "Refuse because headcount is frozen",
+        "p": 1,
+        "f": "Budget is protected, but the project falls behind."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "plan",
+    "variants": [
+     {
+      "text": "A new mill line needs two qualified electricians in four weeks. No internal staff are qualified.",
+      "choices": [
+       {
+        "t": "Buy or borrow now, and start to build skills",
+        "p": 2,
+        "f": "The line starts safely, and two technicians begin training for next year."
+       },
+       {
+        "t": "Train two operators to do the job",
+        "p": 0,
+        "f": "Four weeks is far too short. The line starts without cover."
+       },
+       {
+        "t": "Delay the line until people are trained",
+        "p": 1,
+        "f": "Safe, but the business loses months of output."
+       }
+      ]
+     },
+     {
+      "text": "The plan shows 10 more forklift drivers than the depot will need next year.",
+      "choices": [
+       {
+        "t": "Freeze hiring and plan redeployment or retraining",
+        "p": 2,
+        "f": "Natural turnover and moves close most of the gap. Legal advice covers the rest."
+       },
+       {
+        "t": "Dismiss 10 drivers this month",
+        "p": 0,
+        "f": "High legal risk and damage to trust, without checking alternatives."
+       },
+       {
+        "t": "Keep hiring in case demand returns",
+        "p": 1,
+        "f": "The surplus grows and labour cost rises."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "er",
+    "variants": [
+     {
+      "text": "A supervisor wants to dismiss a driver today for a missing pallet, without a hearing: 'everyone knows he did it'.",
+      "choices": [
+       {
+        "t": "Open a procedure: investigate, notify, hold a hearing",
+        "p": 2,
+        "f": "Logs show a loading error by another team. A wrong dismissal is avoided."
+       },
+       {
+        "t": "Dismiss today to send a message",
+        "p": 0,
+        "f": "Under the LGT, a dismissal without a disciplinary procedure can be treated as null."
+       },
+       {
+        "t": "Issue a written warning without a meeting",
+        "p": 1,
+        "f": "Less severe, but still a sanction without facts or a response."
+       }
+      ]
+     },
+     {
+      "text": "An agent with four years' clean record arrived late eight times this month. Colleagues say her child is ill.",
+      "choices": [
+       {
+        "t": "Meet her to understand the cause and agree a plan",
+        "p": 2,
+        "f": "She explains the situation. A temporary shift change fixes the lateness."
+       },
+       {
+        "t": "Suspend her to show the rule matters",
+        "p": 0,
+        "f": "Disproportionate for a first issue with a clean record."
+       },
+       {
+        "t": "Ignore it because of her good record",
+        "p": 1,
+        "f": "Other agents notice and question fairness."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "er",
+    "variants": [
+     {
+      "text": "Two drivers committed the same speeding breach. One received a reminder, the other a final warning.",
+      "choices": [
+       {
+        "t": "Review the cases so similar breaches get similar sanctions",
+        "p": 2,
+        "f": "You restore consistency and agree a clear sanction guide with managers."
+       },
+       {
+        "t": "Leave it, each manager decides their own team",
+        "p": 0,
+        "f": "Inconsistency undermines trust and weakens the company's position in a dispute."
+       },
+       {
+        "t": "Give both drivers a final warning now",
+        "p": 1,
+        "f": "Consistent, but you re-sanction a closed case without a process."
+       }
+      ]
+     },
+     {
+      "text": "A worker complains in writing that a supervisor shouts at her in front of the team. The supervisor has started a case against her for insubordination.",
+      "choices": [
+       {
+        "t": "Handle both, with an impartial manager deciding",
+        "p": 2,
+        "f": "The grievance is investigated and the disciplinary case is decided by someone not involved."
+       },
+       {
+        "t": "Drop the grievance and continue the case",
+        "p": 0,
+        "f": "The complaint is ignored and the decision looks biased."
+       },
+       {
+        "t": "Let the same supervisor decide both issues",
+        "p": 1,
+        "f": "Fast, but the decision-maker is not impartial."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "skill": "plan",
+    "variants": [
+     {
+      "text": "Leaders want faster decisions. The company has 600 employees, 90 managers and 7 layers. Twelve supervisors have one or two reports.",
+      "choices": [
+       {
+        "t": "Merge small teams and give team leaders more authority",
+        "p": 2,
+        "f": "Average span rises from 6.7, one layer goes, and approvals take days instead of weeks."
+       },
+       {
+        "t": "Add a coordinator layer to speed approvals",
+        "p": 0,
+        "f": "More layers slow decisions further and add cost."
+       },
+       {
+        "t": "Redraw the chart and change nothing else",
+        "p": 1,
+        "f": "The chart changes, but processes and rewards still slow decisions."
+       }
+      ]
+     },
+     {
+      "text": "All 30 sales reps finished training on a new ordering app, but only 9 use it. Several think it is a way to cut commissions.",
+      "choices": [
+       {
+        "t": "Address desire: explain commissions and answer fears",
+        "p": 2,
+        "f": "ADKAR shows desire is missing. After open sessions, usage reaches 26 reps."
+       },
+       {
+        "t": "Run a second training session on the app",
+        "p": 0,
+        "f": "They already know how. Training does not fix missing desire."
+       },
+       {
+        "t": "Discipline reps who do not use the app",
+        "p": 1,
+        "f": "Usage rises for a week, but trust falls and resistance grows."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
