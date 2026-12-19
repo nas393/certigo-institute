@@ -8,6 +8,7 @@ import { Loader2 } from "lucide-react";
 import { toast } from "sonner";
 import { resolveRecipientName } from "@/lib/cert";
 import { useCourseTranslation } from "@/lib/use-course-translation";
+import { translateExamItems } from "@/lib/translate.functions";
 import { useI18n } from "@/lib/i18n";
 import { hasEnglishPack } from "@/content/lessons";
 
@@ -35,7 +36,7 @@ function Exam() {
   const [now, setNow] = useState(() => Date.now());
   useEffect(() => { const t = window.setInterval(() => setNow(Date.now()), 1000); return () => window.clearInterval(t); }, []);
   const [submitting, setSubmitting] = useState(false);
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
   const { translation, loading: translating } = useCourseTranslation(slug);
 
   useEffect(() => {
@@ -50,14 +51,26 @@ function Exam() {
     });
   }, [slug]);
 
+  // Translated text for this session's questions only, fetched once the course
+  // translation (which caches the question text on the server) is ready.
+  const [examTr, setExamTr] = useState<Record<number, { q: string; options: string[] }>>({});
+  useEffect(() => {
+    if (start?.status !== "ok" || !translation || lang === "en") { setExamTr({}); return; }
+    let alive = true;
+    translateExamItems({ data: { slug, lang: lang as "fr" | "es" | "pt" | "ar" } })
+      .then((r) => { if (alive) setExamTr(r ?? {}); })
+      .catch(() => { if (alive) setExamTr({}); });
+    return () => { alive = false; };
+  }, [start, translation, lang, slug]);
+
   // Items keep their original question (i) and option (j) indices, so translations still line up.
   const questions = useMemo(() => {
     if (start?.status !== "ok") return [];
     return start.items.map((it) => ({
-      q: translation?.questions?.[it.i]?.q ?? it.q,
-      options: it.options.map((o) => translation?.questions?.[it.i]?.options?.[o.j] ?? o.text),
+      q: examTr[it.i]?.q ?? it.q,
+      options: it.options.map((o) => examTr[it.i]?.options?.[o.j] ?? o.text),
     }));
-  }, [start, translation]);
+  }, [start, examTr]);
 
   // Time limit: auto-submit what is answered when the clock reaches zero (the server allows 30 s grace).
   const expiresAt = start?.status === "ok" && start.expires_at ? Date.parse(start.expires_at) : null;

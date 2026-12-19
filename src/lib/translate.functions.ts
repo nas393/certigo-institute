@@ -1,5 +1,6 @@
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
+import { requireSupabaseAuth } from "@/integrations/supabase/auth-middleware";
 
 const LANGS = ["fr", "es", "pt", "ar"] as const;
 
@@ -101,6 +102,7 @@ export const translateCourse = createServerFn({ method: "POST" })
       .from("certifications")
       .select("id, title, summary, skills, modules, questions")
       .eq("slug", data.slug)
+      .eq("published", true)
       .maybeSingle();
     if (!course) return null;
 
@@ -110,7 +112,7 @@ export const translateCourse = createServerFn({ method: "POST" })
       .eq("certification_id", course.id)
       .eq("lang", data.lang)
       .maybeSingle();
-    if (cached?.payload) return cached.payload as unknown as CourseTranslation;
+    if (cached?.payload) return withoutQuestions(cached.payload as unknown as CourseTranslation);
 
     const modules = Array.isArray(course.modules) ? (course.modules as any[]) : [];
     const questions = Array.isArray(course.questions) ? (course.questions as any[]) : [];
@@ -161,6 +163,48 @@ export const translateCourse = createServerFn({ method: "POST" })
         { onConflict: "certification_id,lang" },
       );
 
+    return withoutQuestions(out);
+  });
+
+/** Exam questions are never sent with the public course translation. */
+function withoutQuestions(t: CourseTranslation): CourseTranslation {
+  const { questions: _omit, ...rest } = t as CourseTranslation & { questions?: unknown };
+  return { ...rest, questions: [] } as CourseTranslation;
+}
+
+const ExamInput = z.object({ slug: Input.shape.slug, lang: z.enum(LANGS) });
+
+/**
+ * Translated text for the questions drawn in the signed-in learner's open exam session
+ * only, keyed by original question index. Nothing is returned without an open session.
+ */
+export const translateExamItems = createServerFn({ method: "POST" })
+  .middleware([requireSupabaseAuth])
+  .inputValidator((data: unknown) => ExamInput.parse(data))
+  .handler(async ({ data, context }): Promise<Record<number, { q: string; options: string[] }>> => {
+    const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
+    const { data: course } = await supabaseAdmin
+      .from("certifications").select("id").eq("slug", data.slug).maybeSingle();
+    if (!course) return {};
+    // exam_sessions is not in the generated types yet.
+    const { data: session } = await (supabaseAdmin as any)
+      .from("exam_sessions")
+      .select("q_order")
+      .eq("user_id", context.userId)
+      .eq("certification_id", course.id)
+      .is("submitted_at", null)
+      .gt("expires_at", new Date().toISOString())
+      .order("created_at", { ascending: false })
+      .limit(1)
+      .maybeSingle();
+    const order = (session?.q_order as number[] | null) ?? [];
+    if (!order.length) return {};
+    const { data: cached } = await supabaseAdmin
+      .from("course_translations").select("payload")
+      .eq("certification_id", course.id).eq("lang", data.lang).maybeSingle();
+    const qs = ((cached?.payload as any)?.questions ?? []) as { q: string; options: string[] }[];
+    const out: Record<number, { q: string; options: string[] }> = {};
+    for (const i of order) if (qs[i]) out[i] = qs[i];
     return out;
   });
 
