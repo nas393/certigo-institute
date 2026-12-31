@@ -1,0 +1,335 @@
+{
+ "slug": "difficult-conversations",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "A sales manager at Pão Real, a bakery chain in Huambo, sends a very short message. A colleague feels insulted. The manager says: \"I only meant to be quick.\" Which distinction from the lesson fits this best?",
+   "options": [
+    "Situation and behaviour",
+    "Position and interest",
+    "Intent and impact",
+    "Assertiveness and cooperativeness"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "Before discussing a damaged shipment, a warehouse lead in Lubango opens with only one question: \"Who is at fault here?\" Which error is he making?",
+   "options": [
+    "The intention invention",
+    "The blame frame",
+    "The fool's choice",
+    "The truth assumption"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "An accountant at Seguros Kianda in Luanda is told her monthly report had errors. She thinks: \"Maybe I am not good enough for this job.\" Which conversation is happening inside her?",
+   "options": [
+    "The truth assumption",
+    "The identity conversation",
+    "The blame frame",
+    "The what happened conversation"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "A project engineer at Obras Cunene never says he is upset about being left out of a decision, but his emails become sarcastic. What does the lesson say this shows?",
+   "options": [
+    "Sarcasm usually means he has accepted it",
+    "Unspoken feelings leak out in other ways",
+    "Feelings have no place in work conversations",
+    "He has already let the issue go"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "After reflection, a supervisor at Farmácia Mukanda decides not to raise a minor issue with a colleague. What does the lesson say she must then do?",
+   "options": [
+    "Mention it later if the colleague annoys her again",
+    "Write it down to use in the next appraisal",
+    "Truly let it go, without carrying resentment",
+    "Tell other colleagues so the issue is on record"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "A logistics manager at Pescas do Namibe writes a purpose for a talk with a dispatcher. Which purpose fits a learning conversation?",
+   "options": [
+    "Get the dispatcher to change his whole attitude to the work",
+    "Understand why orders are late, share the impact and agree a plan",
+    "Make the dispatcher finally admit that every delay was his fault",
+    "Show the dispatcher clearly that she is the one who is in charge"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "A shop manager in Malanje writes notes before talking to a cashier. Which note is a story, not a fact?",
+   "options": [
+    "She closed the till at 18:40 on Friday",
+    "The till was 15,000 Kz short on 3 May",
+    "Two customers complained in writing last week",
+    "She is careless with the company's money"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "At a Huambo sawmill, three machine operators stand idle for 50 minutes on every day their shift lead arrives late. This happened 6 times this month. What is the total loss in working hours?",
+   "options": [
+    "15 hours",
+    "9 hours",
+    "5 hours",
+    "18 hours"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "According to the Path to Action in Crucial Conversations, where do our feelings come from?",
+   "options": [
+    "From the place where the conversation happens",
+    "Directly from the facts we see and hear",
+    "From the story we tell ourselves about the facts",
+    "From the action the other person takes next"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "Why should a manager ask a team member: \"Is there anything I am doing that makes this harder?\"",
+   "options": [
+    "In hierarchies, staff rarely tell a manager what they did wrong",
+    "It removes the need to present any facts in the meeting",
+    "It moves all the blame to the manager so the employee relaxes",
+    "It shows the employee that the manager carries no responsibility"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "A procurement officer at Cimentos Kwanza opens: \"We see the supplier delays differently. I want us to find a fix. How do you see it?\" Which structure did she use?",
+   "options": [
+    "Situation, behaviour, impact, then agree",
+    "Describe the difference, state the purpose, invite them in",
+    "Yes to interests, no to the request, yes to an option",
+    "Describe, express, specify, consequences"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "What does contrasting achieve in a difficult conversation?",
+   "options": [
+    "It replaces the difficult message with praise",
+    "It makes the message safe to hear by clarifying intent",
+    "It apologises so that the message becomes softer",
+    "It compares the employee with better colleagues"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "A team leader at Transportes Benguela asks a driver: \"What would help you keep to the new route times?\" Which listening skill is this?",
+   "options": [
+    "Inquiry",
+    "Paraphrasing",
+    "Acknowledgment",
+    "Contrasting"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "A buyer tells an upset supplier representative: \"I can see this delay has been very stressful for you,\" but she still applies the agreed late fee. Is this consistent with the lesson?",
+   "options": [
+    "Yes, acknowledging a feeling is not agreeing with a position",
+    "Yes, because naming his feelings proves that he is wrong",
+    "No, acknowledging the feeling means she must drop the fee",
+    "No, feelings should not be mentioned in business talks"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "According to the lesson, when have you listened well enough to share your own view?",
+   "options": [
+    "When you could explain their view so they say \"yes, exactly\"",
+    "When they have stopped talking for at least a full minute",
+    "When you have finished preparing your full reply",
+    "When they have agreed with your main point"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "A supervisor at Soyo Serviços Petrolíferos gives SBI feedback. Which sentence is the Situation?",
+   "options": [
+    "\"Two new workers missed the key instructions\"",
+    "\"What made you leave early?\"",
+    "\"You left before the briefing ended\"",
+    "\"At Monday's safety briefing at 07:00\""
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "Why does the SBI model include the Impact?",
+   "options": [
+    "Without it, the feedback may seem like personal preference",
+    "It removes the need to describe the behaviour",
+    "It lets the manager add a judgement about attitude",
+    "It proves the person meant to cause harm"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "A finance officer uses the DESC script with a branch manager. Which sentence is the Express step?",
+   "options": [
+    "\"That way we avoid late fees on our payments.\"",
+    "\"The invoices arrived after the 5th in the last three months.\"",
+    "\"I am worried because I cannot pay suppliers on time.\"",
+    "\"I need the invoices by the 2nd of each month.\""
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "A manager ends a DESC request with: \"...or you will be fired.\" What is the main problem?",
+   "options": [
+    "Consequences should never be mentioned at all",
+    "A threat turns the request into a fight",
+    "It is too soft to be taken seriously",
+    "This sentence belongs in the Describe step"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "A plant manager at Lacticínios do Planalto in Huambo must tell staff the canteen will close next month. How should she open the meeting?",
+   "options": [
+    "Use soft words so the news sounds less final",
+    "Put up a notice and take questions next week",
+    "Talk about the company history first to prepare them",
+    "State the news first in one or two plain sentences"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "Which pattern describes box breathing?",
+   "options": [
+    "In for 4, hold for 4, out for 4, hold for 4",
+    "In for 4, out for 4, then speak at once",
+    "In for 2, out for 8, then repeat it twice",
+    "Hold for 10, then breathe out quickly"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "A manager at Hotel Morro Bento agrees to a colleague's choice of room layout because it matters much more to the colleague than to her. Which Thomas-Kilmann mode is this?",
+   "options": [
+    "Accommodating",
+    "Avoiding",
+    "Collaborating",
+    "Competing"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "Two branch managers at a Lobito retailer must share one delivery truck. Time is short and the stakes are moderate, so each takes it for half the week. Which mode is this?",
+   "options": [
+    "Competing",
+    "Accommodating",
+    "Compromising",
+    "Collaborating"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "An angry contractor shouts about a late payment. After listening and acknowledging, the manager says: \"You are right, the payment is two weeks late.\" Which de-escalation step is this?",
+   "options": [
+    "Refocus",
+    "Acknowledge",
+    "Find agreement",
+    "Stay calm"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "During a tense meeting at a Cabinda warehouse, a worker threatens to hit his supervisor. What should the supervisor do?",
+   "options": [
+    "Acknowledge the feeling and keep problem-solving",
+    "Take a ten-minute break and then continue the talk",
+    "Use box breathing and carry on with the agenda",
+    "End the meeting, ensure safety and involve HR or security"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "Two managers disagree on a fair rent for a warehouse in Viana. One suggests checking recent rents for similar warehouses nearby. Which principle is this?",
+   "options": [
+    "Focus on interests, not positions",
+    "Separate the people from the problem",
+    "Invent options for mutual gain",
+    "Insist on objective criteria"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "In step 3 of joint problem-solving, generate options, what should the two sides do?",
+   "options": [
+    "Choose the cheapest option as soon as possible",
+    "Agree first on who caused the problem",
+    "Let the most senior person pick one option",
+    "Brainstorm several options without judging them yet"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "A manager at Agro Kwanza Sul agrees actions with a supervisor, who says \"sim, chefe\". Which question best reveals hidden obstacles?",
+   "options": [
+    "\"Can I count on you this time?\"",
+    "\"Do you agree, yes or no?\"",
+    "\"What could stop this from working?\"",
+    "\"Is everything clear to you now?\""
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "Why do consistent follow-up notes matter if a performance problem later becomes formal?",
+   "options": [
+    "They allow the manager to issue a warning without HR",
+    "They prove the employee has agreed to be dismissed",
+    "They replace the need for any check-in meetings",
+    "HR needs evidence the person was told, supported and given time"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "In a one-to-one, an employee tells her manager she has a serious health problem that is affecting her work. What should the manager do?",
+   "options": [
+    "Raise it at the team meeting so others can help",
+    "Listen with care and involve HR, as it is beyond a manager's role",
+    "Tell her to keep it private and simply carry on",
+    "Promise her that she will never face any consequences"
+   ],
+   "a": 1
+  }
+ ]
+}

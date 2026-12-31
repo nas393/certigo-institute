@@ -1,0 +1,335 @@
+{
+ "slug": "excel-and-data-for-business",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "A cell in a client list at Distribuidora Kalunga holds \"Huambo - Mercado Kikolo\". Which tidy data rule does this break?",
+   "options": [
+    "One header row at the top",
+    "One field per column",
+    "No blank rows in the data",
+    "One record per row"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "An invoice date in B2 is 3 March 2026 and the payment date in C2 is 28 March 2026. What does =C2-B2 return?",
+   "options": [
+    "25",
+    "26",
+    "24",
+    "3"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 1,
+   "q": "In a Table called Stock, which formula multiplies Qty by Cost in the same row?",
+   "options": [
+    "=SUM(Stock[Qty])",
+    "=[Qty]+[Cost]",
+    "=Qty*Cost",
+    "=[@Qty]*[@Cost]"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 1,
+   "q": "A supervisor at Farmácias Kianda limits quantity to 1–500 with data validation, but staff can still save 900 after a warning. Which setting fixes this?",
+   "options": [
+    "Turn on Circle Invalid Data",
+    "Set the Error Alert style to Stop",
+    "Add Freeze Panes to the header row",
+    "Change the rule from Whole number to Decimal"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "An assistant selects only the Amount column of an orders list and sorts it largest to smallest. What is the risk?",
+   "options": [
+    "The amounts are converted into text",
+    "Amounts are separated from the rest of their rows",
+    "The filter arrows are removed for good",
+    "Excel deletes the header row of the list"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "What is the result of =(40+10)*2-20?",
+   "options": [
+    "100",
+    "60",
+    "80",
+    "40"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "Four sales reps have cells with 600,000, 400,000, 0 (typed as zero) and one empty cell. What does AVERAGE return for the four cells?",
+   "options": [
+    "250,000",
+    "333,333",
+    "1,000,000",
+    "500,000"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "A sales sheet lists each rep in column A, the item sold in B and the order value in C. The rep's name is typed in G2 and the item in H2. Which formula adds up that rep's orders of that item?",
+   "options": [
+    "=SUMIFS(C:C,A:A,G2,B:B,H2)",
+    "=SUMIFS(C:C,G2,A:A,H2,B:B)",
+    "=COUNTIFS(A:A,G2,B:B,H2)",
+    "=SUMIFS(A:A,C:C,G2,B:B,H2)"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "Which formula counts orders in column C that are at or above the value typed in H1?",
+   "options": [
+    "=SUMIFS(C:C,C:C,\">=\"&H1)",
+    "=COUNTIFS(C:C,\">=H1\")",
+    "=COUNTIFS(\">=\"&H1,C:C)",
+    "=COUNTIFS(C:C,\">=\"&H1)"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "Actual sales in D2 are 12,500,000 Kz and the target in E2 is 12,000,000 Kz. What does =IF(D2>=E2,D2*2%,0) return?",
+   "options": [
+    "250,000",
+    "0",
+    "10,000",
+    "240,000"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "In =XLOOKUP(B5,Clients[Number],Clients[Region]), what is Clients[Number]?",
+   "options": [
+    "The if_not_found value",
+    "The return array",
+    "The lookup value",
+    "The lookup array"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "Codes are in column G and names in column F. Why does =VLOOKUP(A2,$F$2:$H$400,3,FALSE) fail to find codes?",
+   "options": [
+    "The lookup column must be the first column of the range",
+    "FALSE tells VLOOKUP to use approximate match",
+    "The range must not be locked with dollar signs",
+    "VLOOKUP cannot return the third column"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "Commission bands start at 0 Kz (1%), 1,000,000 Kz (3%) and 3,000,000 Kz (5%). XLOOKUP uses match mode -1. How much commission is paid on sales of 2,400,000 Kz?",
+   "options": [
+    "72,000 Kz",
+    "120,000 Kz",
+    "24,000 Kz",
+    "0 Kz"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "A colleague opens a file in Excel 2016 and sees #NAME? in every cell that uses XLOOKUP. What is the most likely cause?",
+   "options": [
+    "A referenced column was deleted",
+    "XLOOKUP is not available in that version",
+    "The lookup values were not found",
+    "The formula divides by zero"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "Why is XLOOKUP safer than VLOOKUP when someone inserts a new column in the price list?",
+   "options": [
+    "It sorts the price list before it starts searching",
+    "It uses ranges, not a column number, so it does not break",
+    "It hides every error automatically with IFERROR",
+    "It ignores any codes that are stored as text"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "A cell holds \"FAT-2026-00873\". Which formula returns 2026?",
+   "options": [
+    "=RIGHT(A2,4)",
+    "=LEFT(A2,4)",
+    "=MID(A2,5,4)",
+    "=MID(A2,4,5)"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "A cell shows \"Lubango\", which has 7 letters, but =LEN(A2) returns 9. What does this suggest?",
+   "options": [
+    "There are hidden spaces or characters",
+    "The text is in upper case",
+    "The cell is stored as a number",
+    "The cell contains a formula"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "Amounts pasted from an email sit on the left of their cells and SUM ignores them. Which function converts them into real numbers?",
+   "options": [
+    "CLEAN",
+    "PROPER",
+    "VALUE",
+    "TEXT"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "B2 holds \"Benguela\" and C2 holds \"Loja 3\". Which formula returns \"Benguela - Loja 3\"?",
+   "options": [
+    "=TEXT(B2,\" - \",C2)",
+    "=B2&\" - \"&C2",
+    "=B2+\" - \"+C2",
+    "=B2&C2"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "An assistant at Seguros Mulemba uses Ctrl+E to take first names from a full-name column. What should the assistant do next?",
+   "options": [
+    "Press Refresh All so the names update",
+    "Check the results, especially unusual rows",
+    "Nothing, because the tool never guesses",
+    "Run PROPER on the results to finish them"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "To show months across the top of a PivotTable, which area should the Date field go into?",
+   "options": [
+    "Values",
+    "Filters",
+    "Rows",
+    "Columns"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "A PivotTable grand total is 300,000,000 Kz. Huíla shows 45,000,000 Kz. What does % of Grand Total show for Huíla?",
+   "options": [
+    "15%",
+    "85%",
+    "45%",
+    "6.7%"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "A manager wants each month's PivotTable sales shown as the change versus the previous month. Which option fits?",
+   "options": [
+    "Insert a Timeline for the dates",
+    "Value Field Settings, Average",
+    "Show Values As, Difference From",
+    "Show Values As, % of Grand Total"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "New June orders were added to the source Table, but the PivotTable totals did not change. What should you do?",
+   "options": [
+    "Change the summary from Sum to Count",
+    "Group the dates by Months and Years",
+    "Right-click the PivotTable and choose Refresh",
+    "Add a slicer for the Month field"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "A regional director at Bebidas Kwanza wants to filter a sales PivotTable by salesperson with one click. What should you add?",
+   "options": [
+    "A sparkline",
+    "A helper column",
+    "A data validation list",
+    "A slicer"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "You must compare one month's sales for 14 salespeople with long names. Which chart fits best?",
+   "options": [
+    "A line chart in alphabetical order",
+    "A 3D column chart with a legend",
+    "A pie chart with fourteen slices",
+    "A horizontal bar chart sorted largest to smallest"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "Which chart does the lesson recommend for actual sales against target by month?",
+   "options": [
+    "A 100% stacked bar chart of actual and target",
+    "Sparklines in one cell with no labels at all",
+    "A separate pie chart for each month of the year",
+    "A combo chart: columns for actual and a line for target"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "Cabinda branch sold 45,000,000 Kz in May against a goal of 40,000,000 Kz. By what percentage did it beat the goal?",
+   "options": [
+    "12.5%",
+    "-12.5%",
+    "11.1%",
+    "5%"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "Why should a dashboard not use red and green as the only signal of status?",
+   "options": [
+    "Red and green make the workbook much larger",
+    "Conditional formatting does not allow red and green",
+    "Some people cannot easily tell the two colours apart",
+    "Managers prefer reports in black and white only"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "Which chart title follows the lesson's design rules?",
+   "options": [
+    "\"Sales chart\"",
+    "\"Q2 data by region\"",
+    "\"Huambo sales rose 18% in Q2\"",
+    "\"Chart 3: regional figures\""
+   ],
+   "a": 2
+  }
+ ]
+}

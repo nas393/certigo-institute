@@ -1,0 +1,335 @@
+{
+ "slug": "import-logistics-and-incoterms",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "Kianda Materiais Lda needs a company to book container space, arrange pick-up at the supplier and track the vessel. Which party does this work?",
+   "options": [
+    "The customs broker",
+    "The importer's bank",
+    "The freight forwarder",
+    "The terminal operator"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "An import coordinator in Lobito updates the import file. Which record proves that the shipping stage is complete?",
+   "options": [
+    "A bill of lading copy with the shipped-on-board date",
+    "The proforma invoice signed by the supplier",
+    "The Documento Único submitted by the broker",
+    "The delivery note signed at the warehouse"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 1,
+   "q": "For a Huambo importer, the stages take: production 25 days, to port and loading 3, sea transit 40, clearance and release 9, delivery 2. What is the total lead time?",
+   "options": [
+    "77 days",
+    "79 days",
+    "70 days",
+    "81 days"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "A Luanda distributor sells 60 cartons of soap a day. Lead time is 50 days and safety stock is 700 cartons. At what stock level should it reorder?",
+   "options": [
+    "3,000 cartons",
+    "2,300 cartons",
+    "4,400 cartons",
+    "3,700 cartons"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 1,
+   "q": "A new supplier promises 45 days door to door. A Benguela retailer's own records show 62 days for similar shipments. Which lead time should planning use?",
+   "options": [
+    "45 days, as the supplier promised",
+    "About 53 days, the average of both",
+    "62 days, based on its own records",
+    "30 days, to push the supplier harder"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "A Luanda buyer purchases FCA seller's premises, Ningbo. After loading at the seller's site, a pallet is damaged on the buyer's truck. Who carries the loss?",
+   "options": [
+    "The seller, because the goods are still in China",
+    "The buyer, because risk passed on loading at the premises",
+    "The shipping line, because transport has started",
+    "The seller and buyer equally, by default"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "A Malanje importer buys CIP Luanda. Who pays the main carriage, and where does risk pass?",
+   "options": [
+    "The buyer pays; risk passes in Luanda",
+    "The seller pays; risk passes in Luanda",
+    "The buyer pays; risk passes at the seller's door",
+    "The seller pays; risk passes at handover to the first carrier"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "A Cabinda importer buys bagged maize in containers and wants the seller to pay freight to Luanda. Which rule fits best?",
+   "options": [
+    "CFR Luanda",
+    "FOB loading port",
+    "CPT Luanda",
+    "EXW seller's factory"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "A Lobito company buys tinned milk CIF Lobito. What insurance must the seller provide at minimum?",
+   "options": [
+    "Institute Cargo Clauses (A) for 110%",
+    "Institute Cargo Clauses (C) for 110%",
+    "Institute Cargo Clauses (A) for 100%",
+    "No insurance, as freight is prepaid"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "A purchase contract at a Namibe trading company says only \"FOB China\". What is the main problem?",
+   "options": [
+    "No precise named port is written after the rule",
+    "FOB cannot be used for goods from China",
+    "FOB always needs a letter of credit",
+    "The seller must then pay import duty"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "A new supplier of motor oil asks a Luanda importer for a large advance payment. Which step best reduces the importer's risk?",
+   "options": [
+    "Paying the full amount to show good faith",
+    "Sending the money to a personal account",
+    "Asking for open account at 180 days",
+    "An advance payment guarantee from the supplier's bank"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "A Huíla importer paid under a D/P collection, then found the goods were poor quality. What did the banks do in this deal?",
+   "options": [
+    "They guaranteed the quality of the goods",
+    "They passed documents against payment, as told",
+    "They inspected the goods before release",
+    "They promised the seller payment in all cases"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "A letter of credit says nothing about being revocable. After shipment, the importer wants to cancel it. What applies under UCP 600?",
+   "options": [
+    "It is irrevocable; cancelling needs all parties to agree",
+    "It can be cancelled, as it does not say irrevocable",
+    "The importer's bank can cancel it alone",
+    "It lapses when the vessel sails"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "Goods ship on 5 October. The credit is silent on the presentation period and expires on 20 October. What is the latest presentation date?",
+   "options": [
+    "26 October",
+    "10 October",
+    "20 October",
+    "5 November"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "A Chinese supplier trusts the Luanda importer but not its Angolan bank. Which option gives the supplier a second bank's promise to pay?",
+   "options": [
+    "A D/A collection",
+    "An open account",
+    "A sea waybill",
+    "A confirmed letter of credit"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "Before sending documents to the broker, which details should match across the invoice, packing list and bill of lading?",
+   "options": [
+    "Consignee, description, package count and gross weight",
+    "Unit price, payment terms and bank details",
+    "Vessel speed, crew list and route",
+    "Sales price, margin and customer name"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "A letter of credit needs proof of loading, but the supplier holds a received-for-shipment bill of lading. What makes it acceptable as on board?",
+   "options": [
+    "A stamp from the importer's bank",
+    "A dated on-board notation by the carrier",
+    "A signature from the supplier's director",
+    "A copy of the packing list attached"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "A forwarder acts as carrier and issues its own bill of lading to the supplier in Turkey. What is this document?",
+   "options": [
+    "A master bill of lading",
+    "A sea waybill",
+    "A house bill of lading",
+    "A certificate of origin"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "A Luanda company imports pharmaceuticals for the first time. The broker warns of port testing under Decree 140/16. What should the coordinator plan?",
+   "options": [
+    "Nothing, as testing happens after delivery",
+    "Pre-shipment inspection, as it is mandatory",
+    "Collection before customs clearance",
+    "Time for lab testing, and extra free time"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "A supplier's invoice to a Viana retailer describes goods only as \"kitchen items, assorted\". What should the coordinator do?",
+   "options": [
+    "Ask for a precise description with HS code",
+    "Accept it, as customs only checks the value",
+    "Add a description by hand on the invoice",
+    "Ask the bank to rewrite the description"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "A Lobito importer has FOB USD 30,000, freight USD 4,000 and an insurance rate of 0.4%. What is the approximate premium?",
+   "options": [
+    "USD 136.00",
+    "USD 149.60",
+    "USD 132.00",
+    "USD 120.00"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "CIF value is USD 50,000. Example rates: duty 10%, import VAT 14% on customs value plus duty. What is the import VAT?",
+   "options": [
+    "USD 7,700",
+    "USD 7,000",
+    "USD 6,300",
+    "USD 8,470"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "A small Uíge importer cannot recover import VAT as input tax. How should the VAT be treated in landed cost?",
+   "options": [
+    "Left out, because VAT is always recoverable",
+    "Treated only as a cash-flow timing cost",
+    "Shown as a selling expense after sale",
+    "Added to landed cost as a product cost"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "A container holds product A (USD 30,000, 5 tonnes) and product B (USD 10,000, 15 tonnes). Duty is USD 4,000. How much duty goes to product A?",
+   "options": [
+    "USD 1,000",
+    "USD 2,000",
+    "USD 3,000",
+    "USD 4,000"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "A Luanda wholesaler will pay its supplier in six weeks. Which exchange rate should it use for landed cost in kwanzas?",
+   "options": [
+    "The rate on the order date",
+    "The expected payment rate, tested 5% weaker",
+    "The best rate seen in the last year",
+    "The rate on the supplier's invoice"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "Demurrage free time is 7 days and the container leaves the terminal on day 15. Tariff: USD 70 a day for days 1 to 5, then USD 140 a day. What is demurrage?",
+   "options": [
+    "USD 560",
+    "USD 1,120",
+    "USD 630",
+    "USD 770"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "The terminal operator in Luanda invoices a company for cargo left in its yard after the terminal's own free period. What charge is this?",
+   "options": [
+    "Port storage",
+    "Demurrage",
+    "Detention",
+    "Freight"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "Broker X scores: licence 4 (25%), experience 5 (25%), communication 3 (20%), cost transparency 4 (20%), network 2 (10%). What is the weighted total?",
+   "options": [
+    "3.60",
+    "4.05",
+    "3.85",
+    "3.65"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "A shipping line bills 9 days of detention. The company's records show the empty was returned 6 days after free time. What should the logistics team do?",
+   "options": [
+    "Pay it, as the line's records always win",
+    "Pay it and ask for a discount next time",
+    "Ask the truck company to pay the full bill",
+    "Dispute it in writing, citing its own dates"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "A broker's SLA sets 8 days from arrival to release. For three months it averaged 11 days. What is the best next step?",
+   "options": [
+    "Change broker at once, mid-shipment",
+    "Raise it at the monthly review and agree actions",
+    "Remove the KPI from the agreement",
+    "Pay the broker more to speed up"
+   ],
+   "a": 1
+  }
+ ]
+}

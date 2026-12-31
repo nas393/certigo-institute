@@ -1,0 +1,335 @@
+{
+ "slug": "data-literacy",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "After a review, Pedro at Kwenda Distribuição writes: \"Visit the top 10 Cabinda customers this week and pause credit to the two late payers.\" Which DIKW level is this?",
+   "options": [
+    "Data",
+    "Information",
+    "Knowledge",
+    "Wisdom"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 1,
+   "q": "A cement plant in Bengo records the exact weight of each bag in kilograms. What type of data is this?",
+   "options": [
+    "Continuous numerical data",
+    "Discrete numerical data",
+    "Ordinal categorical data",
+    "Nominal categorical data"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 1,
+   "q": "Mukanda Foods ranks customers as class A, B or C by size. How should a monthly report summarise this field?",
+   "options": [
+    "The mean of the class codes",
+    "The sum of the class codes",
+    "The share of customers in each class",
+    "The range of the class codes"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "A stock report in Cacuaco shows 840 bags of sugar, but a physical count finds 790. Which data quality dimension fails?",
+   "options": [
+    "Accuracy",
+    "Completeness",
+    "Timeliness",
+    "Uniqueness"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 1,
+   "q": "A sales extract contains lines with a quantity of -15 and dates such as 31/02/2026. Which data quality dimension fails?",
+   "options": [
+    "Consistency",
+    "Validity",
+    "Timeliness",
+    "Completeness"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "Seven orders at a Lobito wholesaler, in Kz thousand, are 90, 110, 115, 130, 140, 150 and 2,100. What are the mean and the median?",
+   "options": [
+    "Mean 405, median 130",
+    "Mean 130, median 405",
+    "Mean 405, median 140",
+    "Mean 2,835, median 130"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "Gross margin at a Huambo bakery chain fell from 15% to 12%. How should the change be described?",
+   "options": [
+    "Down 3 percentage points, a 25% relative fall",
+    "Down 20 percentage points, a 3% relative fall",
+    "Down 12 percentage points, a 3% relative fall",
+    "Down 3 percentage points, a 20% relative fall"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "Revenue at Palanca Logística grew from 64 million Kz to 125 million Kz in three years. What is the CAGR?",
+   "options": [
+    "20.3% per year",
+    "25% per year",
+    "61% per year",
+    "95% per year"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "Nominal sales grew 38% in a year when inflation was 15%. Using the real growth formula, what is real growth?",
+   "options": [
+    "23%",
+    "53%",
+    "20%",
+    "38%"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "A beverage distributor's sales value rose 18% this year, but cases sold fell 5%. What is the best conclusion?",
+   "options": [
+    "The business is growing strongly in every way",
+    "Volume is up because value is up",
+    "The figures cannot both be correct",
+    "Growth comes from higher prices while fewer cases are sold"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "A manager in Malanje wants to see whether customers who pay higher prices buy smaller volumes. Which chart fits best?",
+   "options": [
+    "Pie chart",
+    "Line chart",
+    "Scatter plot",
+    "Histogram"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "Carla's dashboard draws a 120% jump for a change that is really 8%. How many times does the graphic exaggerate it?",
+   "options": [
+    "15",
+    "9.6",
+    "1.5",
+    "112"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "A bar chart's axis starts at 480. Last week was 500 orders and this week 520, so this week's bar looks twice as tall. What is the real increase?",
+   "options": [
+    "100%",
+    "4%",
+    "20%",
+    "2%"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "A chart puts fuel cost and sales on two separate y-axes, and the two lines move together. What is the main risk?",
+   "options": [
+    "Fuel cost cannot be shown on any chart",
+    "Line charts must always start at zero",
+    "Two axes always hide the most recent month",
+    "The scales can be chosen to make any lines look linked"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "A sales pack shows the share of sales across 11 channels in a 3D pie chart. What is the best fix?",
+   "options": [
+    "A bar chart sorted from largest to smallest",
+    "A line chart with the channels in random order",
+    "A larger 3D pie chart with brighter colours",
+    "A scatter plot of channel name against sales"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "Branches of Kianda Retail with more delivery trucks sell more. Head office plans to buy trucks to raise sales. Which alternative must it check?",
+   "options": [
+    "Survivorship bias in the truck data",
+    "Reverse causation: busy branches were given more trucks",
+    "A truncated axis on the sales chart",
+    "Non-response bias in the branch reports"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "A survey of 400 customers finds that 58% want weekend deliveries. Using the 1 ÷ √n rule, what is the likely range?",
+   "options": [
+    "56% to 60%",
+    "48% to 68%",
+    "53% to 63%",
+    "38% to 78%"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "Depot X delivered on time 90 of 100 city orders and 30 of 50 rural orders. Depot Y: 46 of 50 city and 65 of 100 rural. Which conclusion is correct?",
+   "options": [
+    "Y is better in both segments but has more rural orders, so its total is lower",
+    "X is better because its overall rate of 80% is higher",
+    "The data must be wrong because segment and total rates disagree",
+    "Y is worse on rural orders, which explains its lower total"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "A company surveys shoppers only in Luanda supermarkets and uses the results to set prices in every province. Which bias is the main risk?",
+   "options": [
+    "Survivorship bias",
+    "Non-response bias",
+    "Reverse causation",
+    "Selection bias"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "A manager says new training cut delivery errors. The data shows errors started falling two months before the training. Which test does the claim fail?",
+   "options": [
+    "Dose-response",
+    "Mechanism",
+    "Time order",
+    "Control group"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "A depot in Lubango dispatched 250 orders. 220 arrived on the promised date, and 198 of those were complete. What is OTIF?",
+   "options": [
+    "88%",
+    "79.2%",
+    "90%",
+    "72%"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "A distributor had credit sales of 120 million Kz in a 30-day month and receivables of 180 million Kz at month end. What is DSO?",
+   "options": [
+    "30 days",
+    "20 days",
+    "1.5 days",
+    "45 days"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "Drivers judged only on deliveries per day begin skipping outlets that are hard to reach. What does this show, and what is the fix?",
+   "options": [
+    "Goodhart's law; pair speed with a completeness KPI",
+    "Survivorship bias; study only the fastest drivers",
+    "Base effect; report growth in percentage points",
+    "Simpson's paradox; combine all routes into one total"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "\"Internal emails answered\" is easy for the team to influence but matters little to the main goal. Where does it belong on the grid?",
+   "options": [
+    "Key KPI: set a target and manage it weekly",
+    "Monitor: track it as context only",
+    "Operational metric: let the team manage it",
+    "Drop: remove it because nobody controls it"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "A sales director asks, \"Which outlets are likely to stop ordering next month?\" Which type of analytics question is this?",
+   "options": [
+    "Descriptive",
+    "Predictive",
+    "Diagnostic",
+    "Prescriptive"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "A new route has a 30% chance of earning 60 million Kz and a 70% chance of losing 12 million Kz. What is its expected value?",
+   "options": [
+    "26.4 million Kz",
+    "48 million Kz",
+    "18 million Kz",
+    "9.6 million Kz"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "A finance officer at Zenza Agro must present next year's sales forecast. Which statement communicates it best?",
+   "options": [
+    "Sales will be exactly 851,374,000 Kz",
+    "Sales cannot be forecast, so no figure is given",
+    "About 850 million Kz, likely 780 to 920 million",
+    "Between zero and two billion Kz"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "A year after opening a depot in Uíge, the team compares actual profit with the expected result and records lessons. Which stage of the cycle is this?",
+   "options": [
+    "Frame",
+    "Analyse",
+    "Communicate",
+    "Review"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "An analyst wants to email a payroll file with staff names and salaries to a personal Gmail to work at home. What is the right approach?",
+   "options": [
+    "Send it, because she will delete it later",
+    "Use aggregated data or approved company tools only",
+    "Send it with a password in the same email",
+    "Print it and take the paper copy home"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "Before analysing, a manager writes down which result would change her mind. Which problem does this mainly protect against?",
+   "options": [
+    "Confirmation bias",
+    "Survivorship bias",
+    "A truncated axis",
+    "The base effect"
+   ],
+   "a": 0
+  }
+ ]
+}

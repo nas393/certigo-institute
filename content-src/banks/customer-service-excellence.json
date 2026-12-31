@@ -1,0 +1,335 @@
+{
+ "slug": "customer-service-excellence",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "A regular customer at a pharmacy in Lubango was let down twice last month. What usually happens to her zone of tolerance?",
+   "options": [
+    "It widens, so she forgives more delays in future",
+    "It narrows, so she accepts less before she is unhappy",
+    "It stays fixed, because a zone never changes",
+    "It disappears, so she is satisfied with anything"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "A clinic reception in Cabinda has broken chairs, a stained counter and handwritten price lists. Which RATER dimension is weakest?",
+   "options": [
+    "Reliability",
+    "Assurance",
+    "Tangibles",
+    "Empathy"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "When you map a customer journey, which three moments of truth usually matter most?",
+   "options": [
+    "The advert, the price list and the monthly invoice",
+    "The first contact, a failure moment and the last contact",
+    "The greeting, the payment and the printed receipt",
+    "Only the contacts that happen face to face"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "A hardware shop customer in Huambo spends 8,000 Kz per visit, 30 times a year, for 6 years, at a 25% margin. What is the CLV in profit?",
+   "options": [
+    "1,440,000 Kz",
+    "60,000 Kz",
+    "240,000 Kz",
+    "360,000 Kz"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 1,
+   "q": "In the service-profit chain, what comes directly after employee satisfaction?",
+   "options": [
+    "Customer loyalty",
+    "Revenue and profit",
+    "Internal service quality",
+    "Retention and productivity"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "A customer at a Luanda insurance office says her claim \"went nowhere\". Which question should the agent ask first?",
+   "options": [
+    "\"Could you tell me what happened after you sent the claim?\"",
+    "\"Did you send the claim to us by email or by hand?\"",
+    "\"What is your policy number, please?\"",
+    "\"Was it more than 30 days ago?\""
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "At the end of a call, which sentence shows the summarise skill?",
+   "options": [
+    "\"So the goods arrived, but two boxes were damaged. Is that right?\"",
+    "\"I will check the delivery note now and WhatsApp you by 16:00.\"",
+    "\"Can you tell me what you saw when you opened the boxes?\"",
+    "\"Finding damaged goods on a busy day must be very annoying.\""
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "What three features make a good empathy statement?",
+   "options": [
+    "It admits fault, offers money and ends the conversation fast",
+    "It is short, the same for everyone and read from a script",
+    "It apologises twice, explains policy and asks for patience",
+    "It names the impact, fits this customer and is followed by action"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "An agent at a Huambo electricity company needs two minutes to check a meter record. What should she do?",
+   "options": [
+    "Stay silent while she checks, so the customer hears her working",
+    "Ask to put the customer on hold, say how long, and return on time",
+    "Put the call on hold without a word, so no time is wasted",
+    "Ask the customer to call again later, when the system is faster"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "A clerk wants to rewrite \"You filled in the form wrongly.\" Which version uses positive language best?",
+   "options": [
+    "\"Unfortunately the form has a problem, so we cannot accept it.\"",
+    "\"To finish your request, I just need your signature on page two.\"",
+    "\"You should have checked the form before you sent it to us.\"",
+    "\"The form will be processed later, once the problem is fixed.\""
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "In the HEARD method, which step comes right after the customer has told the full story?",
+   "options": [
+    "Apologise",
+    "Resolve",
+    "Empathise",
+    "Diagnose"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "A hotel guest in Benguela is shouting in the lobby about a dirty room. Which reply is best?",
+   "options": [
+    "\"Please calm down, Sr. Manuel. There is nothing more I can do at this moment.\"",
+    "\"I am afraid that is our policy for rooms when guests arrive early, Sr. Manuel.\"",
+    "\"Sr. Manuel, you are right, the room was not ready. Shall we sit in the office while I fix it?\"",
+    "\"Other guests are watching, Sr. Manuel, so please lower your voice right now.\""
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "During a complaint, a customer at a Lobito shop threatens to hit the agent. What should the agent do?",
+   "options": [
+    "Keep talking calmly until he has said everything he needs to say",
+    "Offer a large discount at once so that he leaves the shop quickly",
+    "Ask a colleague to film him on a phone as evidence for later",
+    "Stop the conversation, move away and call security or the supervisor"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "A customer waited 15 minutes longer than usual at a counter in Namibe and lost nothing else. What recovery is proportionate?",
+   "options": [
+    "A 20,000 Kz credit note",
+    "Free service for a full month",
+    "Escalation to the regional manager",
+    "A sincere apology and quick service now"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "Which statement about the service recovery paradox is correct?",
+   "options": [
+    "Customers who complain once always become less loyal than before",
+    "A large gesture always makes up for the same failure happening again",
+    "Customers who never had a problem are always the least loyal ones",
+    "Fast, fair recovery can raise loyalty, but it rarely works if the failure repeats"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "An internet provider in Luanda replies to fault emails within 10 minutes, but repairs take 9 days. How should this be described?",
+   "options": [
+    "Good response time, but poor resolution time",
+    "Good resolution time, but poor response time",
+    "Good service, because the first reply is fast",
+    "Poor on both, because emails are too slow"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "Which of these is an operational level agreement (OLA)?",
+   "options": [
+    "\"Key accounts receive their deliveries within 48 hours of order.\"",
+    "\"We always put our customers first in everything we do.\"",
+    "\"The warehouse confirms stock to the sales desk within 2 hours.\"",
+    "\"Customers can rate each call from 1 to 5 after it ends.\""
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "A Lubango branch answered 544 of 640 emails within 4 hours. The target is 92%. What is SLA compliance and the gap?",
+   "options": [
+    "85%, which is 7 points below target",
+    "85%, which is 5 points below target",
+    "96%, which is 4 points above target",
+    "15%, which is 77 points below target"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "At a bank in Uíge, which part of a customer call should be guided by principles, not scripted word for word?",
+   "options": [
+    "The identity check questions at the start of the call",
+    "The prices and terms of the new savings account",
+    "The safety instructions for using the card abroad",
+    "The explanation of the delay, in the agent's own words"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "Agents at a water company in Malanje must transfer every billing query because they cannot see accounts. What will raise FCR most?",
+   "options": [
+    "Give them system access and authority for common billing fixes",
+    "Set a shorter handling-time target for every billing call",
+    "Add a longer greeting script to the start of each call",
+    "Send every billing query straight to a Tier 3 expert"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "450 customers of a courier in Luanda answer a 1 to 5 CSAT survey, and 378 give a 4 or 5. What is the CSAT?",
+   "options": [
+    "84%",
+    "72%",
+    "16%",
+    "378%"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "A survey of 250 customers gives 120 promoters, 75 passives and 55 detractors. What is the NPS?",
+   "options": [
+    "+48",
+    "+26",
+    "+78",
+    "+65"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "An agent takes 72 calls with 288 minutes of talk, 36 minutes of hold and 180 minutes of after-call work. What is the AHT?",
+   "options": [
+    "4.5 minutes",
+    "6.5 minutes",
+    "4 minutes",
+    "7 minutes"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "A Luanda bank wants to know, right after support contacts, how much work customers had to do to get help. Which measure fits?",
+   "options": [
+    "Net Promoter Score",
+    "Average handling time",
+    "Customer Effort Score",
+    "Service level"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "A branch's CSAT fell from 86% to 72% this month, based on 25 responses. What should the supervisor do?",
+   "options": [
+    "Watch the trend and read the comments before drawing strong conclusions",
+    "Hold a disciplinary meeting with the whole team about the drop at once",
+    "Change the full service process this week to bring the score back up",
+    "Stop the survey until next quarter, because the result looks wrong"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "A supervisor asks an agent: \"What else could you try when a customer goes quiet on WhatsApp?\" Which GROW stage is this?",
+   "options": [
+    "Goal",
+    "Reality",
+    "Options",
+    "Will"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "Which practice makes call and chat reviews fair and useful?",
+   "options": [
+    "Review only contacts that led to complaints, to save the team time",
+    "Keep the scores secret until the annual appraisal, then share them",
+    "Review a monthly sample, good contacts too, and share it within days",
+    "Use a 40-item scorecard so that every small detail is covered"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "A supervisor says: \"Yesterday at the Viana counter, you explained the new fee clearly.\" Which SBI part is missing?",
+   "options": [
+    "Situation",
+    "Impact",
+    "Behaviour",
+    "Goal"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "A distributor has 160 complaints: 64 wrong orders, 40 late deliveries, 32 billing and 24 other. What share are the top two causes?",
+   "options": [
+    "65%",
+    "40%",
+    "25%",
+    "80%"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "A cooperative in Kwanza Sul keeps asking \"why?\" about late deliveries and finds orders are printed only once a day, at 9:00. What has it found?",
+   "options": [
+    "A root cause it can fix by changing the process",
+    "The Pareto share of its biggest complaint",
+    "A moment of truth to add to the journey map",
+    "The service level of its delivery team"
+   ],
+   "a": 0
+  }
+ ]
+}

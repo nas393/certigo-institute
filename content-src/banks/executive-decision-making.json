@@ -1,0 +1,335 @@
+{
+ "slug": "executive-decision-making",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "Using Ronald Howard's definition, which of these is a decision?",
+   "options": [
+    "Discussing warehouse options at the weekly meeting",
+    "Asking Finance to estimate the cost of a warehouse",
+    "Signing a 12-month lease for a warehouse in Viana",
+    "Visiting three possible warehouse sites in Viana"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "A team at Kwanza Plastics rates the six elements of decision quality: frame 80%, alternatives 70%, information 40%, values 75%, reasoning 85%, commitment 70%. What should it do next?",
+   "options": [
+    "Improve the reasoning, because it matters most of all",
+    "Get better information, because it has the lowest score",
+    "Add more options, because three options are never enough",
+    "Decide now, because the average score is above 60%"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "A manager asks: \"Should we buy a second delivery truck?\" The reason is that deliveries to shops in Talatona are often late. What is the best restated question?",
+   "options": [
+    "Should we buy a new truck or a used truck this year?",
+    "Which truck brand is the cheapest to buy and run?",
+    "Should we buy the truck this year or wait until next year?",
+    "How can we best get deliveries to Talatona shops on time?"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 1,
+   "q": "\"The Operations Director will decide how to cut fuel cost by 10% within the current fleet.\" Which part of a good decision statement is missing?",
+   "options": [
+    "An owner",
+    "A constraint",
+    "A success criterion",
+    "A deadline"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 1,
+   "q": "Huíla Cement is deciding which regions to serve with a new product. The price level for those regions must also be settled in this same process. Where does pricing belong in the decision hierarchy?",
+   "options": [
+    "Given",
+    "Deferred",
+    "Focus",
+    "Outside the hierarchy"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "Kwanza Paints rates packaging firm K: 3 for price (30%), 5 for delivery (40%), 2 for quality (20%) and 4 for credit days (10%). What is K's total in the matrix?",
+   "options": [
+    "3.5",
+    "3.9",
+    "3.7",
+    "14.0"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "Supplier D has the highest weighted score but does not have the required food safety certificate. What should happen?",
+   "options": [
+    "Remove D, because it fails a must-have criterion",
+    "Choose D, because it has the highest total score",
+    "Lower D's quality score by one point and recheck",
+    "Add the certificate as a criterion weighted 10%"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "A new service has a 40% chance of earning Kz 300 million and a 60% chance of losing Kz 50 million. What is its expected value?",
+   "options": [
+    "Kz 150 million",
+    "Kz 90 million",
+    "Kz 250 million",
+    "Kz 120 million"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "A team at Bengo Telecom develops three expansion options in parallel so that nobody becomes attached to one idea. Which technique is this?",
+   "options": [
+    "Multitracking",
+    "The vanishing options test",
+    "The outside view",
+    "A sensitivity check"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "When should a team agree the criteria weights in a weighted decision matrix?",
+   "options": [
+    "After scoring, to match the option they prefer",
+    "Only when two options end with equal scores",
+    "Before anyone sees the scores of the options",
+    "After the decision, during the later review"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "An IT manager is sure a new system will cost Kz 20 million and go live in two months, although similar projects usually run late and over budget. Which bias is this?",
+   "options": [
+    "Anchoring",
+    "Planning fallacy",
+    "Sunk cost fallacy",
+    "Hindsight bias"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "Kz 200 million has been spent on a van fleet that loses money. Continuing gives −Kz 30 million next year. Stopping costs Kz 12 million once, then gives +Kz 5 million. What is the right conclusion?",
+   "options": [
+    "Continue, because Kz 200 million was spent",
+    "Stop, because it is better by Kz 35 million",
+    "Stop, because it is better by Kz 23 million",
+    "Continue, because it is better by Kz 7 million"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "Before a sales forecast meeting, a director wants to stop the first speaker from setting the number for the whole room. What should the director do?",
+   "options": [
+    "Ask each person to write an estimate before discussion",
+    "Let the most senior person give the first estimate",
+    "Use last year's figure as the shared starting point",
+    "Discuss the forecast openly and then take a vote"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "To make dissent safe, the CEO of Atlântico Retail asks one manager to argue against the favoured option and rotates this role each time. Which technique is this?",
+   "options": [
+    "Running a pre-mortem",
+    "Taking the outside view",
+    "Independent estimates",
+    "Assigning a challenger"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "In a pre-mortem, what happens after every reason for failure has been shared?",
+   "options": [
+    "Rank the most likely or damaging reasons and act on them",
+    "Vote on whether the plan should be approved or not",
+    "Find out which person would be to blame for the failure",
+    "Start the plan and hold a review in one year's time"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "An importer faces a change where probabilities cannot be reliably estimated. Which approach fits best?",
+   "options": [
+    "One expected value based on a best guess",
+    "Scenarios, staged decisions and robust options",
+    "A single detailed forecast of the future",
+    "A risk score of likelihood times impact"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "In scenario planning, what is a signpost?",
+   "options": [
+    "An early signal that shows which future is arriving",
+    "The short name given to each of the four scenarios",
+    "The option with the highest expected value overall",
+    "The person who owns a risk in the risk register"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "Which of these is a one-way door (Type 1) decision?",
+   "options": [
+    "Buying land to build a new warehouse in Viana",
+    "A two-week trial of a new delivery route",
+    "A one-month price test in one province",
+    "Changing the layout of a weekly sales report"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "Risk A has likelihood 2 and impact 5. Risk B has likelihood 4 and impact 4. Which should get attention first, using the score?",
+   "options": [
+    "Risk A, because its impact is the most severe",
+    "Risk B, with a score of 16 against 10",
+    "Both equally, because each has one high rating",
+    "Risk A, with a score of 10 against 8"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "An importer buys insurance against damage to cargo at sea. Which risk response is this?",
+   "options": [
+    "Avoid",
+    "Reduce",
+    "Transfer",
+    "Accept"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "A finance manager must choose a new bank for supplier payments. The treasury team knows each bank's service quality, but the manager owns the result. Which decision mode fits best?",
+   "options": [
+    "Decide alone",
+    "Consult, then decide",
+    "Decide together",
+    "Delegate"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "In the RAPID framework, who gathers input, analyses it and proposes a decision?",
+   "options": [
+    "Decide",
+    "Recommend",
+    "Agree",
+    "Perform"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "A RAPID chart lists both the Sales Director and the Finance Director as the D for a pricing decision. What is wrong?",
+   "options": [
+    "The D for pricing should always be the CEO",
+    "Finance should never take part in pricing",
+    "Pricing decisions do not need anyone as D",
+    "Only one person or body should hold the D"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "After the decision to open a depot, a RACI chart is drawn up for the opening tasks. Who must answer for the result?",
+   "options": [
+    "Everyone who is Consulted",
+    "The people who are Informed",
+    "The one person who is Accountable",
+    "All people marked Responsible"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "A senior engineer at Cuanza Energy rarely speaks in meetings with the CEO but knows the risks of a new plan. What helps most to avoid groupthink?",
+   "options": [
+    "Talk with the engineer privately before the meeting",
+    "Let the CEO open with a strong view of the plan",
+    "Take silence in the meeting as a sign of agreement",
+    "Leave all technical risks for a later meeting"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "A team chose a supplier after careful analysis. A port strike then delayed delivery by a month. How should the review classify this?",
+   "options": [
+    "Bad luck: keep the process and check for warning signs",
+    "Fix the process: change how the team decides",
+    "Dumb luck: do not copy this decision again",
+    "Deserved success: repeat the same process"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "What is the likely effect if a company punishes managers for bad luck?",
+   "options": [
+    "Managers make better use of data",
+    "Decisions become faster and bolder",
+    "Poor processes get fixed more quickly",
+    "Managers learn to avoid sensible risks"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "A manager writes a decision journal entry three months after a decision, when the results are already known. What is the main problem?",
+   "options": [
+    "Journal entries should be written by Finance only",
+    "Hindsight bias will colour what is recorded as expected",
+    "Three months is too short a time for any review",
+    "Each entry must include the full monthly sales report"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "How should an after-action review be run?",
+   "options": [
+    "A year later, focused on finding who made the errors",
+    "Only when the outcome was bad, and always led by HR",
+    "In writing only, with no discussion among the team",
+    "Soon after the event, focused on process, with an owner per change"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "A planner at Lunda Mining said \"60% confident\" on 20 forecasts. Twelve came true. What does this show?",
+   "options": [
+    "The planner is overconfident",
+    "The planner is underconfident",
+    "Calibration cannot be measured",
+    "The planner is well calibrated"
+   ],
+   "a": 3
+  }
+ ]
+}

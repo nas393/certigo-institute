@@ -1,0 +1,335 @@
+{
+ "slug": "workplace-hse-fundamentals",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "At a bottling plant in Luanda, empty crates are stacked in front of an emergency exit. Nobody has been hurt. How should this be classified?",
+   "options": [
+    "An unsafe condition",
+    "An unsafe act",
+    "An accident",
+    "A lost-time injury"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 1,
+   "q": "A forklift driver at a Lobito warehouse skips the brake check at the start of his shift to save time. In James Reason's model, what is this?",
+   "options": [
+    "A latent condition",
+    "A leading indicator",
+    "An active failure",
+    "A residual risk"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "A depot has 320 workers who each worked 2,500 hours last year. There were 4 lost-time injuries. What is the LTIFR on a 1,000,000-hour base?",
+   "options": [
+    "5.0",
+    "3.2",
+    "8.0",
+    "2.5"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 1,
+   "q": "After a supervisor in Huambo starts thanking people who report, near-miss reports rise from 3 to 12 a month. Injuries stay the same. What is the best reading?",
+   "options": [
+    "It is often a good sign that people trust the reporting system",
+    "The depot has become four times more dangerous than before",
+    "The lost-time injury rate will certainly rise next month",
+    "Reporting should be limited so that the figures look better"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 1,
+   "q": "At a workshop in Cabinda, safety gets attention only after someone is hurt, and then interest fades again. Which stage of the safety culture ladder is this?",
+   "options": [
+    "Pathological",
+    "Reactive",
+    "Calculative",
+    "Generative"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "On the 5 x 5 matrix in this course, what severity score fits a hazard whose most likely serious outcome is a lost-time injury?",
+   "options": [
+    "2 – moderate",
+    "3 – serious",
+    "4 – major",
+    "5 – catastrophic"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "A task is rated likelihood 2 and severity 5. Using the example bands in this course, what is the risk rating?",
+   "options": [
+    "7, medium",
+    "10, medium",
+    "10, high",
+    "25, very high"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "A task is rated 5 x 4 = 20. Using the example bands in this course, what should happen?",
+   "options": [
+    "Continue the work using normal procedures",
+    "Improve the controls within an agreed time",
+    "Record the score and review it next year",
+    "Stop the work until controls bring the risk down"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "A supervisor in Viana is filling in \"who might be harmed and how\" for high racking. Which entry is written best?",
+   "options": [
+    "Warehouse staff in general, as listed on the roster",
+    "Night-shift cleaner struck by cartons falling from top racking",
+    "All people inside the building at any time of day",
+    "Anyone the HSE officer decides to add to the list later"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "A supervisor in Malanje must plan a one-off job to replace a damaged roof sheet. Which method breaks this task into steps with hazards and controls for each?",
+   "options": [
+    "A lost-time injury rate",
+    "The waste hierarchy",
+    "A job safety analysis",
+    "The fire triangle"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "After a process change at a Viana factory, a degreasing step is no longer needed, so the solvent is no longer used at all. Which level of control is this?",
+   "options": [
+    "Substitution",
+    "Elimination",
+    "Engineering control",
+    "Administrative control"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "A plant limits each worker to two hours a day near a noisy compressor. Which level of control is this?",
+   "options": [
+    "Administrative control",
+    "Engineering control",
+    "Substitution",
+    "PPE"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "A worker with a full beard wears a disposable dust mask while sweeping cement dust. What is the main concern?",
+   "options": [
+    "The mask becomes too hot to wear during a Luanda summer day",
+    "The mask must then be replaced every hour of the shift",
+    "The mask may not seal, so it protects little while the worker feels safe",
+    "The beard is only a concern if the dust is flammable"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "At a Soyo base, a permit for entry into a tank is signed in the office. Nobody from the permit team visits the tank. What is wrong?",
+   "options": [
+    "The permit should cover the whole month to save time",
+    "Entry into a tank is routine work and needs no permit",
+    "Only the worker entering the tank needs to sign it",
+    "The issuer should visit and check controls before signing"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "Three fitters will repair one dough mixer at a bakery in Huambo. How should the mixer's isolator be locked?",
+   "options": [
+    "The supervisor fits one lock that covers all three",
+    "The first fitter locks it and holds the key for all",
+    "Each fitter fits a personal lock with a named tag",
+    "A tag alone is enough because they trust each other"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "A ladder must reach 4 metres up a wall. Using the 1-in-4 rule, how far from the wall should its base be?",
+   "options": [
+    "2 metres",
+    "0.5 metres",
+    "4 metres",
+    "1 metre"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "A picker returning to work after a back injury is asked to lift 25 kg bags of rice. Which TILE factor needs the most attention?",
+   "options": [
+    "Individual",
+    "Task",
+    "Load",
+    "Environment"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "A forklift data plate shows a rated capacity of 2,000 kg. A driver wants to lift a 2,400 kg pallet \"just once\". What should the supervisor say?",
+   "options": [
+    "Yes, if he keeps the forks low while driving",
+    "No, the rated capacity must never be exceeded",
+    "Yes, if a colleague guides him from the front",
+    "Yes, if a passenger sits on the back for balance"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "Bleach splashes into a cleaner's eye. Which section of the GHS safety data sheet gives the first aid steps?",
+   "options": [
+    "Section 2",
+    "Section 7",
+    "Section 4",
+    "Section 16"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "Cooking oil in a deep fryer catches fire in a staff canteen in Benguela. According to this course, which extinguisher is suitable?",
+   "options": [
+    "Water",
+    "Wet chemical",
+    "Foam",
+    "CO2"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "An operator reports that she nearly dropped a load because a strap snapped. Under a just culture, what should the supervisor do?",
+   "options": [
+    "Thank her and tell her within about a week what was done",
+    "Give her a verbal warning for nearly dropping the load",
+    "Record it but take no action, since nobody was hurt",
+    "Ask her to report only events where someone is injured"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "A worker falls from a mezzanine at a Lubango warehouse. The area has been made safe. What should happen next?",
+   "options": [
+    "Photograph the scene and measure it",
+    "Give first aid and get medical help",
+    "Interview the witnesses separately",
+    "Send the report to HSE and the manager"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "After an incident, investigators keep the broken ladder and the worker's boots aside. Which of the four Ps is this?",
+   "options": [
+    "People",
+    "Place",
+    "Parts",
+    "Paper"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "A press guard was missing when an operator was hurt. Investigators find it was missing because guards are not on the inspection checklist. What is this second finding?",
+   "options": [
+    "An underlying cause",
+    "An immediate cause",
+    "An environmental aspect",
+    "A residual risk"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "Before using the 5 Whys, a team wants to brainstorm possible causes grouped as people, methods, machines, materials and environment. Which tool should they use?",
+   "options": [
+    "A 5 x 5 risk matrix",
+    "The waste hierarchy",
+    "A permit-to-work",
+    "A fishbone diagram"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "A generator at a Benguela depot runs 12 hours a day. Which of these is an environmental impact?",
+   "options": [
+    "Running the generator daily",
+    "Buying diesel for the generator",
+    "The generator service plan",
+    "Air pollution from the exhaust"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "A warehouse sends its used pallets back to the supplier to be used again. Which level of the waste hierarchy is this?",
+   "options": [
+    "Reduce",
+    "Recycle",
+    "Recover",
+    "Reuse"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "Water-based coolant spills on a workshop floor. The nearest kit is an oil-only kit. What should the supervisor know?",
+   "options": [
+    "Oil-only pads work on any liquid, so they are the best choice",
+    "Oil-only pads repel water, so a general or chemical kit is needed",
+    "Water-based spills need no kit and can go down the drain",
+    "Coolant should be left to dry before anyone cleans it up"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "A site in Lobito evacuates only its workshop building to test the alarm and the headcount. What type of exercise is this?",
+   "options": [
+    "A tabletop exercise",
+    "A full drill",
+    "A toolbox talk",
+    "A partial drill"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "During a drill at a Luanda port yard, two contractors were missed at the assembly point. What should be fixed in the emergency plan?",
+   "options": [
+    "The headcount method, so it includes visitors and contractors",
+    "The number of fire extinguishers in the workshop area",
+    "The list of chemicals stored in the yard warehouse",
+    "The schedule of toolbox talks for the yard drivers"
+   ],
+   "a": 0
+  }
+ ]
+}

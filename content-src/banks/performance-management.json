@@ -1,0 +1,335 @@
+{
+ "slug": "performance-management",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "A sales scorecard in Huambo has three KPIs: sales value (weight 40%, target 50 million Kz, actual 45 million Kz), outlet visits (35%, target 200, actual 220) and error rate (25%, target maximum 2%, actual 2.5%). What is the weighted score?",
+   "options": [
+    "105.75%",
+    "93.3%",
+    "94.5%",
+    "98.5%"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "A collections officer in Huambo wants an early signal that overdue debt will rise. Which indicator is a leading indicator?",
+   "options": [
+    "Payment reminder calls made per week",
+    "Overdue receivables at month end",
+    "Bad debt written off this year",
+    "Total collections for the quarter"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 1,
+   "q": "A new receiving clerk at a warehouse in Cacuaco has a job description that says \"receives goods\". What does this description not tell her?",
+   "options": [
+    "Which department she belongs to",
+    "Who her line manager is",
+    "What her official job title is",
+    "How well, how much and by when she must do it"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 1,
+   "q": "A company caps KPI achievement at 120%. A representative reaches 150% of her new-outlets target, which has a weight of 20%. How many points does this KPI add?",
+   "options": [
+    "30 points",
+    "24 points",
+    "20 points",
+    "12 points"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "A manager at a Luanda import company gives a dispatch clerk 12 KPIs. What is the main problem?",
+   "options": [
+    "The clerk will get a score above 100% too easily",
+    "The weights cannot be made to add up to 100%",
+    "With so many KPIs nothing feels important; 3–6 is better",
+    "Leading indicators cannot be used with 12 KPIs"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "A key result aims to cut average delivery time in Malanje from 20 days to 12 days. The team reaches 14 days. What is the score on a 0.0–1.0 scale?",
+   "options": [
+    "0.25",
+    "0.75",
+    "0.86",
+    "0.70"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "A marketing team in Luanda scores 0.65 on an aspirational OKR. How does Google's published guidance treat this?",
+   "options": [
+    "As a failure that must be explained to HR",
+    "As proof that the target was far too easy",
+    "As a broken promise, since 1.0 is expected",
+    "As a good result for a deliberate stretch goal"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "A cashier at a Lubango supermarket can explain how her till accuracy supports the company goal of trusted service. What is this called?",
+   "options": [
+    "Line of sight",
+    "Goal cascade",
+    "Initiative",
+    "Calibration"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "According to the lesson, why did management by objectives often fail in practice?",
+   "options": [
+    "Employees were not allowed to agree their objectives",
+    "It measured only behaviours and never results",
+    "It became a yearly form and goals were kept private",
+    "It required weekly scoring on a 0.0–1.0 scale"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "After teams in a Benguela company propose their goals, the manager sees that no team goal supports the company objective \"reduce stock losses\". What should the manager do?",
+   "options": [
+    "Remove the objective because no team chose it",
+    "Make sure that objective gets an owner and key results",
+    "Wait for the year-end review to see what happens",
+    "Ask every team to copy the objective word for word"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "A supervisor says: \"Because the invoice had the wrong price, the client in Talatona delayed payment by two weeks.\" Which SBI part is this sentence?",
+   "options": [
+    "Situation",
+    "Behaviour",
+    "Feedforward",
+    "Impact"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "A sales manager in Huambo holds a 20-minute one-to-one with a representative. What should normally come first?",
+   "options": [
+    "The employee's own topics",
+    "The manager's corrective feedback",
+    "A review of lagging annual results",
+    "The targets for the next period"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "A manager at a Viana warehouse writes all log entries at the end of each quarter from memory. Which log rule does this break?",
+   "options": [
+    "Record good work as well as problems",
+    "Store the log securely and keep it private",
+    "Write each entry on the same day or soon after",
+    "Note whether feedback was given"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "A manager discusses performance only once a year. According to the lesson, what is a likely result?",
+   "options": [
+    "The employee receives too much feedback to use",
+    "The manager remembers recent weeks better than early months",
+    "The KPIs become impossible to measure",
+    "The review takes less time to prepare"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "A supervisor at a Huambo supermarket sees a cashier count the till wrongly twice today. What is the best way to give corrective feedback?",
+   "options": [
+    "Speak to her privately soon after, using SBI",
+    "Mention it at the end-of-day team meeting",
+    "Save it as a note for the annual review",
+    "Send an email reminder to all the cashiers"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "Results weigh 80% and behaviours 20%. A buyer scores 2.5 on results and 4.0 on behaviours. What is the overall score?",
+   "options": [
+    "3.25",
+    "3.7",
+    "2.8",
+    "2.6"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "A manager in Luanda gives higher ratings to staff who studied at the same university as she did. Which bias is this?",
+   "options": [
+    "Halo effect",
+    "Severity",
+    "Recency",
+    "Similar-to-me"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "A manager reviews a star performer and then rates the next person, Ana, a 2, although Ana meets all the level-3 anchors. Which bias is this?",
+   "options": [
+    "Leniency",
+    "Contrast effect",
+    "Horns effect",
+    "Central tendency"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "A company in Lobito plans to force every team into a fixed rating curve. What is the main risk?",
+   "options": [
+    "It can be unfair in small or very strong teams",
+    "It makes leniency in ratings much more common",
+    "It removes the need for behavioural anchors",
+    "It forces every manager to rate people high"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "In calibration, staff in provincial branches average 2.6 while head office staff average 3.9 for similar KPI results. What should the group do?",
+   "options": [
+    "Accept it because head office roles are harder",
+    "Raise all provincial ratings by one level at once",
+    "Stop calibrating provincial branches separately",
+    "Examine the evidence to check one standard is applied"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "A manager in Talatona is planning an annual review. Which setting fits the lesson's advice?",
+   "options": [
+    "A private room booked for 45–60 minutes",
+    "A 15-minute slot between two other meetings",
+    "A quiet corner of the open-plan office",
+    "The staff canteen during the lunch break"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "During coaching, a manager asks: \"What else could you try to speed up loading?\" Which GROW stage is this?",
+   "options": [
+    "Goal",
+    "Reality",
+    "Options",
+    "Will"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "In a review, a manager and an employee still disagree on how to interpret a result after discussion. What should the manager do?",
+   "options": [
+    "Change the rating to the one the employee wants",
+    "Record both views and let the employee add written comments",
+    "Repeat the point until the employee accepts it",
+    "Cancel the review and start again next year"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "A planner in Luanda wants to improve her forecasting. Which action is in the \"10\" part of the 70-20-10 model?",
+   "options": [
+    "Leading the monthly demand forecast for a branch",
+    "Monthly mentoring sessions with a senior planner",
+    "Getting feedback from her manager on each forecast",
+    "Completing a short course on Excel forecasting"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "A team leader's development plan lists only three training courses. What is its main weakness?",
+   "options": [
+    "It contains too many development goals",
+    "It is not linked to the pay discussion",
+    "It ignores learning from work and from other people",
+    "It was written after the review meeting"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "At a Viana warehouse, the fastest picker always gets the extra pallets at the end of the shift. Her speed has dropped. Which cause do Mager and Pipe's questions point to?",
+   "options": [
+    "A skill deficiency",
+    "Good performance is being punished",
+    "Unclear expectations",
+    "Poor performance is being rewarded"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "A storekeeper in Lubango is found stealing stock. Which process applies?",
+   "options": [
+    "The company's disciplinary procedure, not a PIP",
+    "A 90-day PIP with weekly review meetings",
+    "Informal SBI feedback and a log entry only",
+    "A GROW coaching session on stock handling"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "A PIP target is a returns rate at or below 3%. Weekly results are 6%, 4.2%, 3.4%, 2.9% and 2.7%. In which week was the target first reached?",
+   "options": [
+    "Week 3",
+    "Week 5",
+    "Week 2",
+    "Week 4"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "A PIP has failed and the manager is considering a formal step. Who should be involved before acting?",
+   "options": [
+    "Only the employee's closest colleagues",
+    "The whole team, so everyone is informed",
+    "HR and, if needed, a labour lawyer",
+    "No one, since the PIP already gave notice"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "A PIP in Huambo has clear targets and a 60-day timeline, but it names no training, coaching or tools. What is missing?",
+   "options": [
+    "The support the employee will receive",
+    "A ranking against the rest of the team",
+    "A higher target to show seriousness",
+    "A list of the employee's personal faults"
+   ],
+   "a": 0
+  }
+ ]
+}
