@@ -1,0 +1,335 @@
+{
+ "slug": "people-management-fundamentals",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "Kiala, a logistics assistant at Kwanza Foods in Luanda, has run the monthly stock count accurately for three years and enjoys it. Which leadership style fits him on this task?",
+   "options": [
+    "Delegating",
+    "Directing",
+    "Coaching",
+    "Supporting"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 1,
+   "q": "Teresa, a buyer at Mbanza Trading, negotiates supplier contracts well, but she has felt unsure of herself since one deal went badly. Which development level and style fit this task?",
+   "options": [
+    "D1 and Directing",
+    "D2 and Coaching",
+    "D3 and Supporting",
+    "D4 and Delegating"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "A manager at Lobito Packaging asks a planner to redesign the shift rota by Friday. On Wednesday the planner finds he has no access to the attendance data he needs. Which part of the delegation brief was weak?",
+   "options": [
+    "Outcome and quality standard",
+    "Resources and people",
+    "Check-in points",
+    "Decision authority"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "A logistics manager tells her team leader: \"Let's look at the three transport offers together and choose one jointly.\" Which delegation level is this?",
+   "options": [
+    "Level 3, Consult",
+    "Level 5, Advise",
+    "Level 2, Sell",
+    "Level 4, Agree"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 1,
+   "q": "A newly promoted supervisor at Huíla Beverages wants to find out which work her team cannot yet handle without her. Which simple test does the lesson suggest?",
+   "options": [
+    "Count the overtime hours she works each week",
+    "Ask HR for a list of the team's weaknesses",
+    "List what would stop if she were away for two weeks",
+    "Compare her team's results with other teams"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "A sales goal reads: \"Increase sales of our cooking oil in Huambo from 4,000 to 5,000 cases per month.\" Which SMART criterion is missing?",
+   "options": [
+    "Time-bound",
+    "Specific",
+    "Measurable",
+    "Relevant"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "A key result aims to reduce damaged cartons from 9% to 3% of deliveries. The current figure is 5%. What is the progress on this key result?",
+   "options": [
+    "33%",
+    "56%",
+    "44%",
+    "67%"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "A manager tells his team that one OKR this quarter is committed. What does this mean?",
+   "options": [
+    "Reaching about 70% is a good result",
+    "It is expected to be achieved in full",
+    "It is written by staff without the manager",
+    "It has no numeric key results"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "Repeated invoice errors at Cunene Distribution cost the team a few hours every month. Fixing the cause has no deadline. Where does this task sit in the Eisenhower matrix?",
+   "options": [
+    "Do now: important and urgent",
+    "Schedule: important, not urgent",
+    "Delegate: urgent, not important",
+    "Eliminate: neither urgent nor important"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "The company priority is \"Grow sales in the provinces\". Which team goal for the Benguela sales team shows good cascading?",
+   "options": [
+    "Cut office printing costs by 10% this year",
+    "Hold a sales team meeting every Monday morning",
+    "Improve staff morale in the Luanda head office",
+    "Open 40 new outlets in Benguela province by 30 September"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "Based on Andy Grove's advice, which team member probably needs one-to-ones more often?",
+   "options": [
+    "A rep who joined last month and is new to the job",
+    "A senior rep with ten years in the same role",
+    "A rep who has just reached the monthly target",
+    "A rep who sits in the same office as the manager"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "Joana leads seven team leaders at a depot in Viana. She meets each one privately for half an hour, once a fortnight. How many minutes per week does she spend on these meetings, on average?",
+   "options": [
+    "210 minutes",
+    "90 minutes",
+    "105 minutes",
+    "135 minutes"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "In the four-part one-to-one agenda, which part should take about half of the meeting time?",
+   "options": [
+    "The manager's own topics",
+    "Progress on key results",
+    "Development and agreements",
+    "The team member's own topics"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "A manager opens with: \"How is the new depot in Lubango working?\" Which question is the best probing question to ask next?",
+   "options": [
+    "\"Is the new depot working well for you?\"",
+    "\"What happens to orders that arrive after midday?\"",
+    "\"So moving the cut-off to 11:00 solves it?\"",
+    "\"Why did you choose that depot location?\""
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "A manager wants to ask about a team member's choice of supplier without sounding like blame. Which wording fits the lesson's advice?",
+   "options": [
+    "\"What led you to choose that supplier?\"",
+    "\"Why did you choose that supplier?\"",
+    "\"Did you choose that supplier alone?\"",
+    "\"Who told you to choose that supplier?\""
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "Feedback: \"At Tuesday's stock meeting, you listed every missing item by code, so the buyer reordered the same day.\" Which SBI part is \"you listed every missing item by code\"?",
+   "options": [
+    "Situation",
+    "Impact",
+    "Behaviour",
+    "Intent"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "A depot manager wants to replace the judgement \"You are careless with deliveries\" with observable behaviour. Which statement should she use?",
+   "options": [
+    "\"You do not take your deliveries seriously enough.\"",
+    "\"You seem distracted whenever you load the trucks.\"",
+    "\"Two trucks left this week without signed delivery notes.\"",
+    "\"You need to be far more professional with loading.\""
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "According to the lesson, where should corrective feedback normally be given?",
+   "options": [
+    "In private, for example in the one-to-one",
+    "In the team meeting, so that everyone learns",
+    "In the annual review, with all the evidence",
+    "In a group email, so there is a written record"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "A team member tells you that your weekly meetings often start late. You thank her. Using the four-step response, what should you do next?",
+   "options": [
+    "Explain why the meetings start late",
+    "Promise to change the time at once",
+    "Ask who else in the team agrees",
+    "Ask her for a specific example"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "Your manager says you rarely share sales data with the team. You think: \"That is simply wrong. I send it every Friday.\" Which trigger is this?",
+   "options": [
+    "Relationship trigger",
+    "Truth trigger",
+    "Identity trigger",
+    "Situation trigger"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "A coach asks: \"What would a good result look like by the end of this month?\" Which GROW stage is this?",
+   "options": [
+    "Goal",
+    "Reality",
+    "Options",
+    "Will"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "A team member asks you the same question five times a week, and each answer takes 6 minutes. Coaching her to handle it alone would cost 120 minutes in total. After how many weeks does the coaching pay for itself?",
+   "options": [
+    "2 weeks",
+    "6 weeks",
+    "2.5 weeks",
+    "4 weeks"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "An experienced rep at Namibe Foods calls: a big client will cancel today unless a wrong invoice is fixed within the hour. What should her manager do?",
+   "options": [
+    "Coach her with GROW, because she is experienced",
+    "Tell her clearly what to do now, because it is urgent",
+    "Ask \"And what else?\" until she finds an answer",
+    "Ask her to decide and report back next week"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "In a coaching conversation, a manager skips the Reality stage and moves straight to Options. What is the main risk?",
+   "options": [
+    "Setting a goal that is too ambitious",
+    "Agreeing a deadline too early",
+    "Solving the wrong problem",
+    "Making the meeting too long"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "Why does Michael Bungay Stanier call \"And what else?\" the best coaching question?",
+   "options": [
+    "It shows that the manager already knows the answer",
+    "The first idea a person offers is rarely their best",
+    "It moves the talk quickly to the Will stage",
+    "It checks that the person's goal is realistic"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "In a RACI for \"publish the monthly price list\", the pricing analyst is both R and A, finance is C, and sales is I. Is this valid?",
+   "options": [
+    "No, R and A must always be different people",
+    "No, every task needs at least two Consulted roles",
+    "Yes, R and A can be one person on a simple task",
+    "No, the department manager must always be A"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "Fernanda's pricing team had 32 tasks due in June. By their deadlines, 24 were finished and 8 came late. What figure should she report for the month?",
+   "options": [
+    "75% on time",
+    "25% on time",
+    "133% on time",
+    "80% on time"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "A finance assistant misses two month-end deadlines. She knows what is expected and has the system, but has never been taught the new reconciliation template. What should her manager do?",
+   "options": [
+    "Have a firm talk, as this is a motivation problem",
+    "Remove an obstacle, as this is a resource problem",
+    "Rewrite the brief, as this is a clarity problem",
+    "Arrange training, as this is an ability problem"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "A manager is preparing a performance conversation with a coordinator whose problems continue. What should he do before the meeting?",
+   "options": [
+    "Collect specific evidence from the action log and SBI notes",
+    "Decide the cause in advance so the meeting is short",
+    "Tell the whole team about the problem to be transparent",
+    "Prepare a formal warning letter to hand over at the end"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "Which improvement plan best follows the lesson's performance conversation steps?",
+   "options": [
+    "One general goal to try harder, reviewed at the annual appraisal",
+    "Two SMART goals, agreed support and reviews every two weeks",
+    "Daily checks by colleagues, with no written summary for anyone",
+    "A list of past mistakes, signed by HR and kept in the person's file"
+   ],
+   "a": 1
+  }
+ ]
+}

@@ -1,0 +1,335 @@
+{
+ "slug": "customer-success-fundamentals",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "An IT firm in Benguela had 64 clients on 1 January, signed 12 new ones and had 60 on 31 December. What is its customer retention rate?",
+   "options": [
+    "93.75%",
+    "75%",
+    "18.75%",
+    "87.5%"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "A security firm in Huambo earns 3,000,000 Kz yearly per contract at 35% margin, and one in five contracts ends each year. How much gross profit is each contract worth over its life?",
+   "options": [
+    "15,000,000 Kz",
+    "5,250,000 Kz",
+    "1,050,000 Kz",
+    "210,000 Kz"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "If annual churn falls from 25% to 12.5%, what happens to expected customer lifetime?",
+   "options": [
+    "It rises a little, from 4 to 4.5 years",
+    "It doubles, from 4 to 8 years",
+    "It halves, from 8 to 4 years",
+    "It rises from 12.5 to 25 years"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "A hotel group says: \"We need fewer guest complaints about Wi-Fi, with one contact person and a monthly report.\" What does this describe?",
+   "options": [
+    "The desired outcome: the result plus how they want to get it",
+    "The renewal forecast for the account in the next quarter",
+    "The logo churn rate of the hotel group over the year",
+    "The support dimension of the hotel group's health score"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 1,
+   "q": "A Luanda bank's cash-management unit starts the year with 300 million Kz of recurring fees. It loses 24 million to churn, 12 million to downgrades and gains 45 million. What is GRR?",
+   "options": [
+    "103%",
+    "92%",
+    "88%",
+    "96%"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "A client's contract started on 10 May and it reached its first value milestone on 24 June. What is the time-to-value?",
+   "options": [
+    "14 days",
+    "45 days",
+    "75 days",
+    "30 days"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "At a Benguela software firm, sales promised a client free weekend support but wrote it down nowhere. Which practice would have prevented the problem?",
+   "options": [
+    "A longer kickoff meeting with all of the client's end users present",
+    "A discount at the first renewal to make up for any lost promises",
+    "A health score with more signals in the support dimension",
+    "A formal sales-to-CS handover that records exactly what was promised"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "A cold-chain transport company in Lobito buys a temperature-monitoring service. Which is the best first value milestone?",
+   "options": [
+    "Temperature breaches on chilled routes stay below 2% for four weeks",
+    "All drivers attend the induction session on the new devices",
+    "Monitoring devices are installed in every truck in the fleet",
+    "The service contract is approved by the client's procurement"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "After a kickoff meeting with a brewery in Huambo, what should the customer success manager do next?",
+   "options": [
+    "Wait for the brewery to send its own notes before doing anything",
+    "Book the first QBR for next week, before any set-up has started",
+    "Start writing the renewal proposal for the next contract term",
+    "Send a written summary of actions, owners and dates within 24 hours"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "A supermarket chain in Lubango rents card terminals from a bank. Which goal meets all five SMART tests?",
+   "options": [
+    "Customers will enjoy paying by card much more than before, in all of the stores",
+    "Staff will use the new terminals as often as possible during this financial year",
+    "Card payments will grow strongly across the chain over the coming months and years",
+    "By 31 May, card payments reach 40% of till sales in all 5 stores, from bank reports"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "A client scores usage 50 (30%), outcomes 80 (30%), relationship 70 (25%) and support 60 (15%). With green 75+ and amber 50–74, what is its health?",
+   "options": [
+    "65, amber",
+    "80, green",
+    "65.5, amber",
+    "48, red"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "The usage rule is: adoption 80%+ = 100, 60–79% = 70, 40–59% = 40, below 40% = 10. A client uses 30 of its 48 licences. What is its usage score?",
+   "options": [
+    "40",
+    "62.5",
+    "70",
+    "100"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "A café in Namibe is 0.3% of revenue and has a green health score. Where does it sit on the health and value matrix?",
+   "options": [
+    "Nurture: light-touch and automated check-ins",
+    "Rescue: senior attention and a save plan",
+    "Grow: success plan, expansion and references",
+    "Scale: standard recovery playbook"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "At a client in Malanje, the senior sponsor has missed the last two reviews and the buyer now replies slowly. Which health dimension is weak?",
+   "options": [
+    "Relationship",
+    "Usage",
+    "Support",
+    "Outcomes"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "A team calculates health scores every month, but nobody knows what to do when an account turns red. What is the main problem?",
+   "options": [
+    "The weights add up to exactly 100%",
+    "No defined action is linked to each colour",
+    "There are too few accounts in the model",
+    "The green threshold is set too high"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "A mining firm in Lunda Sul spends 15,000,000 Kz yearly on a maintenance service and accepts that it gains 18,000,000 Kz from it. What return does this give?",
+   "options": [
+    "120%",
+    "3%",
+    "20%",
+    "83%"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "A hospital in Uíge invests 9,000,000 Kz in a supply service and accepts monthly savings of 1,200,000 Kz. How long until the savings cover the cost?",
+   "options": [
+    "12 months",
+    "6 months",
+    "10 months",
+    "7.5 months"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "About a week before a QBR with an oil-services client in Soyo, what should the account manager do?",
+   "options": [
+    "Send a new price list to the client's procurement department",
+    "Invite only the end users, so the meeting stays practical",
+    "Hold a short pre-meeting with the champion to check the numbers",
+    "Prepare a full product demonstration to fill the hour"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "Which order fits a four-sentence value story?",
+   "options": [
+    "Next step, price, action, situation and baseline",
+    "Result in numbers, apology, price, next step",
+    "Situation and baseline, action, result in numbers, next step",
+    "Action, product features, discount, situation"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "According to the lesson, how often should QBRs usually be held for mid-sized accounts?",
+   "options": [
+    "Every month",
+    "Every quarter",
+    "Only at renewal",
+    "Twice a year"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "Renewals this quarter: 40 million Kz at 90%, 15 million Kz at 60% and 12 million Kz at 25%. What is the weighted forecast?",
+   "options": [
+    "48 million Kz",
+    "67 million Kz",
+    "58.5 million Kz",
+    "45 million Kz"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "A Cabinda client's log-ins fell 10% this month. No other warning signs appear. What should the account manager do?",
+   "options": [
+    "Start a full save play with her director today, before it is too late",
+    "Watch it closely, because one signal alone does not yet mean act now",
+    "Offer the client a discount now, to secure the renewal early",
+    "Ignore it, because usage signals rarely say anything about churn"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "A bakery in Huíla cancels after three months of late deliveries from your depot. How is this churn classified?",
+   "options": [
+    "Controllable, because service failures are within your influence",
+    "Uncontrollable, because the bakery chose to leave by itself",
+    "Uncontrollable, because deliveries depend on road conditions",
+    "Controllable only if the bakery made a formal complaint first"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "On a 120-day renewal timeline, what should happen about 60 days before the renewal date?",
+   "options": [
+    "Send the renewal proposal with options and map approvers",
+    "Review health, risks and stakeholders internally first",
+    "Hold the value review with the sponsor on results",
+    "Sign the contract and start a new success plan"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "A contract ends on 30 November and renews automatically unless notice is given 60 days earlier. Roughly when is the client's real decision date?",
+   "options": [
+    "30 November",
+    "Around 30 December",
+    "Around 1 August",
+    "Around 1 October"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "A hotel client of a Luanda food distributor moves from standard delivery to a premium service level. What is this?",
+   "options": [
+    "A cross-sell",
+    "A contraction",
+    "An upsell",
+    "A referral"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "A Luanda telecom unit begins the year with 250 million Kz in contracts. Clients add 40 million, cut 15 million and cancel 10 million. Find NRR and GRR.",
+   "options": [
+    "NRR 116% and GRR 100%",
+    "NRR 106% and GRR 90%",
+    "NRR 90% and GRR 106%",
+    "NRR 96% and GRR 84%"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "Which signal at a construction client in Lobito best suggests an expansion opportunity?",
+   "options": [
+    "Its champion resigned and a new buyer has started",
+    "It asked about the notice period in its contract",
+    "It regularly orders 15% more cement than its contract",
+    "It asked for a price cut at the last review meeting"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "On the advocacy ladder, which action asks the most of a customer?",
+   "options": [
+    "A short testimonial quote for the website",
+    "A promoter score of 9 or 10 in a survey",
+    "An introduction to one other company",
+    "A public case study with named results"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "A happy logistics client in Luanda took six reference calls this month, and sales wants three more. What should the CSM do?",
+   "options": [
+    "Give the client's number to every prospect who asks for it",
+    "Limit the requests, ask the client first and thank them each time",
+    "Offer the client a discount for each extra reference call",
+    "Publish the client's results online so that calls are not needed"
+   ],
+   "a": 1
+  }
+ ]
+}

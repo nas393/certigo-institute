@@ -1,0 +1,335 @@
+{
+ "slug": "change-management",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "A bakery chain in Huambo adds one extra temperature check to its oven log. How is this change best described?",
+   "options": [
+    "Transformational, because a quality rule changes",
+    "Transformational, because it needs a full roadmap",
+    "Incremental, because small changes have no people side",
+    "Incremental, because most daily work stays the same"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 1,
+   "q": "Which three questions does the lesson use to size a change?",
+   "options": [
+    "What it costs, who the sponsor is and when it starts, plus who approves it",
+    "How many people change, how much each must change, how hard it is to go back",
+    "What the vision is, who will resist it and which channel to use for it",
+    "How many forces there are, what each scores and which side wins"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "Ana scores forces for a new cold-chain rule in Lubango. Pushing for it: 4, 3, 5, 2. Holding it back: 5, 4, 3. What should she conclude?",
+   "options": [
+    "Drivers 12, restraining 14: negative, so cancel the change completely",
+    "Drivers 14, restraining 12: fragile, so reduce the strongest restraining force",
+    "Drivers 14, restraining 12: positive, so no further action is needed",
+    "Drivers 14, restraining 12: positive, so managers should push harder"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "Before announcing new maintenance routines, a cement plant manager in Sumbe shows staff that unplanned stoppages cost 300 million Kz last year. Which Lewin stage is he working on?",
+   "options": [
+    "Unfreeze",
+    "Refreeze",
+    "Change",
+    "Consolidate"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 1,
+   "q": "Which sentence in a case for change best answers \"what if we do nothing\"?",
+   "options": [
+    "\"The new system was chosen after a careful tender with three suppliers.\"",
+    "\"Your area, your team and your shift pattern stay the same after the change.\"",
+    "\"If we keep manual stock counts, write-offs stay near 15 million Kz a month.\"",
+    "\"The project goes live in March, with a first pilot in the Viana branch.\""
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "A phone-shop chain in Luanda adds a long-serving store supervisor, whom staff respect, to its guiding coalition. Which quality does she mainly bring?",
+   "options": [
+    "Position power",
+    "Technical expertise",
+    "Budget sponsorship",
+    "Credibility"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "What is Kotter's test of whether a change vision is ready?",
+   "options": [
+    "It is short enough to use as a project name, such as \"Project Kianda\"",
+    "It has been approved in writing by the board and the IT department",
+    "It lists every task of the project with an owner and a due date",
+    "You can explain it in about five minutes and get understanding and interest"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "A hotel in Benguela must train 90 receptionists and cooks on its booking system, in groups of 6, with three groups a day. How long will it take?",
+   "options": [
+    "15 days",
+    "3 days",
+    "10 days",
+    "5 days"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "Which of Kotter's eight steps match Lewin's refreeze stage?",
+   "options": [
+    "Steps 1 to 3",
+    "Steps 7 and 8",
+    "Steps 4 to 6",
+    "Step 5 only"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "A transport firm in Lobito launches a safety checklist, but the bonus rule still rewards drivers only for speed. Which Kotter step must deal with this?",
+   "options": [
+    "Step 5: empower action and remove obstacles",
+    "Step 1: create a sense of urgency",
+    "Step 3: form a vision and strategy",
+    "Step 6: generate short-term wins"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "A payroll clerk at a hospital in Malanje volunteers to help colleagues with the new attendance system and passes their feedback to the project. What is her role?",
+   "options": [
+    "Sponsor",
+    "Change agent",
+    "Change champion",
+    "Business owner"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "The canteen contractor at a mine in Lunda Norte will hardly notice a new shift system and cannot influence it. Which approach fits?",
+   "options": [
+    "Monitor: general information and watch for changes",
+    "Keep satisfied: brief them and avoid any surprises",
+    "Keep informed: regular updates and recruit champions",
+    "Manage closely: involve them in key decisions"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "Engagement levels are scored 1 to 5. Fernanda, an IT manager with power 3, is currently Resistant and should become Leading. What is her priority score?",
+   "options": [
+    "15",
+    "9",
+    "6",
+    "3"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "When should a change team review its power/interest grid?",
+   "options": [
+    "Only once at the start, so the plan stays stable",
+    "Only when the sponsor asks for a new version",
+    "At each milestone, because stakeholder positions move",
+    "Only after go-live, when results are known"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "In her engagement plan for a bottling plant in Cabinda, Lúcia meets the finance director first. Which topic should she lead with?",
+   "options": [
+    "The cost of the change and the budget she needs approved",
+    "How each operator's daily tasks will change on the line",
+    "The training timetable for the night-shift teams",
+    "The wording of the new job descriptions for operators"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "Staff at a bank branch in Uíge begin saying \"maybe the new queue system can help on busy Mondays\" and try its features. What should the manager do?",
+   "options": [
+    "Repeat the reasons for change, as they are still in denial",
+    "Listen and fix concerns, as they are in anger and resistance",
+    "Give practice time and accept early mistakes, as they are exploring",
+    "Set new goals at once, as they are fully committed"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "After four weeks, a supervisor's ADKAR survey of a customs team in Cabinda gives 4.1, 3.6, 3.3, 2.7 and 3.0, in model order. Where should she act first?",
+   "options": [
+    "Recognise early users in public",
+    "Repeat the classroom training",
+    "Discuss what is in it for each person",
+    "Arrange practice and on-the-job coaching"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "Why is Desire usually the hardest ADKAR element?",
+   "options": [
+    "It is a personal choice that a manager can influence but not order",
+    "It needs the longest and most expensive training of all five",
+    "It comes last in the model, when budgets are usually spent",
+    "It can only be measured by the sponsor, not by supervisors"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "In William Bridges' transition model, what comes between the ending and the new beginning?",
+   "options": [
+    "The refreeze stage, when habits become stable",
+    "The barrier point, where ADKAR scores are low",
+    "The short-term win that proves the change works",
+    "The neutral zone, a confusing in-between period"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "A clerk at a fishing company in Namibe scores Awareness 2, Desire 4, Knowledge 4, Ability 3, Reinforcement 2. What should her manager do first?",
+   "options": [
+    "Run extra training sessions",
+    "Recognise her early efforts",
+    "Coach her on the job",
+    "Explain why the change is happening"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "A senior accountant in Lubango honestly believes the new invoicing system will cause tax errors, based on what he saw at another firm. Which reason for resistance is this?",
+   "options": [
+    "Parochial self-interest",
+    "Different assessments",
+    "Low tolerance for change",
+    "Misunderstanding and lack of trust"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "Older machine operators in a Viana plant fear they cannot learn the new touch-screen controls. Which approach fits best?",
+   "options": [
+    "Negotiation and agreement, such as a new allowance",
+    "Explicit coercion, such as a written warning",
+    "Facilitation and support, such as extra practice time",
+    "Co-optation, such as a token role on a committee"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "132 of 160 drivers attended a briefing, and 99 of those passed the understanding check. What are reach and understanding?",
+   "options": [
+    "Reach 82.5%, understanding 75%",
+    "Reach 62%, understanding 82.5%",
+    "Reach 82.5%, understanding about 62%",
+    "Reach 75%, understanding about 62%"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "Two branches of a Luanda retailer will merge. Who should employees usually hear the business reasons from?",
+   "options": [
+    "Senior leaders, such as the general manager",
+    "Their direct supervisor alone",
+    "An anonymous HR mailbox message",
+    "An external consultant's report"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "A distributor in Soyo must explain new picking rules to 80 warehouse loaders. Which channel mix is likely to work best?",
+   "options": [
+    "One detailed email from head office, sent to every loader's address",
+    "Face-to-face briefings at shift start and a moderated WhatsApp group",
+    "A long report on the intranet, with a link sent by text message",
+    "A memo posted once on the notice board, with no team discussion"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "75 nurses at a clinic in Huambo should use new electronic records. 63 use them for nearly all patients. What is utilisation?",
+   "options": [
+    "84%",
+    "63%",
+    "75%",
+    "16%"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "In week 6, a new purchasing process handled 2,500 transactions, and 2,300 needed no correction. What is proficiency?",
+   "options": [
+    "92%",
+    "8%",
+    "87%",
+    "108%"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "Which is a leading indicator for a new route-planning tool?",
+   "options": [
+    "Monthly fuel cost per delivery",
+    "Share of daily routes planned in the tool",
+    "Customer complaints about late deliveries",
+    "Annual transport cost per province"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "A two-week test in the Lubango branch halves picking errors against the baseline. What is the Act step of PDCA?",
+   "options": [
+    "Pick a new problem from the data and plan a fix",
+    "Compare the results with the target once again",
+    "Close the project and move the team elsewhere",
+    "Write the fix into the procedure and the training"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "The change team at a Luanda insurer is about to step back. What should be agreed first?",
+   "options": [
+    "A final celebration, a thank-you email to all staff and the end of all reporting",
+    "That the change team keeps full ownership and runs all reviews for another year",
+    "A named business owner, the measures, a review meeting and actions if below target",
+    "That the old forms stay available just in case, while the new system settles in"
+   ],
+   "a": 2
+  }
+ ]
+}

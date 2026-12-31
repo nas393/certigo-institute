@@ -1,0 +1,335 @@
+{
+ "slug": "data-analytics-with-sql",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "At Kalandula Foods, product_id is unique in the products table but repeats many times in order_lines. Which statement is correct?",
+   "options": [
+    "It is the primary key in products and a foreign key in order_lines",
+    "It is a foreign key in products and the primary key in order_lines",
+    "It should be removed from order_lines because it repeats",
+    "It is the primary key in both tables at the same time"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 1,
+   "q": "A Lumbu Trading order has 15 cartons of cooking oil at 14,000 Kz and 12 bags of flour at 16,500 Kz. What is the order total?",
+   "options": [
+    "198,000 Kz",
+    "210,000 Kz",
+    "408,000 Kz",
+    "426,000 Kz"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "Mussulo Distribuição keeps a stock table with one row for each product, in each warehouse, on each day. What is the grain of this table?",
+   "options": [
+    "One row per product",
+    "One row per warehouse",
+    "One product in one warehouse on one day",
+    "One day for all warehouses together"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "A regional manager in Huambo asks, \"How is Huambo doing?\" Which version is a precise question you can query?",
+   "options": [
+    "Show me all the Huambo data we have for this year",
+    "Delivered revenue from Huambo customers in November 2026, by category",
+    "Huambo sales with as much detail as the system allows",
+    "Every Huambo order ever placed, including cancelled ones"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "Why does a relational database store each customer once and link orders to it with customer_id?",
+   "options": [
+    "So that every query can run without needing a join",
+    "So that two shops can share the same customer_id",
+    "So that the orders table no longer needs a primary key",
+    "So that an address change is made in one row, not thousands"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "At Cuanza Grão, a line shows 80 bags of sugar at 21,000 Kz with a 5% discount. What is the net line amount?",
+   "options": [
+    "1,596,000 Kz",
+    "1,680,000 Kz",
+    "1,764,000 Kz",
+    "84,000 Kz"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "A report must show orders from Huíla, Namibe and Cunene only. Which condition does this?",
+   "options": [
+    "province LIKE 'Huíla, Namibe, Cunene'",
+    "province = 'Huíla' AND province = 'Namibe'",
+    "province BETWEEN 'Cunene' AND 'Namibe'",
+    "province IN ('Huíla', 'Namibe', 'Cunene')"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "A net amount query uses discount_pct / 100 and every line comes back at full price. What is the most likely cause?",
+   "options": [
+    "The discount column is NULL on every line",
+    "Integer division turns values like 5 / 100 into 0",
+    "Brackets cannot be used inside SELECT",
+    "A calculated column cannot have an alias"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "A filter says WHERE quantity BETWEEN 20 AND 40. Which order line is NOT returned?",
+   "options": [
+    "A line with 20 units",
+    "A line with 40 units",
+    "A line with 41 units",
+    "A line with 30 units"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "An analyst at Palanca Foods writes WHERE category = 'rice' AND status = 'delivered' OR status = 'pending'. What does it return?",
+   "options": [
+    "Delivered rice lines plus pending lines of every category",
+    "Rice lines that are either delivered or pending",
+    "Only pending rice lines, nothing else",
+    "No rows, because the syntax is not valid"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "A sales table has 500 lines, and salesperson is NULL on 60 of them. What does COUNT(salesperson) return?",
+   "options": [
+    "500",
+    "440",
+    "60",
+    "560"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "A dashboard needs average order value per province from line-level data. Which expression is correct?",
+   "options": [
+    "AVG(line_amount)",
+    "SUM(line_amount) / COUNT(*)",
+    "COUNT(DISTINCT order_id) / SUM(line_amount)",
+    "SUM(line_amount) / COUNT(DISTINCT order_id)"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "Kalandula Foods had November revenue of 1,150 million Kz. Huambo contributed 230 million Kz. What is Huambo's share of total?",
+   "options": [
+    "20%",
+    "23%",
+    "5%",
+    "80%"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "The manager wants only salespeople with at least 30 delivered orders. Where should each filter go?",
+   "options": [
+    "COUNT(DISTINCT order_id) >= 30 in WHERE, status in HAVING",
+    "Both status and COUNT(DISTINCT order_id) >= 30 in WHERE",
+    "status = 'delivered' in WHERE, COUNT(DISTINCT order_id) >= 30 in HAVING",
+    "status in WHERE, COUNT(DISTINCT order_id) >= 30 in ORDER BY"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "A query uses GROUP BY province, category. There are 4 provinces and 5 categories, and every pair has sales. How many rows come back?",
+   "options": [
+    "9",
+    "20",
+    "5",
+    "4"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "An extract has 2,000 orders. For 35 of them, customer_id does not exist in customers. How many orders does an INNER JOIN to customers return?",
+   "options": [
+    "2,035",
+    "2,000",
+    "1,965",
+    "35"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "Order 7310 has a transport_cost of 25,000 Kz in orders and 5 lines in order_lines. After joining the two tables, what does SUM(transport_cost) show for it?",
+   "options": [
+    "25,000 Kz",
+    "5,000 Kz",
+    "130,000 Kz",
+    "125,000 Kz"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "You need every product with its November quantity, including products with no November sales. Where should the November date filter go?",
+   "options": [
+    "In the ON clause of the LEFT JOIN",
+    "In the WHERE clause after the LEFT JOIN",
+    "In a HAVING clause with no GROUP BY",
+    "In the ORDER BY clause at the end"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "In FROM orders o JOIN customers c ON o.customer_id = c.customer_id, why use the letters o and c?",
+   "options": [
+    "They turn the join into an outer join",
+    "They show which table each column comes from",
+    "They rename the tables in the database for good",
+    "They remove duplicate rows from the result"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "A Benguela warehouse compares its dispatch list with the invoice list and needs items missing from either side. Which join fits?",
+   "options": [
+    "INNER JOIN",
+    "LEFT JOIN",
+    "RIGHT JOIN",
+    "FULL OUTER JOIN"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "A tier query tests WHEN total >= 40000000 THEN 'Silver' before WHEN total >= 100000000 THEN 'Gold'. What happens?",
+   "options": [
+    "Customers above 100 million Kz become Gold",
+    "The query returns an error for large values",
+    "No customer is ever labelled Gold",
+    "Every customer is labelled Bronze"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "For one customer, phone_mobile is NULL and phone_office is '222 000 111'. What does COALESCE(phone_mobile, phone_office, 'No phone') return?",
+   "options": [
+    "'222 000 111'",
+    "NULL",
+    "'No phone'",
+    "An error, because the first value is NULL"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "A product has revenue of 4,000,000 Kz and cost of 3,400,000 Kz. What margin percentage should the NULLIF formula return?",
+   "options": [
+    "17.6%",
+    "15%",
+    "85%",
+    "60%"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "order_date is a timestamp. Which filter covers every moment of October to December 2026?",
+   "options": [
+    "order_date BETWEEN '2026-10-01' AND '2026-12-31'",
+    "order_date > '2026-10-01' AND order_date <= '2026-12-31'",
+    "order_date >= '2026-10-01' AND order_date <= '2027-01-01'",
+    "order_date >= '2026-10-01' AND order_date < '2027-01-01'"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "A team on SQL Server 2019 must group sales by the first day of each month. Which expression works?",
+   "options": [
+    "DATE_TRUNC('month', order_date)",
+    "DATETRUNC(month, order_date)",
+    "DATE_FORMAT(order_date, '%Y-%m-01')",
+    "DATEFROMPARTS(YEAR(order_date), MONTH(order_date), 1)"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "A colleague wants to reuse a CTE called monthly in another report tomorrow. What should you tell them?",
+   "options": [
+    "A CTE exists only while its query runs",
+    "A CTE is saved as a table until deleted",
+    "A CTE stays in memory for 24 hours",
+    "A CTE can be shared through a link"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "Four products have revenue of 50, 40, 40 and 30 million Kz. What ranks does DENSE_RANK() give them, highest first?",
+   "options": [
+    "1, 2, 2, 4",
+    "1, 2, 3, 4",
+    "1, 2, 2, 3",
+    "1, 1, 2, 3"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "Lumbu Trading had October revenue of 950 million Kz and November revenue of 1,140 million Kz. What is the month-on-month growth?",
+   "options": [
+    "+16.7%",
+    "+20%",
+    "+19%",
+    "-20%"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "The finance team wants year-to-date revenue that restarts every January. Which expression fits?",
+   "options": [
+    "SUM(revenue) OVER (PARTITION BY sales_month ORDER BY sales_month)",
+    "AVG(revenue) OVER (PARTITION BY EXTRACT(YEAR FROM sales_month) ORDER BY sales_month)",
+    "LAG(revenue) OVER (PARTITION BY EXTRACT(YEAR FROM sales_month) ORDER BY sales_month)",
+    "SUM(revenue) OVER (PARTITION BY EXTRACT(YEAR FROM sales_month) ORDER BY sales_month)"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "In an answer-first note based on the Pyramid Principle, what comes right after the main message?",
+   "options": [
+    "The full SQL code and source tables",
+    "A list of every product sold",
+    "Two or three facts that support it",
+    "A request to IT for more data"
+   ],
+   "a": 2
+  }
+ ]
+}

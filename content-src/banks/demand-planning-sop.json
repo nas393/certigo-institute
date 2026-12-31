@@ -1,0 +1,335 @@
+{
+ "slug": "demand-planning-sop",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "A planner at Kifuta Foods is building demand history. Which of these must never be used as demand history?",
+   "options": [
+    "Purchase orders the company placed on its suppliers",
+    "Invoiced sales corrected for stock-out days",
+    "Customer order lines that could not be filled",
+    "Lost-sale notes recorded by the sales team"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 1,
+   "q": "A cooking oil item sold 5,000 cases in 25 days, then had no stock for the last 6 days of a 31-day month. What is the estimated demand?",
+   "options": [
+    "5,000 cases",
+    "6,000 cases",
+    "6,200 cases",
+    "1,200 cases"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "Tomato paste at a Lubango distributor averages 1,200 cartons a month with a standard deviation of 840. Using common cut-offs, how is it classified?",
+   "options": [
+    "X, because its CV is below 0.5",
+    "Y, because its CV is 0.7",
+    "Z, because its CV is 1.4",
+    "B, because its CV is 0.7"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "A flour month is flagged as more than two standard deviations above average. Sales confirm a competitor has left the market for good. What should the planner do?",
+   "options": [
+    "Delete the month because it is an outlier",
+    "Replace it with the average of other months",
+    "Record the extra volume as a one-off event",
+    "Keep it, because it is a real increase in demand"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 1,
+   "q": "A specialty spice is low in value and has very erratic monthly sales. Which approach does ABC-XYZ suggest?",
+   "options": [
+    "Order on demand or review keeping it in the range",
+    "Run a full statistical forecast reviewed every week",
+    "Hold extra safety stock and review it with sales",
+    "Give it the planner's most detailed monthly review"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "Sales of a pasta item were 600, 700 and 800 cases in the last three months, oldest first. With weights 0.1, 0.3 and 0.6, what is the forecast?",
+   "options": [
+    "700 cases",
+    "750 cases",
+    "733 cases",
+    "780 cases"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "The forecast for 25 kg rice was 1,500 bags, actual demand was 1,300 bags and alpha is 0.4. What is the next forecast?",
+   "options": [
+    "1,420 bags",
+    "1,380 bags",
+    "1,300 bags",
+    "1,500 bags"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "Holt's method gives a level of 2,400 cartons and a trend of +40 cartons a month. What is the forecast four months ahead?",
+   "options": [
+    "2,440 cartons",
+    "2,520 cartons",
+    "2,400 cartons",
+    "2,560 cartons"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "March sales of a biscuit line were 3,300 cases and the March seasonal index is 1.10. What is the deseasonalised March value?",
+   "options": [
+    "3,630 cases",
+    "3,000 cases",
+    "3,300 cases",
+    "2,970 cases"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "A new model has an average error of 13% on milk powder, but the seasonal naive forecast has 11%. What should the planner do?",
+   "options": [
+    "Adopt the new model because it is more advanced",
+    "Average the two forecasts and report 12%",
+    "Not adopt the model yet, and check the data first",
+    "Raise alpha until the model error falls below 11%"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "Forecasts for three months were 300, 350 and 280 t, and actuals were 320, 300 and 300 t. What is MAD?",
+   "options": [
+    "10 t",
+    "20 t",
+    "30 t",
+    "90 t"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "Across all families, total absolute error was 150 t and total actual demand was 2,500 t. What accuracy (100% minus WAPE) should be reported?",
+   "options": [
+    "94%",
+    "6%",
+    "85%",
+    "98.5%"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "With error = forecast minus actual, cumulative error for palm oil is -180 cartons and MAD is 40. What does the tracking signal show?",
+   "options": [
+    "+4.5: consistently too high, review it",
+    "-0.22: errors are balancing out",
+    "-4.5: consistently too high, review it",
+    "-4.5: consistently too low, review it"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "For a sugar family, naive WAPE is 16%, statistical WAPE 11% and WAPE after marketing input 9%. What does FVA show?",
+   "options": [
+    "Marketing input destroyed 2 points of value",
+    "Both steps add value: 5 points and 2 points",
+    "The statistical model added 11 points of value",
+    "The naive forecast should replace the others"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "Why does lag-0 accuracy make an importer's forecast look better than it really was?",
+   "options": [
+    "It uses value instead of volume",
+    "It ignores the sign of each error",
+    "It averages errors across all SKUs",
+    "Most of the month is already known"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "Demand is 400 t a month (standard deviation 100 t), lead time is 2 months (standard deviation 0.5 month) and Z is 1.65. What is safety stock?",
+   "options": [
+    "404 t",
+    "233 t",
+    "330 t",
+    "165 t"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "Forecast is 600 t a month, lead time 2 months, review period 1 month, safety stock 350 t, stock on hand 500 t and on order 700 t. What is the net requirement?",
+   "options": [
+    "600 t",
+    "1,650 t",
+    "950 t",
+    "350 t"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "A net requirement for bagged rice is 1,960 t and a container holds 25 t in this trade. What should the planner order?",
+   "options": [
+    "78 containers",
+    "79 containers",
+    "80 containers",
+    "196 containers"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "An order for maize meal is still being negotiated with the supplier, four months before arrival. Which rule applies?",
+   "options": [
+    "Frozen zone: no change except emergencies",
+    "Liquid zone: change it freely at any time",
+    "No zone applies until the goods are loaded",
+    "Slushy zone: changes need supply and finance approval"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "Shipment records at a Luanda importer show which stages vary most. Which stages often vary as much as sea freight, or more?",
+   "options": [
+    "Foreign currency set-up and port clearance",
+    "Supplier bagging and loading only",
+    "Sailing time only, because of weather",
+    "Warehouse receipt and quality check only"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "Supply will be short in December, so the sales director proposes cutting the demand forecast to match. Why is this wrong?",
+   "options": [
+    "Forecasts can only be changed by finance",
+    "Unconstrained demand shows what the business will miss",
+    "The executive meeting must set all forecasts",
+    "Supply shortages never affect December sales"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "Closing the month and updating actuals, stock, open orders and accuracy is done in which step of the S&OP cycle?",
+   "options": [
+    "Demand review",
+    "Pre-S&OP",
+    "Data gathering",
+    "Executive S&OP"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "Kuanza Trading keeps a scenario for port congestion. What must the scenario show so the response is fast?",
+   "options": [
+    "Only the best case for the next quarter",
+    "A full SKU list with weekly quantities",
+    "The names of staff who will attend",
+    "Its effect on stock, service and cash, and its trigger"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "Which decision belongs in the executive S&OP meeting rather than with the planners?",
+   "options": [
+    "Which customers get priority in a sugar shortage",
+    "How many units of each SKU go on next week's truck",
+    "How to correct product codes in the ERP",
+    "Line-by-line review of all 400 SKU forecasts"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "What is the main output of the demand review?",
+   "options": [
+    "A constrained supply plan and a list of gaps",
+    "Approved decisions with owners and dates",
+    "A consensus forecast by family, with assumptions and risks",
+    "Closed month actuals and updated stock figures"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "A distributor's fill rate is 96%, but its OTIF is only 82%. What is the most likely reason?",
+   "options": [
+    "OTIF is calculated in kwanzas, not cases",
+    "Fill rate ignores all shipped quantities",
+    "The two KPIs use different product families",
+    "One late or short line fails the whole order"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "Maize stock at a Lobito depot is 2,400 t and planned sales are 1,800 t a month. Roughly how long will it last?",
+   "options": [
+    "22.5 days",
+    "40 days",
+    "48 days",
+    "60 days"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "In the RACI for the consensus forecast, the demand planner is Responsible and the sales director Accountable. What is finance's role?",
+   "options": [
+    "Responsible",
+    "Accountable",
+    "Consulted",
+    "Informed"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "Which pair of KPIs best shows both sides of the stock trade-off in S&OP?",
+   "options": [
+    "Fill rate and days of cover",
+    "WAPE and MAPE",
+    "OTIF and fill rate",
+    "Bias and tracking signal"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "At Bié Alimentar each department uses its own numbers and the team is always firefighting. What is the best first step?",
+   "options": [
+    "Buy advanced scenario-planning software",
+    "Link the plan to budget and foreign currency",
+    "Add profit optimisation to the meetings",
+    "Set up a monthly calendar and one consensus forecast"
+   ],
+   "a": 3
+  }
+ ]
+}
