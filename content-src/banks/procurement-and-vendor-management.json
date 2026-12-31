@@ -1,0 +1,335 @@
+{
+ "slug": "procurement-and-vendor-management",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "A PO is for 600 units at 2,500 Kz. The GRN shows 600 units accepted. The invoice is for 580 units at 2,600 Kz. What is the most the company should pay?",
+   "options": [
+    "1,508,000 Kz",
+    "1,450,000 Kz",
+    "1,500,000 Kz",
+    "1,560,000 Kz"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "At a hardware importer in Lobito, one clerk raises POs, signs GRNs and approves payments. Which principle is broken?",
+   "options": [
+    "Functional specification",
+    "The Pareto pattern",
+    "Weighted scoring",
+    "Separation of duties"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 1,
+   "q": "Which of these is a technical specification for warehouse work gloves?",
+   "options": [
+    "Nitrile-coated nylon, size 9, 12 pairs per pack",
+    "Gloves that protect hands when lifting metal sheets",
+    "Good quality gloves suitable for the warehouse",
+    "Gloves from any supplier at the lowest price"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 1,
+   "q": "A delivery of cooking oil arrives at a warehouse in Viana. What should the storekeeper check the delivery against?",
+   "options": [
+    "The supplier's delivery note",
+    "The supplier's invoice",
+    "The purchase order",
+    "The driver's spoken list"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "A buyer in Luanda issues an import PO that shows only item, quantity and unit price. What else should it include?",
+   "options": [
+    "The supplier's bank balance and annual profit",
+    "Delivery date, the Incoterms® rule and payment terms",
+    "The names of all competing bidders",
+    "The warehouse staff rota for the delivery day"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "In a spend analysis, an analyst gives each invoice line one of 20 groups, such as fuel or packaging. Which step is this?",
+   "options": [
+    "Classify",
+    "Extract",
+    "Clean",
+    "Analyse"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "Three colleagues rate a machine lubricant used at a Huambo factory. Its average profit impact is 1.75 and its average supply risk is 4.0. Which Kraljic quadrant fits?",
+   "options": [
+    "Strategic",
+    "Leverage",
+    "Bottleneck",
+    "Non-critical"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "An office in Huambo buys cleaning products: low spend and many local suppliers. Which approach fits best?",
+   "options": [
+    "A long-term partnership with shared forecasts",
+    "Large safety stocks and a second qualified source",
+    "A full tender every month to cut the price",
+    "One framework agreement or catalogue to cut admin work"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "A spend analysis at a bottler shows four categories make up 75% of spend. What does this mainly tell the buyer?",
+   "options": [
+    "That all other categories can be safely ignored",
+    "Where buying effort is likely to pay back most",
+    "That those four suppliers must be replaced",
+    "That the data has not been cleaned yet"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "A currency crisis cuts the number of fuel suppliers for a transport company from eight to two. Fuel is a high-spend category. How has its position changed?",
+   "options": [
+    "From bottleneck to non-critical",
+    "From strategic to leverage",
+    "From leverage to strategic",
+    "From non-critical to leverage"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "A distributor in Luanda is thinking about electric delivery vans and wants to learn what suppliers offer before writing a specification. Which request fits?",
+   "options": [
+    "RFQ",
+    "RFP",
+    "Purchase order",
+    "RFI"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "In a truck tender in Malanje, the cheapest bid is 45,000 USD and Bidder C asks 54,000 USD. The price formula gives the cheapest bid full marks (5). What price score does Bidder C get?",
+   "options": [
+    "4.50",
+    "4.17",
+    "3.75",
+    "5.00"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "An evaluator in Benguela rates a bidder 3.5 for price, 4 for quality and 2 for lead time. The weights are 40%, 35% and 25%. What total does the bidder get?",
+   "options": [
+    "3.3",
+    "3.17",
+    "3.5",
+    "3.6"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "A contract has been awarded in Benguela. What should procurement tell the unsuccessful bidders?",
+   "options": [
+    "Nothing at all, to avoid any dispute",
+    "The winner's full price breakdown",
+    "One or two specific reasons, such as a longer lead time",
+    "That they scored poorly on every criterion"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "A bidder for a food packaging contract has the best price but refuses to sign the conflict-of-interest declaration. How should it be treated?",
+   "options": [
+    "It is scored with a small penalty on price",
+    "It wins because its price is the lowest",
+    "It is asked to lower its price even more",
+    "It fails pre-qualification and is not scored"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "Generator A costs 15,000 USD and 2,500 USD a year to run. Generator B costs 12,000 USD and 3,400 USD a year. Over four years, which has the lower TCO?",
+   "options": [
+    "Generator A, by 600 USD",
+    "Generator B, by 3,000 USD",
+    "Generator B, by 600 USD",
+    "They cost exactly the same"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "Under which Incoterms® 2020 rule does the seller pay freight to the destination port while the buyer arranges insurance?",
+   "options": [
+    "CIF",
+    "FOB",
+    "CFR",
+    "EXW"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "A Luanda importer buys on CIF terms. When does the risk pass to the buyer?",
+   "options": [
+    "When the goods arrive at the port of Luanda",
+    "When the goods are loaded at the port of origin",
+    "When customs duties have been paid",
+    "When the goods reach the buyer's warehouse"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "A shipment of 1,500 cartons costs 12,000 USD FOB, plus 2,500 USD freight and 145 USD insurance. Example duty is 10% of CIF and local costs are 1,890.50 USD. What is the landed cost per carton?",
+   "options": [
+    "9.76 USD",
+    "10.74 USD",
+    "8.00 USD",
+    "12.00 USD"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "Two suppliers offer the same landed price. One has a 90-day lead time, the other 30 days. What hidden cost does the longer lead time create?",
+   "options": [
+    "More safety stock and more cash tied up",
+    "Higher customs duty on each carton",
+    "A lower CIF value for the shipment",
+    "Fewer documents at customs clearance"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "A packaging supplier in Huambo has spare capacity and few other customers. What does this mean for the buyer?",
+   "options": [
+    "The buyer's BATNA is weak, so the supplier is stronger",
+    "There is no ZOPA, so no deal is possible",
+    "The supplier's BATNA is weak, so the buyer is stronger",
+    "The buyer should reveal her reservation point"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "Which of these is an interest rather than a position?",
+   "options": [
+    "The supplier's bank wants it to reduce borrowing",
+    "\"We want 30-day payment terms.\"",
+    "\"Our price is now 540 USD per tonne.\"",
+    "\"We will not deliver below 20 tonnes.\""
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "A buyer's opening offer is 610, target 630 and reservation point 660 USD per tonne. The seller's reservation point is 640 and its opening price 690. What is the ZOPA?",
+   "options": [
+    "610 to 690 USD",
+    "630 to 640 USD",
+    "660 to 690 USD",
+    "640 to 660 USD"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "A buyer in Lobito has just agreed a new price, volume and payment terms with a supplier. What should she do next?",
+   "options": [
+    "Wait for the supplier's first invoice to check",
+    "Confirm every agreed point in writing the same day",
+    "Share her reservation point to build trust",
+    "Reopen the price to test for more savings"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "As a buyer gets close to her reservation point, how should her concessions change?",
+   "options": [
+    "They should become larger",
+    "They should stop being conditional",
+    "They should become smaller",
+    "They should split the difference"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "A supplier delivered 80 orders. 72 were on time, but 5 of those were short. What is the OTIF?",
+   "options": [
+    "90.0%",
+    "77.5%",
+    "93.1%",
+    "83.75%"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "A scorecard uses this OTIF scale: 95% or more = 5, 90–94% = 4, 85–89% = 3, 80–84% = 2. A supplier's OTIF is 87%. What is its OTIF score?",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "5"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "Risk A has likelihood 2 and impact 5. Risk B has likelihood 4 and impact 2. Which has the higher risk score?",
+   "options": [
+    "Risk A, with 10 against 8",
+    "Risk B, with 8 against 7",
+    "Both are equal, with 7 each",
+    "Risk B, because likelihood counts double"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "A juice maker replaces a custom imported bottle with a standard bottle made locally, so the import risk disappears. Which risk response is this?",
+   "options": [
+    "Reduce",
+    "Transfer",
+    "Avoid",
+    "Accept"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "A key supplier in Luanda sends its standard terms for a three-year supply contract. What should the buyer do?",
+   "options": [
+    "Have the contract reviewed by legal before signing",
+    "Sign quickly to secure the supply",
+    "Accept the terms if the price is low",
+    "Ask the warehouse team to approve it"
+   ],
+   "a": 0
+  }
+ ]
+}

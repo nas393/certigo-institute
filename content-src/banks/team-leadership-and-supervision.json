@@ -1,0 +1,335 @@
+{
+ "slug": "team-leadership-and-supervision",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "Rui is head of tellers at a bank branch in Lubango. His manager reviews his first quarter. Which result best shows how well Rui is doing his job?",
+   "options": [
+    "The number of transactions Rui processed himself each day",
+    "The number of extra hours Rui stayed in the branch",
+    "The safety, quality, delivery and cost results of his whole team",
+    "How often customers asked to be served by Rui personally"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "Paulo is the new supervisor at a cement depot in Lobito. His colleague Rosa also applied for the job and is very skilled. What should Paulo do?",
+   "options": [
+    "Give her only simple tasks so that she cannot challenge his position",
+    "Ask HR to transfer her to another depot before problems start",
+    "Talk to her privately, recognise her skills and give her real responsibility",
+    "Let her take the team's main decisions so that she stays happy"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "On Monday a supervisor at a Luanda print shop promises to fix an operator's rota error by Wednesday, then forgets. Why does this matter?",
+   "options": [
+    "It does not matter, because small promises are not part of a supervisor's job",
+    "It only matters if the operator decides to make a formal complaint to HR",
+    "Broken small promises reduce trust, and credibility depends on doing what you say",
+    "It matters only when the promise is about pay or other money issues"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "A fish-processing team in Namibe has agreed how to do the shift handover. People now follow the agreed method without being reminded. Which Tuckman stage is the team in?",
+   "options": [
+    "Forming",
+    "Norming",
+    "Storming",
+    "Adjourning"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "A project crew that built a new depot in Huambo will split up next month to work on other sites. What should the leader focus on now?",
+   "options": [
+    "Recognising the crew's results and helping people move to their new roles",
+    "Writing new rules and roles so that the crew can start forming again",
+    "Naming open conflicts and resolving them fairly in a team meeting",
+    "Delegating more decisions so that the crew can perform with less control"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "A foreman prepares a toolbox talk before work on a road site near Malanje. Which approach fits the lesson best?",
+   "options": [
+    "Pick one risk from today's tasks and ask a worker to explain its controls",
+    "Read the full company safety manual aloud to the crew before they start",
+    "Review last month's company-wide accident figures in detail with the crew",
+    "Ask everyone to sign the attendance sheet quickly so work can begin"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "A depot in Lubango expects 2,760 cases tomorrow. The standard rate is 80 cases per person per hour, and each person has 6.5 productive hours. How many people should the supervisor plan?",
+   "options": [
+    "5 people",
+    "7 people",
+    "4 people",
+    "6 people"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "A shift needs 39 labour hours. A supervisor divides by the 8-hour shift length and plans 5 people. Each person really has 6.5 productive hours. How many people are actually needed?",
+   "options": [
+    "6 people",
+    "5 people",
+    "7 people",
+    "8 people"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "On a sales team's board in Luanda, the problem \"delivery van broken\" has been on the list for two weeks and nothing has happened. What is most likely missing?",
+   "options": [
+    "An owner and a deadline for the problem",
+    "A green or red colour for the problem",
+    "The monthly sales target for the team",
+    "A photo of the van next to the problem"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "A TWI job breakdown for strapping pallets says: \"Pull the strap tight until it cannot move, so the load does not shift in the truck.\" What is \"so the load does not shift in the truck\"?",
+   "options": [
+    "The important step",
+    "The key point",
+    "The reason",
+    "The standard rate"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "An operator at a juice factory says: \"I like the work itself, but I worry that my contract will not be renewed.\" Which Herzberg factor is the operator describing?",
+   "options": [
+    "A motivator: the work itself",
+    "A hygiene factor: job security",
+    "A motivator: advancement",
+    "A hygiene factor: supervision"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "A call centre in Luanda has a new office, good pay and fair policies. Agents rarely complain, but most do only the minimum. Where does this team sit on Herzberg's matrix?",
+   "options": [
+    "Poor hygiene, few motivators: the worst case",
+    "Good hygiene, few motivators: few complaints, low drive",
+    "Good hygiene, strong motivators: the ideal case",
+    "Poor hygiene, strong motivators: motivated but complaining"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "A team of 8 shared 96 overtime hours last month. One operator received 30 hours. How many hours above an equal share is that?",
+   "options": [
+    "12 hours",
+    "24 hours",
+    "30 hours",
+    "18 hours"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "In December, a supermarket supervisor in Benguela tells a cashier in her annual review that she handled an angry customer very well in March. Which feature of good recognition is most clearly missing?",
+   "options": [
+    "Specific",
+    "Timely",
+    "Impact",
+    "Sincere"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "A supervisor in Huambo cannot change pay. At a huddle the team says their biggest irritant is that the rota is published the night before. What should he do?",
+   "options": [
+    "Explain that rotas are a company matter and cannot be discussed",
+    "Promise to ask for a pay rise to make up for the late rota",
+    "Publish the rota a week ahead and report back to the team at the huddle",
+    "Ignore it, since rotas are only a hygiene factor and do not motivate"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "Which is the clearest performance standard for a warehouse receiving clerk?",
+   "options": [
+    "Check all deliveries carefully and keep good records",
+    "Try to keep the receiving records up to date each day",
+    "Be accurate and responsible with all delivery paperwork",
+    "Enter every delivery in the system within 30 minutes of unloading"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "A driver delivered 222 of 240 orders within the agreed time window. The standard is 95%. What is his on-time rate?",
+   "options": [
+    "96%, above the standard",
+    "95%, exactly the standard",
+    "90%, below the standard",
+    "92.5%, below the standard"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "An experienced cashier was trained in the handover count and does it well when watched. When alone she skips it, saying it takes too long. What is the right response?",
+   "options": [
+    "Can't do: send her on the cash training course again",
+    "System problem: buy a faster machine for counting cash",
+    "Won't do: a clear talk, an agreed expectation, then consequences",
+    "Serious misconduct: start the dismissal process at once"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "A supervisor asks Mager and Pipe's question about a slow operator: could he do the task if his life depended on it? The answer is yes. What does this suggest?",
+   "options": [
+    "Something other than skill, such as motivation or the system, is the cause",
+    "The operator has a skill gap and needs training with standard work",
+    "The operator should receive a written warning without further checks",
+    "The performance standard is too high and should be lowered at once"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "Two operators at a Cacuaco plant arrive late on the same day. The supervisor gives one a recorded warning but only jokes with the other, who is his friend. Which fairness principle is broken?",
+   "options": [
+    "Prompt",
+    "Proportionate",
+    "Right to explain",
+    "Consistent"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "Two sales reps at a Luanda distributor argued about who owns a customer. Weeks later they no longer greet each other and blame each other in huddles. What has happened?",
+   "options": [
+    "The team has moved forward into the performing stage",
+    "The conflict is still a useful task conflict about work",
+    "A task conflict has turned into a relationship conflict",
+    "The conflict was solved when both reps started avoiding it"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "A supervisor lets a colleague take the preferred lunch slot because the issue matters far more to the colleague and she wants to keep goodwill. Which Thomas-Kilmann mode is this?",
+   "options": [
+    "Accommodating",
+    "Avoiding",
+    "Compromising",
+    "Competing"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "Production and maintenance at a Lobito plant keep disagreeing about the monthly maintenance plan. The issue is important, a lasting solution is needed and there is a week before the next plan. Which mode fits best?",
+   "options": [
+    "Avoiding",
+    "Competing",
+    "Accommodating",
+    "Collaborating"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "An operator tells her supervisor, \"I want every Friday off.\" Which question best helps the supervisor find her interest?",
+   "options": [
+    "Why is a free Friday important to you?",
+    "Who else in the team wants Fridays off?",
+    "Can you give me a written reason for this?",
+    "Will you accept Mondays off instead?"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "In a mediation, two packers have each explained their view and summarised what the other said. What is the next step?",
+   "options": [
+    "Tell them who was right, based on what each person said",
+    "End the meeting and give each of them a written warning",
+    "Meet each of them separately again to collect more facts",
+    "Ask why each issue matters and ask both for possible solutions"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "A supervisor tested a new picking method on one shift. Errors fell from 1.0% to 0.3%. What is the Act step?",
+   "options": [
+    "Stop measuring, because the test has already proved the method",
+    "Make the method standard work and roll it out to other shifts",
+    "Test the method on the same shift again for another full year",
+    "Return to the old method, since tests are only for learning"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "While cleaning a pump during 5S, an operator at a Viana plant notices a small oil leak. Which 5S step does this show?",
+   "options": [
+    "Sort, because unneeded items are removed",
+    "Shine, because cleaning is also inspection",
+    "Set in order, because tools get a fixed place",
+    "Sustain, because audits keep the habit going"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "5S saves each of 9 operators 8 minutes per shift. The site runs 2 shifts a day and 25 days a month. How many labour hours are saved per month?",
+   "options": [
+    "30 hours",
+    "60 hours",
+    "72 hours",
+    "120 hours"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "A team runs a 5 Whys in the meeting room, using guesses about why trucks wait at the gate. Which rule are they breaking?",
+   "options": [
+    "Always ask exactly five whys, no more and no less",
+    "Base each answer on facts checked at the gemba",
+    "Include a senior manager in every 5 Whys session",
+    "End the analysis by naming the person who made the error"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "An operator's idea to move the label printer closer to the packing table is now being tried on one shift. Where should it sit on the team's idea board?",
+   "options": [
+    "In test",
+    "New",
+    "Done",
+    "Rejected"
+   ],
+   "a": 0
+  }
+ ]
+}

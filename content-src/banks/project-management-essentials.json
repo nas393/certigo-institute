@@ -1,0 +1,335 @@
+{
+ "slug": "project-management-essentials",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "A distributor in Huambo applies the lesson's simple test. Which of these is operations, not a project?",
+   "options": [
+    "Opening a new branch office in Uíge by October",
+    "Launching a new juice brand in Lubango",
+    "Replacing the payroll system by year end",
+    "Loading the delivery trucks every morning"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 1,
+   "q": "The plan for a new depot in Malanje becomes more detailed as the team learns more about the site. What is this called?",
+   "options": [
+    "Scope creep",
+    "Progressive elaboration",
+    "Gold plating",
+    "Fast tracking"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "When does the monitoring and controlling process group take place?",
+   "options": [
+    "Only after all executing work has ended",
+    "Only during the closing process group",
+    "Alongside executing, from the first day",
+    "Only before the charter is signed"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "A warehouse charter in Viana says: \"Out of scope: buying new forklifts.\" Why is this line useful?",
+   "options": [
+    "It prevents arguments later about what was included",
+    "It gives the sponsor authority to buy forklifts",
+    "It sets the budget for the forklift fleet",
+    "It names the forklift supplier for the project"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 1,
+   "q": "During a warehouse project, the sponsor asks: \"Can we also add a staff canteen?\" According to the lesson, what is the professional answer?",
+   "options": [
+    "\"No, the scope is fixed and cannot change.\"",
+    "\"Yes, and the date will stay the same.\"",
+    "\"Yes, and this is what it will cost.\"",
+    "\"Yes, the team will find the time somehow.\""
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "In a scope statement for a sales app, \"configuration, testing, training and go-live support\" describes what?",
+   "options": [
+    "Product scope",
+    "Project scope",
+    "Acceptance criteria",
+    "A constraint"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "A scope statement says: \"The supplier price list in the ERP is correct.\" What type of item is this?",
+   "options": [
+    "An assumption",
+    "A constraint",
+    "An exclusion",
+    "An acceptance criterion"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "A work package in a Lobito project is estimated at 400 hours of effort. What does the lesson's rule of thumb suggest?",
+   "options": [
+    "Keep it, because bigger packages are easier",
+    "Merge it with the next package to save time",
+    "Move it out of the WBS into the charter",
+    "Split it further, aiming for 8 to 80 hours"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "In weeks 3, 5 and 7, users ask for small extra reports and the team adds them without changing time or budget. What is this?",
+   "options": [
+    "Gold plating",
+    "Fast tracking",
+    "Scope creep",
+    "Crashing"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "Where should a coordinator describe each work package with its owner, acceptance criteria and estimate?",
+   "options": [
+    "In the WBS dictionary",
+    "In the Gantt chart",
+    "In the risk register",
+    "In the lessons learned report"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "In a system project in Benguela, data migration cannot finish until data cleaning finishes. Which dependency type is this?",
+   "options": [
+    "Finish-to-start",
+    "Start-to-start",
+    "Finish-to-finish",
+    "Start-to-finish"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "Racking can only be fixed seven days after a new concrete floor is poured, so it can cure. What is this seven-day wait called?",
+   "options": [
+    "A lead",
+    "Float",
+    "A milestone",
+    "A lag"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "Activity X has two predecessors with early finishes of week 4 and week 7. X takes 3 weeks. What is the early finish of X?",
+   "options": [
+    "Week 7",
+    "Week 10",
+    "Week 14",
+    "Week 13"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "An activity has an early start of week 5, a duration of 4 weeks and a late finish of week 12. What is its total float?",
+   "options": [
+    "3 weeks",
+    "4 weeks",
+    "7 weeks",
+    "0 weeks"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "To recover a delay, a coordinator in Luanda adds a second installation team to a critical activity, which raises cost. Which technique is this?",
+   "options": [
+    "Fast tracking",
+    "Crashing",
+    "Gold plating",
+    "Resource levelling"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "A coordinator estimates a new depot fit-out in Lubango using the cost of a similar depot built in Huambo last year. Which method is this?",
+   "options": [
+    "Parametric",
+    "Bottom-up",
+    "Three-point",
+    "Analogous"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "A task's duration is optimistic 6 days, most likely 8 days and pessimistic 16 days. What is the three-point (PERT) estimate?",
+   "options": [
+    "9 days",
+    "10 days",
+    "8 days",
+    "12 days"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "At a status date, PV is 10 million Kz, EV is 8 million Kz and AC is 9 million Kz. What is the SPI and what does it show?",
+   "options": [
+    "0.89, over budget",
+    "1.25, ahead of schedule",
+    "0.80, behind schedule",
+    "0.90, behind schedule"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "A project in Huambo needs money for unforeseen work within scope from the management reserve. Who must approve this?",
+   "options": [
+    "The project manager alone",
+    "The sponsor",
+    "The main supplier",
+    "The finance clerk"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "A project reports CPI 1.10 and SPI 0.85. What should the coordinator check?",
+   "options": [
+    "Whether speed is being bought at extra cost",
+    "Nothing, the project is performing well",
+    "Whether an urgent recovery plan is needed",
+    "Whether work is being delayed to save money"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "A coordinator in Lubango sorts four items into the risk register and the issue log. Which one belongs in the issue log?",
+   "options": [
+    "The label printer stopped working this morning",
+    "Heavy rain may delay the roof repair next month",
+    "The trainer might be unavailable in May",
+    "Prices may rise if the kwanza weakens"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "Using the course bands, a risk has probability 3 and impact 3. What is its score and band?",
+   "options": [
+    "6, green: monitor only",
+    "9, green: monitor only",
+    "9, amber: plan a response",
+    "9, red: act now"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "A coordinator signs a fixed-price installation contract so the installer carries any cost overrun. Which risk response is this?",
+   "options": [
+    "Avoid",
+    "Transfer",
+    "Mitigate",
+    "Accept"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "Warehouse pickers in Cacuaco will use a new system every day but cannot stop the project. Where do they sit on the power and interest grid?",
+   "options": [
+    "Manage closely",
+    "Keep satisfied",
+    "Monitor",
+    "Keep informed"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "In a RACI chart, how many people should be Accountable for one deliverable?",
+   "options": [
+    "One person, who approves it",
+    "Everyone who does the work",
+    "Two people, to share the load",
+    "No one until the project closes"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "The budget tolerance is 5%. The forecast now shows the project 8% over budget. What should the RAG status be?",
+   "options": [
+    "Amber",
+    "Red",
+    "Green",
+    "No rating until month end"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "At closure, a supplier says the sponsor never agreed to remove a feature. Which log can settle this quickly?",
+   "options": [
+    "The issue log",
+    "The risk register",
+    "The Gantt chart",
+    "The decision log"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "Why should a coordinator record change requests that the sponsor rejected?",
+   "options": [
+    "So they do not come back every month",
+    "So the baseline can be updated for them",
+    "So the supplier can be paid for them",
+    "So the team can build them later in secret"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "A coordinator in Luanda is planning the kick-off meeting. Which item belongs on the agenda?",
+   "options": [
+    "The lessons learned from this project",
+    "The sponsor's final acceptance sign-off",
+    "The critical path, main risks, roles and working rules",
+    "The closing of all purchase orders"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "How should a team write its lessons learned at the end of a project?",
+   "options": [
+    "As a list of who caused problems",
+    "As complaints about the sponsor",
+    "As actions for future projects",
+    "As a copy of the status reports"
+   ],
+   "a": 2
+  }
+ ]
+}

@@ -1,0 +1,335 @@
+{
+ "slug": "enterprise-sales-meddic",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "An account manager at Kwanza Tech scores a deal: M2, E1, D1, D2, P0, I2, C0, C1. What is the MEDDPICC total?",
+   "options": [
+    "11 out of 16",
+    "8 out of 16",
+    "9 out of 16",
+    "10 out of 16"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "The finance manager of a mining company in Lunda Norte says: \"Your offer must be in kwanzas, with 60-day payment terms.\" Which element has she given you?",
+   "options": [
+    "Paper process",
+    "Decision criteria",
+    "Economic buyer",
+    "Metrics"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "According to the lesson, when should a seller choose to pursue an opportunity?",
+   "options": [
+    "When the contact is friendly, replies quickly and asks for brochures",
+    "When the tender closes soon and the price list is already prepared",
+    "When the customer is a large company with many branches in Angola",
+    "When there is real pain, a path to the economic buyer and a developing champion"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 1,
+   "q": "According to the lesson, what is the biggest risk in enterprise selling?",
+   "options": [
+    "Giving the customer a discount that is too small",
+    "Losing a small deal to a cheaper local competitor",
+    "Meeting too many different people at the customer",
+    "Spending months on a deal that was never going to close"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 1,
+   "q": "Why does the course use MEDDPICC rather than MEDDIC for buyers such as banks and government-linked companies?",
+   "options": [
+    "They usually decide in a single short meeting",
+    "They never compare more than one supplier at a time",
+    "Their formal contract steps can delay a deal for weeks",
+    "They do not care about measurable business results"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "The purchasing head of a clinic group in Huambo says: \"We have no system to forecast how much medicine we use.\" In the pain chain, what is this?",
+   "options": [
+    "A symptom",
+    "A business impact",
+    "A root cause",
+    "A cost per year"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "A pharmacy chain sells 1,200,000,000 Kz a year. Its manager estimates 2% is lost to expired stock. What is the cost of the problem per month?",
+   "options": [
+    "2,000,000 Kz",
+    "24,000,000 Kz",
+    "200,000 Kz",
+    "6,000,000 Kz"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "Which of these is a need-payoff question in SPIN?",
+   "options": [
+    "\"How many warehouses do you run today?\"",
+    "\"If stock-outs fell by half, what would that be worth to you?\"",
+    "\"How often do your stores run out of stock?\"",
+    "\"Who else is affected when a store runs out?\""
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "A manager at Agro Planalto admits stock errors cost money and hurt his targets, but says there is no deadline and the loss is not growing. Which test of real pain is missing?",
+   "options": [
+    "A reason to act now",
+    "A measurable cost",
+    "A named owner",
+    "An active champion"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "Why should a seller research most situation facts before a discovery meeting?",
+   "options": [
+    "Buyers are not allowed to share basic facts in a meeting",
+    "Situation questions are where most value is built in a sale",
+    "Senior buyers get impatient with questions you could have researched",
+    "SPIN does not allow any questions about facts or context"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "A telecom firm in Luanda expects a new system to cut the time from service delivery to invoice from 20 days to 5. Which value driver is this?",
+   "options": [
+    "Decision criteria",
+    "Increase revenue",
+    "Reduce cost",
+    "Reduce risk"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "A bottling plant has 18 line stoppages a month. The target is 6. Each stoppage costs 250,000 Kz. What is the monthly benefit?",
+   "options": [
+    "4,500,000 Kz",
+    "1,500,000 Kz",
+    "3,000,000 Kz",
+    "6,000,000 Kz"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "Over three years, a project's total benefits are 500,000 USD and its total costs are 200,000 USD. What is the ROI?",
+   "options": [
+    "150%",
+    "250%",
+    "60%",
+    "40%"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "An investment of 90,000 USD gives a monthly benefit of 12,000 USD. Running costs are 3,000 USD a month. What is the payback period?",
+   "options": [
+    "30 months",
+    "7.5 months",
+    "12 months",
+    "10 months"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "Before a business case goes to the economic buyer, who should review the draft?",
+   "options": [
+    "The champion, who knows which numbers finance will question",
+    "Only the end users, so they can add the features they want",
+    "Nobody, so the numbers stay private until the meeting",
+    "A competitor, so the figures can be checked independently"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "At a Luanda hospital group, department heads may sign up to 50,000 USD, the CFO up to 400,000 USD and the board anything larger. You are selling a 280,000 USD system. Who holds final authority over the money?",
+   "options": [
+    "A department head",
+    "The CFO",
+    "The board",
+    "The procurement manager"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "How does the lesson say you should confirm who the economic buyer is?",
+   "options": [
+    "Ask directly, check approval limits and confirm with two people",
+    "Accept what your first contact says about their authority",
+    "Read the organisation chart and pick the most senior name",
+    "Wait until the tender documents name the approver"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "Which request best tests whether a contact at Banco Horizonte Kwanza is a real champion?",
+   "options": [
+    "Ask her to tell you honestly where you are weak against rivals",
+    "Invite her to a supplier lunch event next month",
+    "Ask her to forward your company brochure to her colleagues",
+    "Ask her whether she personally likes your proposal"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "An influential IT manager at a utility prefers to build the system in-house and opposes your offer. What does the stakeholder map suggest?",
+   "options": [
+    "Go around the IT manager straight to the board",
+    "Understand and address the IT manager's concerns",
+    "Use the IT manager only for information and introductions",
+    "Ignore the IT manager, who is not the economic buyer"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "A plant manager at Cimentos do Sumbe backs your offer because it will help him reach the downtime target linked to his promotion. Which champion feature does this show?",
+   "options": [
+    "Approval authority",
+    "Power and influence",
+    "Personal win",
+    "Action on your behalf"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "A buyer requires ISO certification and two local client references from every bidder. Which group of decision criteria is this?",
+   "options": [
+    "Technical criteria",
+    "Supplier criteria",
+    "Economic criteria",
+    "Paper process"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "A tender weights technical 60 and price 40. Price points = lowest price ÷ your price × 40. The lowest offer is 600,000 USD. You offer 750,000 USD and score 48 technical points. What is your total?",
+   "options": [
+    "88",
+    "80",
+    "76",
+    "16"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "The finance director of a hotel group in Benguela says the budget may go to renovating rooms instead. In MEDDPICC, what is this?",
+   "options": [
+    "A technical decision criterion",
+    "A step in the paper process",
+    "Proof of a compelling event",
+    "Competition from a different priority"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "In the steps from decision to purchase order, what usually comes straight after the economic buyer approves the spend?",
+   "options": [
+    "Issue of the purchase order",
+    "Signature of the contract",
+    "Supplier registration",
+    "Legal and compliance review"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "A tender from a government-linked buyer is unclear about one evaluation criterion. What should the seller do?",
+   "options": [
+    "Ask for written clarification within the tender deadline",
+    "Call a committee member privately for advice",
+    "Ignore the criterion, as it is probably minor",
+    "Guess the meaning and price for the worst case"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "A supermarket chain's new store opens on 1 October. Installation takes 8 weeks. Legal review and signature took 4 weeks last time. Roughly when is board approval needed?",
+   "options": [
+    "Early July",
+    "Early June",
+    "Early August",
+    "Early September"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "Which question best tests whether a customer's date is a real compelling event?",
+   "options": [
+    "\"Who else is on the evaluation team?\"",
+    "\"Can you sign before our quarter ends?\"",
+    "\"Would a discount help you decide sooner?\"",
+    "\"What happens if this is not live by that date?\""
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "Deal A is 600,000 USD at 40%, deal B is 250,000 USD at 20% and deal C is 100,000 USD at 90%. What is the weighted pipeline?",
+   "options": [
+    "290,000 USD",
+    "380,000 USD",
+    "470,000 USD",
+    "950,000 USD"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "According to the lesson, what evidence should a deal have before it goes into the commit category?",
+   "options": [
+    "A strong champion and a very friendly contact",
+    "A sent proposal and a verbal yes from a user",
+    "A large discount and the seller's quarter-end",
+    "Economic buyer approval and a mapped paper process"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "How should a MEDDPICC deal review end?",
+   "options": [
+    "With the deal moved into commit by default",
+    "With a discount approved to speed up the customer",
+    "With a single question to the seller: when will it close?",
+    "With two or three actions, each with an owner and a date"
+   ],
+   "a": 3
+  }
+ ]
+}

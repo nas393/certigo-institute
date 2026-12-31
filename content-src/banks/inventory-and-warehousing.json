@@ -1,0 +1,335 @@
+{
+ "slug": "inventory-and-warehousing",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "Kalandula Foods keeps stock at its Lubango branch so that a problem at the Luanda central warehouse does not stop branch sales. Which inventory function is this?",
+   "options": [
+    "Decoupling stock",
+    "Cycle stock",
+    "Pipeline stock",
+    "Anticipation stock"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 1,
+   "q": "A Luanda distributor estimates its yearly costs of stock as: capital 14%, storage 6%, insurance 1% and damage and expiry 2% of average stock value. What is its carrying rate?",
+   "options": [
+    "14% per year",
+    "20% per year",
+    "23% per year",
+    "9% per year"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "Mwangole Lda orders 8,000 cartons at a time and holds 1,500 cartons of safety stock. Each carton costs 5,000 Kz and the carrying rate is 20%. What is the annual holding cost?",
+   "options": [
+    "9,500,000 Kz",
+    "5,500,000 Kz",
+    "4,000,000 Kz",
+    "27,500,000 Kz"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "Last quarter a Benguela wholesaler could not fill customer orders for 1,200 cartons. Gross margin is 2,500 Kz per carton. What is the best simple estimate of the stock-out cost?",
+   "options": [
+    "1,200 cartons times the selling price",
+    "Zero, because no stock left the warehouse",
+    "The cost of one emergency import order",
+    "3,000,000 Kz of lost margin"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 1,
+   "q": "Annual demand is 24,000 cases, unit cost 10,000 Kz, carrying rate 25%, cost per order 300,000 Kz and safety stock 1,000 cases. Compare 4 orders of 6,000 with 12 orders of 2,000. Which policy is cheaper in total?",
+   "options": [
+    "12 orders, saving 2,600,000 Kz a year",
+    "4 orders, saving 2,400,000 Kz a year",
+    "12 orders, saving 5,000,000 Kz a year",
+    "Both policies cost the same in total"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "Item P sells 800 units a year at a cost of 15,000 Kz. Item Q sells 20,000 units at a cost of 500 Kz and a selling price of 700 Kz. Which ranks higher in ABC analysis?",
+   "options": [
+    "Q, with 14 million Kz against 12 million Kz",
+    "P, with 12 million Kz against 10 million Kz",
+    "Q, because it sells 25 times more units",
+    "They rank equally at 12 million Kz each"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "A frozen fish item at a Namibe distributor has average monthly demand of 250 cartons and a standard deviation of 300. What is its XYZ class?",
+   "options": [
+    "Y, with a CV of 0.83",
+    "X, because the average is above zero",
+    "Z, with a CV of 1.2",
+    "A, because the spread is large"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "At Planalto Alimentar, 25 kg rice is a high-value item with very stable demand. Which stock policy fits it best?",
+   "options": [
+    "Buy only against confirmed customer orders",
+    "Simple min-max with large orders and rare review",
+    "Stock almost nothing and order on demand",
+    "Replenish often in small lots, low safety stock, weekly review"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "A low-value speciality spice sold in only 3 of the last 12 months, in random amounts. Which policy fits best?",
+   "options": [
+    "Stock little or nothing, order on demand or consider delisting",
+    "Weekly review with a detailed sales forecast",
+    "Hold three months of safety stock",
+    "Plan it with the marketing promotion calendar"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "A new analyst at a Huambo depot wants to run XYZ analysis using the last three months of sales. What should you advise?",
+   "options": [
+    "Three months is enough if volumes are high",
+    "Use at least 6, and ideally 12, periods of sales",
+    "Use the annual total instead of monthly sales",
+    "Use next year's forecast instead of past sales"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "Demand for cooking oil is 210 cartons per week, over 7 selling days. Lead time is 12 days and safety stock is 180 cartons. What is the reorder point?",
+   "options": [
+    "2,700 cartons",
+    "390 cartons",
+    "540 cartons",
+    "360 cartons"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "The reorder point for sugar is 900 bags. There are 700 bags on hand, 400 on order and 250 reserved for customers. What should the planner do?",
+   "options": [
+    "Wait, because the position of 1,100 is above the ROP",
+    "Wait, because 1,350 bags are available in total",
+    "Wait, because reserved stock still counts as available",
+    "Order now, because the position of 850 is below the ROP"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "At Quibala Cereais, daily demand varies with a standard deviation of 40 units. Lead time never changes: 16 days. For 98% (z = 2.05), how much buffer stock is needed?",
+   "options": [
+    "328 units",
+    "264 units",
+    "1,312 units",
+    "82 units"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "Annual demand is 36,000 bags, each order costs 80,000 Kz, unit cost is 20,000 Kz and the carrying rate is 20%. What is the EOQ?",
+   "options": [
+    "849 bags",
+    "1,200 bags",
+    "2,400 bags",
+    "600 bags"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "Safety stock for an item is 500 units at a 95% service level (z = 1.65). The manager wants 99% (z = 2.33), with no other change. About how much safety stock is needed?",
+   "options": [
+    "About 520 units",
+    "About 1,000 units",
+    "About 706 units",
+    "About 600 units"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "The receiving team at a Viana depot keeps receipts on paper and enters them into the system every Friday. What is the main risk?",
+   "options": [
+    "The supplier invoice will be paid too early",
+    "Forklift drivers will need extra training",
+    "Put-away will automatically become directed",
+    "Stock is missing from the system for days, so orders go wrong"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "Operators at a Malanje depot place pallets in any free space and tell nobody where. What is the best fix?",
+   "options": [
+    "Directed put-away, with each location confirmed by scan or on the sheet",
+    "Fixed locations for every SKU in the warehouse",
+    "A full stock take every weekend",
+    "Buying more forklifts to move pallets faster"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "A supervisor wants pickers to learn locations easily but also wants to use space well. Which layout do many warehouses use?",
+   "options": [
+    "Random locations for every pallet, with no fixed picks",
+    "Fixed picking locations at ground level, random reserve locations above",
+    "Fixed locations for every pallet, including reserve stock",
+    "Block stacking of all products in the central aisle"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "A large distribution centre in Viana has a chilled room, a high-value cage and a dry goods area, each with its own trained staff. Which picking method fits?",
+   "options": [
+    "Discrete picking, one picker walking every area",
+    "Picking whatever order arrives first",
+    "Zone picking, with orders passing between areas",
+    "Batch picking of all orders by one picker"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "A supervisor is slotting 50 kg bags of maize meal and small, fast-moving cartons of stock cubes. Which placement is correct?",
+   "options": [
+    "Bags at shoulder height so they are easy to lift",
+    "Fast cartons on the top levels to save floor space",
+    "Both products at the far end, away from dispatch",
+    "Bags at floor level, fast cartons at waist-to-shoulder height"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "Cuanza Sul Armazéns plans cycle counts: 80 A SKUs every month, 250 B SKUs every quarter and 500 C SKUs every six months. What is the yearly total?",
+   "options": [
+    "2,960",
+    "830",
+    "3,830",
+    "1,960"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "In one week a Lobito warehouse blind-counts 180 locations. 171 are within tolerance. What is the inventory record accuracy?",
+   "options": [
+    "5%",
+    "95%",
+    "90%",
+    "97%"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "Book stock at a Cabinda depot is 620 million Kz. The physical count values it at 604.5 million Kz. What is the shrinkage percentage?",
+   "options": [
+    "2.6%",
+    "15.5%",
+    "2.5%",
+    "97.5%"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "A picker finds 20 cartons of expired tomato paste in a pick location. What should happen?",
+   "options": [
+    "Sell them to staff at a discount the same day",
+    "Put them back in a rear row until month end",
+    "Ship them to a customer who agrees to accept them",
+    "Move them at once to a locked quarantine area for disposal under procedure"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "Cycle counts for canned fish at a Lubango distributor keep showing system stock at six times the physical quantity. What is the most likely cause and fix?",
+   "options": [
+    "Receipts entered in the wrong unit; add a unit check at receiving",
+    "Theft at the dock; add more CCTV cameras",
+    "Picks from the wrong location; add location scanning",
+    "Unbooked damage; start a daily damage register"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "Cost of goods sold at a Luanda warehouse is 1,800 million Kz and average inventory at cost is 450 million Kz. What are the turns and days of inventory?",
+   "options": [
+    "4 turns and about 73 days",
+    "4 turns and about 91 days",
+    "8 turns and about 46 days",
+    "2 turns and about 183 days"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "6,500 order lines were picked in a month. Checking found 39 errors and customers reported 13 more. What is the picking accuracy?",
+   "options": [
+    "99.4%",
+    "99.8%",
+    "99.2%",
+    "92.0%"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "Inventory turns at a Huambo depot rose from 7 to 10, but stock-outs and lost orders also rose. How should the manager read this?",
+   "options": [
+    "A clear success, because higher turns always free cash",
+    "A data error, because turns cannot rise with stock-outs",
+    "A reason to cut safety stock even further",
+    "Not a success, because turns must be read with service level"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "A driver must lift a pallet to the top beam at 6 m. The pallet is long, so its load centre is further out than usual. What must the driver check?",
+   "options": [
+    "The capacity plate, because capacity falls with height and load centre",
+    "Only the tyres, because the load is within the truck's rated weight",
+    "Nothing, if the pallet weighs less than the rated capacity",
+    "The speed limit on the route to the rack"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "A warehouse replaces forklifts with pedestrian pallet trucks in its busy picking aisles. Which level of the hierarchy of controls is this?",
+   "options": [
+    "Elimination",
+    "Substitution",
+    "Engineering controls",
+    "Administrative controls"
+   ],
+   "a": 1
+  }
+ ]
+}

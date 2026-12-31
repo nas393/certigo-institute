@@ -1,0 +1,335 @@
+{
+ "slug": "executive-communications",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "Sara, a sales manager at Palanca Beverages, will decide the new route plan herself but wants the CFO's view on the fuel assumptions first. Which type of ask is this?",
+   "options": [
+    "Decide",
+    "Approve",
+    "Advise",
+    "Note"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "An HR officer at Kianda Logistics needs the director's approval for driver safety training. Which email opening follows BLUF?",
+   "options": [
+    "Following the January audit, the team reviewed safety records at all of our depots",
+    "Decision needed by 10 March: approve Kz 4 million for safety training for 20 drivers",
+    "I would like to share some thoughts on safety in our depots when you have time",
+    "Please find attached the full safety audit report for your review and comments"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "Paulo's note on a new depot in Cabinda has three arguments, each with evidence. Which sentence belongs at the top of the pyramid?",
+   "options": [
+    "Transport costs to Cabinda rose 18% over the last year",
+    "We should open a Cabinda depot in July to cut delivery time and cost",
+    "The team visited four possible depot sites in Cabinda",
+    "Customers in Cabinda now wait five days for an order"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "A depot manager says truck running cost is \"fuel, driver wages and tyres\" but leaves out repairs and insurance. Which part of the MECE test fails?",
+   "options": [
+    "Mutually exclusive, because the items overlap",
+    "Collectively exhaustive, because the list has gaps",
+    "Neither part, because the list is complete",
+    "Vertical logic, because the order is wrong"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "The governing thought of a note is \"Switch to supplier B for packaging.\" What question should the key arguments below it answer?",
+   "options": [
+    "When was supplier A first chosen?",
+    "Who prepared the supplier analysis?",
+    "Why should we switch to supplier B?",
+    "How many packaging firms exist in Angola?"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "A memo is about staff transport at a factory in Cacuaco. Which sentence is the strongest complication?",
+   "options": [
+    "The factory employs 180 people who work on two daily shifts",
+    "Since the bus contract ended in May, late arrivals rose from 5% to 22%",
+    "Staff transport has been discussed by managers for several years",
+    "The HR team is fully committed to the welfare of all its staff"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "The CEO of Mwangole Foods already supports a plan and has two minutes to read the memo. Which order works best?",
+   "options": [
+    "The classic SCQA order, keeping the answer for the very end",
+    "A full history of the project, followed by the possible options",
+    "The options only, with no recommendation, so the CEO can choose",
+    "The answer first, with situation and complication as short context"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "A plant supervisor sends a situation-complication-resolution update about a power cut that is already fixed. The director needs to do nothing. How should it end?",
+   "options": [
+    "With a clear line saying it is for information only",
+    "With the question \"What should we do?\" written out",
+    "With a longer section on the history of the plant",
+    "With a list of every worker on shift that day"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "In the standard one-page memo layout, which section comes straight after the title and ask?",
+   "options": [
+    "Background and options",
+    "Risks and mitigation",
+    "The recommendation",
+    "Next steps"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "Before sending a memo, Nuno uses the 30-second read test. What does this test check?",
+   "options": [
+    "Whether a colleague can say what you want from the reader",
+    "Whether the memo stays under 300 words in total",
+    "Whether every number in the memo has a clear source",
+    "Whether the title fits on one line of the page"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "Marketing spend was Kz 276 million against a budget of Kz 240 million. What is the variance in percent?",
+   "options": [
+    "13% over budget",
+    "15% over budget",
+    "36% over budget",
+    "15% under budget"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "At Sol Nascente Foods, profit came in Kz 250 million under plan. Kz 150 million of this shortfall came from Benguela. How much of the shortfall is due to Benguela?",
+   "options": [
+    "40%",
+    "60%",
+    "167%",
+    "25%"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "A finance manager wants to show cash collected each month over 18 months. Which chart fits best?",
+   "options": [
+    "A line chart",
+    "A pie chart with 18 slices",
+    "A sorted bar chart by size",
+    "A 3D column chart with shadows"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "A chart shows cost per tonne in eight depots, and the message is about Malanje. What is the best use of colour?",
+   "options": [
+    "Show all bars in grey and only Malanje in one strong colour",
+    "Give each of the eight depots its own bright colour",
+    "Use a green-to-red colour scale across all of the bars",
+    "Keep colour in the legend only and none in the bars"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "Which is the best action title for a slide on customer debt?",
+   "options": [
+    "Overdue debt rose Kz 40 million because two wholesalers paid late",
+    "Debtors analysis by customer for January to June this year",
+    "Overdue debt by customer and by month, first half of year",
+    "Key information on customer receivables for the management team"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "What is a storyboard in presentation planning?",
+   "options": [
+    "A summary of decisions made at the last board meeting",
+    "A set of finished slides with charts and full detail",
+    "The numbered appendix at the back of a board paper",
+    "A list of slide titles planned before any slide is designed"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "Your slot is 24 minutes. You follow the half-the-slot rule, use one minute to open and one to close, and spend two minutes per main slide. How many main slides fit?",
+   "options": [
+    "5",
+    "10",
+    "12",
+    "3"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "Which is a well-written board resolution?",
+   "options": [
+    "The board supports the idea of more cold storage in Huambo in the coming few years",
+    "The board discussed the cold store options and asked the team for some more analysis",
+    "The board approves up to USD 800,000 for a Huambo cold store, funded from the 2027 capex budget",
+    "The board notes the cold store paper and thanks the project team for its detailed work"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "You will present a new packing machine to the executive committee. Which question is the finance director most likely to ask?",
+   "options": [
+    "Does the supply contract meet local regulations?",
+    "What is the payback period, and how will it be funded?",
+    "Can the site team install the machine by June?",
+    "How does this fit our five-year strategy?"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "The meeting runs late and your 30-minute slot is cut to five minutes. What should you do?",
+   "options": [
+    "Show all of the slides at double speed so that nothing is missed",
+    "Skip the recommendation and show the most important data tables",
+    "Refuse to present and ask to move the item to the next meeting",
+    "Give the short version: recommendation, two main reasons, decision needed"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "A regional director has high power over your plan to merge two depots and high interest in it. Which strategy fits?",
+   "options": [
+    "Manage closely: involve and consult early",
+    "Keep informed: send regular updates",
+    "Keep satisfied: brief only on key points",
+    "Monitor: make minimal effort for now"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "The IT manager had little interest in your sales app idea until it was agreed the app will run on company servers. What should you do?",
+   "options": [
+    "Move the IT manager up in interest and engage more closely",
+    "Keep the IT manager where they were, because the grid is fixed",
+    "Remove the IT manager from the list of stakeholders completely",
+    "Wait until the formal meeting to explain the server needs"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "During pre-wiring, the logistics director suggests a change that makes your plan stronger. What should you do?",
+   "options": [
+    "Keep the plan unchanged so you do not look weak in the room",
+    "Thank the director but raise the idea only after approval",
+    "Adapt the proposal and include the idea before the meeting",
+    "Ask the director to present the idea as a separate proposal"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "A committee member asks: \"Why is the product launch two weeks late?\" Which reply uses bridging correctly?",
+   "options": [
+    "What matters most is that demand for the new product is stronger than we first forecast",
+    "That is really an operations question, so I suggest we discuss it at another time",
+    "Late supplier delivery cost us two weeks. What matters most is that key accounts still get stock on time",
+    "Launches always have many moving parts, so it is hard to point to one single cause"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "A director says sharply: \"Your payback is three years and our target is two.\" The point is true. What is the best first response?",
+   "options": [
+    "Argue that the two-year target is now out of date for the firm",
+    "Say the question is unfair and move on to the next slide",
+    "Bridge straight to the benefits without replying to the point",
+    "Calmly agree the payback is longer than target, then explain why"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "A manager speaks fast, uses long sentences and starts every answer with background. Which pillar of executive presence needs most work?",
+   "options": [
+    "Gravitas",
+    "Appearance",
+    "Consistency",
+    "Communication"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "During a crisis, a spokesperson at Lobito Cargo uses technical jargon and long explanations. Which of the three Cs is weak?",
+   "options": [
+    "Calm",
+    "Consistency",
+    "Compassion",
+    "Clarity"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "A bus belonging to a transport company crashed near Dondo. Which sentence should be removed from the holding statement?",
+   "options": [
+    "All passengers were checked by medics at the scene",
+    "We are working with the police and road authorities",
+    "We believe a careless driver probably caused the crash",
+    "We will give a further update at 16:00 today"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "In the crisis communication cycle, what comes straight after issuing the holding statement?",
+   "options": [
+    "Review: learn from the crisis and improve the plan",
+    "Assess: confirm the facts, the people affected and risks",
+    "Update: give new facts at the times you promised",
+    "Inform: brief staff, customers, authorities and partners"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "A mining supplier faces a serious incident and journalists are calling. How should it handle external spokespeople?",
+   "options": [
+    "Appoint one spokesperson in each province where it works",
+    "Appoint one spokesperson and keep a log of every statement",
+    "Let every manager who gets a call answer the journalist",
+    "Appoint no spokesperson and let lawyers reply in writing"
+   ],
+   "a": 1
+  }
+ ]
+}

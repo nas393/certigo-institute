@@ -1,0 +1,335 @@
+{
+ "slug": "supply-chain-fundamentals",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "A depot in Huambo sends expired tomato paste back to the central warehouse, and the buyer claims credit from the supplier. Which SCOR process area is this?",
+   "options": [
+    "Deliver",
+    "Return",
+    "Source",
+    "Enable"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "At Ndalatando Foods, one team keeps supplier contracts, product master data and the KPI dashboard up to date. Which SCOR process area does this work belong to?",
+   "options": [
+    "Plan",
+    "Make",
+    "Source",
+    "Enable"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 1,
+   "q": "A supermarket chain orders only once a month, always by the full truck, so its supplier sees big spikes and quiet weeks. Which bullwhip cause is this?",
+   "options": [
+    "Price fluctuations",
+    "Demand forecast updating",
+    "Order batching",
+    "Rationing and shortage gaming"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "News of a price rise makes wholesalers buy three months of flour at once and then order nothing. Which counter-measure targets this bullwhip cause?",
+   "options": [
+    "Keep prices stable where possible",
+    "Allocate scarce stock on past sales",
+    "Accept orders only by the full truck",
+    "Let each link add its own safety margin"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 1,
+   "q": "Sales at Cacuaco Distribuidora want daily delivery to every cantina on their route. Which trade-off must they agree with logistics and finance?",
+   "options": [
+    "Lower stock and lower transport cost",
+    "Higher service but higher transport cost",
+    "Lower service but less cash in stock",
+    "None, as long as the trucks are new"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "Sales of a cooking sauce were 4,200, 3,900 and 4,500 cases over three months. A confirmed promotion will add 600 cases next month. What forecast should the planner record?",
+   "options": [
+    "4,200 cases",
+    "5,100 cases",
+    "4,800 cases",
+    "12,600 cases"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "Base demand for canned fish is 2,000 cartons a month. Two years of history show December at 1.3 times an average month. What is the December forecast?",
+   "options": [
+    "1,540 cartons",
+    "2,000 cartons",
+    "3,300 cartons",
+    "2,600 cartons"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "Over three months a planner forecast 800, 900 and 1,000 units. Actual demand was 850, 1,000 and 1,100. What is the bias, and what does it mean?",
+   "options": [
+    "−250 units: forecasts too low, risk of stock-outs",
+    "+250 units: forecasts too high, excess stock",
+    "−250 units: forecasts too high, excess stock",
+    "0 units: forecasts have no direction problem"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "For June a planner forecast 1,320 bags of maize flour. Actual demand was 1,200 bags. What is the absolute percentage error for June?",
+   "options": [
+    "9.1%",
+    "10%",
+    "12%",
+    "110%"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "The supply review shows the port cannot take the extra containers needed for a December promotion. In which S&OP step are options, such as limiting the promotion, prepared?",
+   "options": [
+    "Demand review",
+    "Supply review",
+    "Pre-S&OP",
+    "Executive S&OP"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "A distributor buys office stationery and cleaning materials. Spend is small and many local shops can supply them. Which strategy fits?",
+   "options": [
+    "Simplify with a catalogue or framework agreement",
+    "Build a long-term partnership and share forecasts",
+    "Run large tenders to push prices down hard",
+    "Hold extra safety stock under long contracts"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "Imported wheat is Moxico Trading's largest spend, and only two origins can supply the quality it needs. Where does wheat sit on the Kraljic matrix?",
+   "options": [
+    "Leverage",
+    "Bottleneck",
+    "Non-critical",
+    "Strategic"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "Uíge Agro's quarterly review rates its salt exporter 5 on accepted lots, 4 on punctual shipments, 3 on price and 4 on claims handling. With weights of 30%, 30%, 25% and 15% in that order, how does the exporter rate overall?",
+   "options": [
+    "4.00",
+    "4.05",
+    "3.95",
+    "4.20"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "Supplier A sells at USD 950 per tonne, but damage costs USD 25 per tonne and extra safety stock costs USD 15 per tonne. Reliable Supplier B sells at USD 975. Which is cheaper on total cost of ownership?",
+   "options": [
+    "A, by about USD 25 per tonne",
+    "A, by about USD 15 per tonne",
+    "B, by about USD 15 per tonne",
+    "B, by about USD 40 per tonne"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "Rice arrives with many broken grains. The exporter says it matches the order, which said only \"long grain rice, 25 kg bags\". What step of the sourcing cycle was done badly?",
+   "options": [
+    "Monitoring the supplier with a quarterly scorecard",
+    "Researching which origins can supply rice",
+    "Comparing the offers on total cost of ownership",
+    "Writing a full specification of quality and packaging"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "Sugar sales at a Malanje depot vary by about 60 units a day (one standard deviation). Replenishment really takes 49 days, and management wants 98% availability (Z = 2.05). How much buffer stock is needed?",
+   "options": [
+    "861 units",
+    "693 units",
+    "420 units",
+    "6,027 units"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "The Kuito depot sells 250 cartons of cooking oil a day. Real replenishment takes 45 days, and safety stock is 900 cartons. At what stock level should it order?",
+   "options": [
+    "11,250 cartons",
+    "10,350 cartons",
+    "1,150 cartons",
+    "12,150 cartons"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "A distributor changes from ordering 24,000 bags every two months to 12,000 bags every month. What happens to its average cycle stock?",
+   "options": [
+    "It falls from 12,000 to 6,000 bags",
+    "It stays at 12,000 bags",
+    "It rises because there are more orders",
+    "It falls from 24,000 to 12,000 bags"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "A buyer moves an item from continuous review to a check every two weeks, ordering up to a target level. What must happen to its safety stock?",
+   "options": [
+    "It can be removed, because stock is checked often",
+    "It must cover the review period plus the lead time",
+    "It must cover only the two-week review period",
+    "It stays the same, because demand has not changed"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "A supplier quotes a 30-day lead time, but the last six orders took about 48 days, including port clearance. Which lead time should the planner use for safety stock?",
+   "options": [
+    "30 days, because it is in the contract",
+    "39 days, the average of the two figures",
+    "48 days, the actual recent lead time",
+    "60 days, to be completely safe"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "A distributor must take a mixed load from its Huambo depot to 12 shops across Huambo city. Which transport mode fits best?",
+   "options": [
+    "Sea",
+    "Rail",
+    "Road",
+    "Air"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "A trip from Luanda to Sumbe costs 560,000 Kz. The truck's legal payload is 20 tonnes, but it leaves with 14 tonnes. What are its weight utilisation and cost per tonne?",
+   "options": [
+    "70% and 40,000 Kz",
+    "70% and 28,000 Kz",
+    "60% and 40,000 Kz",
+    "143% and 28,000 Kz"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "A distributor wants the lowest total inventory and the easiest stock control, and accepts longer delivery trips. Which network design fits?",
+   "options": [
+    "Hub and spoke with stocked regional depots",
+    "Direct delivery from one central warehouse",
+    "Many small depots, one in each province",
+    "Cross-docking at several regional hubs"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "A truck loaded with maize flour reaches its weight limit while half its space is still empty. What does the lesson suggest?",
+   "options": [
+    "Send it anyway, as flour always cubes out",
+    "Split the flour across two smaller trucks",
+    "Remove flour until the space is full",
+    "Mix in light products, such as snacks, to use both limits"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "A van will deliver to 14 shops in Viana this morning. How should the team load it?",
+   "options": [
+    "Load the last drop first",
+    "Load the heaviest order last",
+    "Load in order of invoice number",
+    "Load the first drop at the back"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "Last quarter a distributor delivered 1,200 orders. 1,080 arrived on the agreed day, and 1,014 of those were also complete. What is OTIF?",
+   "options": [
+    "90%",
+    "84.5%",
+    "93.9%",
+    "15.5%"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "A distributor reports 96% OTIF to a supermarket chain, but the chain's own figure is 72%. According to the lesson, what is the most likely reason?",
+   "options": [
+    "The chain has counted only its largest stores",
+    "The distributor used the wrong delivery addresses",
+    "OTIF cannot be measured for supermarket chains",
+    "The two sides never agreed what on time and in full mean"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "A Lubango wholesaler sold goods costing 9,000 million Kz last year while holding about 1,000 million Kz of stock at cost. How often did its stock rotate, and how long does it sit?",
+   "options": [
+    "9 turns, about 41 days",
+    "10 turns, about 37 days",
+    "8 turns, about 46 days",
+    "9 turns, about 30 days"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "An importer pays its suppliers before shipment, so DPO is 0. DIO is 90 days and DSO is 45 days. What is the cash-to-cash cycle?",
+   "options": [
+    "45 days",
+    "90 days",
+    "135 days",
+    "145 days"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "After a stock build-up, OTIF reached 98%, but inventory turns fell from 6 to 3 and cash is now tight. What does the lesson say about this?",
+   "options": [
+    "OTIF is the only KPI that matters to customers",
+    "One KPI hides others, so service must be balanced with turns and cash",
+    "Turns always fall in December, so no action is needed",
+    "Cash is a finance issue and not part of the supply chain scorecard"
+   ],
+   "a": 1
+  }
+ ]
+}

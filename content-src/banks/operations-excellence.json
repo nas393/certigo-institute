@@ -1,0 +1,335 @@
+{
+ "slug": "operations-excellence",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "In a SIPOC for invoicing at Malanje Distribuição, where does \"invoice sent to the supermarket\" belong?",
+   "options": [
+    "Inputs, with the supermarket as supplier",
+    "Process steps, as the last activity",
+    "Outputs, with the supermarket as customer",
+    "Suppliers, because the finance team sends it"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "A team's first SIPOC for order processing lists 35 detailed steps. What should change?",
+   "options": [
+    "Keep 4 to 7 high-level steps; detail goes in the value stream map",
+    "Add more steps so nothing is missed",
+    "Remove the customers column to save space",
+    "Replace the SIPOC with a control chart"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 1,
+   "q": "A staging area holds 240 pallets and the team dispatches 80 pallets a day. To cut lead time to 2 days at the same rate, how many pallets should be in staging?",
+   "options": [
+    "120 pallets",
+    "160 pallets",
+    "320 pallets",
+    "80 pallets"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "A purchase request at Kubango Logística needs 45 minutes of value-added work but takes 5 working days of 9 hours to complete. What is the PCE?",
+   "options": [
+    "About 16.7%",
+    "About 0.6%",
+    "About 20%",
+    "About 1.7%"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 1,
+   "q": "Each loan file at a Luanda bank needs a compliance check required by law. The customer would not pay for it. How should this step be classed on a value stream map?",
+   "options": [
+    "Value-added",
+    "Necessary non-value-added",
+    "Pure waste to remove now",
+    "Special-cause variation"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "A picker in a Huambo warehouse walks 40 metres to the printer for every label. Which waste is this?",
+   "options": [
+    "Motion",
+    "Transport",
+    "Waiting",
+    "Inventory"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "Operators at a Lubango plant know exactly where the line jams, but nobody ever asks for their ideas. Which waste is this?",
+   "options": [
+    "Defects",
+    "Over-processing",
+    "Motion",
+    "Skills"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "A bakery stops baking to a forecast and bakes only when the shop signals that a rack is empty. Which Lean principle is this?",
+   "options": [
+    "Flow",
+    "Value",
+    "Pull",
+    "Perfection"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "After Sort, Set in order and Shine, a team writes a one-page standard with photos and gives daily 5S tasks to named people. Which S is this?",
+   "options": [
+    "Sustain",
+    "Standardise",
+    "Set in order",
+    "Sort"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "A manager at a Namibe fish plant says Lean means cutting staff and making people work faster. What is correct?",
+   "options": [
+    "Lean removes activities that use resources without helping the customer",
+    "Lean mainly means reducing headcount each year",
+    "Lean means running machines at full speed",
+    "Lean means cutting all safety stock to zero"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "A warehouse shift is 9 hours with 45 minutes of planned breaks. Customers need 330 orders picked. What is the takt time?",
+   "options": [
+    "98 seconds per order",
+    "40 seconds per order",
+    "66 seconds per order",
+    "90 seconds per order"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "A planner subtracts 40 minutes of expected breakdowns from available time before calculating takt. Is this correct?",
+   "options": [
+    "Yes, takt must include all expected breakdowns",
+    "No, breakdowns are losses to remove, not part of the plan",
+    "Yes, but only on night shifts",
+    "No, planned breaks should not be subtracted either"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "Takt time is 20 seconds. Step A takes 15 seconds, step B 24 seconds and step C 18 seconds. What does this show?",
+   "options": [
+    "Step A is the bottleneck because it is fastest",
+    "Step C is the bottleneck because it is close to takt",
+    "Step B cannot keep up and is the bottleneck",
+    "No problem, because the average is below takt"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "Building standard work for a packing cell, a supervisor times all tasks for one carton: 95 seconds in total. Customers need one carton every 25 seconds. How many people should staff the cell?",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "2"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "A filler operator at a Cabinda bottling plant sees a jam and needs the technician at once. Which visual tool is designed for this?",
+   "options": [
+    "Kanban",
+    "Shadow board",
+    "Yamazumi chart",
+    "Andon"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "Complaints at a Luanda distributor: wrong invoice 120, late delivery 80, short delivery 60, damaged packs 25, other 15. What cumulative share do the top three causes reach?",
+   "options": [
+    "About 67%",
+    "About 40%",
+    "About 87%",
+    "About 95%"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "On a fishbone diagram for underweight bags, on which bone does \"scale not calibrated\" belong?",
+   "options": [
+    "Machine",
+    "Measurement",
+    "Method",
+    "Material"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "A team has listed 25 possible causes on a fishbone diagram. What should it do next?",
+   "options": [
+    "Choose the most likely causes and check them with data or observation",
+    "Treat all 25 as proven and fix them at once",
+    "Pick the cause the manager prefers",
+    "Stop, because the fishbone has found the root cause"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "A team has planned a new crate check with a clear target. Which action fits the Do step of PDCA?",
+   "options": [
+    "Roll it out to all sites at once",
+    "Skip ahead and write it into the standard",
+    "Start a new fishbone diagram",
+    "Test it on a small scale, such as one line for two weeks"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "A team asks \"why?\" three times and reaches a process cause it can act on. Must it ask two more times?",
+   "options": [
+    "Yes, the method always needs exactly five",
+    "Yes, otherwise the answer is a symptom",
+    "No, five is a guide, so it can act now",
+    "No, but it must restart with a fishbone"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "A finance team checks 400 supplier invoices, each with 6 opportunities for error, and finds 48 defects. What is the DPMO?",
+   "options": [
+    "120,000",
+    "20,000",
+    "12,000",
+    "2,000"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "A control chart of delivery times shows all points inside the limits with no patterns, but the average is too long for customers. What is needed?",
+   "options": [
+    "A change to the process itself, usually a management decision",
+    "A search for the one special cause behind each delivery",
+    "Adjusting the route after every late truck",
+    "Widening the control limits"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "A sack specification is 49.5 to 50.5 kg and the standard deviation is 0.125 kg. What is Cp?",
+   "options": [
+    "0.75",
+    "8.0",
+    "1.0",
+    "1.33"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "Data now confirms that a worn valve causes most underweight bags at a Luanda sugar plant. Which DMAIC phase has the team just completed?",
+   "options": [
+    "Measure",
+    "Analyse",
+    "Improve",
+    "Define"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "About how many defects per million opportunities does a process at \"six sigma\" quality produce, under the usual assumption?",
+   "options": [
+    "About 6",
+    "About 1,000",
+    "About 3.4",
+    "About 66,800"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "Shift 480 minutes, planned breaks 60, stops 42 minutes, ideal rate 50 units per minute, total count 17,010, good count 16,670. What is OEE?",
+   "options": [
+    "About 79.4%",
+    "About 92.7%",
+    "About 81.0%",
+    "About 88.2%"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "A line made 12,000 units. 300 were scrapped and 200 needed rework. What is the quality factor for OEE?",
+   "options": [
+    "About 97.5%",
+    "About 98.3%",
+    "100%",
+    "About 95.8%"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "A 50-minute changeover on a Viana bottling line reduces which OEE factor?",
+   "options": [
+    "Performance",
+    "Availability",
+    "Quality",
+    "Planned production time"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "In a team huddle, a problem comes up that the team cannot solve itself. What should happen?",
+   "options": [
+    "Escalate it to the next tier the same day",
+    "Leave it on the board until next month",
+    "Solve it in the huddle however long it takes",
+    "Send it to HR by email"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "A new plant manager walks the line and tells operators what to change, without asking any questions. Is this a gemba walk?",
+   "options": [
+    "Yes, any visit to the floor is a gemba walk",
+    "Yes, because the manager is at the workplace",
+    "No, a gemba walk means observing and asking questions",
+    "No, because gemba walks only happen once a year"
+   ],
+   "a": 2
+  }
+ ]
+}

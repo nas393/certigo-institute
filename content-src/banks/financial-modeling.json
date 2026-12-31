@@ -1,0 +1,335 @@
+{
+ "slug": "financial-modeling",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "A cell on the Calculations sheet pulls the exchange rate from the Inputs sheet. Which font colour should it normally use?",
+   "options": [
+    "Blue",
+    "Green",
+    "Black",
+    "Red"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "A cost row uses =F20*1.08 to add 8% inflation. What is the best fix?",
+   "options": [
+    "Put 8% in an input cell and reference that cell",
+    "Colour the cell blue so readers see it is special",
+    "Add a cell comment that explains the 8%",
+    "Round the result so the 8% is less visible"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 1,
+   "q": "Kalunga Hardware prices its tools at a 30% mark-up on cost. What gross margin does this give?",
+   "options": [
+    "30.0%",
+    "27.0%",
+    "33.3%",
+    "23.1%"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 1,
+   "q": "Why should column E be the first forecast period on every sheet of a model?",
+   "options": [
+    "So inputs and outputs can share one sheet safely",
+    "So each sheet shows the same period in the same column",
+    "So each column can use a different formula",
+    "So charts can update without any formulas"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "A manager needs the cash flows of one new bottling machine to work out NPV, IRR and payback. Which type of model fits?",
+   "options": [
+    "A budget and forecast model",
+    "A project appraisal model",
+    "A three-statement model",
+    "A pricing and margin model"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "Revenue is Kz 800 million, cost of sales Kz 600 million, opex Kz 120 million and depreciation Kz 30 million. What is EBITDA?",
+   "options": [
+    "Kz 50 million",
+    "Kz 200 million",
+    "Kz 80 million",
+    "Kz 110 million"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "Supplier price is USD 400 per tonne and freight USD 50 per tonne. The rate is Kz 900 per USD, and duties and clearing are Kz 25,000 per tonne. What is landed cost per tonne?",
+   "options": [
+    "Kz 405,000",
+    "Kz 430,000",
+    "Kz 385,000",
+    "Kz 455,000"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "Which cost should be forecast from the current run-rate, grown by an inflation input?",
+   "options": [
+    "Warehouse rent",
+    "Sales commissions",
+    "Loading cost per tonne",
+    "Delivery to customers"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "The kwanza weakens and selling prices stay the same for now. What will a model that uses a fixed gross margin % show?",
+   "options": [
+    "A sharp fall in margin, as landed cost rises",
+    "Higher revenue because of the weaker kwanza",
+    "A rise in landed cost per unit for each SKU",
+    "No change in margin, which hides the real squeeze"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "Cuando Drinks plans to sell 40,000 cartons at a list price of Kz 15,000, with discounts of 4% of list. What revenue should the forecast show?",
+   "options": [
+    "Kz 576 million",
+    "Kz 600 million",
+    "Kz 624 million",
+    "Kz 560 million"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "Receivables are Kz 250 million and annual revenue is Kz 1,825 million. What is DSO?",
+   "options": [
+    "40 days",
+    "73 days",
+    "60 days",
+    "50 days"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "Lobito Trading collects from customers in 35 days, holds stock for 70 days and pays its overseas suppliers in advance, so DPO is zero. How many days is cash tied up in trading?",
+   "options": [
+    "105 days",
+    "35 days",
+    "70 days",
+    "140 days"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "The model holds DIO at 45 days, and forecast cost of sales is Kz 2,190 million. What inventory balance should it show?",
+   "options": [
+    "Kz 270 million",
+    "Kz 300 million",
+    "Kz 219 million",
+    "Kz 146 million"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "Fixed assets open the year at Kz 500 million. Capex is Kz 120 million and depreciation Kz 70 million. What is the closing balance?",
+   "options": [
+    "Kz 690 million",
+    "Kz 550 million",
+    "Kz 450 million",
+    "Kz 620 million"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "Next year a distributor takes new loans of Kz 200 million, repays Kz 80 million and pays dividends of Kz 50 million. What is financing cash flow?",
+   "options": [
+    "+Kz 330 million",
+    "+Kz 70 million",
+    "−Kz 70 million",
+    "+Kz 120 million"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "A pack sells for Kz 5,000. Purchase cost is Kz 3,800, delivery Kz 250 and sales commission 5% of price. What is contribution margin per pack?",
+   "options": [
+    "Kz 950",
+    "Kz 1,200",
+    "Kz 700",
+    "Kz 450"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "A new depot has fixed costs of Kz 8.4 million a month and contribution of Kz 1,400 per case. What is break-even volume?",
+   "options": [
+    "6,000 cases a month",
+    "8,400 cases a month",
+    "5,000 cases a month",
+    "7,000 cases a month"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "A depot plans to sell 8,000 cases a month. It breaks even at 6,800 cases. What is its margin of safety?",
+   "options": [
+    "17.6%",
+    "85%",
+    "15%",
+    "12%"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "A depot pays a truck lease of Kz 2 million every month, whatever it sells. How should this be treated in break-even analysis?",
+   "options": [
+    "As a variable cost per case",
+    "As a fixed cost",
+    "As part of contribution margin",
+    "As a cost of sales item per unit"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "Kianda Foods sells 2,500 cases a month to a retailer at a contribution of Kz 2,000 each. A discount would cut this to Kz 1,600. What monthly volume gives the same total contribution?",
+   "options": [
+    "3,000 cases",
+    "3,125 cases",
+    "2,875 cases",
+    "4,000 cases"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "A firm will receive USD 121,000 in two years. The discount rate is 10%. What is the present value?",
+   "options": [
+    "USD 110,000",
+    "USD 96,800",
+    "USD 121,000",
+    "USD 100,000"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "Project A has an NPV of +USD 40,000 and Project B +USD 25,000, both at the right hurdle rate. Only one can be funded. Which should be chosen?",
+   "options": [
+    "Project A, because it has the higher NPV",
+    "Project B, because it has the lower NPV",
+    "Neither, because NPV must exceed USD 50,000",
+    "Both, because each NPV is above zero"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "When can IRR give a misleading answer?",
+   "options": [
+    "When the hurdle rate used by the business is set in US dollars",
+    "When cash flows are positive in every year after the investment",
+    "When cash flows change sign more than once or projects differ in size",
+    "When the project runs for longer than three years in total"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "What does the payback period ignore?",
+   "options": [
+    "The size of the initial investment made",
+    "The cash flows that arrive in the first year",
+    "Cash after payback and the time value of money",
+    "Whether the investment is recovered at all"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "A project's base cash flow is USD 100,000 a year. The scenario assumes the kwanza loses 20% of its USD value in year 1, with 50% price pass-through. What is the year 1 USD cash flow?",
+   "options": [
+    "USD 80,000",
+    "USD 100,000",
+    "USD 110,000",
+    "USD 90,000"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "A planner builds one case where volume falls 8%, the kwanza weakens and landed cost rises, all at the same time. What is this called?",
+   "options": [
+    "Sensitivity analysis",
+    "Goal Seek",
+    "A one-way data table",
+    "Scenario analysis"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "An analyst wants the sales volume that gives an operating profit of exactly Kz 50 million. Which Excel tool fits best?",
+   "options": [
+    "A tornado chart",
+    "A two-way data table",
+    "The CHOOSE function",
+    "Goal Seek"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "In the driver focus matrix, the exchange rate has high impact and high uncertainty. What should the team do?",
+   "options": [
+    "Manage: run scenarios and agree mitigations",
+    "Control: track it closely and lock it in",
+    "Simplify: use one simple assumption",
+    "Watch: review it from time to time"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "Base budget: 50,000 cases at Kz 8,000, gross profit Kz 2,000 per case. Price and volume are each moved by 10%, one at a time, with unit cost unchanged. Which driver goes at the top of the tornado chart?",
+   "options": [
+    "Volume, moving gross profit by Kz 40 million",
+    "Price, moving gross profit by Kz 10 million",
+    "Price, moving gross profit by Kz 40 million",
+    "Volume, moving gross profit by Kz 10 million"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "Before sending a model to the CFO of Namibe Fisheries, what should the analyst check?",
+   "options": [
+    "Every sheet has at least one chart for the reader",
+    "All input cells are coloured black for clarity",
+    "All error checks are zero and the file name has a version and date",
+    "The whole model has been moved onto one sheet"
+   ],
+   "a": 2
+  }
+ ]
+}

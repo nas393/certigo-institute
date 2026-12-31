@@ -1,0 +1,335 @@
+{
+ "slug": "internal-audit-and-controls",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "A Luanda distributor sets controls so that tax returns are filed on time and labour law is followed. Which COSO objective category is this?",
+   "options": [
+    "Operations",
+    "Reporting",
+    "Compliance",
+    "Strategy"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "A small shop in Lubango loses about Kz 2,000,000 of stock a year. A camera system would cost Kz 15,000,000 a year. What should management conclude?",
+   "options": [
+    "The cost is not justified; look for a cheaper control",
+    "Buy it, because any loss must be stopped",
+    "Buy it, because cameras give absolute assurance",
+    "Accept the loss and drop all stock controls"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 1,
+   "q": "A Benguela company opens branches in a new province and changes its billing system. Nobody asks what could go wrong. Which COSO component is weakest?",
+   "options": [
+    "Control activities",
+    "Risk assessment",
+    "Information and communication",
+    "Control environment"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "At Kuanza Bebidas, sales managers check each customer's credit before approving orders every day. Which role is this in the Three Lines Model?",
+   "options": [
+    "A third-line role",
+    "A second-line role",
+    "An external assurance role",
+    "A first-line role"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 1,
+   "q": "A sales rep at a Huambo firm faces an impossible target and tells a friend, \"The company owes me anyway.\" Which two sides of the fraud triangle are present?",
+   "options": [
+    "Opportunity and pressure",
+    "Pressure and rationalisation",
+    "Opportunity and rationalisation",
+    "Only opportunity"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "At a Lobito depot, the manager signs every purchase order before it is sent to the supplier. What type of control is this?",
+   "options": [
+    "Manual preventive",
+    "Manual detective",
+    "Automated preventive",
+    "Automated detective"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "Which pair of tasks, held by one person at a Viana wholesaler, is a clear segregation of duties conflict?",
+   "options": [
+    "Preparing sales reports and filing delivery notes",
+    "Answering customer calls and booking deliveries",
+    "Approving credit notes and handling customer cash",
+    "Training new staff and planning the shift rota"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "Job titles at a Luanda company show good segregation. But ERP rights let the payables clerk also change supplier bank details. What should the auditor recommend?",
+   "options": [
+    "Nothing, as job titles show the duties are split",
+    "A signed promise from the clerk not to use the right",
+    "Annual reminders about the payments policy",
+    "Remove the right, since system access is what counts"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "A Cabinda company's matrix lets supervisors approve orders up to Kz 3,000,000. Which monthly review best detects split purchases?",
+   "options": [
+    "A list of all suppliers ranked by name",
+    "A report of orders just below limits, by supplier and date",
+    "A summary of total spending per department",
+    "A list of orders approved by directors"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "A control description states who performs it, what is checked and how often. Which two elements are still missing?",
+   "options": [
+    "The budget and the reviewer's job title",
+    "The ERP version and the office location",
+    "The evidence kept and what happens to exceptions",
+    "The supplier list and the payment terms"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "Data analysis at a Huíla distributor finds a supplier with the same bank account as a payroll employee. How should the auditor treat this?",
+   "options": [
+    "As a red flag that calls for more checking",
+    "As normal, since staff may also be suppliers",
+    "As proof of fraud that ends the audit",
+    "As a payroll matter outside the audit scope"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "An auditor at a Luanda firm finds many purchase orders dated after the supplier invoice. What does this most likely show?",
+   "options": [
+    "Suppliers send invoices too early",
+    "The ERP shows dates in the wrong order",
+    "The three-way match is working well",
+    "Orders are raised after buying, skipping prior approval"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "Book stock of cooking oil is 6,250 cartons and the count finds 6,125. Each carton costs Kz 18,000. What are the shrinkage rate and the loss?",
+   "options": [
+    "2.0% and Kz 2,250,000",
+    "2.0% and Kz 1,250,000",
+    "1.25% and Kz 2,250,000",
+    "2.5% and Kz 2,812,500"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "A Malanje warehouse uses ABC cycle counting. Which items should be counted every month?",
+   "options": [
+    "Low-value C items",
+    "Items with the most cartons",
+    "High-value A items",
+    "Items from new suppliers only"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "At a Namibe distributor, a salesman approves discounts for his own customers and earns commission on those sales. What should change?",
+   "options": [
+    "Nothing, as he knows his customers best",
+    "Discounts approved by someone outside sales",
+    "Commission paid only once a year",
+    "Discounts shown only on monthly reports"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "A head of audit builds the audit universe but leaves out IT access and a new ERP project. What is the risk?",
+   "options": [
+    "None, as these belong only to the IT team",
+    "The plan becomes too large to finish",
+    "External auditors cannot rely on the plan",
+    "Key new risks may never be examined"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "A unit scores likelihood 5 and impact 4 before controls. After strong, recently tested controls it is judged likelihood 3, impact 3. What is the residual score and band?",
+   "options": [
+    "9, medium",
+    "20, high",
+    "12, medium",
+    "6, low"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "An area at a Luanda firm has many small transactions with low impact but high likelihood of errors. What audit response fits the risk matrix?",
+   "options": [
+    "A full audit as top priority this year",
+    "Monitoring with data analytics or self-review",
+    "No coverage at all for five years",
+    "A check of contingency plans only"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "Rosa's team in Luanda has four people, each free for 210 working days. She holds back 15% for follow-up and special requests. How much time is left for the plan?",
+   "options": [
+    "840 days",
+    "756 days",
+    "714 days",
+    "630 days"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "Payroll at a Benguela company has a residual risk score of 10. Under the common rule in this course, how often should it be audited?",
+   "options": [
+    "Every year",
+    "Every month",
+    "Only on request",
+    "Every two years"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "A dual approval for payments is well designed, but in March all payments were released with one approval. What should the auditor conclude?",
+   "options": [
+    "The control is badly designed",
+    "The control is effective, as the design is good",
+    "March can be ignored as a one-off",
+    "The design is fine, but it did not operate effectively"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "To test the daily cash count at a Kuito branch, which approach gives the strongest evidence?",
+   "options": [
+    "The auditor counts a sample of floats herself",
+    "The auditor watches the cashier count",
+    "The auditor asks the cashier how counts work",
+    "The auditor reads the signed count sheets"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "A control runs once a week. Using the sample guide in this course, how many items should be tested?",
+   "options": [
+    "1 item",
+    "5 to 15 items",
+    "2 to 5 items",
+    "25 to 60 items"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "A Soyo auditor needs 45 delivery notes from a population of 1,800. What is the sampling interval?",
+   "options": [
+    "45",
+    "36",
+    "40",
+    "400"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "An auditor finds 1 exception in 30 items. The tolerable deviation rate set in planning is 5%. What should she conclude?",
+   "options": [
+    "Operating effectively, but find the exception's cause",
+    "Not effective, because any exception fails it",
+    "Remove the exception and test 30 new items",
+    "Keep testing until no exceptions are found"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "In a finding, which part is this sentence? \"About Kz 9 million of fuel may have been lost, and losses continue.\"",
+   "options": [
+    "Condition",
+    "Criteria",
+    "Cause",
+    "Effect"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "Fuel reconciliations stopped because the fleet supervisor left and nobody took over the task. Which recommendation fixes the root cause?",
+   "options": [
+    "Recover the lost fuel cost from the drivers",
+    "Name an owner and a back-up for the reconciliation",
+    "Remind all drivers of the fuel policy",
+    "Install new fuel pumps at the depot"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "In a sample of 25 petty cash vouchers, 2 lack a second signature. The amounts are tiny and no loss was found. How should the finding be rated?",
+   "options": [
+    "High",
+    "Medium",
+    "Low",
+    "Critical"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "A Luanda audit report goes to a busy director. Where should the most important message go?",
+   "options": [
+    "On the first page, in the executive summary",
+    "In the appendices, with the evidence",
+    "After the scope and methodology section",
+    "At the end, after all findings"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "Three high-rated actions at a Lobito company are now two months overdue. What should internal audit do?",
+   "options": [
+    "Close them, as they are too old to matter",
+    "Wait for the next full audit of the area",
+    "Do the actions itself to save time",
+    "Report them to the audit committee"
+   ],
+   "a": 3
+  }
+ ]
+}

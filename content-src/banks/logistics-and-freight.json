@@ -1,0 +1,335 @@
+{
+ "slug": "logistics-and-freight",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "Cimentos do Planalto moves large, regular volumes of cement from Lobito port to the interior along the Benguela Railway corridor. Which mode suits the long inland leg?",
+   "options": [
+    "Air, because it is the fastest mode",
+    "Rail, with road for the first or last leg",
+    "Small vans by road for the whole distance",
+    "Sea, because it is cheapest per tonne"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "A Luanda importer brings in four products. For which one is air freight most likely to be affordable?",
+   "options": [
+    "Mobile phones, with high value per kilogram",
+    "Cement, with low value per kilogram",
+    "Bagged sugar for wholesalers",
+    "Bottled water for supermarkets"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 1,
+   "q": "Kwanza Importadora can bring a USD 300,000 order by sea in 45 days or by air in 6 days. Finance uses 20% a year as the carrying rate. How much in-transit stock cost does air save?",
+   "options": [
+    "About USD 7,397",
+    "About USD 60,000",
+    "About USD 986",
+    "About USD 6,411"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 1,
+   "q": "Weights are cost 50%, reliability 30% and speed 20%. A route scores 3, 5 and 2 out of 5. What is its weighted total?",
+   "options": [
+    "3.3",
+    "10.0",
+    "3.4",
+    "2.9"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "A planner at Sumbe Moagem books air freight for flour every month because orders are placed late. What is the best fix?",
+   "options": [
+    "Fix the ordering plan so sea and road can be used",
+    "Keep using air, because it is the most reliable mode",
+    "Ask the airline for a lower rate per kilogram",
+    "Move the flour by air only in the rainy season"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "Next month Kuito Comercial will ship three 40-foot high cube containers and two 20-foot containers. How many TEU is this?",
+   "options": [
+    "5 TEU",
+    "10 TEU",
+    "8 TEU",
+    "7 TEU"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "A Luanda distributor will import frozen chicken from Brazil. Which container is needed, and what does it require?",
+   "options": [
+    "A dry box, with ice packs placed between the cartons",
+    "A reefer, with power at the port, on the ship and on the road",
+    "An open top container, for better air flow",
+    "A tank container, as used for bulk liquids"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "Dande Trading sends 4,100 kg of tiles as a part-container lot that takes up 3.2 cubic metres. The forwarder charges USD 75 per weight-or-measure unit. How much is due?",
+   "options": [
+    "USD 240.00",
+    "USD 547.50",
+    "USD 75.00",
+    "USD 307.50"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "An air shipment has 6 cartons of 80 x 60 x 50 cm, each weighing 25 kg gross. The rate is USD 5 per kg and the divisor is 6,000. What is the freight?",
+   "options": [
+    "USD 1,200",
+    "USD 750",
+    "USD 1,950",
+    "USD 200"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "LCL costs USD 150 per revenue ton all-in, and a 20-foot FCL costs USD 2,400 all-in. A shipment of light goods measures 14 cubic metres. What should be booked?",
+   "options": [
+    "FCL, because 14 cubic metres is above the break-even",
+    "LCL, because 14 cubic metres is below the 16 cubic metre break-even",
+    "FCL, because LCL is always more expensive per cubic metre",
+    "LCL, because FCL is charged per revenue ton"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "A seller wants a bill of lading that can be passed to a new buyer by endorsement while the goods are at sea. Which type is needed?",
+   "options": [
+    "A straight bill of lading",
+    "A sea waybill",
+    "An air waybill",
+    "A to order bill of lading"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "A forwarder consolidates cargo. The shipping line issues one bill to the forwarder, and the forwarder issues its own bill to each shipper. What is the forwarder's bill called?",
+   "options": [
+    "A master bill of lading",
+    "A claused bill of lading",
+    "A house bill of lading",
+    "A straight bill of lading"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "Medicines arrive in Luanda by air. Can the bank use the air waybill to hold the goods until the importer pays?",
+   "options": [
+    "No, because an air waybill is not a document of title",
+    "Yes, because every transport document is a document of title",
+    "Yes, but only if it is marked shipped on board",
+    "No, because air cargo never needs a transport document"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "A supplier's commercial invoice describes the goods only as \"foodstuffs\". Why is this a problem?",
+   "options": [
+    "Invoices must never describe the goods at all",
+    "Customs and banks need a clear description of each product, with HS code",
+    "Only the packing list may describe the goods",
+    "The description must match the buyer's marketing name"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "An importer in Lubango needs a certificate of origin for goods from Portugal. Who usually issues or stamps it?",
+   "options": [
+    "The shipping line at the port of loading",
+    "The importer's bank in Angola",
+    "The importer's own freight forwarder",
+    "A chamber of commerce or authorised body in the exporting country"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "A contract reads \"DAP Kikolo warehouse, Luanda, Incoterms 2020\". Who handles import clearance?",
+   "options": [
+    "The buyer",
+    "The seller",
+    "The carrier",
+    "The seller's bank"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "The seller will deliver to the buyer's Viana warehouse and also unload the goods there. The buyer will clear import. Which Incoterms 2020 rule fits?",
+   "options": [
+    "DAP",
+    "DDP",
+    "DPU",
+    "CPT"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "Goods are sold \"CPT Huambo, Incoterms 2020\". The seller hands them to the first carrier in Lobito, and they are damaged on the road to Huambo. Who bears the risk?",
+   "options": [
+    "The seller, because it paid the carriage",
+    "The buyer, because risk passed at the first carrier",
+    "The seller, because Huambo is the named place",
+    "The carrier, in every case"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "A Luanda buyer purchases CIF Port of Luanda, Incoterms 2020, and wants all-risks cover. What should the buyer know?",
+   "options": [
+    "CIF always includes all-risks cover by default",
+    "Under CIF the buyer cannot add any insurance",
+    "Under CIF the shipping line provides the insurance",
+    "CIF needs only minimum cover; agree higher cover in the contract"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "A Portuguese supplier offers DDP Luanda but has no company able to clear import in Angola. What should the buyer propose?",
+   "options": [
+    "DAP Luanda, so the buyer clears import",
+    "Keep DDP, because it is always best for the buyer",
+    "EXW, so the seller has less to do",
+    "CIF factory, as a simpler option"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "Depot to customer A is 18 km, depot to B is 11 km and A to B is 7 km. What is the saving from serving A and B on one route?",
+   "options": [
+    "29 km",
+    "36 km",
+    "22 km",
+    "7 km"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "In the savings list, the top pair would put the truck over its payload if joined. What should the planner do?",
+   "options": [
+    "Join them anyway, because the saving is largest",
+    "Skip that join and continue down the list",
+    "Remove both customers from all routes",
+    "Start again with the smallest saving first"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "One truck reaches its payload with bottled water at 55% of its space. Another fills its space with crisps at 30% of its payload. How can utilisation improve?",
+   "options": [
+    "Send both trucks less often with the same loads",
+    "Load the water trucks in picking order",
+    "Use only bigger trucks for the crisps",
+    "Mix heavy and light goods on the same trucks"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "A fleet delivered 2,000 orders. 1,780 were on time, and 1,700 of those were also complete. What is OTIF?",
+   "options": [
+    "85%",
+    "89%",
+    "96%",
+    "80%"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "A supermarket chain in Talatona asks for a 1-hour receiving window instead of 4 hours. What is the main effect on distribution?",
+   "options": [
+    "More drops per route, so cost falls",
+    "No effect, because windows only affect the customer",
+    "Fewer drops per route, so delivery cost rises",
+    "Trucks can carry a higher payload"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "An importer pays USD 50,000 FOB for 20,000 cartons, plus freight 8,000, insurance 400, destination charges 2,600, duties, taxes and broker fees 12,000 and trucking 1,000 (all USD). What is the landed cost per carton?",
+   "options": [
+    "USD 2.50",
+    "USD 3.70",
+    "USD 3.10",
+    "USD 4.20"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "A full container is taken to a warehouse in Viana and the empty is returned 6 days after free time ends. Which charge usually applies?",
+   "options": [
+    "Demurrage",
+    "BAF",
+    "Terminal handling charge",
+    "Detention"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "Late documents left 12 boxes in the Luanda terminal for 3 extra days, at USD 55 each per day. How much does the line bill?",
+   "options": [
+    "USD 1,980",
+    "USD 660",
+    "USD 165",
+    "USD 2,640"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "A sea freight quotation shows a base rate plus BAF. What does the BAF cover?",
+   "options": [
+    "Changes in currency rates",
+    "Peak season demand",
+    "Changes in fuel cost",
+    "Terminal handling at the port"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "Why might Kianda Distribuição award its main Lobito lane to two forwarders?",
+   "options": [
+    "Because every contract needs two signatures",
+    "To keep competition alive and have a backup",
+    "To double the free time on each container",
+    "Because one forwarder cannot issue bills of lading"
+   ],
+   "a": 1
+  }
+ ]
+}

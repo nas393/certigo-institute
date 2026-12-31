@@ -1,0 +1,335 @@
+{
+ "slug": "ifrs-financial-reporting-essentials",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "Kwanza Distribuidora Lda keeps statutory accounts under the PGC. Its Portuguese parent asks for an IFRS reporting pack. A junior accountant wants to send the PGC figures unchanged. What should happen?",
+   "options": [
+    "Send the PGC figures, because both systems give the same totals",
+    "Adjust the PGC figures for IFRS differences, such as leases and provisions",
+    "Send the PGC figures and let the parent's auditor fix them",
+    "Refuse, because Angolan companies may not prepare IFRS accounts"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "At Sumbe Pescas, a Kz 3,000 error sits in the stationery account. Annual revenue is Kz 40 billion. The auditor does not ask for a correction. Which concept explains this?",
+   "options": [
+    "Materiality",
+    "Comparability",
+    "Going concern",
+    "Timeliness"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 1,
+   "q": "Two accountants at a Namibe trading company work alone from the same count sheets and invoices. Both reach almost the same inventory total. Which enhancing characteristic does this show?",
+   "options": [
+    "Comparability",
+    "Timeliness",
+    "Verifiability",
+    "Understandability"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "A Lubango retailer used electricity in December. The bill arrives in January and is paid in February. How is the unpaid amount treated at 31 December?",
+   "options": [
+    "As a January expense, with nothing recorded now",
+    "As an asset, because the power was already used",
+    "As a reduction of equity, like a dividend",
+    "As a liability, with the expense in December"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 1,
+   "q": "Agro Huíla Lda closes its year on 31 December 2025. Its main bank loan is in default. What must management do for the going concern assessment?",
+   "options": [
+    "Look ahead only to the date the accounts are approved",
+    "Assume going concern, because the bank renewed loans before",
+    "Look ahead at least twelve months and disclose the uncertainty",
+    "Look ahead three months and mention the loan only if asked"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "The finance director of Lubango Têxteis says the IFRS pack is complete: balance sheet, profit or loss, cash flows and notes, all for 2025 only. What is missing?",
+   "options": [
+    "A sales budget and a director's report for 2026",
+    "The statement of changes in equity and 2024 comparatives",
+    "A tax return and the bank statements for 2025",
+    "Nothing, because these four items form a full set"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "A Soyo logistics company has a Kz 50,000,000 loan due in March 2026. Before 31 December 2025 it signed a binding right to roll the loan over to 2028. How is the loan classified at year-end?",
+   "options": [
+    "Current, because the original due date is March 2026",
+    "Current until the new loan is actually drawn down",
+    "Half current and half non-current, as a compromise",
+    "Non-current, because the right to defer existed at year-end"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "Profit is Kz 18,000,000, depreciation Kz 4,000,000, receivables fell by Kz 3,000,000, payables fell by Kz 2,000,000 and inventory rose by Kz 6,000,000. What is operating cash flow (indirect method)?",
+   "options": [
+    "Kz 17,000,000",
+    "Kz 21,000,000",
+    "Kz 11,000,000",
+    "Kz 9,000,000"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "At Benguela Frio, closing equity in the statement of changes in equity is Kz 74,000,000. The balance sheet shows equity of Kz 71,000,000. What does this mean?",
+   "options": [
+    "It is normal, because the statements use different dates",
+    "The cash flow statement must be changed to match",
+    "There is an error to find, because the two must agree",
+    "The difference should be shown as other income"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "A Luanda company has a Kz 30,000,000 overdraft at one bank and a Kz 45,000,000 deposit at another. It wants to show only net cash of Kz 15,000,000. What applies?",
+   "options": [
+    "Show the net amount, because both balances are with banks",
+    "Show both amounts, because offsetting needs a standard's permission",
+    "Show the net amount if the auditor does not object",
+    "Show only the deposit and move the overdraft to the notes"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "A Kuito distributor delivers goods to a new customer that is already in insolvency talks. Payment is very unlikely. What does step 1 of IFRS 15 show?",
+   "options": [
+    "Recognise revenue on delivery, as control has passed",
+    "Recognise revenue and a full receivable at once",
+    "Recognise half the revenue to reflect the risk",
+    "No valid contract exists yet, so no revenue yet"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "A Luanda IT firm sells a server (stand-alone price Kz 18,000,000) and one year of support (stand-alone price Kz 6,000,000) together for Kz 20,000,000. How much is allocated to support?",
+   "options": [
+    "Kz 6,000,000",
+    "Kz 2,000,000",
+    "Kz 5,000,000",
+    "Kz 4,000,000"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "A Lobito distributor invoices a customer Kz 11,400,000, which includes 14% VAT of Kz 1,400,000. What is the transaction price under IFRS 15?",
+   "options": [
+    "Kz 11,400,000",
+    "Kz 10,000,000",
+    "Kz 9,804,000",
+    "Kz 1,400,000"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "A Luanda builder earns a Kz 5,000,000 bonus only if a single project finishes by June. Otherwise it earns nothing. Which method best estimates this variable amount?",
+   "options": [
+    "The most likely amount, as there are only two outcomes",
+    "The expected value, as used for many similar contracts",
+    "No estimate, as the bonus is recorded only when paid",
+    "The full bonus, as it is written in the contract"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "A Lobito workshop builds a boat hull to a client's own design. It cannot be sold to anyone else, and the contract gives a right to payment for work done to date. How is revenue recognised?",
+   "options": [
+    "At a point in time, when the hull is delivered",
+    "At a point in time, when the final invoice is issued",
+    "When the client pays the final instalment",
+    "Over time, as the work is performed"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "A Malanje wholesaler holds 500 cartons of cooking oil at a cost of Kz 15,000 each. Expected selling price is Kz 16,000 and selling costs are Kz 2,500 per carton. What write-down is needed?",
+   "options": [
+    "No write-down, as price is above cost",
+    "Kz 1,250,000",
+    "Kz 750,000",
+    "Kz 500,000"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "A Huambo distributor has product A (cost Kz 10m, NRV Kz 13m) and product B (cost Kz 8m, NRV Kz 6m). The manager says no write-down is needed because total NRV exceeds total cost. What is correct?",
+   "options": [
+    "Agree, because the test is done on the total",
+    "Write down B by Kz 2m, because the test is item by item",
+    "Write down both products by Kz 1m each",
+    "Write down A by Kz 3m to balance the totals"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "Prices of imported rice keep rising. The owner of a Cabinda importer wants to use LIFO in the IFRS accounts to lower profit. What should the accountant say?",
+   "options": [
+    "LIFO is fine if it is used every year",
+    "LIFO is allowed only for food products",
+    "LIFO is allowed if the auditor agrees",
+    "LIFO is not permitted; use FIFO or weighted average"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "A forklift costs Kz 30,000,000 less a Kz 2,000,000 trade discount. Non-recoverable duty is Kz 3,000,000, delivery Kz 1,000,000, operator training Kz 1,500,000 and first-year insurance Kz 800,000. What is its cost under IAS 16?",
+   "options": [
+    "Kz 32,000,000",
+    "Kz 34,000,000",
+    "Kz 33,500,000",
+    "Kz 34,300,000"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "A packing machine costs Kz 48,000,000, has a residual value of Kz 8,000,000 and a five-year life. What is its carrying amount after three years (straight-line)?",
+   "options": [
+    "Kz 19,200,000",
+    "Kz 24,000,000",
+    "Kz 32,000,000",
+    "Kz 16,000,000"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "Muxima Logística rents a depot on a three-year contract, with Kz 8,000,000 due every 31 December. Its borrowing rate is 10% (PV factors 0.909091, 0.826446, 0.751315). What opening lease obligation is recognised?",
+   "options": [
+    "Kz 24,000,000",
+    "Kz 13,884,296",
+    "Kz 21,818,184",
+    "Kz 19,894,816"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "A lease liability is Kz 30,000,000. The lessee paid Kz 2,000,000 before commencement, had initial direct costs of Kz 1,000,000 and received a Kz 1,500,000 incentive. What is the right-of-use asset?",
+   "options": [
+    "Kz 30,000,000",
+    "Kz 34,500,000",
+    "Kz 31,500,000",
+    "Kz 33,000,000"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "A Luanda firm leases 40 laptops for three years and a delivery truck for three years. Which lease can use an IFRS 16 exemption?",
+   "options": [
+    "The laptops only, as low-value assets",
+    "The truck only, as it is used outside",
+    "Both, because each lease is under five years",
+    "Neither, because both run longer than a year"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "A Viana importer receives goods invoiced at USD 20,000 on 10 March, when the spot rate is Kz 920 (illustrative). Payment is due in May. How are inventory and the payable first recorded?",
+   "options": [
+    "Kz 18,400,000, using the 10 March spot rate",
+    "At the May payment rate, once it is known",
+    "At the budget rate set by the parent group",
+    "At the closing rate of the last year-end"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "A USD 30,000 payable was retranslated at year-end at Kz 950 per USD. It is paid in February at Kz 930 (illustrative). What is recorded on payment?",
+   "options": [
+    "An exchange loss of Kz 600,000 in profit or loss",
+    "An exchange gain of Kz 600,000 in profit or loss",
+    "A Kz 600,000 reduction in inventory cost",
+    "No entry, because the payable is now settled"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "A Luanda electronics shop has always refunded unhappy customers within 30 days, and says so on its website. The law does not require this. What applies at year-end?",
+   "options": [
+    "Nothing, because there is no legal obligation",
+    "Disclose a contingent asset for future sales",
+    "Record refunds only when customers ask",
+    "Recognise a provision for expected refunds"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "A Benguela company is suing a supplier. Its lawyer says winning is probable but not virtually certain. How is the possible inflow treated?",
+   "options": [
+    "Disclose a contingent asset, but do not recognise it",
+    "Recognise an asset for the full claim now",
+    "Recognise income when the case is filed",
+    "Ignore it until the cash is received"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "A distributor sold 4,000 generators with a one-year warranty. Past data: 10% need minor repairs at Kz 15,000 each and 2% need major repairs at Kz 200,000 each. What is the expected value provision?",
+   "options": [
+    "Kz 6,000,000",
+    "Kz 16,000,000",
+    "Kz 22,000,000",
+    "Kz 44,000,000"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "On 20 February 2026, the board of a Huambo company declares a Kz 25,000,000 dividend for 2025. The 2025 statements are approved in March. How is the dividend treated at 31 December 2025?",
+   "options": [
+    "As a liability, because it relates to 2025 profit",
+    "As an expense in the 2025 profit or loss",
+    "As an adjusting event that changes 2025 amounts",
+    "Not a liability at year-end; disclose it in the notes"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "Two weeks before the auditors arrive, a Benguela finance manager finds bank reconciling items that are eight months old and unexplained. What is the best action?",
+   "options": [
+    "Leave them for the auditors to explain",
+    "Investigate and clear them, and keep the evidence",
+    "Write them all off to other income at once",
+    "Delete them from the reconciliation report"
+   ],
+   "a": 1
+  }
+ ]
+}
