@@ -4,7 +4,7 @@
  "content": {
   "role": "Payroll & Tax Officer",
   "company": "Ondjila Foods, Lda. (fictional), a food distributor in Luanda with 52 staff",
-  "briefing": "It is your second month as Payroll & Tax Officer. Payroll closes this week, the CFO wants the numbers today, and the auditors arrive next month. Every decision you make is recorded. Use the 2026 rules from the course: INSS 3% employee and 8% employer, meal and transport allowances non-taxable up to Kz 30,000 a month, and the 2026 IRT table.",
+  "briefing": "It is your second month as Payroll & Tax Officer, and the first payroll of 2027. Payroll closes this week, the CFO wants the numbers today, and the auditors arrive next month. Every decision you make is recorded. Use the rules from the course: INSS 3% employee and 8% employer, meal and transport allowances non-taxable up to Kz 43,000 a month each, and the IRPS table in force from 1 January 2027.",
   "skills": {
    "calc": "Payroll calculation",
    "comply": "Tax & INSS compliance",
@@ -16,7 +16,7 @@
     "skill": "calc",
     "variants": [
      {
-      "text": "A sales rep's month: base salary Kz 400,000, overtime Kz 50,000, meal allowance Kz 20,000, transport allowance Kz 10,000. Gross pay is Kz 480,000. What taxable income do you enter for IRT?",
+      "text": "A sales rep's month: base salary Kz 400,000, overtime Kz 50,000, meal allowance Kz 20,000, transport allowance Kz 10,000. Gross pay is Kz 480,000. What taxable income do you enter for IRPS?",
       "choices": [
        {
         "t": "Kz 435,600",
@@ -36,7 +36,7 @@
       ]
      },
      {
-      "text": "A warehouse supervisor's month: base salary Kz 350,000, overtime Kz 30,000, meal allowance Kz 15,000, transport allowance Kz 10,000. Gross pay is Kz 405,000. What taxable income do you enter for IRT?",
+      "text": "A warehouse supervisor's month: base salary Kz 350,000, overtime Kz 30,000, meal allowance Kz 15,000, transport allowance Kz 10,000. Gross pay is Kz 405,000. What taxable income do you enter for IRPS?",
       "choices": [
        {
         "t": "Kz 367,850",
@@ -51,7 +51,7 @@
        {
         "t": "Kz 392,850",
         "p": 0,
-        "f": "You deducted INSS but taxed the allowances, which are within the Kz 30,000 limit. Wrong base."
+        "f": "You deducted INSS but taxed the allowances, which are within their Kz 43,000 limits. Wrong base."
        }
       ]
      }
@@ -61,42 +61,42 @@
     "skill": "calc",
     "variants": [
      {
-      "text": "Taxable income for the sales rep is Kz 435,600. Using the 2026 table, what IRT do you withhold?",
+      "text": "Taxable income for the sales rep is Kz 435,600. Using the IRPS table, what tax do you withhold?",
       "choices": [
        {
-        "t": "Kz 75,014",
+        "t": "Kz 45,696",
         "p": 2,
-        "f": "Correct: bracket 300,000 to 500,000, so 49,250 + 19% x 135,600."
+        "f": "Correct: band 150,000 to 500,000, so 16% x (435,600 - 150,000) = 16% x 285,600."
        },
        {
-        "t": "Kz 82,764",
+        "t": "Kz 69,696",
         "p": 0,
-        "f": "You applied 19% to the whole income. IRT is a fixed amount plus the rate on the excess over the bracket's lower limit."
+        "f": "You applied 16% to the whole income. Only the part above the exempt Kz 150,000 is taxed in this band."
        },
        {
-        "t": "Kz 73,658",
+        "t": "Kz 56,000",
         "p": 0,
-        "f": "You used the 200,000 to 300,000 bracket (31,250 + 18% x 235,600). 435,600 sits in the 300,000 to 500,000 bracket."
+        "f": "That is the fixed amount of the next band, which starts at Kz 500,000. 435,600 is below it."
        }
       ]
      },
      {
-      "text": "Taxable income for the supervisor is Kz 367,850. Using the 2026 table, what IRT do you withhold?",
+      "text": "Taxable income for the supervisor is Kz 367,850. Using the IRPS table, what tax do you withhold?",
       "choices": [
        {
-        "t": "Kz 62,141.50",
+        "t": "Kz 34,856",
         "p": 2,
-        "f": "Correct: bracket 300,000 to 500,000, so 49,250 + 19% x 67,850."
+        "f": "Correct: band 150,000 to 500,000, so 16% x (367,850 - 150,000) = 16% x 217,850."
        },
        {
-        "t": "Kz 69,891.50",
+        "t": "Kz 58,856",
         "p": 0,
-        "f": "You applied 19% to the whole income instead of only the excess over Kz 300,000."
+        "f": "You applied 16% to the whole income instead of only the excess over Kz 150,000."
        },
        {
-        "t": "Kz 61,463.00",
+        "t": "Kz 36,800",
         "p": 0,
-        "f": "You used the 200,000 to 300,000 bracket. 367,850 is in the next bracket."
+        "f": "You used income before the employee INSS (Kz 380,000). INSS comes off before the table."
        }
       ]
      }
@@ -159,9 +159,9 @@
         "f": "Correct. The sheet and payment are due by the 10th of the following month. You add it to the calendar."
        },
        {
-        "t": "31 July, together with the IRT",
+        "t": "31 July, together with the IRPS",
         "p": 0,
-        "f": "That is the IRT deadline. INSS is late from 11 July: 1% interest per month plus possible fines."
+        "f": "That is the IRPS payment deadline. INSS is late from 11 July: 1% interest per month plus possible fines."
        },
        {
         "t": "When cash allows; 1% interest is small",
@@ -171,12 +171,12 @@
       ]
      },
      {
-      "text": "March salaries were paid on 28 March. The CFO asks when IRT withheld in March must reach the State.",
+      "text": "March salaries were paid on 28 March. The CFO asks when IRPS withheld in March must reach the State.",
       "choices": [
        {
         "t": "By the end of April",
         "p": 2,
-        "f": "Correct. Withheld IRT is due by the end of the month after payment."
+        "f": "Correct. Withheld IRPS is paid by the end of the following month, with the withholding map."
        },
        {
         "t": "By 10 April",
@@ -184,9 +184,9 @@
         "f": "Paying early is safe, but 10 April is the INSS deadline. Know which date belongs to which tax."
        },
        {
-        "t": "With the annual return in February",
+        "t": "With the annual returns in March",
         "p": 0,
-        "f": "Withheld IRT is delivered monthly. Waiting until February means a fine equal to the amount not delivered."
+        "f": "Withheld IRPS is delivered monthly by the employer. Annual returns are only for workers with more than one employer or other income."
        }
       ]
      }
@@ -196,22 +196,22 @@
     "skill": "comply",
     "variants": [
      {
-      "text": "Cash is tight. The CFO says: 'Hold this month's withheld IRT for six weeks. We need it to pay a key supplier.'",
+      "text": "Cash is tight. The CFO says: 'Hold this month's withheld IRPS for six weeks. We need it to pay a key supplier.'",
       "choices": [
        {
-        "t": "Refuse politely: the withheld IRT belongs to the State, and show the fine",
+        "t": "Refuse politely: withheld IRPS belongs to the State",
         "p": 2,
-        "f": "The CFO hears that non-delivery means a fine equal to the amount not delivered, and finds another way to pay the supplier."
+        "f": "The CFO hears that the tax stays due in full and late delivery brings penalties, and finds another way to pay the supplier."
        },
        {
-        "t": "Deliver half now and the rest in six weeks, with a note to the auditors",
+        "t": "Deliver half now and the rest in six weeks, with a note",
         "p": 1,
-        "f": "Better than nothing, but the late half still triggers the fine. Withheld tax is never working capital."
+        "f": "Better than nothing, but the late half still brings a penalty. Withheld tax is never working capital."
        },
        {
-        "t": "Agree for six weeks and record the IRT as a payable so nothing is lost",
+        "t": "Agree for six weeks and record the IRPS as a payable",
         "p": 0,
-        "f": "The auditors find it. The company pays a fine equal to the tax held back, and your name is on the payroll."
+        "f": "The auditors find it. The company pays the tax plus a penalty, and your name is on the payroll."
        }
       ]
      },
@@ -351,17 +351,17 @@
       ]
      },
      {
-      "text": "IRT on the payroll summary is Kz 4,120,000. The tax payable account shows Kz 4,065,000.",
+      "text": "IRPS on the payroll summary is Kz 4,120,000. The tax payable account shows Kz 4,065,000.",
       "choices": [
        {
-        "t": "Reconcile both before delivering the IRT",
+        "t": "Reconcile both before delivering the IRPS",
         "p": 2,
         "f": "A manual journal posted to the wrong account explains the Kz 55,000. Corrected, and the right amount is delivered."
        },
        {
         "t": "Deliver Kz 4,065,000 from the ledger",
         "p": 0,
-        "f": "You under-deliver Kz 55,000 of withheld tax. That shortfall carries a fine equal to the amount."
+        "f": "You under-deliver Kz 55,000 of withheld tax, and the shortfall brings a penalty."
        },
        {
         "t": "Deliver Kz 4,120,000 and investigate later",
@@ -421,42 +421,42 @@
     "skill": "comply",
     "variants": [
      {
-      "text": "It is 3 January. The payroll system still holds last year's IRT table.",
+      "text": "It is 3 January 2027. The payroll system still holds the 2026 IRT table.",
       "choices": [
        {
-        "t": "Update to the table in force, check it against AGT, then run January payroll",
+        "t": "Load the IRPS table, check it against AGT, then run payroll",
         "p": 2,
         "f": "January payslips use the right table, and there are no corrections later."
        },
        {
-        "t": "Run January as usual and apply the new table with corrections in February",
+        "t": "Run January as usual and apply IRPS with corrections in February",
         "p": 1,
         "f": "Every January payslip is wrong, and February needs corrections for everyone."
        },
        {
-        "t": "Keep last year's table until AGT confirms the new one in writing",
+        "t": "Keep the IRT table until AGT confirms the new one in writing",
         "p": 0,
-        "f": "A new table took effect on 1 January 2026. Using an old table is a common audit finding."
+        "f": "The IRPS code took effect on 1 January 2027. The old IRT table applies only to pay for 2026 and earlier."
        }
       ]
      },
      {
-      "text": "It is mid-January. The CFO asks what annual payroll filing is coming up.",
+      "text": "It is mid-January 2027. A warehouse worker who also has a second employer asks whether an annual IRPS return is needed for 2027.",
       "choices": [
        {
-        "t": "The Modelo 2 employer IRT return, due in February",
+        "t": "Yes, by 15 March 2028, because of the second employer",
         "p": 2,
-        "f": "You start collecting the year's totals now, so February is calm."
+        "f": "You explain the rule and add a reminder to the staff notice board."
        },
        {
-        "t": "Nothing extra; IRT is delivered monthly, so there is no annual return",
+        "t": "No, the employer's withholding is always final",
         "p": 0,
-        "f": "The annual Modelo 2 return is due in February. Missing it brings a penalty."
+        "f": "Withholding is final only for a worker with a single employer. This worker must file by 15 March 2028."
        },
        {
-        "t": "Nothing yet; AGT sends a reminder before any annual filing",
+        "t": "Yes, by the end of February 2027",
         "p": 0,
-        "f": "No reminder comes. Deadlines belong in your own compliance calendar."
+        "f": "The first IRPS annual return is due by 15 March 2028, for 2027 income."
        }
       ]
      }
@@ -468,8 +468,8 @@
   "learner": 9,
   "manager": 9,
   "director": 9,
-  "score_pct": 90,
-  "checked": "2026-11-18",
-  "notes": "All figures recomputed from the course (2026 IRT table, INSS 3%/8%, Kz 30,000 allowance limit). Answer lengths balanced. Fictional company."
+  "score_pct": 88,
+  "checked": "2027-01-01",
+  "notes": "Updated to IRPS (Lei 12/26, in force 1 Jan 2027): IRPS table, Kz 43,000 allowance limits, INSS 3%/8% unchanged. All figures recomputed by script. IRPS penalty amounts not stated (not in facts): only the 2027-2028 50% reduction. Fictional company."
  }
 }
