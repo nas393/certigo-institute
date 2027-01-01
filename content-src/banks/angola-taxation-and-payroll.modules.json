@@ -1,134 +1,134 @@
 [
- {
-  "title": "Angola's tax system and the withholding principle",
-  "subject": "AGT and INSS, IRPS and other taxes, withholding, NIF, IRT to IRPS change",
-  "learned": "Classify a payment, choose IRPS or old IRT by pay period, and apply the withholding principle.",
-  "minutes": 20,
-  "skills": [
-   "Tax classification",
-   "Withholding principle",
-   "IRPS transition"
-  ],
-  "check": {
-   "q": "In January 2027 a Luanda company pays a bonus for work done in November 2026. Which tax applies to the bonus?",
-   "options": [
-    "IRPS, because it is paid in 2027",
-    "IRT, the old system, because the pay relates to 2026",
-    "No tax, because the old code has ended",
-    "IVA, because the bonus is paid late"
-   ],
-   "a": 1,
-   "explanation": "Income for periods before 1 January 2027 stays under the old IRT system, even if it is paid later."
+  {
+    "title": "The Angolan tax system and who collects what",
+    "subject": "AGT and INSS, IRPS and other taxes, withholding, NIF, IRT to IRPS change",
+    "learned": "Classify a payment, choose IRPS or old IRT by pay period, and apply the withholding principle.",
+    "minutes": 20,
+    "skills": [
+      "Tax classification",
+      "Withholding principle",
+      "IRPS transition"
+    ],
+    "check": {
+      "q": "In January 2027 a Luanda company pays a bonus for work done in November 2026. Which tax applies to the bonus?",
+      "options": [
+        "IRPS, because it is paid in 2027",
+        "IRT, the old system, because the pay relates to 2026",
+        "No tax, because the old code has ended",
+        "IVA, because the bonus is paid late"
+      ],
+      "a": 1,
+      "explanation": "Income for periods before 1 January 2027 stays under the old IRT system, even if it is paid later."
+    }
+  },
+  {
+    "title": "IRPS on employment income: the table method",
+    "subject": "Category A income, allowance limits, benefits in kind, IRPS table",
+    "learned": "Calculate taxable income and the IRPS to withhold from a monthly salary with the 2027 table.",
+    "minutes": 20,
+    "skills": [
+      "Taxable income",
+      "IRPS table method",
+      "Allowance limits"
+    ],
+    "check": {
+      "q": "Gross pay is Kz 700,000, all taxable, and employee INSS is 3%. What IRPS is withheld?",
+      "options": [
+        "Kz 129,010",
+        "Kz 90,010",
+        "Kz 34,010",
+        "Kz 112,000"
+      ],
+      "a": 1,
+      "explanation": "Taxable income is 700,000 - 21,000 = 679,000. IRPS = 56,000 + 19% x 179,000 = Kz 90,010."
+    }
+  },
+  {
+    "title": "Social security (INSS) contributions",
+    "subject": "Registration, 3% and 8% rates, contribution base, deadline, late payment",
+    "learned": "Calculate employee and employer INSS contributions and meet the monthly deadline.",
+    "minutes": 20,
+    "skills": [
+      "INSS contributions",
+      "Remuneration sheet",
+      "Late payment cost"
+    ],
+    "check": {
+      "q": "A worker's contribution base is Kz 500,000. What are the employee and employer contributions?",
+      "options": [
+        "Kz 40,000 and Kz 15,000",
+        "Kz 15,000 and Kz 15,000",
+        "Kz 15,000 and Kz 40,000",
+        "Kz 5,000 and Kz 40,000"
+      ],
+      "a": 2,
+      "explanation": "The employee pays 3% (Kz 15,000) and the employer pays 8% (Kz 40,000) of the base."
+    }
+  },
+  {
+    "title": "Building a payroll: gross to net",
+    "subject": "Eight-step method, full payslip, employer cost, reconciliation",
+    "learned": "Build a complete payslip with IRPS and INSS and reconcile payroll totals before payment.",
+    "minutes": 20,
+    "skills": [
+      "Gross-to-net",
+      "Payslip building",
+      "Payroll reconciliation"
+    ],
+    "check": {
+      "q": "Gross pay is Kz 480,000, with Kz 30,000 of allowances within their limits and employee INSS of Kz 14,400. What IRPS is withheld?",
+      "options": [
+        "Kz 45,696",
+        "Kz 69,696",
+        "Kz 50,496",
+        "Kz 56,000"
+      ],
+      "a": 0,
+      "explanation": "Taxable income is 480,000 - 30,000 - 14,400 = 435,600. IRPS = 16% x 285,600 = Kz 45,696."
+    }
+  },
+  {
+    "title": "IVA basics for businesses",
+    "subject": "Credit method, rates and regimes, invoice checks",
+    "learned": "Calculate IVA payable and check that an invoice supports a deduction.",
+    "minutes": 20,
+    "skills": [
+      "IVA calculation",
+      "Invoice checks",
+      "IVA regimes"
+    ],
+    "check": {
+      "q": "A distributor has output IVA of Kz 1,680,000 and valid input IVA of Kz 910,000. What is the position for the month?",
+      "options": [
+        "A credit of Kz 770,000",
+        "Kz 2,590,000 payable",
+        "Kz 1,680,000 payable",
+        "Kz 770,000 payable"
+      ],
+      "a": 3,
+      "explanation": "IVA payable = output IVA - valid input IVA = 1,680,000 - 910,000 = Kz 770,000."
+    }
+  },
+  {
+    "title": "Compliance calendar, penalties and payroll controls",
+    "subject": "IRPS and INSS deadlines, annual returns, penalties, four payroll controls",
+    "learned": "Build a payroll compliance calendar under IRPS and apply four controls before payment.",
+    "minutes": 20,
+    "skills": [
+      "Compliance calendar",
+      "Payroll controls",
+      "IRPS annual rules"
+    ],
+    "check": {
+      "q": "February salaries are processed and paid in February 2027. By when must the withheld IRPS be paid to the AGT?",
+      "options": [
+        "The last working day of February",
+        "By 31 March",
+        "By 10 March",
+        "With an annual return in 2028"
+      ],
+      "a": 1,
+      "explanation": "Withheld IRPS is paid with the withholding map by the end of the following month. The last working day of February is the remuneration map deadline."
+    }
   }
- },
- {
-  "title": "From gross pay to IRPS",
-  "subject": "Category A income, allowance limits, benefits in kind, IRPS table",
-  "learned": "Calculate taxable income and the IRPS to withhold from a monthly salary with the 2027 table.",
-  "minutes": 20,
-  "skills": [
-   "Taxable income",
-   "IRPS table method",
-   "Allowance limits"
-  ],
-  "check": {
-   "q": "Gross pay is Kz 700,000, all taxable, and employee INSS is 3%. What IRPS is withheld?",
-   "options": [
-    "Kz 129,010",
-    "Kz 90,010",
-    "Kz 34,010",
-    "Kz 112,000"
-   ],
-   "a": 1,
-   "explanation": "Taxable income is 700,000 - 21,000 = 679,000. IRPS = 56,000 + 19% x 179,000 = Kz 90,010."
-  }
- },
- {
-  "title": "INSS social security contributions",
-  "subject": "Registration, 3% and 8% rates, contribution base, deadline, late payment",
-  "learned": "Calculate employee and employer INSS contributions and meet the monthly deadline.",
-  "minutes": 20,
-  "skills": [
-   "INSS contributions",
-   "Remuneration sheet",
-   "Late payment cost"
-  ],
-  "check": {
-   "q": "A worker's contribution base is Kz 500,000. What are the employee and employer contributions?",
-   "options": [
-    "Kz 40,000 and Kz 15,000",
-    "Kz 15,000 and Kz 15,000",
-    "Kz 15,000 and Kz 40,000",
-    "Kz 5,000 and Kz 40,000"
-   ],
-   "a": 2,
-   "explanation": "The employee pays 3% (Kz 15,000) and the employer pays 8% (Kz 40,000) of the base."
-  }
- },
- {
-  "title": "Gross-to-net payroll and payslips",
-  "subject": "Eight-step method, full payslip, employer cost, reconciliation",
-  "learned": "Build a complete payslip with IRPS and INSS and reconcile payroll totals before payment.",
-  "minutes": 20,
-  "skills": [
-   "Gross-to-net",
-   "Payslip building",
-   "Payroll reconciliation"
-  ],
-  "check": {
-   "q": "Gross pay is Kz 480,000, with Kz 30,000 of allowances within their limits and employee INSS of Kz 14,400. What IRPS is withheld?",
-   "options": [
-    "Kz 45,696",
-    "Kz 69,696",
-    "Kz 50,496",
-    "Kz 56,000"
-   ],
-   "a": 0,
-   "explanation": "Taxable income is 480,000 - 30,000 - 14,400 = 435,600. IRPS = 16% x 285,600 = Kz 45,696."
-  }
- },
- {
-  "title": "IVA and invoices",
-  "subject": "Credit method, rates and regimes, invoice checks",
-  "learned": "Calculate IVA payable and check that an invoice supports a deduction.",
-  "minutes": 20,
-  "skills": [
-   "IVA calculation",
-   "Invoice checks",
-   "IVA regimes"
-  ],
-  "check": {
-   "q": "A distributor has output IVA of Kz 1,680,000 and valid input IVA of Kz 910,000. What is the position for the month?",
-   "options": [
-    "A credit of Kz 770,000",
-    "Kz 2,590,000 payable",
-    "Kz 1,680,000 payable",
-    "Kz 770,000 payable"
-   ],
-   "a": 3,
-   "explanation": "IVA payable = output IVA - valid input IVA = 1,680,000 - 910,000 = Kz 770,000."
-  }
- },
- {
-  "title": "Compliance calendar and payroll controls",
-  "subject": "IRPS and INSS deadlines, annual returns, penalties, four payroll controls",
-  "learned": "Build a payroll compliance calendar under IRPS and apply four controls before payment.",
-  "minutes": 20,
-  "skills": [
-   "Compliance calendar",
-   "Payroll controls",
-   "IRPS annual rules"
-  ],
-  "check": {
-   "q": "February salaries are processed and paid in February 2027. By when must the withheld IRPS be paid to the AGT?",
-   "options": [
-    "The last working day of February",
-    "By 31 March",
-    "By 10 March",
-    "With an annual return in 2028"
-   ],
-   "a": 1,
-   "explanation": "Withheld IRPS is paid with the withholding map by the end of the following month. The last working day of February is the remuneration map deadline."
-  }
- }
 ]
