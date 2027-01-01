@@ -1,0 +1,335 @@
+{
+ "slug": "angola-taxation-and-payroll",
+ "questions": [
+  {
+   "lesson": 1,
+   "q": "A clothing wholesaler in Cacuaco runs its March 2027 payroll. Which code governs the tax it withholds from salaries?",
+   "options": [
+    "The Código do IRPS, approved by Lei n.º 12/26",
+    "The Código do IRT, approved by Lei n.º 18/14",
+    "The Código do IVA, because salaries are a service",
+    "The Imposto Industrial code, as a business cost"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 1,
+   "q": "In February 2027 a company pays overtime worked in December 2026 that was left out of payroll. How is the tax on it treated?",
+   "options": [
+    "Under IRPS, because it is paid in 2027",
+    "Under the old IRT rules, because the work was in 2026",
+    "It is exempt, because the period is closed",
+    "Under IVA, as a late service payment"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 1,
+   "q": "In June 2027 a company delivers withheld IRPS late because of a system error, with no fraud. What applies?",
+   "options": [
+    "No penalty at all until 2029",
+    "The tax itself is cut by 50%",
+    "The penalty is reduced by 50%",
+    "A penalty of twice the tax"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 1,
+   "q": "A construction firm in Huambo pays a self-employed architect for building plans. What should the bookkeeper do before paying?",
+   "options": [
+    "Apply the Category A withholding table",
+    "Pay in full, since no tax can apply",
+    "Register the architect with the INSS",
+    "Check the category and withholding rule"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 1,
+   "q": "HR sends a new driver's file for payroll, but the NIF field is empty. What should payroll do?",
+   "options": [
+    "Obtain and check the NIF before the first payment",
+    "Pay the driver and add the NIF at year end",
+    "Use the company's NIF for the driver",
+    "Leave the driver out of the tax map"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "A finance director's pay this month is Kz 1,000,000 after INSS and exclusions. How much IRPS does payroll withhold?",
+   "options": [
+    "Kz 190,000",
+    "Kz 95,000",
+    "Kz 151,000",
+    "Kz 246,000"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 2,
+   "q": "A Cabinda technician gets Kz 60,000 for meals and Kz 30,000 for transport each month. What part of these two payments enters the tax base?",
+   "options": [
+    "Kz 47,000",
+    "Kz 17,000",
+    "Kz 90,000",
+    "Nothing, both are exempt"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 2,
+   "q": "A sales manager uses a company car that cost Kz 30,000,000 for private trips. The car is in its sixth year. What benefit is added to monthly taxable pay?",
+   "options": [
+    "Kz 60,000",
+    "Kz 300,000",
+    "Kz 3,000",
+    "Kz 30,000"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 2,
+   "q": "A Christmas subsidy equals the employee's base salary of Kz 800,000. How much IRPS is due on it?",
+   "options": [
+    "Kz 80,000",
+    "Kz 113,000",
+    "Kz 128,000",
+    "Nothing, subsidies are exempt"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 2,
+   "q": "Gross pay is Kz 900,000, with no allowances and employee INSS at 3%. What IRPS is withheld?",
+   "options": [
+    "Kz 132,000",
+    "Kz 165,870",
+    "Kz 70,870",
+    "Kz 126,870"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "A maintenance technician's contribution base is Kz 850,000. What are the employee and employer INSS contributions?",
+   "options": [
+    "Kz 68,000 and Kz 25,500",
+    "Kz 25,500 and Kz 68,000",
+    "Kz 25,500 and Kz 25,500",
+    "Kz 8,500 and Kz 68,000"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 3,
+   "q": "A Malanje farm is preparing its September contributions. What is the last day to send the remuneration sheet and pay?",
+   "options": [
+    "30 September",
+    "31 October",
+    "10 October",
+    "15 November"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 3,
+   "q": "A factory's total contribution base for the month is Kz 12,000,000. How much must it pay to the INSS in total?",
+   "options": [
+    "Kz 960,000",
+    "Kz 360,000",
+    "Kz 1,200,000",
+    "Kz 1,320,000"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 3,
+   "q": "A fishing company in Namibe pays Kz 3,500,000 of contributions two months after the deadline. Roughly how much default interest is due?",
+   "options": [
+    "Kz 70,000",
+    "Kz 35,000",
+    "Kz 350,000",
+    "Kz 700,000"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 3,
+   "q": "A retired accountant keeps working part-time for a Luanda firm, with a contribution base of Kz 300,000. What are the worker and employer contributions?",
+   "options": [
+    "Kz 9,000 and Kz 24,000",
+    "Kz 24,000 and Kz 24,000",
+    "Kz 9,000 and Kz 9,000",
+    "Nothing, retirees do not contribute"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "A technician earns a base salary of Kz 600,000 and a transport allowance of Kz 40,000, both in the INSS base. What IRPS is withheld?",
+   "options": [
+    "Kz 78,952",
+    "Kz 110,352",
+    "Kz 71,352",
+    "Kz 15,352"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 4,
+   "q": "Gross pay is Kz 350,000 with no allowances. Employee INSS is 3% and Kz 20,000 of an agreed advance is repaid. What is net pay?",
+   "options": [
+    "Kz 289,180",
+    "Kz 309,180",
+    "Kz 299,680",
+    "Kz 319,500"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 4,
+   "q": "A Benguela cement plant has total gross pay of Kz 9,000,000 for 15 staff. What is the total employer cost?",
+   "options": [
+    "Kz 9,270,000",
+    "Kz 9,720,000",
+    "Kz 9,990,000",
+    "Kz 8,730,000"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 4,
+   "q": "A new clerk calculates IRPS before the employee INSS. What is the effect on the payslip?",
+   "options": [
+    "Taxable income is too low, so tax is too low",
+    "Net pay is right, only the order is different",
+    "The employer cost is overstated by 8%",
+    "Taxable income is too high, so tax is too high"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 4,
+   "q": "In December a clerk adds a Christmas subsidy equal to base salary to monthly pay and runs it all through the table. What should the clerk do?",
+   "options": [
+    "Exempt the subsidy, as December pay is free",
+    "Tax the subsidy only at the top 30% rate",
+    "Tax the subsidy separately at a flat 10%",
+    "Split the subsidy over the next 12 months"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 5,
+   "q": "A Huíla wholesaler's June sales are Kz 8,500,000, all at 14%, before tax. How much IVA goes on its sales invoices?",
+   "options": [
+    "Kz 425,000",
+    "Kz 1,190,000",
+    "Kz 595,000",
+    "Kz 1,043,860"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "Output IVA is Kz 2,380,000. Purchase invoices show Kz 1,540,000 of IVA, but Kz 140,000 is on an invoice with a wrong NIF. What IVA is payable now?",
+   "options": [
+    "Kz 840,000",
+    "Kz 1,120,000",
+    "Kz 2,380,000",
+    "Kz 980,000"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 5,
+   "q": "Yearly sales at a Lobito trading company reach Kz 400 million. Which way of calculating IVA must it use?",
+   "options": [
+    "The general regime",
+    "The simplified regime",
+    "No regime, it is exempt",
+    "The Cabinda special regime"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 5,
+   "q": "A company makes only exempt supplies. What happens to the IVA it pays on its purchases?",
+   "options": [
+    "It deducts it in full each month",
+    "It cannot deduct that input IVA",
+    "It deducts it at the 5% rate",
+    "It charges it back to the AGT"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 5,
+   "q": "A supplier issues an invoice of Kz 5,000,000 late. What fine applies at the rate taught?",
+   "options": [
+    "Kz 10,000",
+    "Kz 100,000",
+    "Kz 350,000",
+    "Kz 1,000"
+   ],
+   "a": 0
+  },
+  {
+   "lesson": 6,
+   "q": "Payroll for April 2027 is processed in April. By when must the monthly IRPS remuneration map reach the AGT?",
+   "options": [
+    "10 May, with the INSS sheet",
+    "31 May, with the payment",
+    "The last working day of April",
+    "15 March of the next year"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "In 2027 a clinic nurse also earns fees from private home visits. What does the IRPS code require of the nurse?",
+   "options": [
+    "Nothing, the clinic's withholding is final",
+    "A monthly return for each home visit",
+    "An annual return by 15 March 2027",
+    "An annual return by 15 March 2028"
+   ],
+   "a": 3
+  },
+  {
+   "lesson": 6,
+   "q": "A worker with two employers has Kz 1,500,000 of health and education expenses in 2027, all with electronic invoices. What is the most that can be deducted?",
+   "options": [
+    "Kz 1,500,000",
+    "Kz 750,000",
+    "Kz 1,200,000",
+    "Kz 516,000"
+   ],
+   "a": 2
+  },
+  {
+   "lesson": 6,
+   "q": "A foreign engineer starts work at a Soyo plant. When does the engineer become tax resident in Angola under IRPS?",
+   "options": [
+    "From the first day of work",
+    "After more than 183 days in 12 months",
+    "Only after a full calendar year",
+    "Only after getting a work visa"
+   ],
+   "a": 1
+  },
+  {
+   "lesson": 6,
+   "q": "Net pay was Kz 24,000,000 last month and is Kz 25,680,000 this month. What change must the variance analysis explain?",
+   "options": [
+    "An increase of 7.0%",
+    "An increase of 6.5%",
+    "An increase of 1.7%",
+    "An increase of 17%"
+   ],
+   "a": 0
+  }
+ ]
+}
